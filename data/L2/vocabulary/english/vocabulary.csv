@@ -44,7 +44,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 43,不一定,不一定,bùyīdìng,Adv,not necessarily
 44,不一会儿,不一會兒,bù yīhuìr,,in a short while
 45,部分,部分,bùfen,N,a part
-46,才,才,cái,Adv,only then
+46,才,才,cái,Adv,only then; merely
 47,菜单,菜單,càidān,N,a menu
 48,参观,參觀,cānguān,V,look around a place
 49,参加,參加,cānjiā,V,take part in
@@ -52,7 +52,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 51,草地,草地,cǎodì,N,a lawn
 52,层,層,céng,M,a floor; a layer
 53,查,查,chá,V,look up; check
-54,差不多,差不多,chàbuduō,Adj/Adv,almost the same
+54,差不多,差不多,chàbuduō,Adj/Adv,almost; about the same
 55,长,長,cháng,Adj,long
 56,常见,常見,cháng jiàn,,often seen
 57,常用,常用,cháng yòng,,often used
@@ -92,7 +92,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 91,大多数,大多數,dàduōshù,N,the great majority
 92,大海,大海,dàhǎi,N,the ocean
 93,大家,大家,dàjiā,Pron,everyone
-94,大量,大量,dàliàng,Adj,a large amount
+94,大量,大量,dàliàng,Adj,in great quantity
 95,大门,大門,dàmén,N,the main gate
 96,大人,大人,dàren,N,a grown-up
 97,大声,大聲,dà shēng,,in a loud voice
@@ -262,7 +262,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 261,假期,假期,jiàqī,N,a vacation
 262,检查,檢查,jiǎnchá,V/N,inspect; a checkup
 263,见到,見到,jiàndào,,get to see
-264,见过,見過,jiànguo,,have seen
+264,见过,見過,jiànguo,,have seen or met
 265,件,件,jiàn,M,for a thing or matter
 266,健康,健康,jiànkāng,Adj/N,healthy; health
 267,讲,講,jiǎng,V,speak; explain
@@ -287,7 +287,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 286,接着,接著,jiēzhe,V/Adv,then; go on
 287,街,街,jiē,N,a street
 288,节,節,jié,N/M,a festival; a class period
-289,节目,節目,jiémù,N,a program
+289,节目,節目,jiémù,N,a show item
 290,节日,節日,jiérì,N,a festival
 291,结果,結果,jiéguǒ,N/Conj,a result; in the end
 292,借,借,jiè,V,borrow or lend
@@ -297,7 +297,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 296,进行,進行,jìnxíng,V,carry out
 297,近,近,jìn,Adj,near
 298,经常,經常,jīngcháng,Adv,often
-299,经过,經過,jīngguò,V/N,pass through; a course
+299,经过,經過,jīngguò,V/N,pass through; a process
 300,经理,經理,jīnglǐ,N,a manager
 301,酒,酒,jiǔ,N,alcohol
 302,酒店,酒店,jiǔdiàn,N,a hotel
@@ -378,10 +378,10 @@ no,hanzi,traditional,pinyin,pos,gloss
 377,面1,面1,miàn,N/M,a side or surface; for a flat thing
 378,面2,面2,miàn,N,noodles; flour
 379,面前,面前,miànqián,N,in front
-380,名,名,míng,N/M,a name; a placing
+380,名,名,míng,N/M,a name; a ranked place
 381,名称,名稱,míngchēng,N,a name
 382,名单,名單,míngdān,N,a name list
-383,明星,明星,míngxīng,N,a star
+383,明星,明星,míngxīng,N,a celebrity
 384,目的,目的,mùdì,N,a purpose
 385,拿出,拿出,náchū,,take out
 386,拿到,拿到,nádào,,get hold of
@@ -437,7 +437,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 436,墙,牆,qiáng,N,a wall
 437,青年,青年,qīngnián,N,a young adult
 438,青少年,青少年,qīng-shàonián,N,young people
-439,轻,輕,qīng,Adj,light
+439,轻,輕,qīng,Adj,light in weight
 440,清楚,清楚,qīngchu,Adj,clear
 441,晴,晴,qíng,Adj,sunny
 442,晴天,晴天,qíngtiān,N,a sunny day
@@ -486,7 +486,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 485,实习,實習,shíxí,V/N,intern; an internship
 486,实现,實現,shíxiàn,V,make real
 487,实在,實在,shízài,Adv,really
-488,实在,實在,shízai,Adj,genuine; solid
+488,实在,實在,shízai,Adj,honest; solid
 489,食物,食物,shíwù,N,food
 490,使用,使用,shǐyòng,V,use
 491,市,市,shì,N,a city
@@ -568,17 +568,17 @@ no,hanzi,traditional,pinyin,pos,gloss
 567,网球,網球,wǎngqiú,N,tennis
 568,网站,網站,wǎngzhàn,N,a website
 569,往,往,wǎng,V/Prep,head toward
-570,为,為,wèi,Prep,for
+570,为,為,wèi,Prep,for; because of
 571,为什么,為什麼,wèi shénme,,why
 572,位,位,wèi,M,for a person
-573,味道,味道,wèidào,N,flavor
+573,味道,味道,wèidào,N,flavor; smell
 574,喂,喂,wèi,Intj,hey; hello
 575,温度,溫度,wēndù,N,temperature
 576,闻,聞,wén,V,smell
 577,问路,問路,wènlù,V,ask the way
 578,问题,問題,wèntí,N,a question; a problem
 579,午餐,午餐,wǔcān,N,lunch
-580,午睡,午睡,wǔshuì,N/V,a noon nap
+580,午睡,午睡,wǔshuì,N/V,a noon nap; nap at noon
 581,西北,西北,xīběi,N,the northwest
 582,西餐,西餐,xīcān,N,Western food
 583,西方,西方,xīfāng,N,the west
@@ -692,7 +692,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 691,原来,原來,yuánlái,Adj/Adv,original; it turns out
 692,原因,原因,yuányīn,N,a reason
 693,院,院,yuàn,N,a yard; an institute
-694,院长,院長,yuànzhǎng,N,head of an institute
+694,院长,院長,yuànzhǎng,N,head of a college or hospital
 695,院子,院子,yuànzi,N,a courtyard
 696,愿意,願意,yuànyì,V,be willing
 697,月份,月份,yuèfèn,N,a month
@@ -761,7 +761,7 @@ no,hanzi,traditional,pinyin,pos,gloss
 760,组成,組成,zǔchéng,V,make up
 761,组长,組長,zǔzhǎng,N,a group leader
 762,嘴,嘴,zuǐ,N,the mouth
-763,最近,最近,zuìjìn,N,lately
+763,最近,最近,zuìjìn,N,lately; the nearest
 764,作家,作家,zuòjiā,N,a writer
 765,作文,作文,zuòwén,N,a composition
 766,作业,作業,zuòyè,N,homework
