@@ -1,4 +1,17 @@
-There is no official HSK list. These pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
+Two sets live in this repository. The HSK 3.0 set follows the 2021 standard GF 0025—2021. The older files are Jonathan Waller's Tanos.co.uk lists (Creative Commons "BY", as he states it), kept as the tanos-legacy set.
+
+## HSK 3.0 status
+
+Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, characters, grammar patterns) plus `data/handwriting/`. Levels 7–9 are one band, as in the standard. Glosses in fourteen languages and grammar explainers are not written yet. The ministry PDF does not state an open licence; see `docs/provenance.md`. `python3 tools/validate_hsk30.py` prints the counts.
+
+| Piece | State |
+| --- | --- |
+| Vocabulary, characters, grammar patterns, levels 1–6 and the 7–9 band | Headwords, pinyin, part of speech, and official grammar patterns are in. Glosses and explainers are not. |
+| Handwriting character lists (初等, 中等, 高等) | In. |
+| Fourteen language folders | Not started. |
+| PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |
+
+There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
 
 # HSK-study
 

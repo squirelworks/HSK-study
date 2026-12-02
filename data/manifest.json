@@ -1,0 +1,200 @@
+{
+  "edition": "HSK 3.0",
+  "standard": "GF 0025-2021",
+  "levels": [
+    {
+      "id": "L1",
+      "standard_level": "1",
+      "band": "初等",
+      "vocabulary": 500,
+      "characters": 300,
+      "grammar": 48
+    },
+    {
+      "id": "L2",
+      "standard_level": "2",
+      "band": "初等",
+      "vocabulary": 772,
+      "characters": 300,
+      "grammar": 82
+    },
+    {
+      "id": "L3",
+      "standard_level": "3",
+      "band": "初等",
+      "vocabulary": 973,
+      "characters": 300,
+      "grammar": 81
+    },
+    {
+      "id": "L4",
+      "standard_level": "4",
+      "band": "中等",
+      "vocabulary": 1000,
+      "characters": 300,
+      "grammar": 76
+    },
+    {
+      "id": "L5",
+      "standard_level": "5",
+      "band": "中等",
+      "vocabulary": 1071,
+      "characters": 300,
+      "grammar": 71
+    },
+    {
+      "id": "L6",
+      "standard_level": "6",
+      "band": "中等",
+      "vocabulary": 1140,
+      "characters": 300,
+      "grammar": 67
+    },
+    {
+      "id": "L7-9",
+      "standard_level": "7-9",
+      "band": "高等",
+      "vocabulary": 5636,
+      "characters": 1200,
+      "grammar": 148
+    }
+  ],
+  "sections": [
+    "vocabulary",
+    "characters",
+    "grammar"
+  ],
+  "handwriting": {
+    "初等": 300,
+    "中等": 400,
+    "高等": 500
+  },
+  "languages": [
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "ja",
+      "folder": "japanese",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "de",
+      "folder": "german",
+      "name": "German",
+      "native_name": "Deutsch",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "la",
+      "folder": "latin",
+      "name": "Latin",
+      "native_name": "Latina",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "zh-Hans",
+      "folder": "chinese",
+      "name": "Chinese (Simplified)",
+      "native_name": "中文",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "zh-Hant",
+      "folder": "chinese-traditional",
+      "name": "Traditional Chinese (Taiwan)",
+      "native_name": "繁體中文",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "ko",
+      "folder": "korean",
+      "name": "Korean",
+      "native_name": "한국어",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "ru",
+      "folder": "russian",
+      "name": "Russian",
+      "native_name": "Русский",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "vi",
+      "folder": "vietnamese",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "el",
+      "folder": "greek",
+      "name": "Greek",
+      "native_name": "Ελληνικά",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "hi",
+      "folder": "hindi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "kk",
+      "folder": "kazakh",
+      "name": "Kazakh",
+      "native_name": "Қазақша",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    },
+    {
+      "code": "mn",
+      "folder": "mongolian",
+      "name": "Mongolian",
+      "native_name": "Монгол",
+      "direction": "ltr",
+      "complete": false,
+      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+    }
+  ]
+}

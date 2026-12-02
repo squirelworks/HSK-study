@@ -1,6 +1,63 @@
 # Provenance
 
-The lists in `data/` are Jonathan Waller's HSK vocabulary and the grade hanzi list from Tanos.co.uk, read from the Internet Archive. Cells were not rewritten. The only column added is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
+## HSK 3.0 (GF 0025-2021)
+
+The HSK 3.0 lists are a separate set from the Tanos lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/`. Those files were not changed.
+
+### Official publication
+
+- Title: 国际中文教育中文水平等级标准
+- English title, as printed in the standard: Chinese Proficiency Grading Standards for International Chinese Language Education
+- Number: GF 0025—2021
+- Issued by: 中华人民共和国教育部 and 国家语言文字工作委员会
+- Drafted by: 教育部中外语言交流合作中心
+- Release notice: 31 March 2021, <http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html>
+- Standards page: <http://www.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/202111/t20211118_580755.html>
+- PDF (same file on both pages): <http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf>
+- File checked on 2 December 2026: 51,104,405 bytes, MD5 `d98cbc7f2de28776e441a2eba8a1406b`, 260 pages, PDF 1.6, creation date 26 March 2021. The PDF has no text layer (glyphs are outlines). A diagonal notice on the pages reads 仅供查阅.
+- The ministry site states 版权所有：中华人民共和国教育部. The PDF and the download pages do not state a Creative Commons licence, and they do not say the lists may be republished. The reuse terms for the standard itself are unclear. This repository does not commit the PDF. Our own notes, numbering glue, and later glosses are CC BY 4.0. That licence is not a claim about the standard.
+
+The standard's own table 《语言量化指标总表》 (pages 1–2 of the PDF) gives new/cumulative counts:
+
+| Band | Level | Syllables | Characters | Vocabulary | Grammar |
+| --- | --- | --- | --- | --- | --- |
+| 初等 | 1 | 269 | 300 | 500 | 48 |
+| 初等 | 2 | 199/468 | 300/600 | 772/1272 | 81/129 |
+| 初等 | 3 | 140/608 | 300/900 | 973/2245 | 81/210 |
+| 中等 | 4 | 116/724 | 300/1200 | 1000/3245 | 76/286 |
+| 中等 | 5 | 98/822 | 300/1500 | 1071/4316 | 71/357 |
+| 中等 | 6 | 86/908 | 300/1800 | 1140/5456 | 67/424 |
+| 高等 | 7–9 | 202/1110 | 1200/3000 | 5636/11092 | 148/572 |
+
+Levels 7–9 are one band in that table and in the vocabulary and character headings (七—九级). They are stored as `data/L7-9/`, not split into three levels. The standard does not number 7, 8 and 9 separately inside those lists.
+
+### Machine-readable transcription
+
+The PDF cannot be copied out as text. The row order comes from [elkmovie/hsk30](https://github.com/elkmovie/hsk30) (`wordlist.txt`, `charlist.txt`), an OCR of that PDF. The repository states: "OCR'ed but not extensively proofread (yet)", "Copyright (c) 2021 Pleco Inc.", MIT. Its level counts match the table above, including the handwriting lists 初等 300, 中等 400, 高等 500, which are not part of the 3,000-character list.
+
+Pinyin (tone marks) and the part-of-speech code come from [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30.csv`, which aligns with the OCR order. That file says the pinyin and part of speech were taken from the official query system on chinesetest.cn, via [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System/), also MIT. Tone sandhi for 不 and 一 is not marked in the `Pinyin` column. 1,359 vocabulary rows have an empty part of speech in that source. Those cells were left empty. They were not filled in from a dictionary.
+
+The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. No English gloss has been written yet.
+
+Grammar patterns are taken from `hsk30-grammar.csv` in the same repository. When that file's Content cell is empty, the point itself is in Details or Category (for example a fixed frame such as 越……越……, or a list of numerals). `pattern` is that text. The standard's table says 572 grammar points and 81 new points at level 2. The transcription has 573 points and 82 at level 2. The standard's table says 572 grammar points and 81 new points at level 2. The transcription has 573 points and 82 at level 2. Every transcribed point is kept. Nothing was dropped to force the printed total. See the flag below.
+
+`no` is the position in the level list, from 1, which is the number printed in the OCR except for one row.
+
+### Flags, not corrections
+
+- `data/L7-9` vocabulary position 1836 is 火药. The OCR file printed the number 1856 on that line, between 1835 火焰 and 1837 伙食, and printed 1856 again later on 肌肤. The word stays where it is. `no` is the position, 1836.
+- Homograph marks in the PDF use a superscript (称¹, 面²). The hanzi column uses an ASCII digit (称1, 面2), as in the query-system transcription.
+- Some entries are a headword plus an example in parentheses, as printed: 第（第二）, 们（朋友们）. The parentheses are part of the headword, not a gloss.
+- Variant bars are kept: 爸爸|爸.
+
+### What is not in the files yet
+
+Glosses in the fourteen languages, traditional-Chinese conversion of the headwords, and grammar explainers (meaning, notes, examples). `review` on each grammar item is `official-pattern-only`.
+
+## Tanos lists
+
+
+The lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/` are Jonathan Waller's HSK vocabulary and the grade hanzi list from Tanos.co.uk, read from the Internet Archive. They are the tanos-legacy set. Cells were not rewritten. The only column added is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
 
 Raw captures are not in the repository. Each row of a data file comes from the single capture named below. Where the HTML read-view is a different capture from the CSV download, the two were compared cell by cell.
 
