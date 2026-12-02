@@ -1,0 +1,2299 @@
+[
+  {
+    "id": "hsk2-001",
+    "no": 1,
+    "standard_no": 49,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "（1）可能；（2）可以；（3）会",
+    "meaning": "संभावना और अनुमति: 可能, 可以, और संभावना के लिए 会।",
+    "formation": "可能/可以/会 + Verb",
+    "notes": [
+      "可能 'हो सकता है'। 可以 अनुमति है। यह 会 बताता है कि कुछ संभावित है, सीखी हुई योग्यता नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "明天可能会下雨。",
+        "pinyin": "Míngtiān kěnéng huì xià yǔ.",
+        "translation": "कल बारिश हो सकती है।"
+      },
+      {
+        "zh": "可以进来吗？",
+        "pinyin": "Kěyǐ jìn lái ma?",
+        "translation": "क्या मैं अंदर आ सकता हूँ?"
+      }
+    ],
+    "related": [
+      "hsk1-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-002",
+    "no": 2,
+    "standard_no": 50,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "该、应该",
+    "meaning": "应该 और 该: 'चाहिए'।",
+    "formation": "该/应该 + Verb",
+    "notes": [
+      "应该 पूरा शब्द है। 该 छोटा बोलचाल का रूप है। दोनों सलाह या कर्तव्य दिखाते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "你应该休息。",
+        "pinyin": "Nǐ yīnggāi xiūxi.",
+        "translation": "तुम्हें आराम करना चाहिए।"
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-003",
+    "no": 3,
+    "standard_no": 51,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "愿意",
+    "meaning": "愿意: कुछ करने को तैयार।",
+    "formation": "愿意 + Verb",
+    "notes": [
+      "愿意 तैयारी के बारे में है, क्षमता के बारे में नहीं। 不愿意 मना करना है।"
+    ],
+    "examples": [
+      {
+        "zh": "我愿意帮你。",
+        "pinyin": "Wǒ yuànyì bāng nǐ.",
+        "translation": "मैं तुम्हारी मदद करने को तैयार हूँ।"
+      }
+    ],
+    "related": [
+      "hsk1-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-004",
+    "no": 4,
+    "standard_no": 52,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "动词重叠",
+    "pattern": "动词重叠：AA、A一A、A了A、ABAB",
+    "meaning": "क्रिया का दोहराव: छोटा प्रयास, या हो चुकी छोटी क्रिया।",
+    "formation": "AA; A一A; A了A; ABAB",
+    "notes": [
+      "AA और A一A क्रिया को नरम करते हैं। A了A का अर्थ है वह छोटी क्रिया हो चुकी। दो अक्षर की क्रिया ABAB बनती है, AABB नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "你看看。",
+        "pinyin": "Nǐ kànkan.",
+        "translation": "एक नज़र देख लो।"
+      },
+      {
+        "zh": "我想想。",
+        "pinyin": "Wǒ xiǎngxiang.",
+        "translation": "मुझे सोचने दो।"
+      }
+    ],
+    "related": [
+      "hsk2-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-005",
+    "no": 5,
+    "standard_no": 53,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "多久、为什么、怎么样、怎样",
+    "meaning": "कितनी देर, क्यों और कैसे के प्रश्न-शब्द।",
+    "formation": "多久 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "多久 समय की लंबाई पूछता है। 怎么样 और 怎样 ढंग पूछते हैं, या राय माँगते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "你学了多久？",
+        "pinyin": "Nǐ xué le duō jiǔ?",
+        "translation": "तुम कितने समय से पढ़ रहे हो?"
+      },
+      {
+        "zh": "为什么不去？",
+        "pinyin": "Wèishénme bú qù?",
+        "translation": "क्यों न जाएँ?"
+      }
+    ],
+    "related": [
+      "hsk1-004",
+      "hsk2-076"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-006",
+    "no": 6,
+    "standard_no": 54,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "别人、大家、它、它们、咱、咱们、自己",
+    "meaning": "दूसरे लोग, सब, वस्तु का 'यह', समावेशी 'हम', और स्वयं के सर्वनाम।",
+    "formation": "别人 / 大家 / 它 / 它们 / 咱 / 咱们 / 自己",
+    "notes": [
+      "咱们 श्रोता को शामिल करता है। 它 जानवर या चीज़ के लिए है। 自己 कर्ता की ओर लौटता है।"
+    ],
+    "examples": [
+      {
+        "zh": "咱们走吧。",
+        "pinyin": "Zánmen zǒu ba.",
+        "translation": "चलो चलें।"
+      },
+      {
+        "zh": "你自己看。",
+        "pinyin": "Nǐ zìjǐ kàn.",
+        "translation": "खुद देख लो।"
+      }
+    ],
+    "related": [
+      "hsk1-005"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-007",
+    "no": 7,
+    "standard_no": 55,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "那么、那样、这么、这样",
+    "meaning": "这么 और 这样 'ऐसे' हैं; 那么 और 那样 'वैसे' हैं।",
+    "formation": "这么/那么 + Adjective/Verb; 这样/那样",
+    "notes": [
+      "这么 और 那么 विशेषण या क्रिया से पहले आते हैं। 这样 और 那样 अकेले 'इस तरह' और 'उस तरह' बन सकते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "这么大。",
+        "pinyin": "Zhème dà.",
+        "translation": "इतना बड़ा।"
+      },
+      {
+        "zh": "不要那样说。",
+        "pinyin": "Bú yào nàyàng shuō.",
+        "translation": "वैसे मत कहो।"
+      }
+    ],
+    "related": [
+      "hsk1-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-008",
+    "no": 8,
+    "standard_no": 56,
+    "level": "2",
+    "group": "词类",
+    "category": "形容词",
+    "details": "形容词重叠",
+    "pattern": "AA、AABB",
+    "meaning": "दोहराए विशेषण ज़्यादा जीवंत लगते हैं।",
+    "formation": "AA; AABB",
+    "notes": [
+      "एक अक्षर का विशेषण AA बनता है। दो अक्षर का विशेषण AABB बनता है, ABAB नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "他慢慢地走。",
+        "pinyin": "Tā mànmàn de zǒu.",
+        "translation": "वह धीरे-धीरे चलता है।"
+      },
+      {
+        "zh": "孩子们高高兴兴的。",
+        "pinyin": "Háizimen gāogāoxìngxìng de.",
+        "translation": "बच्चे बहुत जोश में हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-004"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-009",
+    "no": 9,
+    "standard_no": 57,
+    "level": "2",
+    "group": "词类",
+    "category": "数词",
+    "details": "",
+    "pattern": "千、万、亿",
+    "meaning": "बड़ी संख्याएँ: हज़ार, दस हज़ार और दस करोड़।",
+    "formation": "Number + 千/万/亿",
+    "notes": [
+      "万 दस हज़ार है। 亿 दस करोड़ है। 两万 में 两 आता है और इसका अर्थ बीस हज़ार है।"
+    ],
+    "examples": [
+      {
+        "zh": "三千人。",
+        "pinyin": "Sān qiān rén.",
+        "translation": "तीन हज़ार लोग।"
+      },
+      {
+        "zh": "学校有一万个学生。",
+        "pinyin": "Xuéxiào yǒu yí wàn gè xuéshēng.",
+        "translation": "स्कूल में दस हज़ार विद्यार्थी हैं।"
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-010",
+    "no": 10,
+    "standard_no": 58,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "层、封、件、条、位",
+    "meaning": "मंज़िल, पत्र, वस्तु, लंबी चीज़ें और लोगों के मापक।",
+    "formation": "Number + 层/封/件/条/位 + Noun",
+    "notes": [
+      "位 लोगों का विनम्र मापक है। 条 लंबी पतली चीज़ों के लिए है। 封 पत्र के लिए है। 层 मंज़िल या परत है।"
+    ],
+    "examples": [
+      {
+        "zh": "两位老师。",
+        "pinyin": "Liǎng wèi lǎoshī.",
+        "translation": "दो शिक्षक।"
+      },
+      {
+        "zh": "一封信。",
+        "pinyin": "Yì fēng xìn.",
+        "translation": "एक पत्र।"
+      }
+    ],
+    "related": [
+      "hsk1-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-011",
+    "no": 11,
+    "standard_no": 59,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "动量词",
+    "pattern": "遍、次、场、回、下",
+    "meaning": "क्रिया-मापक: क्रिया कितनी बार होती है।",
+    "formation": "Verb + Number + 遍/次/场/回/下",
+    "notes": [
+      "遍 एक बार पूरा। 下 हल्का 'एक बार'। 次 सामान्य शब्द है। 场 एक प्रदर्शन या एक दौर है।"
+    ],
+    "examples": [
+      {
+        "zh": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "translation": "कृपया एक बार और कहिए।"
+      },
+      {
+        "zh": "我去了一次。",
+        "pinyin": "Wǒ qù le yí cì.",
+        "translation": "मैं एक बार गया।"
+      }
+    ],
+    "related": [
+      "hsk2-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-012",
+    "no": 12,
+    "standard_no": 60,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "时量词",
+    "pattern": "分钟、年、天、周",
+    "meaning": "समय के मापक: मिनट, साल, दिन और हफ़्ते।",
+    "formation": "Number + 分钟/年/天/周",
+    "notes": [
+      "इकाई संख्या के ठीक बाद आती है। 半 संख्या की जगह ले सकता है, जैसे 半天।"
+    ],
+    "examples": [
+      {
+        "zh": "三天。",
+        "pinyin": "Sān tiān.",
+        "translation": "तीन दिन।"
+      },
+      {
+        "zh": "请等五分钟。",
+        "pinyin": "Qǐng děng wǔ fēnzhōng.",
+        "translation": "कृपया पाँच मिनट रुकिए।"
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-013",
+    "no": 13,
+    "standard_no": 61,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "多、多么、好、更、十分、特别、挺、有（一）点儿",
+    "meaning": "और मात्रा-शब्द, 'थोड़ा' से 'अत्यंत' तक, और 'और भी ज़्यादा'।",
+    "formation": "多/多么/好/更/十分/特别/挺 + Adjective; 有（一）点儿 + Adjective",
+    "notes": [
+      "有点儿 आमतौर पर अनचाही बात बताता है। 更 'और भी ज़्यादा' है। 多么 और 好 विस्मय हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "今天有点儿冷。",
+        "pinyin": "Jīntiān yǒudiǎnr lěng.",
+        "translation": "आज थोड़ी ठंड है।"
+      },
+      {
+        "zh": "他比我更高。",
+        "pinyin": "Tā bǐ wǒ gèng gāo.",
+        "translation": "वह मुझसे और भी लंबा है।"
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-014",
+    "no": 14,
+    "standard_no": 62,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "全、一共、只",
+    "meaning": "全 'पूरा', 一共 'कुल', 只 'सिर्फ़'।",
+    "formation": "全 + Verb; 一共 + Number; 只 + Verb",
+    "notes": [
+      "只 सीमित करता है कि क्रिया किस पर लागू है। 一共 आँकड़ा जोड़ता है। 全 पूरे समूह को लेता है।"
+    ],
+    "examples": [
+      {
+        "zh": "一共十个人。",
+        "pinyin": "Yígòng shí gè rén.",
+        "translation": "कुल दस लोग।"
+      },
+      {
+        "zh": "我只喝水。",
+        "pinyin": "Wǒ zhǐ hē shuǐ.",
+        "translation": "मैं सिर्फ़ पानी पीता हूँ।"
+      }
+    ],
+    "related": [
+      "hsk1-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-015",
+    "no": 15,
+    "standard_no": 63,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "刚、刚刚、还2、忽然、一直、已经",
+    "meaning": "समय-शब्द: अभी-अभी, अभी भी, अचानक, शुरू से, और पहले ही।",
+    "formation": "刚/刚刚/还/忽然/一直/已经 + Verb",
+    "notes": [
+      "刚刚 थोड़ी देर पहले है। यहाँ 还 का अर्थ 'अभी भी' है, 'भी' नहीं। 已经 了 के साथ आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他刚走。",
+        "pinyin": "Tā gāng zǒu.",
+        "translation": "वह अभी-अभी गया है।"
+      },
+      {
+        "zh": "我已经吃了。",
+        "pinyin": "Wǒ yǐjīng chī le.",
+        "translation": "मैं पहले ही खा चुका हूँ।"
+      }
+    ],
+    "related": [
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-016",
+    "no": 16,
+    "standard_no": 64,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "重新、经常、老、老是、又",
+    "meaning": "又 हो चुके दोहराव के लिए; 老 और 经常 'अक्सर' या 'हमेशा' के लिए।",
+    "formation": "重新/经常/老/老是/又 + Verb",
+    "notes": [
+      "又 बीता दोहराव है। 再 बाद वाला है। 重新 का अर्थ शुरू से फिर करना है।"
+    ],
+    "examples": [
+      {
+        "zh": "他又来了。",
+        "pinyin": "Tā yòu lái le.",
+        "translation": "वह फिर आ गया है।"
+      },
+      {
+        "zh": "我经常走路。",
+        "pinyin": "Wǒ jīngcháng zǒu lù.",
+        "translation": "मैं अक्सर टहलता हूँ।"
+      }
+    ],
+    "related": [
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-017",
+    "no": 17,
+    "standard_no": 65,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "就1",
+    "meaning": "就 उपवाक्य जोड़ता है: 'तो', या 'जैसे ही'।",
+    "formation": "Clause, 就 + Verb",
+    "notes": [
+      "就 कहता है कि अगली क्रिया तुरंत आती है। यह दूसरे उपवाक्य की क्रिया से पहले आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我回家就吃饭。",
+        "pinyin": "Wǒ huí jiā jiù chī fàn.",
+        "translation": "घर पहुँचते ही मैं खाता हूँ।"
+      }
+    ],
+    "related": [
+      "hsk2-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-018",
+    "no": 18,
+    "standard_no": 66,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "故意",
+    "meaning": "故意: जान-बूझकर।",
+    "formation": "故意 + Verb",
+    "notes": [
+      "故意 कहता है कि काम इरादे से था। यह दुर्घटना नहीं थी।"
+    ],
+    "examples": [
+      {
+        "zh": "他故意不问我。",
+        "pinyin": "Tā gùyì bú wèn wǒ.",
+        "translation": "उसने जान-बूझकर मुझसे नहीं पूछा।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-019",
+    "no": 19,
+    "standard_no": 67,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必须、差不多、好像、也许",
+    "meaning": "必须 'ज़रूर', 差不多 'लगभग', 好像 'लगता है', 也许 'शायद'।",
+    "formation": "必须/差不多/好像/也许 + Verb or Adjective",
+    "notes": [
+      "必须 कड़ा कर्तव्य है। 也许 अनुमान है। 好像 जैसा लगता है। 差不多 'लगभग' है।"
+    ],
+    "examples": [
+      {
+        "zh": "你必须来。",
+        "pinyin": "Nǐ bìxū lái.",
+        "translation": "तुम्हें ज़रूर आना होगा।"
+      },
+      {
+        "zh": "他好像病了。",
+        "pinyin": "Tā hǎoxiàng bìng le.",
+        "translation": "वह बीमार लगता है।"
+      }
+    ],
+    "related": [
+      "hsk2-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-020",
+    "no": 20,
+    "standard_no": 68,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "才1、都2、就2、正好",
+    "meaning": "才 'तभी', 都 'पहले ही', 就 'इतनी जल्दी', 正好 'बिल्कुल ठीक'।",
+    "formation": "才/都/就/正好 + Verb or Time",
+    "notes": [
+      "才 देर दिखाता है। 就 जल्दी या छोटी मात्रा दिखाता है। यहाँ 都 का अर्थ 'पहले ही' है, अक्सर 了 के साथ।"
+    ],
+    "examples": [
+      {
+        "zh": "他九点才来。",
+        "pinyin": "Tā jiǔ diǎn cái lái.",
+        "translation": "वह नौ बजे तक नहीं आया।"
+      },
+      {
+        "zh": "现在都十二点了。",
+        "pinyin": "Xiànzài dōu shí'èr diǎn le.",
+        "translation": "बारह बज चुके हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-021",
+    "no": 21,
+    "standard_no": 69,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "当",
+    "meaning": "当: 'जब', एक समय लाता है।",
+    "formation": "当 + Clause + 的时候",
+    "notes": [
+      "当 मुख्य उपवाक्य का क्षण बाँधता है। 的时候 अक्सर उस समय-उपवाक्य को बंद करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "当我到的时候，他走了。",
+        "pinyin": "Dāng wǒ dào de shíhou, tā zǒu le.",
+        "translation": "जब मैं पहुँचा, वह जा चुका था।"
+      }
+    ],
+    "related": [
+      "hsk2-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-022",
+    "no": 22,
+    "standard_no": 70,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "往",
+    "meaning": "往: एक दिशा की ओर।",
+    "formation": "往 + Direction + Verb",
+    "notes": [
+      "往 बताता है कि गति किधर है। दिशा-शब्द 前, 后, 东 आदि हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "往前走。",
+        "pinyin": "Wǎng qián zǒu.",
+        "translation": "सीधे आगे चलो।"
+      }
+    ],
+    "related": [
+      "hsk2-023",
+      "hsk1-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-023",
+    "no": 23,
+    "standard_no": 71,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "向1",
+    "meaning": "向: एक दिशा की ओर।",
+    "formation": "向 + Direction or Place + Verb",
+    "notes": [
+      "向 और 往 दोनों गति की दिशा बताते हैं। व्यक्ति की ओर 向 बाद का बिंदु है।"
+    ],
+    "examples": [
+      {
+        "zh": "向东看。",
+        "pinyin": "Xiàng dōng kàn.",
+        "translation": "पूर्व की ओर देखो।"
+      }
+    ],
+    "related": [
+      "hsk2-022",
+      "hsk3-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-024",
+    "no": 24,
+    "standard_no": 72,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "从2",
+    "meaning": "从 उस रास्ते के लिए जिससे आप गुज़रते हैं।",
+    "formation": "从 + Place + Verb",
+    "notes": [
+      "यह 从 रास्ता है, सिर्फ़ आरंभ-समय नहीं। यह अक्सर गुज़रने की क्रिया के साथ आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "从桥上过。",
+        "pinyin": "Cóng qiáo shàng guò.",
+        "translation": "पुल से पार करो।"
+      }
+    ],
+    "related": [
+      "hsk1-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-025",
+    "no": 25,
+    "standard_no": 73,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "对",
+    "meaning": "对: व्यक्ति या बात की ओर 'को'।",
+    "formation": "对 + Person or Matter + Verb or Adjective",
+    "notes": [
+      "对 बताता है कि भावना या बात किस पर है। यह विशेषण 对 'सही' नहीं है।"
+    ],
+    "examples": [
+      {
+        "zh": "他对我很好。",
+        "pinyin": "Tā duì wǒ hěn hǎo.",
+        "translation": "वह मेरे प्रति बहुत दयालु है।"
+      }
+    ],
+    "related": [
+      "hsk3-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-026",
+    "no": 26,
+    "standard_no": 74,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "给",
+    "meaning": "给: पाने वाले को 'को' या 'के लिए'।",
+    "formation": "给 + Person + Verb; Verb + 给 + Person",
+    "notes": [
+      "给 बताता है कि चीज़ या उपकार किसे मिलता है। यह क्रिया से पहले या बाद में आ सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我给妈妈打电话。",
+        "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+        "translation": "मैं माँ को फ़ोन करता हूँ।"
+      },
+      {
+        "zh": "送给你。",
+        "pinyin": "Sòng gěi nǐ.",
+        "translation": "यह तुम्हारे लिए है।"
+      }
+    ],
+    "related": [
+      "hsk2-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-027",
+    "no": 27,
+    "standard_no": 75,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "离",
+    "meaning": "离: स्थान या समय से दूरी।",
+    "formation": "A + 离 + B + 远/近",
+    "notes": [
+      "离 अंतर नापता है। विशेषण आमतौर पर 远 या 近 होता है।"
+    ],
+    "examples": [
+      {
+        "zh": "学校离我家很近。",
+        "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+        "translation": "स्कूल मेरे घर के पास है।"
+      }
+    ],
+    "related": [
+      "hsk1-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-028",
+    "no": 28,
+    "standard_no": 76,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "为1",
+    "meaning": "为: उद्देश्य, कारण, या किसी के लिए।",
+    "formation": "为 + Noun or Clause",
+    "notes": [
+      "为 बताता है क्यों, या किसके लिए। 为了, बाद का शब्द, उद्देश्य को और स्पष्ट करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我为你高兴。",
+        "pinyin": "Wǒ wèi nǐ gāoxìng.",
+        "translation": "मैं तुम्हारे लिए खुश हूँ।"
+      }
+    ],
+    "related": [
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-029",
+    "no": 29,
+    "standard_no": 77,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "或、或者",
+    "meaning": "或 और 或者: कथन में 'या'।",
+    "formation": "A + 或/或者 + B",
+    "notes": [
+      "或者 विकल्प जोड़ता है जब आप पूछ नहीं रहे। प्रश्न में शब्द 还是 है।"
+    ],
+    "examples": [
+      {
+        "zh": "今天或者明天。",
+        "pinyin": "Jīntiān huòzhě míngtiān.",
+        "translation": "आज या कल।"
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-030",
+    "no": 30,
+    "standard_no": 78,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "不过、但、但是、而且、那、如果、虽然、只要",
+    "meaning": "उपवाक्य जोड़ने वाले संयोजक: विरोध, जोड़, परिणाम और शर्त।",
+    "formation": "虽然……但是……; 如果……; 只要……; ……，不过/而且/那……",
+    "notes": [
+      "虽然 但是 के साथ आता है। 如果 शर्त रखता है। 只要 'जब तक' है। 不过 विरोध को नरम करता है। 那 'उस हालत में' है।"
+    ],
+    "examples": [
+      {
+        "zh": "虽然很忙，但是我很高兴。",
+        "pinyin": "Suīrán hěn máng, dànshì wǒ hěn gāoxìng.",
+        "translation": "मैं व्यस्त हूँ, पर खुश हूँ।"
+      },
+      {
+        "zh": "如果你有时间，请来。",
+        "pinyin": "Rúguǒ nǐ yǒu shíjiān, qǐng lái.",
+        "translation": "अगर समय हो, तो आइए।"
+      }
+    ],
+    "related": [
+      "hsk2-065",
+      "hsk2-066",
+      "hsk2-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-031",
+    "no": 31,
+    "standard_no": 79,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "得",
+    "meaning": "得 वह पूरक लाता है जो बताता है कि क्रिया कैसी निकली।",
+    "formation": "Verb or Adjective + 得 + Complement",
+    "notes": [
+      "得 क्रिया के बाद आता है। यह संज्ञा-कण 的 नहीं और ढंग-कण 地 नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "他说得很快。",
+        "pinyin": "Tā shuō de hěn kuài.",
+        "translation": "वह बहुत तेज़ बोलता है।"
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-032",
+    "no": 32,
+    "standard_no": 80,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "动态助词",
+    "pattern": "过",
+    "meaning": "क्रिया के बाद 过: कम से कम एक बार अनुभव हो चुका है।",
+    "formation": "Verb + 过",
+    "notes": [
+      "过 अनुभव है, पूर्णता नहीं। 没 + क्रिया + 过 इसे नकारता है, और 过 रहता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我去过北京。",
+        "pinyin": "Wǒ qù guo Běijīng.",
+        "translation": "मैं बीजिंग जा चुका हूँ।"
+      }
+    ],
+    "related": [
+      "hsk2-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-033",
+    "no": 33,
+    "standard_no": 81,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "",
+    "pattern": "着",
+    "meaning": "着: एक स्थिति या क्रिया जो खुली रहती है।",
+    "formation": "Verb + 着",
+    "notes": [
+      "着 क्रिया को अधूरी रखता है। दूसरी क्रिया से पहले यह ढंग दिखाता है: क्रिया + 着 + क्रिया।"
+    ],
+    "examples": [
+      {
+        "zh": "门开着。",
+        "pinyin": "Mén kāi zhe.",
+        "translation": "दरवाज़ा खुला है।"
+      },
+      {
+        "zh": "坐着说。",
+        "pinyin": "Zuò zhe shuō.",
+        "translation": "बैठकर कहो।"
+      }
+    ],
+    "related": [
+      "hsk2-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-034",
+    "no": 34,
+    "standard_no": 82,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "啊1、吧2、的2",
+    "meaning": "啊 स्वर नरम करता है, 吧 अनुमान या स्वीकार दिखाता है, और 的 पुष्टि करता है।",
+    "formation": "Sentence + 啊/吧/的",
+    "notes": [
+      "यह 吧 सुझाव वाला 吧 नहीं है। यह दिखाता है कि आप काफ़ी निश्चित हैं, या स्वीकार करते हैं। वाक्य-अंत का 的 ज़ोर देता है कि बात ऐसी ही है।"
+    ],
+    "examples": [
+      {
+        "zh": "好啊。",
+        "pinyin": "Hǎo a.",
+        "translation": "ठीक है!"
+      },
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "मैं कल ही आया था।"
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-035",
+    "no": 35,
+    "standard_no": 83,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "的话、等",
+    "meaning": "的话 'अगर' दिखाता है; 等 का अर्थ 'आदि' है।",
+    "formation": "Clause + 的话; Noun + 等",
+    "notes": [
+      "的话 शर्त के बाद आता है और अक्सर 如果 के साथ। दो-तीन मदों के बाद 等 सूची खुली छोड़ता है।"
+    ],
+    "examples": [
+      {
+        "zh": "有时间的话，给我打电话。",
+        "pinyin": "Yǒu shíjiān de huà, gěi wǒ dǎ diànhuà.",
+        "translation": "अगर समय हो, तो मुझे फ़ोन करना।"
+      },
+      {
+        "zh": "茶、水等。",
+        "pinyin": "Chá, shuǐ děng.",
+        "translation": "चाय, पानी आदि।"
+      }
+    ],
+    "related": [
+      "hsk2-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-036",
+    "no": 36,
+    "standard_no": 84,
+    "level": "2",
+    "group": "词类",
+    "category": "叹词",
+    "details": "",
+    "pattern": "喂",
+    "meaning": "喂: फ़ोन पर हेलो, या ध्यान बुलाने के लिए।",
+    "formation": "喂",
+    "notes": [
+      "喂 फ़ोन-बात शुरू करता है। यह उसे भी पुकार सकता है जिसने आपको नहीं देखा।"
+    ],
+    "examples": [
+      {
+        "zh": "喂，你好。",
+        "pinyin": "Wéi, nǐ hǎo.",
+        "translation": "हेलो?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-037",
+    "no": 37,
+    "standard_no": 85,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "基本结构类型：（1）联合短语（2）偏正短语（3）动宾短语（4）动补短语（5）主谓短语",
+    "meaning": "पाँच मूल वाक्यांश-रूप: समानाधिकरण, संशोधक-शीर्ष, क्रिया-कर्म, क्रिया-पूरक, कर्ता-विधेय।",
+    "formation": "A和B; Modifier + Head; Verb + Object; Verb + Complement; Subject + Predicate",
+    "notes": [
+      "वाक्यांश अभी पूरा वाक्य नहीं है। यही रूप वाक्य के अंगों के रूप में लौटते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "喝茶。",
+        "pinyin": "Hē chá.",
+        "translation": "चाय पीना।"
+      },
+      {
+        "zh": "我的朋友。",
+        "pinyin": "Wǒ de péngyou.",
+        "translation": "मेरा दोस्त।"
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-038",
+    "no": 38,
+    "standard_no": 86,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "其他结构类型1：（1）“的”字短语（2）连谓短语",
+    "meaning": "的 वाला वाक्यांश छूटी संज्ञा की जगह लेता है; श्रृंखला-वाक्यांश क्रिया-वाक्यांश जोड़ता है।",
+    "formation": "Modifier + 的; Verb phrase + Verb phrase",
+    "notes": [
+      "喝茶的 'वह है जो चाय पीता है'। श्रृंखला-वाक्यांश एक कर्ता की दो क्रियाएँ हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "喝茶的是我。",
+        "pinyin": "Hē chá de shì wǒ.",
+        "translation": "चाय पीने वाला मैं हूँ।"
+      },
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "उसने दरवाज़ा खोला और अंदर आया।"
+      }
+    ],
+    "related": [
+      "hsk2-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-039",
+    "no": 39,
+    "standard_no": 87,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "名词性短语",
+    "meaning": "संज्ञा-वाक्यांश संज्ञा की जगह भरता है।",
+    "formation": "Modifier + Noun; Number + Measure + Noun",
+    "notes": [
+      "पूरा वाक्यांश एक संज्ञा की तरह काम करता है। यह कर्ता या कर्म हो सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我的中国朋友来了。",
+        "pinyin": "Wǒ de Zhōngguó péngyou lái le.",
+        "translation": "मेरा चीनी दोस्त आ गया है।"
+      }
+    ],
+    "related": [
+      "hsk1-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-040",
+    "no": 40,
+    "standard_no": 88,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "动词性短语",
+    "meaning": "क्रिया-वाक्यांश क्रिया और उसका कर्म, पूरक या क्रियाविशेषक है।",
+    "formation": "Adverb + Verb; Verb + Object; Verb + Complement",
+    "notes": [
+      "इस स्तर पर क्रिया-वाक्यांश मुख्यतः विधेय है। कर्म उसके अंदर रहता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他在家看书。",
+        "pinyin": "Tā zài jiā kàn shū.",
+        "translation": "वह घर पर पढ़ रहा है।"
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-041",
+    "no": 41,
+    "standard_no": 89,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "形容词性短语",
+    "meaning": "विशेषण-वाक्यांश मात्रा-शब्द और विशेषण है।",
+    "formation": "Degree + Adjective (+ 的 + Noun)",
+    "notes": [
+      "संज्ञा से पहले 的 जोड़ें। विधेय के रूप में 的 मत जोड़ें।"
+    ],
+    "examples": [
+      {
+        "zh": "很大的书。",
+        "pinyin": "Hěn dà de shū.",
+        "translation": "बहुत बड़ी किताब।"
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-042",
+    "no": 42,
+    "standard_no": 90,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不一会儿",
+    "meaning": "不一会儿: ज़्यादा समय बीतने से पहले।",
+    "formation": "不一会儿",
+    "notes": [
+      "अगली घटना थोड़ी ही देर बाद आती है। यह वाक्यांश स्थिर है।"
+    ],
+    "examples": [
+      {
+        "zh": "不一会儿，他就来了。",
+        "pinyin": "Bù yíhuìr, tā jiù lái le.",
+        "translation": "थोड़ी देर बाद वह आ गया।"
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-043",
+    "no": 43,
+    "standard_no": 91,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "什么的",
+    "meaning": "什么的: कुछ उदाहरणों के बाद 'और उस तरह की चीज़ें'।",
+    "formation": "Item + 什么的",
+    "notes": [
+      "什么的 बोलचाल में खुली सूची बंद करता है। यह 等 से हल्का है।"
+    ],
+    "examples": [
+      {
+        "zh": "我买了茶、水果什么的。",
+        "pinyin": "Wǒ mǎi le chá, shuǐguǒ shénme de.",
+        "translation": "मैंने चाय, फल आदि खरीदे।"
+      }
+    ],
+    "related": [
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-044",
+    "no": 44,
+    "standard_no": 92,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "越来越",
+    "meaning": "越来越: और-और ज़्यादा।",
+    "formation": "越来越 + Adjective or Verb",
+    "notes": [
+      "बदलाव जारी रहता है। इस रूप में 比 नहीं आता।"
+    ],
+    "examples": [
+      {
+        "zh": "天气越来越冷。",
+        "pinyin": "Tiānqì yuè lái yuè lěng.",
+        "translation": "मौसम और ठंडा होता जा रहा है।"
+      }
+    ],
+    "related": [
+      "hsk3-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-045",
+    "no": 45,
+    "standard_no": 93,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "还是……吧",
+    "meaning": "还是……吧: सोचकर यही विकल्प बेहतर है।",
+    "formation": "还是 + Choice + 吧",
+    "notes": [
+      "वक्ता एक विकल्प पर ठहरता है। 吧 फ़ैसले को नरम रखता है।"
+    ],
+    "examples": [
+      {
+        "zh": "还是坐车吧。",
+        "pinyin": "Háishi zuò chē ba.",
+        "translation": "बस से ही चलें।"
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-046",
+    "no": 46,
+    "standard_no": 94,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "又……又……",
+    "meaning": "又……又……: दोनों एक साथ।",
+    "formation": "又 + Adjective or Verb + 又 + Adjective or Verb",
+    "notes": [
+      "दोनों भाग एक ही तरह के शब्द हैं, और दोनों एक ही समय सच हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "他又高又大。",
+        "pinyin": "Tā yòu gāo yòu dà.",
+        "translation": "वह लंबा भी है और चौड़ा भी।"
+      }
+    ],
+    "related": [
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-047",
+    "no": 47,
+    "standard_no": 95,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "（在）……以前/以后/前/后",
+    "meaning": "以前 और 以后: समय या क्रिया से पहले और बाद।",
+    "formation": "(在) + Time or Verb + 以前/以后",
+    "notes": [
+      "以前 से पहले क्रिया सादे रूप में रहती है। 在 वैकल्पिक है।"
+    ],
+    "examples": [
+      {
+        "zh": "吃饭以前洗手。",
+        "pinyin": "Chī fàn yǐqián xǐ shǒu.",
+        "translation": "खाने से पहले हाथ धोओ।"
+      },
+      {
+        "zh": "三天以后。",
+        "pinyin": "Sān tiān yǐhòu.",
+        "translation": "तीन दिन बाद।"
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-048",
+    "no": 48,
+    "standard_no": 96,
+    "level": "2",
+    "group": "句子成分",
+    "category": "谓语",
+    "details": "",
+    "pattern": "名词、代词、数词、数量短语、名词性短语作谓语",
+    "meaning": "संज्ञा, संख्या या संज्ञा-वाक्यांश विधेय हो सकता है, बिना 是 के।",
+    "formation": "Subject + Noun, pronoun, number or quantity",
+    "notes": [
+      "उम्र, तारीख और दाम अक्सर ऐसे आते हैं। बोलचाल में 是 छूट जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "今天星期三。",
+        "pinyin": "Jīntiān xīngqīsān.",
+        "translation": "आज बुधवार है।"
+      },
+      {
+        "zh": "他二十岁。",
+        "pinyin": "Tā èrshí suì.",
+        "translation": "वह बीस साल का है।"
+      }
+    ],
+    "related": [
+      "hsk2-054",
+      "hsk1-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-049",
+    "no": 49,
+    "standard_no": 97,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "结果补语",
+    "pattern": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+    "meaning": "परिणाम-पूरक बताता है कि क्रिया कैसे निकली।",
+    "formation": "Verb + 错/懂/干净/好/会/清楚/完",
+    "notes": [
+      "पूरक क्रिया से चिपकता है। 完 'पूरा' है। 懂 'समझा' है। यहाँ 会 'सीख लिया' है।"
+    ],
+    "examples": [
+      {
+        "zh": "我看完了。",
+        "pinyin": "Wǒ kàn wán le.",
+        "translation": "मैं इसे पढ़ चुका हूँ।"
+      },
+      {
+        "zh": "听懂了吗？",
+        "pinyin": "Tīng dǒng le ma?",
+        "translation": "क्या तुम समझे?"
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-050",
+    "no": 50,
+    "standard_no": 98,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语1 简单趋向补语的趋向意义用法： （1）动词+来/去（2）动词+上/下/进/出/起/过/回/开",
+    "meaning": "सरल दिशा-पूरक, वक्ता से या रास्ते के साथ।",
+    "formation": "Verb + 来/去; Verb + 上/下/进/出/起/过/回/开",
+    "notes": [
+      "来 वक्ता की ओर आता है और 去 दूर जाता है। 上, 下, 进, 出 आदि रास्ता बताते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "进来。",
+        "pinyin": "Jìn lái.",
+        "translation": "अंदर आओ।"
+      },
+      {
+        "zh": "走回去。",
+        "pinyin": "Zǒu huí qù.",
+        "translation": "वापस चलो।"
+      }
+    ],
+    "related": [
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-051",
+    "no": 51,
+    "standard_no": 99,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语1：动词+得+形容词性词语",
+    "meaning": "得 के बाद का पूरक ढंग या मात्रा बताता है।",
+    "formation": "Verb + 得 + Adjective phrase",
+    "notes": [
+      "很 विशेषण पर आ सकता है। क्रिया और 得 के बीच कर्म मत रखिए।"
+    ],
+    "examples": [
+      {
+        "zh": "他跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "translation": "वह बहुत तेज़ दौड़ता है।"
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-052",
+    "no": 52,
+    "standard_no": 100,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语1：动词+动量补语",
+    "meaning": "क्रिया के बाद क्रिया-मापक बार गिनता है।",
+    "formation": "Verb + Number + 遍/次/回/下",
+    "notes": [
+      "मापक क्रिया के बाद आता है। सर्वनाम-कर्म उस मापक से पहले आ सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "请等一下。",
+        "pinyin": "Qǐng děng yí xià.",
+        "translation": "कृपया एक क्षण रुकिए।"
+      }
+    ],
+    "related": [
+      "hsk2-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-053",
+    "no": 53,
+    "standard_no": 101,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语2：形容词+数量补语",
+    "meaning": "विशेषण के बाद मात्रा बताती है कितना अंतर है।",
+    "formation": "Adjective + Number + Measure",
+    "notes": [
+      "यह अंतर का आकार है। यह अक्सर 比 के बाद आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他高一点儿。",
+        "pinyin": "Tā gāo yìdiǎnr.",
+        "translation": "वह थोड़ा लंबा है।"
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-054",
+    "no": 54,
+    "standard_no": 102,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句3：名词谓语句",
+    "meaning": "वह वाक्य जिसका विधेय संज्ञा-वाक्यांश है।",
+    "formation": "Subject + Noun phrase",
+    "notes": [
+      "सामान्य मामले उम्र, तारीख, दाम और जन्मस्थान हैं। 是 जोड़ा जा सकता है, और बोलचाल में अक्सर छूट जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "现在两点。",
+        "pinyin": "Xiànzài liǎng diǎn.",
+        "translation": "दो बजे हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-055",
+    "no": 55,
+    "standard_no": 103,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句2：（1）表示评价、达到； （2）表示比较（见“比较句 2-（4）”）",
+    "meaning": "有 मात्रा तक पहुँचने के लिए, या मूल्यांकन के लिए।",
+    "formation": "有 + Number + Measure",
+    "notes": [
+      "有三米 का अर्थ है माप तीन मीटर तक पहुँचता है। 'उतना विशेषण जितना' वाली तुलना अलग रूप है।"
+    ],
+    "examples": [
+      {
+        "zh": "他有一米八。",
+        "pinyin": "Tā yǒu yì mǐ bā.",
+        "translation": "वह एक मीटर अस्सी का है।"
+      }
+    ],
+    "related": [
+      "hsk1-037",
+      "hsk2-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-056",
+    "no": 56,
+    "standard_no": 104,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "存现句",
+    "pattern": "存现句1：表示存在 （1）处所+是（+数量短语）+名词（见“‘是’字句（3）”） （2）处所+有+数量短语+名词（见“‘有’字句1-（2）”） （3）处所+动词+着（+数量短语）+名词",
+    "meaning": "अस्तित्व: पहले स्थान, फिर 是, 有, या 着 वाली क्रिया।",
+    "formation": "Place + 是 + Noun; Place + 有 + Noun; Place + Verb + 着 + Noun",
+    "notes": [
+      "是 बताता है कि स्थान में क्या है। 有 कहता है कि कुछ वहाँ है। क्रिया + 着 होने का ढंग दिखाती है।"
+    ],
+    "examples": [
+      {
+        "zh": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+        "translation": "मेज़ पर एक किताब है।"
+      },
+      {
+        "zh": "门口站着一个人。",
+        "pinyin": "Ménkǒu zhàn zhe yí gè rén.",
+        "translation": "दरवाज़े पर एक व्यक्ति खड़ा है।"
+      }
+    ],
+    "related": [
+      "hsk1-036",
+      "hsk1-037",
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-057",
+    "no": 57,
+    "standard_no": 105,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句1：表示前后动作先后发生",
+    "meaning": "श्रृंखला-क्रिया वाक्य: एक क्रिया, फिर अगली।",
+    "formation": "Subject + Verb phrase + Verb phrase",
+    "notes": [
+      "एक कर्ता दोनों करता है, क्रम से। क्रियाओं के बीच 和 नहीं होता।"
+    ],
+    "examples": [
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "उसने दरवाज़ा खोला और अंदर आया।"
+      }
+    ],
+    "related": [
+      "hsk2-038",
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-058",
+    "no": 58,
+    "standard_no": 106,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句2： （1）A比B +形容词+数量补语（2）A比B +更/还+形容词（3）A不如B（+形容词）（4）A有B（+这么/那么）+形容词",
+    "meaning": "और तुलनाएँ: नापा हुआ अंतर, 更 या 还, 不如, और 有……这么।",
+    "formation": "A比B + Adjective + Quantity; A比B + 更/还 + Adjective; A不如B; A有B + 这么/那么 + Adjective",
+    "notes": [
+      "मात्रा अंतर का आकार है। 不如 'उसके बराबर नहीं' है। 有……这么 'उतना ही विशेषण' है।"
+    ],
+    "examples": [
+      {
+        "zh": "他比我高一点儿。",
+        "pinyin": "Tā bǐ wǒ gāo yìdiǎnr.",
+        "translation": "वह मुझसे थोड़ा लंबा है।"
+      },
+      {
+        "zh": "我不如他。",
+        "pinyin": "Wǒ bùrú tā.",
+        "translation": "मैं उसके जितना अच्छा नहीं हूँ।"
+      }
+    ],
+    "related": [
+      "hsk1-038",
+      "hsk2-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-059",
+    "no": 59,
+    "standard_no": 107,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句3：（1）A跟B一样/相同（2）A跟B一样+形容词",
+    "meaning": "A跟B一样: A, B जैसा ही है।",
+    "formation": "A + 跟 + B + 一样/相同; A + 跟 + B + 一样 + Adjective",
+    "notes": [
+      "अकेला 一样 'एक जैसा' है। 一样 और विशेषण का अर्थ 'उतना ही' वह विशेषण है।"
+    ],
+    "examples": [
+      {
+        "zh": "我跟他一样高。",
+        "pinyin": "Wǒ gēn tā yíyàng gāo.",
+        "translation": "मैं उसके जितना लंबा हूँ।"
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-060",
+    "no": 60,
+    "standard_no": 108,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是……的”句",
+    "pattern": "“是……的”句1：强调时间、地点、方式、动作者",
+    "meaning": "是……的 बताता है कि जानी घटना कब, कहाँ, कैसे, या किसने की।",
+    "formation": "是 + Time, place, manner or doer + Verb + 的",
+    "notes": [
+      "घटना पहले से ज्ञात है। यह रूप विवरण पूछता है, यह नहीं कि वह हुई या नहीं। बोलचाल में 是 छूट सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "मैं कल आया था।"
+      }
+    ],
+    "related": [
+      "hsk2-034",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-061",
+    "no": 61,
+    "standard_no": 109,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "双宾语句",
+    "pattern": "（1）主语+动词+宾语1+宾语2 （2）主语+动词+给+宾语1+宾语2",
+    "meaning": "दो कर्म: पहले व्यक्ति, फिर चीज़।",
+    "formation": "Subject + Verb + Person + Thing; Subject + Verb + 给 + Person + Thing",
+    "notes": [
+      "व्यक्ति पहले आता है। 送 जैसी क्रियाओं में 给 व्यक्ति से पहले रखा जा सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他给我一本书。",
+        "pinyin": "Tā gěi wǒ yì běn shū.",
+        "translation": "उसने मुझे एक किताब दी।"
+      },
+      {
+        "zh": "老师教我们中文。",
+        "pinyin": "Lǎoshī jiāo wǒmen Zhōngwén.",
+        "translation": "शिक्षक हमें चीनी पढ़ाते हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-062",
+    "no": 62,
+    "standard_no": 110,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：先……，再/然后……",
+    "meaning": "समय-क्रम में उपवाक्य, 先……再/然后 के साथ या बिना।",
+    "formation": "先 + Verb, 再/然后 + Verb",
+    "notes": [
+      "先 पहले वाली क्रिया है। 再 और 然后 अगली हैं। बिना संयोजक के क्रम ही काफ़ी है।"
+    ],
+    "examples": [
+      {
+        "zh": "我先洗手，然后吃饭。",
+        "pinyin": "Wǒ xiān xǐ shǒu, ránhòu chī fàn.",
+        "translation": "मैं पहले हाथ धोता हूँ, फिर खाता हूँ।"
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-063",
+    "no": 63,
+    "standard_no": 111,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：……，更/还……；不但……，而且……",
+    "meaning": "दूसरा उपवाक्य पहले से आगे बढ़ता है।",
+    "formation": "不但……，而且……; Clause, 更/还……",
+    "notes": [
+      "而且 एक ज़्यादा मज़बूत बात जोड़ता है। 还 या 更 यह काम 不但 के बिना भी कर सकते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "他不但会说中文，而且会写。",
+        "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě.",
+        "translation": "वह न सिर्फ़ चीनी बोल सकता है, लिख भी सकता है।"
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-064",
+    "no": 64,
+    "standard_no": 112,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：（是）……，还是……",
+    "meaning": "दो उपवाक्यों के बीच विकल्प।",
+    "formation": "(是)……，还是……",
+    "notes": [
+      "还是 प्रश्न वाला 'या' है। कथन 或者 लेता है।"
+    ],
+    "examples": [
+      {
+        "zh": "你是喝茶，还是喝水？",
+        "pinyin": "Nǐ shì hē chá, háishi hē shuǐ?",
+        "translation": "तुम चाय लोगे, या पानी?"
+      }
+    ],
+    "related": [
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-065",
+    "no": 65,
+    "standard_no": 113,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：虽然……，但是/可是……；……，不过……",
+    "meaning": "विरोध: हालाँकि, लेकिन।",
+    "formation": "虽然……，但是/可是……; ……，不过……",
+    "notes": [
+      "虽然 और 但是 एक वाक्य में आ सकते हैं। 不过 हल्का 'फिर भी' है।"
+    ],
+    "examples": [
+      {
+        "zh": "虽然下雨，不过我们还去。",
+        "pinyin": "Suīrán xià yǔ, búguò wǒmen hái qù.",
+        "translation": "बारिश हो रही है, फिर भी हम जा रहे हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-066",
+    "no": 66,
+    "standard_no": 114,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：如果……，就……；……的话，就……",
+    "meaning": "कल्पना: अगर, तो।",
+    "formation": "如果……，就……; ……的话，就……",
+    "notes": [
+      "就 परिणाम लाता है। 的话 如果 की जगह, या उसके बाद, आ सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "如果明天下雨，我就不去。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+        "translation": "अगर कल बारिश हुई, तो मैं नहीं जाऊँगा।"
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-067",
+    "no": 67,
+    "standard_no": 115,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "只要……，就……",
+    "meaning": "只要……就: जब तक यह ऐसा है, तो वह होगा।",
+    "formation": "只要……，就……",
+    "notes": [
+      "只要 एक पर्याप्त शर्त देता है। वही एक शर्त काफ़ी है।"
+    ],
+    "examples": [
+      {
+        "zh": "只要你来，我就高兴。",
+        "pinyin": "Zhǐyào nǐ lái, wǒ jiù gāoxìng.",
+        "translation": "जब तक तुम आओ, मैं खुश रहूँगा।"
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-068",
+    "no": 68,
+    "standard_no": 116,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：因为……，所以……",
+    "meaning": "कारण और परिणाम, 因为……所以 के साथ या बिना।",
+    "formation": "因为……，所以……",
+    "notes": [
+      "因为 कारण है और 所以 परिणाम। बोलचाल में अक्सर एक ही रहता है।"
+    ],
+    "examples": [
+      {
+        "zh": "因为很冷，所以我在家。",
+        "pinyin": "Yīnwèi hěn lěng, suǒyǐ wǒ zài jiā.",
+        "translation": "ठंड है, इसलिए मैं घर पर हूँ।"
+      }
+    ],
+    "related": [
+      "hsk2-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-069",
+    "no": 69,
+    "standard_no": 117,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "一……就……",
+    "meaning": "一……就……: पहली क्रिया होते ही दूसरी आती है।",
+    "formation": "一 + Verb, 就 + Verb",
+    "notes": [
+      "वाक्य संकुचित है। 就 का अर्थ 'तुरंत' है।"
+    ],
+    "examples": [
+      {
+        "zh": "他一来就开始。",
+        "pinyin": "Tā yì lái jiù kāishǐ.",
+        "translation": "पहुँचते ही वह शुरू कर देता है।"
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-070",
+    "no": 70,
+    "standard_no": 118,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "持续态",
+    "pattern": "动词+着 （1）表示状态的持续（2）表示动作的持续",
+    "meaning": "着 जारी स्थिति के लिए, या अभी चल रही क्रिया के लिए।",
+    "formation": "Verb + 着",
+    "notes": [
+      "开, 坐, 穿 जैसी क्रियाएँ और 着 बताती हैं कि चीज़ें कैसी हैं। क्रिया और 着 ऐसी गतिविधि है जो अभी खत्म नहीं हुई।"
+    ],
+    "examples": [
+      {
+        "zh": "他穿着大衣。",
+        "pinyin": "Tā chuān zhe dàyī.",
+        "translation": "उसने कोट पहना है।"
+      },
+      {
+        "zh": "他们说着话。",
+        "pinyin": "Tāmen shuō zhe huà.",
+        "translation": "वे बात कर रहे हैं।"
+      }
+    ],
+    "related": [
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-071",
+    "no": 71,
+    "standard_no": 119,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "经历态",
+    "pattern": "用动态助词“过”表示",
+    "meaning": "过 अनुभव दिखाता है: यह पहले हो चुका है।",
+    "formation": "Verb + 过",
+    "notes": [
+      "बात यह है कि क्या कभी हुआ, एक खत्म घटना नहीं। नकारात्मक रूप 没……过 है।"
+    ],
+    "examples": [
+      {
+        "zh": "你吃过中国菜吗？",
+        "pinyin": "Nǐ chī guo Zhōngguó cài ma?",
+        "translation": "क्या तुमने कभी चीनी खाना खाया है?"
+      }
+    ],
+    "related": [
+      "hsk2-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-072",
+    "no": 72,
+    "standard_no": 120,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "序数表示法",
+    "meaning": "第 क्रम-संख्या बनाता है।",
+    "formation": "第 + Number (+ Measure)",
+    "notes": [
+      "第一 'पहला' है। संज्ञा से पहले आमतौर पर मापक आता है: 第一个।"
+    ],
+    "examples": [
+      {
+        "zh": "他是第一个。",
+        "pinyin": "Tā shì dì yí gè.",
+        "translation": "वह पहला है।"
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-073",
+    "no": 73,
+    "standard_no": 121,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法1： （1）数词+多+量词（2）数词+量词+多",
+    "meaning": "多 गोल आँकड़ा बनाता है, मापक से पहले या बाद।",
+    "formation": "Number + 多 + Measure; Number + Measure + 多",
+    "notes": [
+      "十多个 'दस और कुछ और' है। मापक के बाद, 一个多小时 'एक घंटे से ज़्यादा' है।"
+    ],
+    "examples": [
+      {
+        "zh": "十多个人。",
+        "pinyin": "Shí duō gè rén.",
+        "translation": "कोई दर्जन भर लोग।"
+      },
+      {
+        "zh": "一个多小时。",
+        "pinyin": "Yí gè duō xiǎoshí.",
+        "translation": "एक घंटे से ज़्यादा।"
+      }
+    ],
+    "related": [
+      "hsk3-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-074",
+    "no": 74,
+    "standard_no": 122,
+    "level": "2",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“就”表示强调 ※“是……的”表示强调 (见【二60】“‘是......的’ 句1”和【四42 】“‘是......的’句2\")",
+    "meaning": "就 ठीक इसी एक को चुनता है।",
+    "formation": "就 + Verb; 就是",
+    "notes": [
+      "就 ज़ोर देता है कि यही है, कोई और नहीं। 是……的 वाला ज़ोर अलग रूप है।"
+    ],
+    "examples": [
+      {
+        "zh": "我就要这本。",
+        "pinyin": "Wǒ jiù yào zhè běn.",
+        "translation": "मुझे खास तौर पर यही चाहिए।"
+      }
+    ],
+    "related": [
+      "hsk2-060",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-075",
+    "no": 75,
+    "standard_no": 123,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“好吗/可以吗/行吗/怎么样”提问",
+    "meaning": "हाँ माँगने वाले पुच्छ-प्रश्न: 好吗, 可以吗, 行吗, 怎么样।",
+    "formation": "Suggestion + 好吗/可以吗/行吗/怎么样",
+    "notes": [
+      "पुच्छ श्रोता से योजना स्वीकार करने को कहती है। 怎么样 यह भी पूछता है कि उन्हें क्या लगता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我们走吧，好吗？",
+        "pinyin": "Wǒmen zǒu ba, hǎo ma?",
+        "translation": "चलें, ठीक है?"
+      }
+    ],
+    "related": [
+      "hsk1-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-076",
+    "no": 76,
+    "standard_no": 124,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“什么时候、什么样、为什么、怎么样、怎样”提问",
+    "meaning": "कब, कैसा, क्यों और कैसे के प्रश्न-शब्द।",
+    "formation": "什么时候 / 什么样 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "什么样 वर्णन माँगता है। प्रश्न-शब्द वहीं रहता है जहाँ उत्तर आता।"
+    ],
+    "examples": [
+      {
+        "zh": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "translation": "तुम कब आ रहे हो?"
+      },
+      {
+        "zh": "什么样的书？",
+        "pinyin": "Shénme yàng de shū?",
+        "translation": "कैसी किताब?"
+      }
+    ],
+    "related": [
+      "hsk2-005",
+      "hsk1-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-077",
+    "no": 77,
+    "standard_no": 125,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+    "meaning": "संज्ञा या सर्वनाम और 呢: 'और उसका क्या?'",
+    "formation": "Pronoun or Noun + 呢",
+    "notes": [
+      "呢 पिछला प्रश्न नए विषय पर लगाता है। बाकी अनकहा रह जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "translation": "मैं ठीक हूँ। और तुम?"
+      }
+    ],
+    "related": [
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-078",
+    "no": 78,
+    "standard_no": 126,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“是不是”提问",
+    "meaning": "是不是 पुष्टि माँगता है।",
+    "formation": "是不是 + Predicate; Subject + 是不是 + Predicate",
+    "notes": [
+      "यह 是 पर सकारात्मक-नकारात्मक प्रश्न है। वक्ता अक्सर सहमति की अपेक्षा करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "你是不是学生？",
+        "pinyin": "Nǐ shì bu shì xuéshēng?",
+        "translation": "तुम विद्यार्थी हो, है न?"
+      }
+    ],
+    "related": [
+      "hsk1-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-079",
+    "no": 79,
+    "standard_no": 127,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“吧”提问",
+    "meaning": "吧 कथन को अनुमान बनाता है जो पुष्टि माँगता है।",
+    "formation": "Statement + 吧",
+    "notes": [
+      "यह सुझाव नहीं है। वक्ता काफ़ी निश्चित है और हाँ चाहता है।"
+    ],
+    "examples": [
+      {
+        "zh": "你是老师吧？",
+        "pinyin": "Nǐ shì lǎoshī ba?",
+        "translation": "तुम शिक्षक हो, है न?"
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-080",
+    "no": 80,
+    "standard_no": 128,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "该……了",
+    "meaning": "该……了: अब समय है।",
+    "formation": "该 + Verb + 了",
+    "notes": [
+      "了 कहता है कि क्षण आ गया है। यहाँ 该 'चाहिए' के करीब है।"
+    ],
+    "examples": [
+      {
+        "zh": "该走了。",
+        "pinyin": "Gāi zǒu le.",
+        "translation": "जाने का समय हो गया है।"
+      }
+    ],
+    "related": [
+      "hsk2-002",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-081",
+    "no": 81,
+    "standard_no": 129,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要/快要/就要……了",
+    "meaning": "要, 快要 या 就要, और 了: होने वाला है।",
+    "formation": "要/快要/就要 + Verb + 了",
+    "notes": [
+      "了 ज़रूरी है। 快要 और 就要 अकेले 要 से ज़्यादा तत्काल हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "要下雨了。",
+        "pinyin": "Yào xià yǔ le.",
+        "translation": "बारिश होने वाली है।"
+      },
+      {
+        "zh": "车就要来了。",
+        "pinyin": "Chē jiù yào lái le.",
+        "translation": "बस आने वाली है।"
+      }
+    ],
+    "related": [
+      "hsk1-003",
+      "hsk1-040"
+    ],
+    "review": "original"
+  }
+]

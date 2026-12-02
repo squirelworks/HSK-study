@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "hsk7-9-001",
+    "no": 1,
+    "standard_no": 425,
+    "level": "7-9",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "需",
+    "meaning": "औपचारिक सहायक 需: 'करना ज़रूरी' या 'चाहिए'।",
+    "formation": "需 + Verb",
+    "notes": [
+      "需 क्रिया से पहले 需要 का लिखित रूप है। यह एक शर्त बताता है।"
+    ],
+    "examples": [
+      {
+        "zh": "申请材料需于周五前提交。",
+        "pinyin": "Shēnqǐng cáiliào xū yú zhōuwǔ qián tíjiāo.",
+        "translation": "आवेदन की सामग्री शुक्रवार से पहले जमा करनी होगी।"
+      },
+      {
+        "zh": "乘客需出示证件。",
+        "pinyin": "Chéngkè xū chūshì zhèngjiàn.",
+        "translation": "यात्रियों को अपने दस्तावेज़ दिखाने होंगे।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-002",
+    "no": 2,
+    "standard_no": 426,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "何",
+    "meaning": "साहित्यिक 何: 'क्या', 'कौन-सा', या 'क्यों'।",
+    "formation": "何 + Noun; 为何",
+    "notes": [
+      "何 औपचारिक लेखन और स्थिर मुहावरों में बचा है। 何人 'कौन' है, 何时 'कब', और 为何 'क्यों'।"
+    ],
+    "examples": [
+      {
+        "zh": "此事有何依据？",
+        "pinyin": "Cǐ shì yǒu hé yījù?",
+        "translation": "इसका आधार क्या है?"
+      },
+      {
+        "zh": "为何迟迟不答复？",
+        "pinyin": "Wèihé chíchí bù dáfù?",
+        "translation": "अब तक जवाब क्यों नहीं आया?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-003",
+    "no": 3,
+    "standard_no": 427,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "该、另、兹",
+    "meaning": "औपचारिक संकेत: 该 'उक्त', 另 'दूसरा', 兹 'एतद्द्वारा'।",
+    "formation": "该 + Noun; 另 + Verb/Noun; 兹 + Verb",
+    "notes": [
+      "该 पहले नाम लिए व्यक्ति या चीज़ की ओर लौटता है। 另 अलग मद दिखाता है, जैसे 另有附件, और 兹 शास्त्रीय 'एतद्द्वारा' है, अब ज़्यादातर सूचनाओं में।"
+    ],
+    "examples": [
+      {
+        "zh": "该校的实验室已于上周关闭。",
+        "pinyin": "Gāi xiào de shíyànshì yǐ yú shàngzhōu guānbì.",
+        "translation": "उस स्कूल की प्रयोगशाला पिछले हफ़्ते बंद हुई।"
+      },
+      {
+        "zh": "兹将修订稿送上，请审阅。",
+        "pinyin": "Zī jiāng xiūdìng gǎo sòng shàng, qǐng shěnyuè.",
+        "translation": "संशोधित मसौदा एतद्द्वारा भेजा जा रहा है; कृपया देख लें।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-004",
+    "no": 4,
+    "standard_no": 428,
+    "level": "7-9",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "（1）栋、粒、枚、则、盏（2）复合量词：人次",
+    "meaning": "इमारत, दाना, छोटी वस्तु, छोटा पाठ, दीपक और व्यक्ति-यात्रा के मापक।",
+    "formation": "Number + 栋/粒/枚/则/盏 + Noun; Number + 人次",
+    "notes": [
+      "栋 इमारतें गिनता है, 粒 गोलियाँ जैसी छोटी गोल चीज़ें, 枚 सिक्के या पदक, 则 छोटे पाठ, और 盏 दीपक। 人次 व्यक्ति-यात्राएँ गिनता है, इसलिए एक व्यक्ति का दो बार आना दो है।"
+    ],
+    "examples": [
+      {
+        "zh": "院里新盖了两栋楼。",
+        "pinyin": "Yuànli xīn gài le liǎng dòng lóu.",
+        "translation": "आँगन में दो नई इमारतें बन गई हैं।"
+      },
+      {
+        "zh": "这次展览的参观人次超过了三万。",
+        "pinyin": "Zhè cì zhǎnlǎn de cānguān réncì chāoguò le sān wàn.",
+        "translation": "इस प्रदर्शनी की यात्राएँ तीस हज़ार पार कर चुकी हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-005",
+    "no": 5,
+    "standard_no": 429,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "亦",
+    "meaning": "औपचारिक 亦: 'भी' या 'वैसे ही'।",
+    "formation": "Subject + 亦 + Verb/Adjective",
+    "notes": [
+      "亦 也 का साहित्यिक जोड़ा है और लिखित चीनी का है। यह क्रिया से पहले आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "此法简便，亦有效。",
+        "pinyin": "Cǐ fǎ jiǎnbiàn, yì yǒuxiào.",
+        "translation": "यह तरीका सरल है, और काम भी करता है।"
+      },
+      {
+        "zh": "他亦未能出席。",
+        "pinyin": "Tā yì wèi néng chūxí.",
+        "translation": "वह भी उपस्थित नहीं हो सका।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-006",
+    "no": 6,
+    "standard_no": 430,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "顺着",
+    "meaning": "顺着: रास्ते या रेखा के 'साथ-साथ'।",
+    "formation": "顺着 + Path + Verb",
+    "notes": [
+      "顺着 वह मार्ग दिखाता है जिसका कुछ अनुसरण करता है। भाव सड़क, नदी या दरार की रेखा के साथ जाने का है।"
+    ],
+    "examples": [
+      {
+        "zh": "顺着这条河走，就能看见桥。",
+        "pinyin": "Shùnzhe zhè tiáo hé zǒu, jiù néng kànjian qiáo.",
+        "translation": "इस नदी के साथ चलो तो पुल दिखेगा।"
+      },
+      {
+        "zh": "雨水顺着墙缝往下淌。",
+        "pinyin": "Yǔshuǐ shùnzhe qiángfèng wǎng xià tǎng.",
+        "translation": "बारिश का पानी दीवार की दरार के साथ नीचे बह गया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-007",
+    "no": 7,
+    "standard_no": 431,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "及",
+    "meaning": "औपचारिक 及: 'और', संज्ञाएँ जोड़ता है।",
+    "formation": "Noun + 及 + Noun",
+    "notes": [
+      "及 लेखन में संज्ञाएँ जोड़ता है। 及其 का अर्थ 'और उसका' या 'और उनके' है।"
+    ],
+    "examples": [
+      {
+        "zh": "请带上护照及复印件。",
+        "pinyin": "Qǐng dài shàng hùzhào jí fùyìnjiàn.",
+        "translation": "कृपया पासपोर्ट और एक प्रति लाइए।"
+      },
+      {
+        "zh": "校长及其助手到了现场。",
+        "pinyin": "Xiàozhǎng jí qí zhùshǒu dào le xiànchǎng.",
+        "translation": "प्रधानाचार्य और उनका सहायक मौके पर पहुँचे।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-008",
+    "no": 8,
+    "standard_no": 432,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "继而、要不是",
+    "meaning": "继而 'और फिर'; 要不是 'अगर यह न होता'।",
+    "formation": "Clause, + 继而 + Clause; 要不是 + Clause, + （就）Clause",
+    "notes": [
+      "继而 कथा को अगली घटना पर ले जाता है। 要不是 विपरीत कारण देता है: इसके बिना परिणाम अलग होता।"
+    ],
+    "examples": [
+      {
+        "zh": "大风停了，继而下起了雨。",
+        "pinyin": "Dàfēng tíng le, jì'ér xià qǐ le yǔ.",
+        "translation": "हवा रुकी, और फिर बारिश शुरू हुई।"
+      },
+      {
+        "zh": "要不是你提醒，我就忘了。",
+        "pinyin": "Yàobúshì nǐ tíxǐng, wǒ jiù wàng le.",
+        "translation": "अगर तुमने याद न दिलाया होता, तो मैं भूल जाता।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-009",
+    "no": 9,
+    "standard_no": 433,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "之",
+    "meaning": "साहित्यिक 之: लिखित 的, 'का'।",
+    "formation": "Modifier + 之 + Noun; Subject + 之 + Adjective",
+    "notes": [
+      "दो संज्ञाओं के बीच 之 लिखित 的 है। कर्ता और विशेषण के बीच, जैसे 难度之大, यह टिप्पणी को वाक्यांश बना देता है।"
+    ],
+    "examples": [
+      {
+        "zh": "此乃百年之计。",
+        "pinyin": "Cǐ nǎi bǎi nián zhī jì.",
+        "translation": "यह सौ साल की योजना है।"
+      },
+      {
+        "zh": "工程难度之大，超出了预期。",
+        "pinyin": "Gōngchéng nándù zhī dà, chāochū le yùqī.",
+        "translation": "परियोजना की कठिनाई अपेक्षा से आगे निकल गई।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-010",
+    "no": 10,
+    "standard_no": 434,
+    "level": "7-9",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "数词+量词+抽象事物",
+    "meaning": "संख्या और मापक अमूर्त चीज़ भी गिन सकते हैं।",
+    "formation": "Number + Measure + Abstract noun",
+    "notes": [
+      "आशा, कर्तव्य या बात का एक अंश मापक लेता है जब वह एक उदाहरण हो। 线 पतली आशा पर बैठता है, 份 कर्तव्य पर, और 番 भाषण के एक अंश पर।"
+    ],
+    "examples": [
+      {
+        "zh": "他还有一线希望。",
+        "pinyin": "Tā hái yǒu yí xiàn xīwàng.",
+        "translation": "उसे अभी भी आशा का एक धागा है।"
+      },
+      {
+        "zh": "这番话让大家都安静下来了。",
+        "pinyin": "Zhè fān huà ràng dàjiā dōu ānjìng xiàlái le.",
+        "translation": "उन टिप्पणियों ने सबको चुप करा दिया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-011",
+    "no": 11,
+    "standard_no": 435,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "爱A不A",
+    "meaning": "爱A不A: A करो या न करो, जैसी मर्ज़ी।",
+    "formation": "爱 + A + 不 + A",
+    "notes": [
+      "A क्रिया या विशेषण है। वक्ता को परवाह नहीं कि किस ओर जाए, या कहता है कि चीज़ तभी होती है जब उसका मन हो।"
+    ],
+    "examples": [
+      {
+        "zh": "你爱吃不吃，别浪费粮食。",
+        "pinyin": "Nǐ ài chī bù chī, bié làngfèi liángshi.",
+        "translation": "खाओ या न खाओ, जैसी मर्ज़ी, पर खाना बर्बाद मत करो।"
+      },
+      {
+        "zh": "这电梯爱停不停，真让人着急。",
+        "pinyin": "Zhè diàntī ài tíng bù tíng, zhēn ràng rén zháojí.",
+        "translation": "यह लिफ़्ट जब मन करे रुकती है जब मन करे चलती है, और तंग कर देती है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-012",
+    "no": 12,
+    "standard_no": 436,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "半A半B",
+    "meaning": "半A半B: आधा स्थिति A में और आधा स्थिति B में।",
+    "formation": "半 + A + 半 + B",
+    "notes": [
+      "A और B विपरीत जोड़ी हैं। वाक्यांश कहता है दोनों गुण मिले हुए हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "听到这个消息，他半信半疑。",
+        "pinyin": "Tīngdào zhège xiāoxi, tā bàn xìn bàn yí.",
+        "translation": "खबर सुनकर वह आधा यकीन कर रहा था और आधा शक।"
+      },
+      {
+        "zh": "那件外套半新半旧，仍然很好穿。",
+        "pinyin": "Nà jiàn wàitào bàn xīn bàn jiù, réngrán hěn hǎo chuān.",
+        "translation": "वह कोट आधा नया है और आधा घिसा, और पहनने में अभी भी अच्छा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-013",
+    "no": 13,
+    "standard_no": 437,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "东A西B",
+    "meaning": "东A西B: A और B हर जगह करना।",
+    "formation": "东 + A + 西 + B",
+    "notes": [
+      "东 और 西 असली पूर्व और पश्चिम नहीं दिखाते। वे क्रिया को फैलाते हैं, अक्सर जल्दी या अव्यवस्था के भाव के साथ।"
+    ],
+    "examples": [
+      {
+        "zh": "他在门口东张西望，像是在等人。",
+        "pinyin": "Tā zài ménkǒu dōng zhāng xī wàng, xiàng shì zài děng rén.",
+        "translation": "वह दरवाज़े पर इधर-उधर देख रहा था, मानो किसी का इंतज़ार कर रहा हो।"
+      },
+      {
+        "zh": "这些材料是东拼西凑来的。",
+        "pinyin": "Zhèxiē cáiliào shì dōng pīn xī còu lái de.",
+        "translation": "ये सामग्री इधर-उधर से खुरचकर जुटाई गईं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-014",
+    "no": 14,
+    "standard_no": 438,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "非A非B",
+    "meaning": "非A非B: न A न B।",
+    "formation": "非 + A + 非 + B",
+    "notes": [
+      "A और B एक जोड़ी हैं। वाक्यांश दोनों को नकारता है, और अक्सर कुछ किसी भी वर्ग में नहीं बैठता।"
+    ],
+    "examples": [
+      {
+        "zh": "我们非亲非故，他却帮了大忙。",
+        "pinyin": "Wǒmen fēi qīn fēi gù, tā què bāng le dà máng.",
+        "translation": "हम न रिश्तेदार हैं न पुराने दोस्त, फिर भी उसने बहुत मदद की।"
+      },
+      {
+        "zh": "这种说法非真非假，很难判断。",
+        "pinyin": "Zhè zhǒng shuōfǎ fēi zhēn fēi jiǎ, hěn nán pànduàn.",
+        "translation": "यह बयान न साफ़ सच है न साफ़ झूठ, और आँकना कठिन है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-015",
+    "no": 15,
+    "standard_no": 439,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "忽A忽B",
+    "meaning": "忽A忽B: कभी A, कभी B, अचानक बदलना।",
+    "formation": "忽 + A + 忽 + B",
+    "notes": [
+      "A और B विपरीत स्थितियाँ हैं। रूप एक से दूसरे की तेज़ झूल पर ज़ोर देता है।"
+    ],
+    "examples": [
+      {
+        "zh": "春天的天气忽冷忽热。",
+        "pinyin": "Chūntiān de tiānqì hū lěng hū rè.",
+        "translation": "बसंत का मौसम कभी ठंडा हो जाता है, कभी गर्म।"
+      },
+      {
+        "zh": "远处的灯光忽明忽暗。",
+        "pinyin": "Yuǎnchù de dēngguāng hū míng hū àn.",
+        "translation": "दूर की बत्तियाँ चमकती-मद्धिम होती रहीं।"
+      }
+    ],
+    "related": [
+      "hsk7-9-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-016",
+    "no": 16,
+    "standard_no": 440,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "连A带B",
+    "meaning": "连A带B: A और B साथ, दोनों शामिल।",
+    "formation": "连 + A + 带 + B",
+    "notes": [
+      "A और B दो चीज़ें हो सकती हैं जो एक कुल बनें, या दो क्रियाएँ जो एक साथ हों।"
+    ],
+    "examples": [
+      {
+        "zh": "连本带利，他一共还了一万块。",
+        "pinyin": "Lián běn dài lì, tā yígòng huán le yí wàn kuài.",
+        "translation": "मूल और ब्याज मिलाकर उसने दस हज़ार युआन चुकाए।"
+      },
+      {
+        "zh": "孩子连说带笑地跑了进来。",
+        "pinyin": "Háizi lián shuō dài xiào de pǎo le jìnlái.",
+        "translation": "बच्चा दौड़कर अंदर आया, बात करता और हँसता एक साथ।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-017",
+    "no": 17,
+    "standard_no": 441,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "时A时B",
+    "meaning": "时A时B: कभी A, कभी B।",
+    "formation": "时 + A + 时 + B",
+    "notes": [
+      "A और B समय के साथ बारी-बारी आते हैं। बदलाव 忽A忽B से धीमा और ज़्यादा फैला है।"
+    ],
+    "examples": [
+      {
+        "zh": "他的进度时快时慢。",
+        "pinyin": "Tā de jìndù shí kuài shí màn.",
+        "translation": "उसकी प्रगति कभी तेज़ है कभी धीमी।"
+      },
+      {
+        "zh": "雨时大时小，一直下到傍晚。",
+        "pinyin": "Yǔ shí dà shí xiǎo, yìzhí xià dào bàngwǎn.",
+        "translation": "बारिश कभी तेज़ थी कभी हल्की, और शाम तक गिरती रही।"
+      }
+    ],
+    "related": [
+      "hsk7-9-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-018",
+    "no": 18,
+    "standard_no": 442,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "自A自B",
+    "meaning": "自A自B: A और B खुद से, अपने आप।",
+    "formation": "自 + A + 自 + B",
+    "notes": [
+      "दोनों क्रियाएँ अपने-आप करने का सेट बनाती हैं, अक्सर खुद से बात करना या किसी चीज़ को अपने रास्ते चलने देना। कई जोड़ियाँ स्थिर हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "他一个人自言自语，谁也没听。",
+        "pinyin": "Tā yí gè rén zì yán zì yǔ, shéi yě méi tīng.",
+        "translation": "वह अकेला खुद से बात कर रहा था, और कोई सुन नहीं रहा था।"
+      },
+      {
+        "zh": "这件事只能自生自灭了。",
+        "pinyin": "Zhè jiàn shì zhǐ néng zì shēng zì miè le.",
+        "translation": "यह मामला अपने आप चलकर खत्म ही हो सकता है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-019",
+    "no": 19,
+    "standard_no": 443,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "巴不得",
+    "meaning": "巴不得: बहुत उत्सुक; काश कर पाता।",
+    "formation": "Subject + 巴不得 + Clause",
+    "notes": [
+      "巴不得 कहता है कर्ता आगे की स्थिति बहुत चाहता है। वह स्थिति पाना कठिन हो सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他巴不得马上出发。",
+        "pinyin": "Tā bābudé mǎshàng chūfā.",
+        "translation": "वह तुरंत चल पड़ने को बेचैन है।"
+      },
+      {
+        "zh": "我巴不得这场雨早点停。",
+        "pinyin": "Wǒ bābudé zhè chǎng yǔ zǎodiǎn tíng.",
+        "translation": "काश यह बारिश जल्दी रुक जाती।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-020",
+    "no": 20,
+    "standard_no": 444,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "别提了",
+    "meaning": "别提了: ज़िक्र भी मत करो; इतना बुरा था।",
+    "formation": "别提了",
+    "notes": [
+      "तब कहा जाता है जब बात इतनी चिढ़ाने वाली या शर्मनाक हो कि उसमें जाना न चाहें। यह अक्सर पूछने पर आता है कि कुछ कैसा रहा।"
+    ],
+    "examples": [
+      {
+        "zh": "昨天的面试别提了，我一句话都没说上来。",
+        "pinyin": "Zuótiān de miànshì bié tí le, wǒ yí jù huà dōu méi shuō shànglái.",
+        "translation": "कल के इंटरव्यू के बारे में मत पूछो; मैं एक वाक्य भी नहीं निकाल पाया।"
+      },
+      {
+        "zh": "别提了，钥匙又锁在屋里了。",
+        "pinyin": "Bié tí le, yàoshi yòu suǒ zài wūli le.",
+        "translation": "ज़िक्र मत करो — चाबी फिर अंदर बंद हो गई।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-021",
+    "no": 21,
+    "standard_no": 445,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "除此之外",
+    "meaning": "除此之外: इसके अलावा; उसके सिवा।",
+    "formation": "除此之外, + （还/也）Clause",
+    "notes": [
+      "此 अभी कही बात की ओर इशारा करता है। आगे जो आता है जोड़ है, या 没有 के साथ यह कथन कि और कुछ नहीं बचा।"
+    ],
+    "examples": [
+      {
+        "zh": "他会说法语，除此之外，还会一点德语。",
+        "pinyin": "Tā huì shuō Fǎyǔ, chú cǐ zhī wài, hái huì yìdiǎn Déyǔ.",
+        "translation": "वह फ़्रेंच बोलता है और, उसके अलावा, थोड़ी जर्मन।"
+      },
+      {
+        "zh": "除此之外，我没有别的要求。",
+        "pinyin": "Chú cǐ zhī wài, wǒ méiyǒu bié de yāoqiú.",
+        "translation": "उसके सिवा मेरी और कोई माँग नहीं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-022",
+    "no": 22,
+    "standard_no": 446,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "归根到底",
+    "meaning": "归根到底: आखिरी विश्लेषण में; मूल में।",
+    "formation": "归根到底, + Clause",
+    "notes": [
+      "यह चर्चा का सार मूल कारण या सबसे मायने रखने वाली बात बताकर निकालता है। 归根结底 निकट रूप है।"
+    ],
+    "examples": [
+      {
+        "zh": "归根到底，还是准备不足。",
+        "pinyin": "Guīgēndàodǐ, háishi zhǔnbèi bùzú.",
+        "translation": "आखिर में, तैयारी अभी भी अपर्याप्त थी।"
+      },
+      {
+        "zh": "争论了半天，归根到底是钱的问题。",
+        "pinyin": "Zhēnglùn le bàntiān, guīgēndàodǐ shì qián de wèntí.",
+        "translation": "वे देर तक बहस करते रहे; मूल में यह पैसे का सवाल था।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-023",
+    "no": 23,
+    "standard_no": 447,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "可不是",
+    "meaning": "可不是: बिल्कुल; यही बात है।",
+    "formation": "可不是（吗）",
+    "notes": [
+      "यह अभी कही बात से ज़ोरदार सहमति है। 可不是吗 पूरा बोलचाल का रूप है, और 吗 असली प्रश्न नहीं पूछता।"
+    ],
+    "examples": [
+      {
+        "zh": "可不是吗，这条路真难走。",
+        "pinyin": "Kě bú shì ma, zhè tiáo lù zhēn nán zǒu.",
+        "translation": "बिल्कुल, यह सड़क सचमुच कठिन है।"
+      },
+      {
+        "zh": "他从来没迟到过，可不是。",
+        "pinyin": "Tā cónglái méi chídào guo, kě bú shì.",
+        "translation": "वह कभी देर से नहीं आया, यह पक्का है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-024",
+    "no": 24,
+    "standard_no": 448,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "没说的",
+    "meaning": "没说的: दोष देने लायक कुछ नहीं; कोई सवाल नहीं।",
+    "formation": "没说的",
+    "notes": [
+      "यह किसी चीज़ की शिकायत से परे तारीफ़ कर सकता है, या अनुरोध बिना हिचकिचाहट माने। स्वर बोलचाल का और पक्का है।"
+    ],
+    "examples": [
+      {
+        "zh": "她的手艺没说的，谁吃谁夸。",
+        "pinyin": "Tā de shǒuyì méi shuō de, shéi chī shéi kuā.",
+        "translation": "उसका हुनर बेदाग़ है; जो चखता है तारीफ़ करता है।"
+      },
+      {
+        "zh": "这点忙没说的，交给我吧。",
+        "pinyin": "Zhè diǎn máng méi shuō de, jiāo gěi wǒ ba.",
+        "translation": "इतनी मदद कोई झंझट नहीं; मेरे ऊपर छोड़ दो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-025",
+    "no": 25,
+    "standard_no": 449,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "无论如何",
+    "meaning": "无论如何: कुछ भी हो; हर हाल में।",
+    "formation": "无论如何 + 都/也 + Clause",
+    "notes": [
+      "यह हर शर्त बंद कर देता है। क्रिया से पहले 都 या 也 परिणाम को हर मामले में टिका बताते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "无论如何，报告都得今天交。",
+        "pinyin": "Wúlùn rúhé, bàogào dōu děi jīntiān jiāo.",
+        "translation": "कुछ भी हो, रिपोर्ट आज जमा करनी है।"
+      },
+      {
+        "zh": "你无论如何也要给他打个电话。",
+        "pinyin": "Nǐ wúlùn rúhé yě yào gěi tā dǎ ge diànhuà.",
+        "translation": "जो भी हो, तुम्हें उसे फ़ोन करना ही होगा।"
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-026",
+    "no": 26,
+    "standard_no": 450,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "由此可见",
+    "meaning": "由此可见: इससे यह देखा जा सकता है।",
+    "formation": "Clause, + 由此可见 + Conclusion",
+    "notes": [
+      "यह प्रमाण के बाद आता है और उससे निकाला निष्कर्ष खोलता है। स्वर लिखित या औपचारिक भाषण का है।"
+    ],
+    "examples": [
+      {
+        "zh": "三次试验都失败了，由此可见方案还有问题。",
+        "pinyin": "Sān cì shìyàn dōu shībài le, yóu cǐ kějiàn fāng'àn hái yǒu wèntí.",
+        "translation": "तीनों परीक्षण असफल रहे, तो योजना में साफ़ अभी भी समस्याएँ हैं।"
+      },
+      {
+        "zh": "报名人数翻了一倍，由此可见兴趣很大。",
+        "pinyin": "Bàomíng rénshù fān le yí bèi, yóu cǐ kějiàn xìngqù hěn dà.",
+        "translation": "नामांकन दोगुने हुए, जिससे पता चलता है कि रुचि मज़बूत है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-027",
+    "no": 27,
+    "standard_no": 451,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知……好",
+    "meaning": "不知……好: नहीं पता सबसे अच्छा क्या करना है।",
+    "formation": "不知 + Question phrase + 好",
+    "notes": [
+      "प्रश्न-वाक्यांश 如何是, 怎么办, 说什么 और ऐसे ही हैं। पूरा रूप कहता है कर्ता असमंजस में है।"
+    ],
+    "examples": [
+      {
+        "zh": "消息来得太突然，他不知如何是好。",
+        "pinyin": "Xiāoxi lái de tài tūrán, tā bù zhī rúhé shì hǎo.",
+        "translation": "खबर इतनी अचानक आई कि उसे समझ नहीं आया क्या करे।"
+      },
+      {
+        "zh": "我不知说什么好，只好笑了笑。",
+        "pinyin": "Wǒ bù zhī shuō shénme hǎo, zhǐhǎo xiào le xiào.",
+        "translation": "मुझे नहीं सूझा क्या कहूँ, इसलिए मैंने सिर्फ़ मुस्कुरा दिया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-028",
+    "no": 28,
+    "standard_no": 452,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "所谓……就是……",
+    "meaning": "所谓……就是……: जिसे X कहते हैं वह Y है।",
+    "formation": "所谓 + Term + 就是 + Definition",
+    "notes": [
+      "रूप किसी शब्द की परिभाषा या दोहराव है। अकेला 所谓 व्यंग्य हो सकता है और 'तथाकथित' का अर्थ दे सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "所谓脱产学习，就是暂时离开工作去学习。",
+        "pinyin": "Suǒwèi tuōchǎn xuéxí, jiùshì zànshí líkāi gōngzuò qù xuéxí.",
+        "translation": "पूर्णकालिक पढ़ाई उसे कहते हैं जब कुछ समय नौकरी छोड़कर पढ़ा जाए।"
+      },
+      {
+        "zh": "所谓门槛，就是入行最起码的条件。",
+        "pinyin": "Suǒwèi ménkǎn, jiùshì rùháng zuì qǐmǎ de tiáojiàn.",
+        "translation": "तथाकथित सीमा क्षेत्र में प्रवेश की न्यूनतम शर्त है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-029",
+    "no": 29,
+    "standard_no": 453,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "无非/不过/只不过/只是……而已/罢了",
+    "meaning": "मात्र; उससे ज़्यादा कुछ नहीं।",
+    "formation": "无非/不过/只不过/只是 + Clause + 而已/罢了",
+    "notes": [
+      "यहाँ 无非, 不过, 只不过 और 只是 का अर्थ 'मात्र' है, और 而已 या 罢了 टिप्पणी बंद करते हैं। इस रूप में 不过 का अर्थ 'सिर्फ़' है।"
+    ],
+    "examples": [
+      {
+        "zh": "他无非想讨个说法而已。",
+        "pinyin": "Tā wúfēi xiǎng tǎo ge shuōfǎ éryǐ.",
+        "translation": "वह सिर्फ़ एक स्पष्टीकरण चाहता था, और कुछ नहीं।"
+      },
+      {
+        "zh": "这不过是一次小测验罢了。",
+        "pinyin": "Zhè búguò shì yí cì xiǎo cèyàn bàle.",
+        "translation": "यह मात्र एक छोटी प्रश्नोत्तरी है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-030",
+    "no": 30,
+    "standard_no": 454,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "以……为……",
+    "meaning": "以……为……: एक चीज़ को दूसरी मानना।",
+    "formation": "以 + A + 为 + B",
+    "notes": [
+      "A वह है जिसे लिया जाता है, और B उसे दी भूमिका या मापदंड। 为 वेइ पढ़ा जाता है, 'के रूप में'।"
+    ],
+    "examples": [
+      {
+        "zh": "这家医院以病人为中心。",
+        "pinyin": "Zhè jiā yīyuàn yǐ bìngrén wéi zhōngxīn.",
+        "translation": "यह अस्पताल मरीज़ को केंद्र मानता है।"
+      },
+      {
+        "zh": "讨论以事实为依据。",
+        "pinyin": "Tǎolùn yǐ shìshí wéi yījù.",
+        "translation": "चर्चा तथ्यों को आधार मानती है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-031",
+    "no": 31,
+    "standard_no": 455,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "因……而……",
+    "meaning": "因……而……: एक चीज़ के कारण दूसरी आती है।",
+    "formation": "因 + Cause + 而 + Result",
+    "notes": [
+      "कारण आमतौर पर छोटा वाक्यांश होता है। 而 उस कारण को परिणाम से लिखित शैली में बाँधता है।"
+    ],
+    "examples": [
+      {
+        "zh": "航班因大雾而延误。",
+        "pinyin": "Hángbān yīn dàwù ér yánwù.",
+        "translation": "घने कोहरे के कारण उड़ान देर से हुई।"
+      },
+      {
+        "zh": "他因一句玩笑而丢了合同。",
+        "pinyin": "Tā yīn yí jù wánxiào ér diū le hétong.",
+        "translation": "वह एक मज़ाक के कारण अनुबंध से हाथ धो बैठा।"
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-032",
+    "no": 32,
+    "standard_no": 456,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "宾语的语义类型3： （1）方式宾语（2）工具宾语（3）材料宾语（4）目的宾语",
+    "meaning": "कर्म जो ढंग, औज़ार, सामग्री या उद्देश्य बताएँ।",
+    "formation": "Verb + Manner/Tool/Material/Purpose",
+    "notes": [
+      "कर्म बताता है क्रिया कैसे, किससे, किसकी, या किस उद्देश्य से होती है। 唱美声 ढंग है, 写毛笔 औज़ार, 包铁皮 सामग्री, और 跑经费 उद्देश्य।"
+    ],
+    "examples": [
+      {
+        "zh": "她唱美声，同屋唱民歌。",
+        "pinyin": "Tā chàng měishēng, tóngwū chàng mínggē.",
+        "translation": "वह बेल कांटो गाती है; उसकी रूममेट लोकगीत गाती है।"
+      },
+      {
+        "zh": "这个月她一直在跑经费。",
+        "pinyin": "Zhège yuè tā yìzhí zài pǎo jīngfèi.",
+        "translation": "इस महीने वह पूरे समय धन जुटाने में लगी रही।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-033",
+    "no": 33,
+    "standard_no": 457,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语3：（1）形容词/动词+得+不行（2）形容词/动词+得+要命/要死",
+    "meaning": "得不行 और 得要命/要死: चरम मात्रा तक।",
+    "formation": "Adjective/Verb + 得 + 不行/要命/要死",
+    "notes": [
+      "तीनों का बोलचाल में अर्थ 'असहनीय' या 'अत्यंत' है। 要死 सबसे ज़ोरदार और रूखा है, और क्रिया आमतौर पर भावना की होती है।"
+    ],
+    "examples": [
+      {
+        "zh": "今天热得不行，树荫下也满头是汗。",
+        "pinyin": "Jīntiān rè de bùxíng, shùyīn xià yě mǎntóu shì hàn.",
+        "translation": "आज गर्मी असहनीय है; छाया में भी पसीने से तर हो जाते हैं।"
+      },
+      {
+        "zh": "他急得要命，钥匙怎么也找不到。",
+        "pinyin": "Tā jí de yàomìng, yàoshi zěnme yě zhǎo bu dào.",
+        "translation": "वह बेहद बेचैन था, और चाबी कहीं नहीं मिली।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-034",
+    "no": 34,
+    "standard_no": 458,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语3：“个”引导的补语",
+    "meaning": "个 क्रिया के बाद जीवंत परिणाम या जारी स्थिति लाता है।",
+    "formation": "Verb + 个 + Complement",
+    "notes": [
+      "यह 个 संज्ञा नहीं गिनता। यह 明白 या 痛快 जैसे परिणाम की ओर ले जाता है, या 不停 जैसी अटूट स्थिति की ओर।"
+    ],
+    "examples": [
+      {
+        "zh": "这件事我一定要问个明白。",
+        "pinyin": "Zhè jiàn shì wǒ yídìng yào wèn ge míngbai.",
+        "translation": "मैं इसे जड़ तक पहुँचाने पर अड़ा हूँ।"
+      },
+      {
+        "zh": "雨下个不停，比赛只好改期。",
+        "pinyin": "Yǔ xià ge bù tíng, bǐsài zhǐhǎo gǎiqī.",
+        "translation": "बारिश गिरती रही, इसलिए मैच टालना पड़ा।"
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-035",
+    "no": 35,
+    "standard_no": 459,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句5：表致使 （主语+）把+宾语（施事）+动词+了",
+    "meaning": "कारक 把: कर्म को क्रिया करने दिया जाता है।",
+    "formation": "(Subject +) 把 + Agent + Verb + 了",
+    "notes": [
+      "把 के बाद की संज्ञा क्रिया का करने वाला है। किसी चीज़ ने वह क्रिया पैदा की, अक्सर अनचाहे परिणाम के लिए दोष के स्वर के साथ।"
+    ],
+    "examples": [
+      {
+        "zh": "他一松手，把风筝飞了。",
+        "pinyin": "Tā yì sōng shǒu, bǎ fēngzheng fēi le.",
+        "translation": "उसने छोड़ दिया, और पतंग उड़ गई।"
+      },
+      {
+        "zh": "笼子没关好，把鸽子飞了。",
+        "pinyin": "Lóngzi méi guān hǎo, bǎ gēzi fēi le.",
+        "translation": "पिंजरा ठीक से बंद नहीं था, और कबूतर निकल गया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-036",
+    "no": 36,
+    "standard_no": 460,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句5：（1）被……所……（2）为……所……",
+    "meaning": "औपचारिक कर्मवाच्य 被……所…… और 为……所……।",
+    "formation": "被/为 + Agent + 所 + Verb",
+    "notes": [
+      "所 क्रिया से पहले आता है, जो आमतौर पर दो अक्षर की होती है। 为 वेइ पढ़ा जाता है, और 为……所…… दोनों में ज़्यादा साहित्यिक है।"
+    ],
+    "examples": [
+      {
+        "zh": "该说法已被新的证据所推翻。",
+        "pinyin": "Gāi shuōfǎ yǐ bèi xīn de zhèngjù suǒ tuīfān.",
+        "translation": "वह दावा नए प्रमाण से पहले ही उलट दिया गया है।"
+      },
+      {
+        "zh": "此城三面为群山所包围。",
+        "pinyin": "Cǐ chéng sān miàn wéi qúnshān suǒ bāowéi.",
+        "translation": "शहर तीन ओर से पहाड़ों से घिरा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-037",
+    "no": 37,
+    "standard_no": 461,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句6：（1）比起……（来） （2）A +形容词+于+ B （3）A +比+名词+还+名词",
+    "meaning": "तीन तुलनाएँ: 比起, विशेषण + 于, और 比 संज्ञा 还 संज्ञा।",
+    "formation": "比起 + B + （来）; A + Adjective + 于 + B; A + 比 + Noun + 还 + Noun",
+    "notes": [
+      "比起 मापदंड बताता है। विशेषण + 于 का अर्थ 'से ज़्यादा' है, और 比……还 के बाद संज्ञा दोहराना कहता है कोई उस संज्ञा को उसके अपने गुण में भी पीछे छोड़ दे।"
+    ],
+    "examples": [
+      {
+        "zh": "比起市区来，海边安静多了。",
+        "pinyin": "Bǐ qǐ shìqū lái, hǎibiān ānjìng duō le.",
+        "translation": "शहर के केंद्र की तुलना में समुद्र का किनारा बहुत शांत है।"
+      },
+      {
+        "zh": "实际费用高于预算。",
+        "pinyin": "Shíjì fèiyòng gāo yú yùsuàn.",
+        "translation": "वास्तविक खर्च बजट से ज़्यादा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-038",
+    "no": 38,
+    "standard_no": 462,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "一面……，一面……",
+    "meaning": "一面……一面……: दो काम एक साथ करना।",
+    "formation": "一面 + Verb phrase, + 一面 + Verb phrase",
+    "notes": [
+      "दोनों क्रियाएँ साथ चलती हैं। 一面, 一边 से थोड़ा ज़्यादा औपचारिक है, और दोनों आधे एक कर्ता बाँटते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "她一面看图纸，一面做记录。",
+        "pinyin": "Tā yí miàn kàn túzhǐ, yí miàn zuò jìlù.",
+        "translation": "वह चित्र देख रही थी और साथ ही नोट ले रही थी।"
+      },
+      {
+        "zh": "队伍一面前进，一面清点人数。",
+        "pinyin": "Duìwu yí miàn qiánjìn, yí miàn qīngdiǎn rénshù.",
+        "translation": "टुकड़ी संख्या गिनते हुए आगे बढ़ी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-039",
+    "no": 39,
+    "standard_no": 463,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "……，此后……",
+    "meaning": "此后: उसके बाद; तब से।",
+    "formation": "Clause, + 此后 + Clause",
+    "notes": [
+      "此后 अभी बताए समय की ओर देखता है और जो बाद में आया उसे खोलता है। स्वर लिखित है।"
+    ],
+    "examples": [
+      {
+        "zh": "桥在三月修好，此后两岸往来方便多了。",
+        "pinyin": "Qiáo zài sān yuè xiū hǎo, cǐhòu liǎng'àn wǎnglái fāngbiàn duō le.",
+        "translation": "पुल मार्च में पूरा हुआ, और उसके बाद दोनों किनारों के बीच आना-जाना बहुत आसान हो गया।"
+      },
+      {
+        "zh": "他那年离开家乡，此后再没回去过。",
+        "pinyin": "Tā nà nián líkāi jiāxiāng, cǐhòu zài méi huíqù guo.",
+        "translation": "उसने उस साल अपना गाँव छोड़ा और उसके बाद कभी नहीं लौटा।"
+      }
+    ],
+    "related": [
+      "hsk7-9-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-040",
+    "no": 40,
+    "standard_no": 464,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "起初……，……才……",
+    "meaning": "起初……才……: पहले एक बात; बाद में ही दूसरी।",
+    "formation": "起初 + Clause, + （Condition） + 才 + Clause",
+    "notes": [
+      "起初 पहले की स्थिति रखता है। 才 कहता है बाद की घटना देर से हुई, या तभी आई जब कुछ बदला।"
+    ],
+    "examples": [
+      {
+        "zh": "起初谁也不信，看见实物才认了。",
+        "pinyin": "Qǐchū shéi yě bú xìn, kànjian shíwù cái rèn le.",
+        "translation": "पहले किसी ने यकीन नहीं किया; असली चीज़ देखकर ही उन्होंने माना।"
+      },
+      {
+        "zh": "起初路很顺，进了山才难走。",
+        "pinyin": "Qǐchū lù hěn shùn, jìn le shān cái nán zǒu.",
+        "translation": "पहले सड़क आसान थी; पहाड़ों में घुसने के बाद ही कठिन हुई।"
+      }
+    ],
+    "related": [
+      "hsk7-9-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-041",
+    "no": 41,
+    "standard_no": 465,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "别说……，连……也/都……；连……也/都……，别说……；别说……， 即使……也……；即使……也……，别说……",
+    "meaning": "别说: छोड़ो भी, एक मामले को दूसरे से आगे रखना।",
+    "formation": "别说 + A, + 连 + B + 也/都; or reversed; 别说 may pair with 即使……也",
+    "notes": [
+      "连 वाला आधा ज़्यादा हैरान करने वाला मामला है, और कोई भी आधा पहले आ सकता है। 即使……也 连 वाले आधे की जगह आ सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "别说外人，连邻居也不知道这件事。",
+        "pinyin": "Bié shuō wàirén, lián línjū yě bù zhīdao zhè jiàn shì.",
+        "translation": "बाहरी लोगों को छोड़ो, पड़ोसी भी इस बारे में नहीं जानते।"
+      },
+      {
+        "zh": "连平路都走不稳，别说爬山了。",
+        "pinyin": "Lián píng lù dōu zǒu bu wěn, bié shuō pá shān le.",
+        "translation": "वह समतल ज़मीन पर भी लड़खड़ाता है, पहाड़ चढ़ने की तो बात ही छोड़ो।"
+      }
+    ],
+    "related": [
+      "hsk7-9-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-042",
+    "no": 42,
+    "standard_no": 466,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，况且……",
+    "meaning": "况且: इसके अलावा; एक और कारण।",
+    "formation": "Clause, + 况且 + Clause",
+    "notes": [
+      "况且 पहले दिए कारण के ऊपर एक कारण जोड़ता है। यह 何况 के करीब है।"
+    ],
+    "examples": [
+      {
+        "zh": "路太远，况且天又黑了，明天再去吧。",
+        "pinyin": "Lù tài yuǎn, kuàngqiě tiān yòu hēi le, míngtiān zài qù ba.",
+        "translation": "रास्ता बहुत लंबा है, और अँधेरा भी हो गया, तो कल चलें।"
+      },
+      {
+        "zh": "他身体不好，况且手头也紧，这趟就别让他出了。",
+        "pinyin": "Tā shēntǐ bù hǎo, kuàngqiě shǒutóu yě jǐn, zhè tàng jiù bié ràng tā chū le.",
+        "translation": "उसकी सेहत खराब है, और उसके ऊपर पैसे कम हैं, इसलिए उसे इस यात्रा पर मत भेजो।"
+      }
+    ],
+    "related": [
+      "hsk7-9-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-043",
+    "no": 43,
+    "standard_no": 467,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "连……，更不用说……",
+    "meaning": "连……更不用说……: X भी, Y की तो बात ही छोड़ो।",
+    "formation": "连 + A + 都/也 + Verb, + 更不用说 + B",
+    "notes": [
+      "A पहले से चरम मामला है। अगर A सच है, तो B और भी बिना कहे आता है, चाहे उपवाक्य सकारात्मक हो या नकारात्मक।"
+    ],
+    "examples": [
+      {
+        "zh": "连大字都不认识，更不用说写报告了。",
+        "pinyin": "Lián dà zì dōu bú rènshi, gèng búyòng shuō xiě bàogào le.",
+        "translation": "वह बड़े अक्षर भी नहीं पहचानता, रिपोर्ट लिखने की तो बात ही छोड़ो।"
+      },
+      {
+        "zh": "专家都拿不准，更不用说我们了。",
+        "pinyin": "Zhuānjiā dōu ná bu zhǔn, gèng búyòng shuō wǒmen le.",
+        "translation": "विशेषज्ञ भी अनिश्चित हैं, हमारी तो बात ही क्या।"
+      }
+    ],
+    "related": [
+      "hsk7-9-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-044",
+    "no": 44,
+    "standard_no": 468,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，乃至……",
+    "meaning": "乃至: और यहाँ तक; सहित।",
+    "formation": "Item/Clause + 乃至 + Further item/Clause",
+    "notes": [
+      "乃至 दायरे को एक कदम और आगे धकेलता है, ऊँची मात्रा या व्यापक मामले तक। यह लिखित चीनी का है।"
+    ],
+    "examples": [
+      {
+        "zh": "这个习惯影响了工作，乃至整个人的状态。",
+        "pinyin": "Zhège xíguàn yǐngxiǎng le gōngzuò, nǎizhì zhěng gè rén de zhuàngtài.",
+        "translation": "इस आदत ने उसके काम को प्रभावित किया है, और यहाँ तक कि उसकी पूरी हालत को।"
+      },
+      {
+        "zh": "全市乃至全省都在讨论这份规定。",
+        "pinyin": "Quán shì nǎizhì quán shěng dōu zài tǎolùn zhè fèn guīdìng.",
+        "translation": "पूरा शहर, और यहाँ तक पूरा प्रांत, इस नियम पर चर्चा कर रहा है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-045",
+    "no": 45,
+    "standard_no": 469,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，且……",
+    "meaning": "且: और भी; इसके अलावा, लेखन में।",
+    "formation": "Clause, + 且 + Clause",
+    "notes": [
+      "且 लिखित शैली में एक और बात जोड़ता है। जब कर्ता दोहराया न जाए, दोनों आधे उसे बाँटते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "此人文笔简洁，且论点清楚。",
+        "pinyin": "Cǐ rén wénbǐ jiǎnjié, qiě lùndiǎn qīngchu.",
+        "translation": "इस व्यक्ति का लेखन संक्षिप्त है, और तर्क भी साफ़ है।"
+      },
+      {
+        "zh": "他精通业务，且愿意带新人。",
+        "pinyin": "Tā jīngtōng yèwù, qiě yuànyì dài xīnrén.",
+        "translation": "वह काम अच्छी तरह जानता है, और नए लोगों का मार्गदर्शन करने को तैयार भी है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-046",
+    "no": 46,
+    "standard_no": 470,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，甚至于……",
+    "meaning": "甚至于: यहाँ तक; इस हद तक।",
+    "formation": "Clause, + 甚至于 + Extreme clause",
+    "notes": [
+      "甚至于 अभी कही बात से परे चरम लाता है। बल में यह 甚至 जैसा है, और 于 रूप को थोड़ा पूरा बनाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他忙得没时间吃饭，甚至于连觉也没睡。",
+        "pinyin": "Tā máng de méi shíjiān chīfàn, shènzhìyú lián jiào yě méi shuì.",
+        "translation": "वह इतना व्यस्त था कि खाने का समय नहीं था, और सोया भी नहीं।"
+      },
+      {
+        "zh": "噪音很大，甚至于隔壁的谈话都能听见。",
+        "pinyin": "Zàoyīn hěn dà, shènzhìyú gébì de tánhuà dōu néng tīngjian.",
+        "translation": "शोर इतना तेज़ था कि बगल की बातचीत भी सुनाई देती थी।"
+      }
+    ],
+    "related": [
+      "hsk7-9-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-047",
+    "no": 47,
+    "standard_no": 471,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或……，或……",
+    "meaning": "或……或……: या ... या ...; कुछ ..., कुछ ...",
+    "formation": "或 + A, + 或 + B",
+    "notes": [
+      "लेखन में जोड़ी दो विकल्प देती है, या समूह को A करने वालों और B करने वालों में बाँटती है। बोलचाल में ज़्यादातर 或者 आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "代表们或坐或站，会场里很挤。",
+        "pinyin": "Dàibiǎomen huò zuò huò zhàn, huìchǎng lǐ hěn jǐ.",
+        "translation": "प्रतिनिधि कुछ बैठे थे कुछ खड़े, और हॉल खचाखच था।"
+      },
+      {
+        "zh": "或改期，或换地点，两项里必须选一项。",
+        "pinyin": "Huò gǎiqī, huò huàn dìdiǎn, liǎng xiàng lǐ bìxū xuǎn yí xiàng.",
+        "translation": "या तारीख बदलो या जगह; दोनों में से एक चुनना ही होगा।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-048",
+    "no": 48,
+    "standard_no": 472,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "宁可/宁愿……，也……",
+    "meaning": "宁可/宁愿……也……: बल्कि यही, उस कीमत पर भी।",
+    "formation": "宁可/宁愿 + Choice, + 也 + （不）Verb",
+    "notes": [
+      "पहला उपवाक्य माना गया चुनाव है। 也不 दूसरे विकल्प को नकारता है, और 也要 कहता है कर्ता कीमत के बावजूद कुछ करेगा। 宁愿, 宁可 से थोड़ा ज़ोरदार है।"
+    ],
+    "examples": [
+      {
+        "zh": "我宁可走回去，也不愿在这儿干等。",
+        "pinyin": "Wǒ nìngkě zǒu huíqù, yě bú yuàn zài zhèr gān děng.",
+        "translation": "मैं यहाँ बेकार इंतज़ार करने से पैदल लौटना पसंद करूँगा।"
+      },
+      {
+        "zh": "她宁愿少睡一会儿，也要把稿子改完。",
+        "pinyin": "Tā nìngyuàn shǎo shuì yíhuìr, yě yào bǎ gǎozi gǎi wán.",
+        "translation": "वह थोड़ी कम सोना पसंद करेगी और फिर भी मसौदा सुधारकर खत्म करेगी।"
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-049",
+    "no": 49,
+    "standard_no": 473,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，不如……",
+    "meaning": "与其……不如……: A से बेहतर B।",
+    "formation": "与其 + Rejected option, + 不如 + Preferred option",
+    "notes": [
+      "与其 वह विकल्प बताता है जिसे किनारे रखा जाए। 不如 बेहतर चुनाव बताता है, और वह चुनाव दूसरा उपवाक्य है।"
+    ],
+    "examples": [
+      {
+        "zh": "与其在家猜，不如亲自去问。",
+        "pinyin": "Yǔqí zài jiā cāi, bùrú qīnzì qù wèn.",
+        "translation": "घर बैठे अंदाज़ा लगाने से बेहतर है जाकर खुद पूछना।"
+      },
+      {
+        "zh": "与其买很多便宜工具，不如买一件靠得住的。",
+        "pinyin": "Yǔqí mǎi hěn duō piányi gōngjù, bùrú mǎi yí jiàn kào de zhù de.",
+        "translation": "बहुत से सस्ते औज़ार खरीदने से बेहतर है एक भरोसेमंद खरीदना।"
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-050",
+    "no": 50,
+    "standard_no": 474,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，宁可/宁愿……",
+    "meaning": "与其……宁可/宁愿……: A की जगह B चुनना।",
+    "formation": "与其 + Rejected option, + 宁可/宁愿 + Chosen option",
+    "notes": [
+      "与其 फिर भी पहले आता है। दूसरा उपवाक्य पक्की पसंद है, 不如 की सलाह से ज़्यादा पक्की।"
+    ],
+    "examples": [
+      {
+        "zh": "与其勉强签字，宁可把会议推迟。",
+        "pinyin": "Yǔqí miǎnqiǎng qiānzì, nìngkě bǎ huìyì tuīchí.",
+        "translation": "अनिच्छा से हस्ताक्षर करने से वे बैठक टालना पसंद करेंगे।"
+      },
+      {
+        "zh": "与其看他受委屈，她宁愿自己多干一些。",
+        "pinyin": "Yǔqí kàn tā shòu wěiqu, tā nìngyuàn zìjǐ duō gàn yìxiē.",
+        "translation": "उसे सताया जाते देखने से वह खुद ज़्यादा करना पसंद करेगी।"
+      }
+    ],
+    "related": [
+      "hsk7-9-048",
+      "hsk7-9-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-051",
+    "no": 51,
+    "standard_no": 475,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，而……（则）……",
+    "meaning": "而（则）: जबकि; इसके विपरीत, लेखन में।",
+    "formation": "Clause, + 而 + Subject + （则） + Clause",
+    "notes": [
+      "而 दो विपरीत उपवाक्य जोड़ता है। 则, जब हो, दूसरे कर्ता को वह बताता है जो अलग है।"
+    ],
+    "examples": [
+      {
+        "zh": "邮件他当天就回，而报告则拖到周五。",
+        "pinyin": "Yóujiàn tā dàngtiān jiù huí, ér bàogào zé tuō dào zhōuwǔ.",
+        "translation": "वह मेल का जवाब उसी दिन देता है, जबकि रिपोर्टें शुक्रवार तक टालता है।"
+      },
+      {
+        "zh": "别人都同意，而他坚持要再查一次。",
+        "pinyin": "Biérén dōu tóngyì, ér tā jiānchí yào zài chá yí cì.",
+        "translation": "बाकी सब सहमत हुए, जबकि उसने एक और जाँच पर ज़िद की।"
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-052",
+    "no": 52,
+    "standard_no": 476,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，……倒/反倒……",
+    "meaning": "倒/反倒: इसके उलट; इसके बजाय।",
+    "formation": "Clause, + Subject + 倒/反倒 + Verb phrase",
+    "notes": [
+      "倒 और 反倒 अपेक्षित के उलट परिणाम दिखाते हैं। 反倒 दोनों में ज़ोरदार है।"
+    ],
+    "examples": [
+      {
+        "zh": "他没有生气，反倒先向我道歉。",
+        "pinyin": "Tā méiyǒu shēngqì, fǎndào xiān xiàng wǒ dàoqiàn.",
+        "translation": "वह नाराज़ नहीं हुआ; उलटे, उसने पहले मुझसे माफ़ी माँगी।"
+      },
+      {
+        "zh": "劝了半天，他倒更坚持了。",
+        "pinyin": "Quàn le bàntiān, tā dào gèng jiānchí le.",
+        "translation": "देर तक समझाने के बाद वह और अड़ गया।"
+      }
+    ],
+    "related": [
+      "hsk7-9-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-053",
+    "no": 53,
+    "standard_no": 477,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/若……，……",
+    "meaning": "倘若/若: अगर, औपचारिक शैली में।",
+    "formation": "倘若/若 + Condition, + Result",
+    "notes": [
+      "दोनों कल्पना लाते हैं। 若 छोटा साहित्यिक रूप है, और परिणाम में अक्सर 就 नहीं होता।"
+    ],
+    "examples": [
+      {
+        "zh": "倘若时间允许，我们再参观一处旧址。",
+        "pinyin": "Tǎngruò shíjiān yǔnxǔ, wǒmen zài cānguān yí chù jiùzhǐ.",
+        "translation": "अगर समय हो, तो हम एक और ऐतिहासिक स्थल देखेंगे।"
+      },
+      {
+        "zh": "若有异议，请于三日内提出。",
+        "pinyin": "Ruò yǒu yìyì, qǐng yú sān rì nèi tíchū.",
+        "translation": "अगर आपत्ति हो, तो कृपया तीन दिन के भीतर रखें।"
+      }
+    ],
+    "related": [
+      "hsk7-9-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-054",
+    "no": 54,
+    "standard_no": 478,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/假设/假使/若……，就/那（么）……",
+    "meaning": "अगर-शब्द 就 या 那么 के साथ।",
+    "formation": "倘若/假设/假使/若 + Condition, + 就/那（么） + Result",
+    "notes": [
+      "就 या 那么 परिणाम को कल्पना से बाँधता है। 假设 और 假使 का अर्थ 'मान लो' है, और 假使 दोनों में ज़्यादा साहित्यिक है।"
+    ],
+    "examples": [
+      {
+        "zh": "假使明天停水，那就改到后天施工。",
+        "pinyin": "Jiǎshǐ míngtiān tíng shuǐ, nà jiù gǎi dào hòutiān shīgōng.",
+        "translation": "अगर कल पानी कट जाए, तो काम परसों कर लेना।"
+      },
+      {
+        "zh": "若人数不够，就取消这场说明会。",
+        "pinyin": "Ruò rénshù bú gòu, jiù qǔxiāo zhè chǎng shuōmínghuì.",
+        "translation": "अगर लोग काफ़ी न हों, तो यह ब्रीफ़िंग रद्द कर दो।"
+      }
+    ],
+    "related": [
+      "hsk7-9-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-055",
+    "no": 55,
+    "standard_no": 479,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "幸亏……，要不然/不然/要不/否则……",
+    "meaning": "幸亏……要不然……: अच्छा हुआ ...; वरना ...",
+    "formation": "幸亏 + Fortunate fact, + 要不然/不然/要不/否则 + Avoided result",
+    "notes": [
+      "幸亏 भाग्य का एक टुकड़ा दिखाता है। दूसरा संयोजक बताता है उसके बिना क्या बिगड़ता। 否则 चारों में सबसे औपचारिक है, और 要不 बोलचाल का है।"
+    ],
+    "examples": [
+      {
+        "zh": "幸亏带了地图，要不然早就走错巷子了。",
+        "pinyin": "Xìngkuī dài le dìtú, yàobùrán zǎo jiù zǒu cuò xiàngzi le.",
+        "translation": "अच्छा हुआ हमारे पास नक्शा था; वरना हम बहुत पहले ग़लत गली पकड़ लेते।"
+      },
+      {
+        "zh": "幸亏备份还在，否则这份记录就找不回来了。",
+        "pinyin": "Xìngkuī bèifèn hái zài, fǒuzé zhè fèn jìlù jiù zhǎo bu huílái le.",
+        "translation": "अच्छा हुआ बैकअप अभी भी है; वरना यह रिकॉर्ड वापस नहीं आता।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-056",
+    "no": 56,
+    "standard_no": 480,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "别管……，都……",
+    "meaning": "别管……都……: कुछ भी हो; छोड़ो, और फिर भी।",
+    "formation": "别管 + Question phrase/Condition, + 都 + Result",
+    "notes": [
+      "别管 हर विकल्प किनारे रखता है। 都 कहता है परिणाम नहीं बदलता। स्वर बोलचाल का और पक्का है।"
+    ],
+    "examples": [
+      {
+        "zh": "别管是谁介绍的，都要按规矩办。",
+        "pinyin": "Bié guǎn shì shéi jièshào de, dōu yào àn guījǔ bàn.",
+        "translation": "परिचय किसने भी कराया हो, काम फिर भी नियमों से होना है।"
+      },
+      {
+        "zh": "别管多晚，到了都给我打个电话。",
+        "pinyin": "Bié guǎn duō wǎn, dào le dōu gěi wǒ dǎ ge diànhuà.",
+        "translation": "जितनी भी देर हो, पहुँचकर मुझे फ़ोन करना।"
+      }
+    ],
+    "related": [
+      "hsk7-9-057",
+      "hsk7-9-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-057",
+    "no": 57,
+    "standard_no": 481,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "任……，也……",
+    "meaning": "任……也……: कितना भी; हर चरम मानकर भी।",
+    "formation": "任 + Clause with a question word, + 也 + Result",
+    "notes": [
+      "任 पहले उपवाक्य को हर चरम देता है और फिर भी उसका असर नकारता है। 怎么 या 多么 जैसा प्रश्न-शब्द आम है, और स्वर 不管 से ज़्यादा पक्का है।"
+    ],
+    "examples": [
+      {
+        "zh": "任你怎么解释，他也听不进去。",
+        "pinyin": "Rèn nǐ zěnme jiěshì, tā yě tīng bu jìnqù.",
+        "translation": "तुम कैसे भी समझाओ, वह फिर भी नहीं मानेगा।"
+      },
+      {
+        "zh": "任困难多大，计划也不能停。",
+        "pinyin": "Rèn kùnnan duō dà, jìhuà yě bù néng tíng.",
+        "translation": "कठिनाई कितनी भी बड़ी हो, योजना नहीं रुक सकती।"
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-058",
+    "no": 58,
+    "standard_no": 482,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（因）……，故……",
+    "meaning": "故: इसलिए, औपचारिक लेखन में।",
+    "formation": "（因 + Cause,）+ 故 + Result",
+    "notes": [
+      "故 अभी दिए कारण से निष्कर्ष खोलता है। 因 अक्सर छूट जाता है। जोड़ी सूचनाओं और औपचारिक गद्य की है।"
+    ],
+    "examples": [
+      {
+        "zh": "材料未齐，故本日不受理。",
+        "pinyin": "Cáiliào wèi qí, gù běnrì bú shòulǐ.",
+        "translation": "दस्तावेज़ पूरे नहीं हैं; इसलिए आज कुछ स्वीकार नहीं होगा।"
+      },
+      {
+        "zh": "因路面积水，故班车改道行驶。",
+        "pinyin": "Yīn lùmiàn jīshuǐ, gù bānchē gǎidào xíngshǐ.",
+        "translation": "सड़क पर पानी भर गया है, इसलिए शटल दूसरा रास्ता ले रही है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-059",
+    "no": 59,
+    "standard_no": 483,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "鉴于……，……",
+    "meaning": "鉴于: को देखते हुए; यह देखते हुए कि।",
+    "formation": "鉴于 + Fact, + Decision/Result",
+    "notes": [
+      "鉴于 एक तथ्य को निर्णय का आधार बताता है। यह औपचारिक है, और परिणाम अक्सर लिया गया उपाय होता है।"
+    ],
+    "examples": [
+      {
+        "zh": "鉴于连日大风，渡轮暂停。",
+        "pinyin": "Jiànyú liánrì dàfēng, dùlún zàntíng.",
+        "translation": "लगातार तेज़ हवाओं को देखते हुए नौका सेवा रोक दी गई है।"
+      },
+      {
+        "zh": "鉴于他初次担任此职，会上安排了助手。",
+        "pinyin": "Jiànyú tā chūcì dānrèn cǐ zhí, huì shàng ānpái le zhùshǒu.",
+        "translation": "यह देखते हुए कि वह यह पद पहली बार संभाल रहा था, बैठक के लिए एक सहायक रखा गया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-060",
+    "no": 60,
+    "standard_no": 484,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（由于）……，以致……",
+    "meaning": "以致: जिसके परिणामस्वरूप, आमतौर पर बुरा।",
+    "formation": "（由于） + Cause, + 以致 + Result",
+    "notes": [
+      "以致 ऐसा परिणाम लाता है जिसे दुर्भाग्यपूर्ण या अनचाहा माना जाए। 由于 कारण बता सकता है, या कारण बस पहले खड़ा हो सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "由于双方各不相让，以致谈判中断。",
+        "pinyin": "Yóuyú shuāngfāng gè bù xiāng ràng, yǐzhì tánpàn zhōngduàn.",
+        "translation": "क्योंकि कोई पक्ष नहीं झुका, बातचीत टूट गई।"
+      },
+      {
+        "zh": "他连续熬夜，以致白天无法集中精神。",
+        "pinyin": "Tā liánxù áoyè, yǐzhì báitiān wúfǎ jízhōng jīngshén.",
+        "translation": "वह रात-रात जागता रहा, जिसके कारण दिन में ध्यान नहीं लगा पाता था।"
+      }
+    ],
+    "related": [
+      "hsk7-9-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-061",
+    "no": 61,
+    "standard_no": 485,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，以至于……",
+    "meaning": "以至于: इस हद तक कि।",
+    "formation": "Clause, + 以至于 + Extreme result",
+    "notes": [
+      "以至于 मात्रा पर ज़ोर देता है: बात इतनी आगे गई कि परिणाम आ गया। 以致 सादा 'जिसके परिणामस्वरूप' है।"
+    ],
+    "examples": [
+      {
+        "zh": "双方争执得很厉害，以至于主持人无法收场。",
+        "pinyin": "Shuāngfāng zhēngzhí de hěn lìhai, yǐzhìyú zhǔchírén wúfǎ shōuchǎng.",
+        "translation": "दोनों पक्ष इतने तीखे झगड़े कि अध्यक्ष बैठक बंद नहीं करा सका।"
+      },
+      {
+        "zh": "他把日期记错了，以至于白跑了一趟。",
+        "pinyin": "Tā bǎ rìqī jì cuò le, yǐzhìyú bái pǎo le yí tàng.",
+        "translation": "उसे तारीख ग़लत याद रही, यहाँ तक कि यात्रा बेकार हो गई।"
+      }
+    ],
+    "related": [
+      "hsk7-9-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-062",
+    "no": 62,
+    "standard_no": 486,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "之所以……，是因为/是由于……",
+    "meaning": "之所以……是因为……: इसका कारण यह है ...",
+    "formation": "之所以 + Result, + 是因为/是由于 + Cause",
+    "notes": [
+      "परिणाम पहले कहा जाता है और कारण बाद में। 是由于 是因为 का ज़्यादा औपचारिक जोड़ा है।"
+    ],
+    "examples": [
+      {
+        "zh": "这条路之所以封了，是因为桥面正在加固。",
+        "pinyin": "Zhè tiáo lù zhīsuǒyǐ fēng le, shì yīnwèi qiáomiàn zhèngzài jiāgù.",
+        "translation": "यह सड़क इसलिए बंद है कि पुल का डेक मज़बूत किया जा रहा है।"
+      },
+      {
+        "zh": "他之所以改行，是由于原来的专业招不到人。",
+        "pinyin": "Tā zhīsuǒyǐ gǎiháng, shì yóuyú yuánlái de zhuānyè zhāo bu dào rén.",
+        "translation": "उसने क्षेत्र इसलिए बदला कि पुरानी विशेषता में कोई भर्ती नहीं हो पा रहा था।"
+      }
+    ],
+    "related": [
+      "hsk7-9-058",
+      "hsk7-9-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-063",
+    "no": 63,
+    "standard_no": 487,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "固然……，也……",
+    "meaning": "固然……也……: A माना; B भी।",
+    "formation": "固然 + Clause, + 也 + Clause",
+    "notes": [
+      "固然 पहली बात मानता है। 也 दूसरी बात जोड़ता है जो फिर भी रहती है, इसलिए दोनों सत्य साथ रहते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "经验固然重要，方法也对。",
+        "pinyin": "Jīngyàn gùrán zhòngyào, fāngfǎ yě duì.",
+        "translation": "अनुभव ज़रूर मायने रखता है, और तरीका भी।"
+      },
+      {
+        "zh": "价格固然低，质量也得过得去。",
+        "pinyin": "Jiàgé gùrán dī, zhìliàng yě děi guò de qù.",
+        "translation": "दाम ज़रूर कम है, और गुणवत्ता भी स्वीकार्य होनी चाहिए।"
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-064",
+    "no": 64,
+    "standard_no": 488,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "……固然……，但是/可是/不过……",
+    "meaning": "固然……但是……: माना; फिर भी।",
+    "formation": "Subject + 固然 + Clause, + 但是/可是/不过 + Clause",
+    "notes": [
+      "固然 एक बात मानता है, और 但是, 可是 या 不过 उसके विरुद्ध मुड़ता है। भार दूसरे उपवाक्य पर है, और 不过 सबसे हल्का मोड़ है।"
+    ],
+    "examples": [
+      {
+        "zh": "方案固然周密，但是费用超出了限度。",
+        "pinyin": "Fāng'àn gùrán zhōumì, dànshì fèiyòng chāochū le xiàndù.",
+        "translation": "योजना ज़रूर पूरी है, पर खर्च सीमा से आगे निकल गया है।"
+      },
+      {
+        "zh": "他能力固然强，不过脾气太急。",
+        "pinyin": "Tā nénglì gùrán qiáng, búguò píqi tài jí.",
+        "translation": "उसकी योग्यता सच है, हालाँकि उसका मिज़ाज बहुत जल्दबाज़ है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-063",
+      "hsk7-9-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-065",
+    "no": 65,
+    "standard_no": 489,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "即便……，也……",
+    "meaning": "即便……也……: चाहे; यह मानकर भी।",
+    "formation": "即便 + Condition, + 也 + Result",
+    "notes": [
+      "即便 चरम शर्त मानता है, वास्तविक या कल्पित। 也 कहता है परिणाम नहीं बदला। स्वर 即使 से थोड़ा ज़्यादा लिखित है।"
+    ],
+    "examples": [
+      {
+        "zh": "即便今晚加班，也赶不上明天的船期。",
+        "pinyin": "Jíbiàn jīnwǎn jiābān, yě gǎn bu shàng míngtiān de chuánqī.",
+        "translation": "चाहे आज रात देर तक काम करें, हम कल की रवानगी नहीं पकड़ सकते।"
+      },
+      {
+        "zh": "即便数据齐全，也不能立刻下结论。",
+        "pinyin": "Jíbiàn shùjù qíquán, yě bù néng lìkè xià jiélùn.",
+        "translation": "आँकड़े पूरे हों तब भी तुरंत निष्कर्ष नहीं निकाला जा सकता।"
+      }
+    ],
+    "related": [
+      "hsk7-9-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-066",
+    "no": 66,
+    "standard_no": 490,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "虽说……，但是/可是/不过……",
+    "meaning": "虽说……但是……: हालाँकि, बोलचाल के स्वर में।",
+    "formation": "虽说 + Concession, + 但是/可是/不过 + Turn",
+    "notes": [
+      "虽说 बोलचाल वाला 'हालाँकि' है। दूसरा संयोजक विरोध को स्पष्ट करता है, और 不过 उसे नरम करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "虽说路远，可是每天都有直达车。",
+        "pinyin": "Suīshuō lù yuǎn, kěshì měi tiān dōu yǒu zhídá chē.",
+        "translation": "हालाँकि रास्ता लंबा है, हर दिन सीधी बस है।"
+      },
+      {
+        "zh": "虽说他答应了，不过还没有签字。",
+        "pinyin": "Suīshuō tā dāying le, búguò hái méiyǒu qiānzì.",
+        "translation": "हालाँकि वह राज़ी हुआ, उसने अभी हस्ताक्षर नहीं किए।"
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-067",
+    "no": 67,
+    "standard_no": 491,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "纵然……，也……",
+    "meaning": "纵然……也……: चाहे; मान भी लो।",
+    "formation": "纵然 + Extreme condition, + 也 + Unchanged result",
+    "notes": [
+      "纵然 साहित्यिक और ज़ोरदार है। यह शर्त को उसके चरम पर मानता है, अक्सर वह जो अभी वास्तविक नहीं, और 也 परिणाम को ज्यों का त्यों रखता है।"
+    ],
+    "examples": [
+      {
+        "zh": "纵然再添一倍人手，也完不成这个期限。",
+        "pinyin": "Zòngrán zài tiān yí bèi rénshǒu, yě wán bu chéng zhège qīxiàn.",
+        "translation": "चाहे कर्मचारियों की संख्या फिर दोगुनी हो, यह समय-सीमा फिर भी पूरी नहीं हो सकती।"
+      },
+      {
+        "zh": "纵然有人反对，程序也得走完。",
+        "pinyin": "Zòngrán yǒu rén fǎnduì, chéngxù yě děi zǒu wán.",
+        "translation": "चाहे कोई आपत्ति करे, प्रक्रिया फिर भी पूरी करनी होगी।"
+      }
+    ],
+    "related": [
+      "hsk7-9-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-068",
+    "no": 68,
+    "standard_no": 492,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以……",
+    "meaning": "以: ताकि; के लिए, लेखन में।",
+    "formation": "Clause, + 以 + Purpose",
+    "notes": [
+      "यह 以 अपने पहले की क्रिया का उद्देश्य लाता है। उद्देश्य क्रिया-वाक्यांश है, और स्वर औपचारिक है।"
+    ],
+    "examples": [
+      {
+        "zh": "会期提前，以避开假期。",
+        "pinyin": "Huìqī tíqián, yǐ bìkāi jiàqī.",
+        "translation": "बैठक की तारीख आगे खींची गई ताकि छुट्टी से बचा जाए।"
+      },
+      {
+        "zh": "细节另附说明，以供各位核对。",
+        "pinyin": "Xìjié lìng fù shuōmíng, yǐ gōng gèwèi héduì.",
+        "translation": "विवरण अलग से संलग्न हैं ताकि सब जाँच सकें।"
+      }
+    ],
+    "related": [
+      "hsk7-9-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-069",
+    "no": 69,
+    "standard_no": 493,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以免/免得……",
+    "meaning": "以免/免得: ताकि न हो; कहीं ऐसा न हो।",
+    "formation": "Clause, + 以免/免得 + Unwanted result",
+    "notes": [
+      "दोनों वह लाते हैं जिसे वक्ता रोकना चाहता है। 以免 ज़्यादा लिखित है, और 免得 बोलचाल का। उनसे पहले का उपवाक्य सावधानी है।"
+    ],
+    "examples": [
+      {
+        "zh": "出发前再确认一次地址，以免走错。",
+        "pinyin": "Chūfā qián zài quèrèn yí cì dìzhǐ, yǐmiǎn zǒu cuò.",
+        "translation": "चलने से पहले पता एक बार और पक्का कर लो, ताकि ग़लत जगह न पहुँचो।"
+      },
+      {
+        "zh": "把窗户关上，免得雨打进来。",
+        "pinyin": "Bǎ chuānghu guān shàng, miǎnde yǔ dǎ jìnlái.",
+        "translation": "खिड़की बंद कर दो ताकि बारिश अंदर न पड़े।"
+      }
+    ],
+    "related": [
+      "hsk7-9-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-070",
+    "no": 70,
+    "standard_no": 494,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "解说复句",
+    "pattern": "……，也就是说……",
+    "meaning": "也就是说: यानी; दूसरे शब्दों में।",
+    "formation": "Statement, + 也就是说 + Restatement",
+    "notes": [
+      "दूसरा उपवाक्य पहले को सरल शब्दों में दोहराता है, या बताता है वह किस पर आकर ठहरता है। यह नया तथ्य नहीं जोड़ता।"
+    ],
+    "examples": [
+      {
+        "zh": "合同月底到期，也就是说只剩两周了。",
+        "pinyin": "Hétong yuèdǐ dàoqī, yě jiùshì shuō zhǐ shèng liǎng zhōu le.",
+        "translation": "अनुबंध महीने के अंत में खत्म होता है, यानी सिर्फ़ दो हफ़्ते बचे हैं।"
+      },
+      {
+        "zh": "他没有表决权，也就是说结果跟他的意见无关。",
+        "pinyin": "Tā méiyǒu biǎojué quán, yě jiùshì shuō jiéguǒ gēn tā de yìjiàn wúguān.",
+        "translation": "उसके पास वोट नहीं है, यानी परिणाम का उसकी राय से कोई संबंध नहीं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-071",
+    "no": 71,
+    "standard_no": 495,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "（要+）动词+就+动词+个+补语",
+    "meaning": "करना हो तो उस हद तक करो।",
+    "formation": "（要 +）Verb + 就 + Verb + 个 + Complement",
+    "notes": [
+      "क्रिया दो बार कही जाती है। 就 फ़ैसले को पूरे परिणाम से बाँधता है, और 个 उस परिणाम की ओर ले जाता है। स्वर दृढ़ है।"
+    ],
+    "examples": [
+      {
+        "zh": "要玩就玩个痛快，别总看表。",
+        "pinyin": "Yào wán jiù wán ge tòngkuai, bié zǒng kàn biǎo.",
+        "translation": "मज़े करने हों तो पूरे करो; घड़ी मत देखते रहो।"
+      },
+      {
+        "zh": "问就问个清楚，含含糊糊没用。",
+        "pinyin": "Wèn jiù wèn ge qīngchu, hánhanhūhu méi yòng.",
+        "translation": "पूछना हो तो साफ़ पूछो; धुँधला होना बेकार है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-072",
+      "hsk7-9-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-072",
+    "no": 72,
+    "standard_no": 496,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "动词（+宾语1）+就+动词（+宾语1），别……",
+    "meaning": "करना हो तो करो; हिचकिचाओ या पीछे मत हटो।",
+    "formation": "Verb （+ Object） + 就 + Verb （+ same Object）, + 别 + Verb",
+    "notes": [
+      "दोहराई क्रिया लिया गया फ़ैसला है। 别 वह लाता है जो स्वीकार नहीं होगा, आमतौर पर देर या अधूरा उपाय। कर्म हो तो वह भी दोहराया जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "去就去，别临时改主意。",
+        "pinyin": "Qù jiù qù, bié línshí gǎi zhǔyi.",
+        "translation": "जाना हो तो जाओ; आखिरी क्षण में मन मत बदलो।"
+      },
+      {
+        "zh": "吃饭就吃饭，别看手机。",
+        "pinyin": "Chī fàn jiù chī fàn, bié kàn shǒujī.",
+        "translation": "खाना हो तो खाओ; फ़ोन मत देखते रहो।"
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-073",
+    "no": 73,
+    "standard_no": 497,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "多重复句",
+    "pattern": "三重或三重以上的复句",
+    "meaning": "तीन या अधिक परतों वाला जटिल वाक्य।",
+    "formation": "Clause + Connector + Clause + Connector + Clause （+ further clauses）",
+    "notes": [
+      "हर संयोजक एक संबंध दिखाता है, जैसे रियायत, शर्त या परिणाम। संबंध एक के अंदर दूसरे हो सकते हैं, या श्रृंखला की तरह आ सकते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "虽然经费少了，但是如果压缩开支，就不但能办成，而且不必推迟。",
+        "pinyin": "Suīrán jīngfèi shǎo le, dànshì rúguǒ yāsuō kāizhī, jiù búdàn néng bàn chéng, érqiě búbì tuīchí.",
+        "translation": "हालाँकि धन कम है, अगर खर्च काटा जाए, तो न सिर्फ़ इसे निभाया जा सकता है, टालने की भी ज़रूरत नहीं।"
+      },
+      {
+        "zh": "既然合同已经签了，那么除非对方违约，否则就算我们后悔，也不能单方面停止。",
+        "pinyin": "Jìrán hétong yǐjīng qiān le, nàme chúfēi duìfāng wéiyuē, fǒuzé jiùsuàn wǒmen hòuhuǐ, yě bù néng dānfāngmiàn tíngzhǐ.",
+        "translation": "चूँकि अनुबंध पहले से हस्ताक्षरित है, तो जब तक दूसरा पक्ष उसे न तोड़े, पछताएँ भी तो खुद नहीं रोक सकते।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-074",
+    "no": 74,
+    "standard_no": 498,
+    "level": "7-9",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用反问句表示强调 反问句3：何必/何苦……呢？",
+    "meaning": "何必/何苦……呢: क्यों झंझट; ज़रूरत नहीं।",
+    "formation": "何必/何苦 + Verb phrase + 呢",
+    "notes": [
+      "प्रश्न आलंकारिक है और बात दबाता है: क्रिया अनावश्यक है। 何必 कहता है ज़रूरत नहीं; 何苦 जोड़ता है कि दर्द के लायक नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "事情已经定了，何必再争呢？",
+        "pinyin": "Shìqing yǐjīng dìng le, hébì zài zhēng ne?",
+        "translation": "मामला पहले ही तय है, तो और बहस क्यों?"
+      },
+      {
+        "zh": "为这点小误会何苦生气呢？",
+        "pinyin": "Wèi zhè diǎn xiǎo wùhuì hékǔ shēngqì ne?",
+        "translation": "इतनी छोटी ग़लतफ़हमी पर परेशान क्यों होना?"
+      }
+    ],
+    "related": [
+      "hsk7-9-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-075",
+    "no": 75,
+    "standard_no": 499,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "（不过/但/可是）话又说回来，……",
+    "meaning": "话又说回来: 'फिर भी', दूसरी ओर लौटना।",
+    "formation": "（不过/但/可是）话又说回来，Clause",
+    "notes": [
+      "शिकायत या रियायत के बाद यह संतुलन वाली बात लाता है। आगे 不过, 但 या 可是 आ सकता है।"
+    ],
+    "examples": [
+      {
+        "zh": "不过话又说回来，价钱也不算高。",
+        "pinyin": "Búguò huà yòu shuō huílái, jiàqián yě bú suàn gāo.",
+        "translation": "फिर भी, दाम ऊँचा नहीं है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-082"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-076",
+    "no": 76,
+    "standard_no": 500,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X（也）不是，不X也不是",
+    "meaning": "X करना ग़लत लगता है, और न करना भी ग़लत।",
+    "formation": "X（也）不是，不X也不是",
+    "notes": [
+      "X क्रिया है। वक्ता अटका है: दोनों चुनाव ग़लती लगते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "请客也不是，不请也不是。",
+        "pinyin": "Qǐngkè yě bú shì, bù qǐng yě bú shì.",
+        "translation": "उन्हें बुलाना भी ग़लत लगता है, और न बुलाना भी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-077",
+    "no": 77,
+    "standard_no": 501,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也好/也罢，Y也好/也罢",
+    "meaning": "X हो या Y, परिणाम वही।",
+    "formation": "X也好/也罢，Y也好/也罢，Clause",
+    "notes": [
+      "गिनवाई मदें आगे आने वाली बात नहीं बदलतीं। 也好 हल्का है; 也罢 ज़्यादा हार मानने जैसा लगता है।"
+    ],
+    "examples": [
+      {
+        "zh": "茶也好，咖啡也好，他都喝。",
+        "pinyin": "Chá yě hǎo, kāfēi yě hǎo, tā dōu hē.",
+        "translation": "चाय हो या कॉफ़ी, वह दोनों पीता है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-078",
+    "no": 78,
+    "standard_no": 502,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X了又Y，Y了又X",
+    "meaning": "X और Y बार-बार अदला-बदली करते रहते हैं।",
+    "formation": "X了又Y，Y了又X",
+    "notes": [
+      "X और Y क्रियाएँ हैं। जोड़ी इधर-उधर जाती है, ठहरती नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "他把画挂了又摘，摘了又挂。",
+        "pinyin": "Tā bǎ huà guà le yòu zhāi, zhāi le yòu guà.",
+        "translation": "उसने तस्वीर टाँगी, उतारी, और फिर टाँग दी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-079",
+    "no": 79,
+    "standard_no": 503,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也X不……，Y也Y不……",
+    "meaning": "X आज़माओ तो असफल; Y आज़माओ तो वह भी असफल।",
+    "formation": "X也X不……，Y也Y不……",
+    "notes": [
+      "हर क्रिया दोहराई जाती है, और 不 वह परिणाम लाता है जो नहीं पहुँचता।"
+    ],
+    "examples": [
+      {
+        "zh": "这封信改也改不完，扔也扔不掉。",
+        "pinyin": "Zhè fēng xìn gǎi yě gǎi bù wán, rēng yě rēng bú diào.",
+        "translation": "पत्र पूरा भी नहीं होता, और फेंका भी नहीं जा सकता।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-080",
+    "no": 80,
+    "standard_no": 504,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "别提（有）多X了",
+    "meaning": "别提多X了: इतना X कि कहना मुश्किल।",
+    "formation": "别提（有）多 + Adjective + 了",
+    "notes": [
+      "मात्रा वर्णन से परे है। अकेला 别提了, अलग बिंदु, विषय को किनारे कर देता है।"
+    ],
+    "examples": [
+      {
+        "zh": "今天的队列别提有多长了。",
+        "pinyin": "Jīntiān de duìliè bié tí yǒu duō cháng le.",
+        "translation": "आज कतार कितनी लंबी थी, पूछो ही मत।"
+      }
+    ],
+    "related": [
+      "hsk7-9-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-081",
+    "no": 81,
+    "standard_no": 505,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知X的",
+    "meaning": "不知X的: कारण अस्पष्ट है, और परिणाम आता है।",
+    "formation": "不知 + Question phrase + 的",
+    "notes": [
+      "X प्रश्न-शब्द वाला वाक्यांश है, जैसे 怎么 या 吃了什么। वक्ता कारण का नाम नहीं ले सकता।"
+    ],
+    "examples": [
+      {
+        "zh": "不知怎么的，他说着说着就哭了。",
+        "pinyin": "Bù zhī zěnme de, tā shuō zhe shuō zhe jiù kū le.",
+        "translation": "किसी तरह, बात करते-करते वह रोने लगा।"
+      },
+      {
+        "zh": "不知吃了什么的，肚子一直不舒服。",
+        "pinyin": "Bù zhī chī le shénme de, dùzi yìzhí bù shūfu.",
+        "translation": "पता नहीं मैंने क्या खाया, पर पेट तब से बिगड़ा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-082",
+    "no": 82,
+    "standard_no": 506,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "话（说）是这么说，不过/可/可是……",
+    "meaning": "话是这么说: बात ठीक है, पर आपत्ति यह है।",
+    "formation": "话（说）是这么说，不过/可/可是……",
+    "notes": [
+      "पहला आधा कही बात मानता है। 不过, 可 या 可是 बताता है वह मामला क्यों नहीं निपटाती।"
+    ],
+    "examples": [
+      {
+        "zh": "话是这么说，可是三天里做不完。",
+        "pinyin": "Huà shì zhème shuō, kěshì sān tiān lǐ zuò bù wán.",
+        "translation": "कहना आसान है, पर तीन दिन में खत्म नहीं हो सकता।"
+      }
+    ],
+    "related": [
+      "hsk7-9-075"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-083",
+    "no": 83,
+    "standard_no": 507,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看/瞧你那（X）样",
+    "meaning": "看你那样 / 瞧你那样: 'देखो तुम्हें', चिढ़ाना या डाँटना।",
+    "formation": "看/瞧你那（X）样",
+    "notes": [
+      "यह किसी की सूरत या व्यवहार की ओर इशारा करता है। X सूरत का नाम ले सकता है, जैसे 高兴样।"
+    ],
+    "examples": [
+      {
+        "zh": "瞧你那样，外套都穿反了。",
+        "pinyin": "Qiáo nǐ nà yàng, wàitào dōu chuān fǎn le.",
+        "translation": "देखो तुम्हें। कोट उलटा पहना है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-084",
+    "no": 84,
+    "standard_no": 508,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看在X的面子上",
+    "meaning": "看在X的面子上: X के लिहाज़ से करना।",
+    "formation": "看在 + Person/Tie + 的面子上",
+    "notes": [
+      "उपकार उस व्यक्ति या उस रिश्ते पर टिका है, अनुरोध के सही होने पर नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "看在邻居的面子上，我把车往里挪了挪。",
+        "pinyin": "Kàn zài línjū de miànzi shàng, wǒ bǎ chē wǎng lǐ nuó le nuó.",
+        "translation": "पड़ोसी के लिहाज़ से मैंने गाड़ी थोड़ी अंदर खिसका दी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-085",
+    "no": 85,
+    "standard_no": 509,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "哪有X这么Y的/有X这样Y的吗",
+    "meaning": "X को ऐसे Y ढंग से कौन करता है? विरोध।",
+    "formation": "哪有X这么Y的; 有X这样Y的吗",
+    "notes": [
+      "दोनों आलंकारिक हैं। वे व्यवहार को अनुचित या हद से ज़्यादा बताकर नकारते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "哪有报告这么交的？",
+        "pinyin": "Nǎ yǒu bàogào zhème jiāo de?",
+        "translation": "ऐसी रिपोर्ट कौन जमा करता है?"
+      },
+      {
+        "zh": "有你这样借书的吗？",
+        "pinyin": "Yǒu nǐ zhèyàng jiè shū de ma?",
+        "translation": "किताब माँगने का यह कोई तरीका है?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-086",
+    "no": 86,
+    "standard_no": 510,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "什么X的Y的",
+    "meaning": "什么X的Y的: X, Y और उस तरह की बाकी चीज़ें, किनारे।",
+    "formation": "什么 + X + 的 + Y + 的",
+    "notes": [
+      "X और Y उस वर्ग के उदाहरण हैं जिसे वक्ता पूरा गिनाना नहीं चाहता।"
+    ],
+    "examples": [
+      {
+        "zh": "什么家具的电器的，先别搬。",
+        "pinyin": "Shénme jiājù de diànqì de, xiān bié bān.",
+        "translation": "फ़र्नीचर, उपकरण और वह सब — अभी छोड़ दो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-087",
+    "no": 87,
+    "standard_no": 511,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "说到/想到哪儿去了",
+    "meaning": "想到哪儿去了 / 说到哪儿去了: यह बात ग़लत दिशा में चली गई।",
+    "formation": "想到/说到哪儿去了",
+    "notes": [
+      "想到哪儿去了 कहता है अनुमान बहुत आगे निकल गया। 说到哪儿去了 कहता है बात मुद्दे से हट गई।"
+    ],
+    "examples": [
+      {
+        "zh": "我说的是明天的会，你想到哪儿去了？",
+        "pinyin": "Wǒ shuō de shì míngtiān de huì, nǐ xiǎng dào nǎr qù le?",
+        "translation": "मैं कल की बैठक की बात कर रहा था। तुम्हारा दिमाग़ कहाँ चला गया?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-088",
+    "no": 88,
+    "standard_no": 512,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "无所谓X不X",
+    "meaning": "无所谓X不X: X हो या न हो, फ़र्क नहीं।",
+    "formation": "无所谓 + Verb + 不 + Verb",
+    "notes": [
+      "X不X वह चुनाव है जिसे मना किया जा रहा है। 无所谓 खुद कहता है अंतर नहीं गिनता।"
+    ],
+    "examples": [
+      {
+        "zh": "我无所谓坐不坐火车。",
+        "pinyin": "Wǒ wúsuǒwèi zuò bu zuò huǒchē.",
+        "translation": "मुझे फ़र्क नहीं पड़ता ट्रेन लें या न लें।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-089",
+    "no": 89,
+    "standard_no": 513,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要X有/没X，要Y有/没Y",
+    "meaning": "要X有X: जो माँगो वह मौजूद। 要X没X: हर एक ग़ायब।",
+    "formation": "要X有/没X，要Y有/没Y",
+    "notes": [
+      "有 कहता है जगह पूरी तरह सजी है। 没 कहता है हर चीज़ ढूँढो और वह नहीं है।"
+    ],
+    "examples": [
+      {
+        "zh": "这间厨房要刀有刀，要锅有锅。",
+        "pinyin": "Zhè jiān chúfáng yào dāo yǒu dāo, yào guō yǒu guō.",
+        "translation": "इस रसोई में चाकू चाहिए तो चाकू है, बर्तन चाहिए तो बर्तन है।"
+      },
+      {
+        "zh": "这间公寓要窗没窗，要暖气没暖气。",
+        "pinyin": "Zhè jiān gōngyù yào chuāng méi chuāng, yào nuǎnqì méi nuǎnqì.",
+        "translation": "खिड़की माँगो तो नहीं, हीटिंग माँगो तो नहीं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-090",
+    "no": 90,
+    "standard_no": 514,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "带关联词语",
+    "pattern": "带关联词语",
+    "meaning": "संयोजक से जुड़ा वाक्य-समूह।",
+    "formation": "Sentence. 因此/但是/而且/另外, sentence.",
+    "notes": [
+      "हर भाग अपना वाक्य है। 因此 या 但是 जैसा संयोजक अगला खोलता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他把钥匙锁进抽屉了。因此，晚上谁都没进去。",
+        "pinyin": "Tā bǎ yàoshi suǒ jìn chōuti le. Yīncǐ, wǎnshang shuí dōu méi jìn qù.",
+        "translation": "उसने चाबी दराज़ में बंद कर दी। इसलिए उस शाम कोई अंदर नहीं गया।"
+      }
+    ],
+    "related": [
+      "hsk7-9-091"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-091",
+    "no": 91,
+    "standard_no": 515,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "不带关联词语",
+    "pattern": "不带关联词语",
+    "meaning": "बिना संयोजक का वाक्य-समूह।",
+    "formation": "Sentence. Sentence.",
+    "notes": [
+      "因此 या 但是 नहीं आता। क्रम, कारण या विरोध अर्थ और क्रम से पढ़ा जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "炉子灭了。屋子里很快就冷了。",
+        "pinyin": "Lúzi miè le. Wūzi lǐ hěn kuài jiù lěng le.",
+        "translation": "चूल्हा बुझ गया। कमरा जल्दी ठंडा हो गया।"
+      }
+    ],
+    "related": [
+      "hsk7-9-090"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-092",
+    "no": 92,
+    "standard_no": 516,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "联合关系：并列句群、承接句群、递进句群、选择句群、解说句群、总括句群",
+    "meaning": "समानाधिकरण वाक्य-समूह: वाक्यों की बराबर हैसियत।",
+    "formation": "并列、承接、递进、选择、解说 or 总括: Sentence. Sentence.",
+    "notes": [
+      "并列 वाक्यों को साथ-साथ रखता है। यही वर्ग क्रम, आगे का कदम, चुनाव, व्याख्या, या समापन-सार भी समेटता है।"
+    ],
+    "examples": [
+      {
+        "zh": "前面是图书馆。左边是邮局。",
+        "pinyin": "Qiánmiàn shì túshūguǎn. Zuǒbian shì yóujú.",
+        "translation": "आगे पुस्तकालय है। बाईं ओर डाकघर है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-093"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-093",
+    "no": 93,
+    "standard_no": 517,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "偏正关系：条件句群、因果句群、目的句群、转折句群、假设句群、让步句群",
+    "meaning": "आश्रित वाक्य-समूह: एक वाक्य दूसरे पर निर्भर।",
+    "formation": "条件、因果、目的、转折、假设 or 让步: Sentence. Sentence.",
+    "notes": [
+      "संबंध शर्त, कारण, उद्देश्य, विरोध, कल्पना या रियायत हो सकता है, पूर्ण विराम के पार।"
+    ],
+    "examples": [
+      {
+        "zh": "雨下得很大。外场的比赛还是按时开始了。",
+        "pinyin": "Yǔ xià de hěn dà. Wàichǎng de bǐsài háishi ànshí kāishǐ le.",
+        "translation": "बारिश तेज़ थी। बाहरी मैच फिर भी समय पर शुरू हुआ।"
+      }
+    ],
+    "related": [
+      "hsk7-9-092"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-094",
+    "no": 94,
+    "standard_no": 518,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "极为",
+    "meaning": "极为: 'अत्यंत', औपचारिक लेखन में।",
+    "formation": "极为 + Adjective/Verb",
+    "notes": [
+      "मज़बूत लिखित मात्रा, विशेषण से पहले या 不满 या 重视 जैसी क्रिया से पहले।"
+    ],
+    "examples": [
+      {
+        "zh": "他对这次的结果极为不满。",
+        "pinyin": "Tā duì zhè cì de jiéguǒ jíwéi bùmǎn.",
+        "translation": "वह इस परिणाम से अत्यंत असंतुष्ट है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-097"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-095",
+    "no": 95,
+    "standard_no": 519,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尽",
+    "meaning": "尽: 'पूरी हद तक', जैसे 尽快 और 尽早।",
+    "formation": "尽 + Adjective",
+    "notes": [
+      "यह 尽 jǐn पढ़ा जाता है और छोटे विशेषण को सीमा तक धकेलता है, जैसे 尽快 और 尽早। दायरे वाला 尽, jìn, 尽是 का 'सिर्फ़ वही' है।"
+    ],
+    "examples": [
+      {
+        "zh": "请尽快把草稿交上来。",
+        "pinyin": "Qǐng jǐnkuài bǎ cǎogǎo jiāo shànglái.",
+        "translation": "कृपया मसौदा जितनी जल्दी हो सके भेज दीजिए।"
+      },
+      {
+        "zh": "有消息就尽早打电话。",
+        "pinyin": "Yǒu xiāoxi jiù jǐnzǎo dǎ diànhuà.",
+        "translation": "खबर हो तो जितनी जल्दी हो सके फ़ोन करना।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-096",
+    "no": 96,
+    "standard_no": 520,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "蛮",
+    "meaning": "蛮: बोलचाल का 'काफ़ी', अक्सर खुश स्वर के साथ।",
+    "formation": "蛮 + Adjective",
+    "notes": [
+      "आकस्मिक मात्रा, 挺 के करीब, विशेषण से पहले। भाषण में आम है।"
+    ],
+    "examples": [
+      {
+        "zh": "这家小馆子的面蛮好吃。",
+        "pinyin": "Zhè jiā xiǎo guǎnzi de miàn mán hǎochī.",
+        "translation": "इस छोटी जगह के नूडल्स काफ़ी अच्छे हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-097",
+    "no": 97,
+    "standard_no": 521,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "颇",
+    "meaning": "颇: लिखित 'काफ़ी', 'अत्यंत' से कम।",
+    "formation": "颇 + Adjective; 颇有 + Noun; 颇为 + Adjective",
+    "notes": [
+      "नापी हुई लिखित मात्रा। 颇有 का अर्थ 'काफ़ी मात्रा में होना' है।"
+    ],
+    "examples": [
+      {
+        "zh": "他对冰灯颇有兴趣。",
+        "pinyin": "Tā duì bīngdēng pō yǒu xìngqù.",
+        "translation": "उसे बर्फ़ के लालटेन में काफ़ी रुचि है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-098",
+    "no": 98,
+    "standard_no": 522,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "稍稍",
+    "meaning": "稍稍: 'थोड़ा', 'हल्का'।",
+    "formation": "稍稍 + Verb",
+    "notes": [
+      "छोटा समायोजन, छोटा आराम या हल्का बदलाव। मात्रा मामूली रहती है।"
+    ],
+    "examples": [
+      {
+        "zh": "把汤里的盐稍稍减点儿。",
+        "pinyin": "Bǎ tāng lǐ de yán shāoshāo jiǎn diǎnr.",
+        "translation": "सूप में नमक थोड़ा कम कर दो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-099",
+    "no": 99,
+    "standard_no": 523,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尤为",
+    "meaning": "尤为: 'खास तौर पर', सेट में सबसे ऊपर वाला।",
+    "formation": "尤为 + Adjective",
+    "notes": [
+      "औपचारिक। यह उस मद को चुनता है जो बाकी से ऊपर हो, अक्सर 重要 या 突出 से पहले।"
+    ],
+    "examples": [
+      {
+        "zh": "几个方案里，这一个尤为稳妥。",
+        "pinyin": "Jǐ gè fāng'àn lǐ, zhè yí gè yóuwéi wěntuǒ.",
+        "translation": "कुछ योजनाओं में यह खास तौर पर ठोस है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-100",
+    "no": 100,
+    "standard_no": 524,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "越发",
+    "meaning": "越发: 'और भी', बदलाव के बाद और वृद्धि।",
+    "formation": "越发 + Adjective/Verb",
+    "notes": [
+      "मात्रा पहले से जो थी उससे ऊपर जाती है। 了 अक्सर उपवाक्य बंद करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "天一冷，他就越发不想出门。",
+        "pinyin": "Tiān yì lěng, tā jiù yuèfā bù xiǎng chū mén.",
+        "translation": "ठंड पड़ते ही वह बाहर जाने को और कम तैयार होता है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-101",
+    "no": 101,
+    "standard_no": 525,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，何况……",
+    "meaning": "何况: 'की तो बात ही छोड़ो', या 'और भी ज़्यादा'।",
+    "formation": "Clause，何况 + Clause",
+    "notes": [
+      "दूसरा भाग ज़्यादा मज़बूत मामला है, या पहले पर चढ़ाया एक और कारण।"
+    ],
+    "examples": [
+      {
+        "zh": "这箱子两个人都抬不动，何况你一个人。",
+        "pinyin": "Zhè xiāngzi liǎng gè rén dōu tái bú dòng, hékuàng nǐ yí gè rén.",
+        "translation": "दो लोग भी यह सूटकेस नहीं उठा सकते, अकेले तुम्हारी तो बात ही छोड़ो।"
+      },
+      {
+        "zh": "路已经难走了，何况天又黑了。",
+        "pinyin": "Lù yǐjīng nán zǒu le, hékuàng tiān yòu hēi le.",
+        "translation": "सड़क पहले से कठिन है, और अब अँधेरा भी हो गया है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-102",
+    "no": 102,
+    "standard_no": 526,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，进而……",
+    "meaning": "进而: इस कदम से अगले पर जाना।",
+    "formation": "Clause，进而 + Further step",
+    "notes": [
+      "लिखित। दूसरी क्रिया पहली से आगे बढ़ती है, जब पहला कदम हो चुका हो।"
+    ],
+    "examples": [
+      {
+        "zh": "先核对数字，进而再写结论。",
+        "pinyin": "Xiān héduì shùzì, jìn'ér zài xiě jiélùn.",
+        "translation": "पहले आँकड़े जाँचो, और फिर निष्कर्ष लिखने आगे बढ़ो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-103",
+    "no": 103,
+    "standard_no": 527,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "凡",
+    "meaning": "凡: नामित तरह का 'हर' मामला।",
+    "formation": "凡 + Noun phrase + 都/均 + Verb",
+    "notes": [
+      "凡 पूरे वर्ग के चारों ओर रेखा खींचता है। क्रिया पर आमतौर पर 都 या 均 आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "凡参加的人都要带工作证。",
+        "pinyin": "Fán cānjiā de rén dōu yào dài gōngzuòzhèng.",
+        "translation": "भाग लेने वाले हर व्यक्ति को स्टाफ़ कार्ड लाना होगा।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-104",
+    "no": 104,
+    "standard_no": 528,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "皆",
+    "meaning": "皆: साहित्यिक 'सभी'।",
+    "formation": "皆 + Verb/Adjective",
+    "notes": [
+      "लिखित 都। यह क्रिया से पहले आता है, जैसे 皆可 और 皆知।"
+    ],
+    "examples": [
+      {
+        "zh": "游客皆可走园内的小路。",
+        "pinyin": "Yóukè jiē kě zǒu yuán nèi de xiǎolù.",
+        "translation": "आगंतुक बाग़ के अंदर के रास्ते सब इस्तेमाल कर सकते हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-105",
+    "no": 105,
+    "standard_no": 529,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "统统",
+    "meaning": "统统: 'एक-एक', पूरा समूह।",
+    "formation": "统统 + Verb",
+    "notes": [
+      "समूह में कुछ नहीं छूटता। सादे 都 से ज़ोरदार और ज़्यादा बोलचाल का।"
+    ],
+    "examples": [
+      {
+        "zh": "过期的样品统统退回仓库。",
+        "pinyin": "Guòqī de yàngpǐn tǒngtǒng tuìhuí cāngkù.",
+        "translation": "हर समाप्त नमूना स्टोर में वापस जाता है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-106",
+    "no": 106,
+    "standard_no": 530,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "唯独",
+    "meaning": "唯独: 'सिर्फ़ यही', एकमात्र अपवाद।",
+    "formation": "唯独 + Noun + Verb",
+    "notes": [
+      "बाकी समूह एक ओर जाता है। 唯独 उसे रोक रखता है जो नहीं जाता।"
+    ],
+    "examples": [
+      {
+        "zh": "别人都交了表，唯独他还在改。",
+        "pinyin": "Biéren dōu jiāo le biǎo, wéidú tā hái zài gǎi.",
+        "translation": "बाकी सबने फ़ॉर्म जमा कर दिया है। अकेला वह अभी अपना सुधार रहा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-107",
+    "no": 107,
+    "standard_no": 531,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "不由得",
+    "meaning": "不由得: 'रुक नहीं पाता', अनचाही प्रतिक्रिया।",
+    "formation": "不由得 + Verb",
+    "notes": [
+      "भावना या काम अपने-आप शुरू होता है। क्रिया के रूप में यही शब्द 'अनुमति न देना' भी हो सकते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "看到来信的地址，他不由得停了笔。",
+        "pinyin": "Kàn dào láixìn de dìzhǐ, tā bùyóude tíng le bǐ.",
+        "translation": "पत्र पर पता देखकर वह कलम रोके बिना न रह सका।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-108",
+    "no": 108,
+    "standard_no": 532,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "一连",
+    "meaning": "一连: 'लगातार', बिना टूटे वही अवधि।",
+    "formation": "一连 + Verb + Quantity",
+    "notes": [
+      "बार या दिनों की संख्या क्रिया के बाद आती है। सिलसिला अटूट है।"
+    ],
+    "examples": [
+      {
+        "zh": "他一连加了三天班。",
+        "pinyin": "Tā yìlián jiā le sān tiān bān.",
+        "translation": "उसने लगातार तीन दिन ओवरटाइम किया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-109",
+    "no": 109,
+    "standard_no": 533,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "顺便",
+    "meaning": "顺便: 'साथ ही', उसी काम के दौरान।",
+    "formation": "顺便 + Verb",
+    "notes": [
+      "दूसरी चीज़ इसलिए होती है क्योंकि पहली ने तुम्हें वहाँ पहले से पहुँचा दिया।"
+    ],
+    "examples": [
+      {
+        "zh": "你下楼的时候，顺便把灯关了。",
+        "pinyin": "Nǐ xià lóu de shíhou, shùnbiàn bǎ dēng guān le.",
+        "translation": "नीचे जाते समय साथ ही बत्ती बंद कर देना।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-110",
+    "no": 110,
+    "standard_no": 534,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "未",
+    "meaning": "未: लिखित 'नहीं' या 'अभी नहीं'।",
+    "formation": "未/尚未 + Verb",
+    "notes": [
+      "क्रिया से पहले औपचारिक नकारात्मक। 尚未 ज़ोर देता है कि चीज़ अभी तक नहीं हुई।"
+    ],
+    "examples": [
+      {
+        "zh": "故障原因尚未查明。",
+        "pinyin": "Gùzhàng yuányīn shàngwèi chámíng.",
+        "translation": "खराबी का कारण अभी तक नहीं मिला।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-111",
+    "no": 111,
+    "standard_no": 535,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "勿",
+    "meaning": "勿: लिखित 'मत', निषेध।",
+    "formation": "（请）勿 + Verb",
+    "notes": [
+      "संकेतों और सूचनाओं का शब्द। यह काम को सीधे मना करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "场内请勿拍摄。",
+        "pinyin": "Chǎng nèi qǐng wù pāishè.",
+        "translation": "हॉल के अंदर फ़िल्म नहीं बनानी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-112",
+    "no": 112,
+    "standard_no": 536,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "频频",
+    "meaning": "频频: 'बार-बार', छोटी अवधि में।",
+    "formation": "频频 + Verb",
+    "notes": [
+      "वही इशारा या क्रिया तेज़ क्रम में दोहराई जाती है।"
+    ],
+    "examples": [
+      {
+        "zh": "他频频招手，像是在等什么人。",
+        "pinyin": "Tā pínpín zhāoshǒu, xiàng shì zài děng shénme rén.",
+        "translation": "वह हाथ हिलाता रहा, मानो किसी का इंतज़ार कर रहा हो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-113",
+    "no": 113,
+    "standard_no": 537,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "再度",
+    "meaning": "再度: 'एक बार फिर', औपचारिक लेखन में।",
+    "formation": "再度 + Verb",
+    "notes": [
+      "उसी घटना के लिए एक और बार। 合作, 举行 या 当选 से पहले आम है।"
+    ],
+    "examples": [
+      {
+        "zh": "两家厂商再度合作开发这款软件。",
+        "pinyin": "Liǎng jiā chǎngshāng zàidù hézuò kāifā zhè kuǎn ruǎnjiàn.",
+        "translation": "दोनों फ़र्में यह सॉफ़्टवेयर फिर साथ विकसित कर रही हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-114",
+    "no": 114,
+    "standard_no": 538,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "与此同时",
+    "meaning": "与此同时: 'उसी समय', पहली के साथ दूसरी घटना।",
+    "formation": "与此同时，Sentence",
+    "notes": [
+      "यह आमतौर पर अगला वाक्य खोलता है और उस घटना को अभी कही घटना के समय से बाँधता है।"
+    ],
+    "examples": [
+      {
+        "zh": "新桥通车了。与此同时，旧桥停止通行。",
+        "pinyin": "Xīn qiáo tōngchē le. Yǔ cǐ tóngshí, jiù qiáo tíngzhǐ tōngxíng.",
+        "translation": "नया पुल खुल गया है। उसी समय पुराना पुल यातायात के लिए बंद है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-115",
+    "no": 115,
+    "standard_no": 539,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "这样一来",
+    "meaning": "这样一来: 'इस तरह', अभी कही बात का परिणाम।",
+    "formation": "这样一来，Result",
+    "notes": [
+      "यह पिछले वाक्य का परिणाम निकालता है।"
+    ],
+    "examples": [
+      {
+        "zh": "把会议改到二楼。这样一来，椅子就够了。",
+        "pinyin": "Bǎ huìyì gǎi dào èr lóu. Zhèyàng yì lái, yǐzi jiù gòu le.",
+        "translation": "बैठक दूसरी मंज़िल पर ले जाओ। इस तरह कुर्सियाँ काफ़ी होंगी।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-116",
+    "no": 116,
+    "standard_no": 540,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "综上所述",
+    "meaning": "综上所述: 'उपर्युक्त का सार'।",
+    "formation": "综上所述，Conclusion",
+    "notes": [
+      "औपचारिक समापन। यह पहले कही बातें समेटता है और बताता है उनसे क्या निकलता है।"
+    ],
+    "examples": [
+      {
+        "zh": "综上所述，先修屋顶，再换窗。",
+        "pinyin": "Zōng shàng suǒ shù, xiān xiū wūdǐng, zài huàn chuāng.",
+        "translation": "ऊपर की बातें मिलाकर: पहले छत ठीक करो, फिर खिड़कियाँ बदलो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-117",
+    "no": 117,
+    "standard_no": 541,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "总的来说/总而言之",
+    "meaning": "总的来说: 'कुल मिलाकर'। 总而言之: 'संक्षेप में'।",
+    "formation": "总的来说/总而言之，Conclusion",
+    "notes": [
+      "总的来说 सामान्य चित्र देता है। 总而言之 सब कुछ एक निष्कर्ष में समेटता है।"
+    ],
+    "examples": [
+      {
+        "zh": "总的来说，新时间表比旧的好记。",
+        "pinyin": "Zǒng de lái shuō, xīn shíjiānbiǎo bǐ jiù de hǎojì.",
+        "translation": "कुल मिलाकर, नई समय-सारणी पुरानी से याद रखने में आसान है।"
+      },
+      {
+        "zh": "总而言之，这笔账得延后。",
+        "pinyin": "Zǒng ér yán zhī, zhè bǐ zhàng děi yánhòu.",
+        "translation": "संक्षेप में, यह बिल टालना ही होगा।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-118",
+    "no": 118,
+    "standard_no": 542,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必定",
+    "meaning": "必定: 'निश्चित रूप से', 'होना ही है'।",
+    "formation": "必定 + Verb",
+    "notes": [
+      "पक्का अनुमान या पक्का निष्कर्ष। वक्ता परिणाम को तय मानता है।"
+    ],
+    "examples": [
+      {
+        "zh": "按这个速度，我们必定赶不上末班车。",
+        "pinyin": "Àn zhège sùdù, wǒmen bìdìng gǎn bú shàng mòbānchē.",
+        "translation": "इस रफ़्तार पर हम आखिरी बस ज़रूर चूक जाएँगे।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-119",
+    "no": 119,
+    "standard_no": 543,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "不妨",
+    "meaning": "不妨: 'कर ही लो', आज़माने में हर्ज नहीं।",
+    "formation": "不妨 + Verb",
+    "notes": [
+      "नरम सुझाव। करने में कुछ नहीं लगता, तो आज़मा ही लो।"
+    ],
+    "examples": [
+      {
+        "zh": "你不妨先把这页读完。",
+        "pinyin": "Nǐ bùfáng xiān bǎ zhè yè dú wán.",
+        "translation": "यह पृष्ठ पहले पढ़ ही लो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-120",
+    "no": 120,
+    "standard_no": 544,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "何必",
+    "meaning": "何必: 'क्यों झंझट', ज़रूरत नहीं।",
+    "formation": "何必 + Verb（+ 呢）",
+    "notes": [
+      "आलंकारिक प्रश्न। काम अनावश्यक है, और 呢 अक्सर उसे बंद करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "事情已经过去了，何必再提呢？",
+        "pinyin": "Shìqing yǐjīng guòqù le, hébì zài tí ne?",
+        "translation": "मामला पहले ही खत्म है। फिर क्यों उठाना?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-121",
+    "no": 121,
+    "standard_no": 545,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "莫非",
+    "meaning": "莫非: 'कहीं ऐसा तो नहीं', हैरान अनुमान।",
+    "formation": "莫非 + Clause",
+    "notes": [
+      "आमतौर पर प्रश्न। वक्ता आधा उम्मीद करता है कि अनचाहा अनुमान सच हो।"
+    ],
+    "examples": [
+      {
+        "zh": "莫非把钥匙锁在里面了？",
+        "pinyin": "Mòfēi bǎ yàoshi suǒ zài lǐmiàn le?",
+        "translation": "कहीं चाबी अंदर बंद तो नहीं हो गई?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-122",
+    "no": 122,
+    "standard_no": 546,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "按说",
+    "meaning": "按说: 'नियम से', सामान्य नियम जो देता।",
+    "formation": "按说 + Clause",
+    "notes": [
+      "उपवाक्य अपेक्षित मामला है। आगे का उपवाक्य अक्सर बताता है वास्तव में क्या हुआ।"
+    ],
+    "examples": [
+      {
+        "zh": "按说五点就该收工了，可是车间的灯还亮着。",
+        "pinyin": "Ànshuō wǔ diǎn jiù gāi shōugōng le, kěshì chējiān de dēng hái liàngzhe.",
+        "translation": "नियम से काम पाँच बजे रुक जाना चाहिए था, पर वर्कशॉप की बत्तियाँ अभी भी जल रही हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-123",
+    "no": 123,
+    "standard_no": 547,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "即",
+    "meaning": "即: लिखित 'तुरंत', या 即将 में 'होने वाला'।",
+    "formation": "即刻/即日 + Verb; 即将 + Verb",
+    "notes": [
+      "即刻 और 即日 का अर्थ बिना देर के है। 即将 का अर्थ है घटना होने ही वाली है।"
+    ],
+    "examples": [
+      {
+        "zh": "漏洞即刻修补。",
+        "pinyin": "Lòudòng jíkè xiūbǔ.",
+        "translation": "रिसाव तुरंत बंद किया जाए।"
+      },
+      {
+        "zh": "船即将离开码头。",
+        "pinyin": "Chuán jíjiāng líkāi mǎtóu.",
+        "translation": "नाव घाट छोड़ने वाली है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-124",
+    "no": 124,
+    "standard_no": 548,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "历来",
+    "meaning": "历来: 'शुरू से', अतीत से अब तक।",
+    "formation": "历来 + Verb",
+    "notes": [
+      "किसी जगह, समूह या संस्था की स्थिर प्रथा। औपचारिक।"
+    ],
+    "examples": [
+      {
+        "zh": "这家店历来只收现金。",
+        "pinyin": "Zhè jiā diàn lìlái zhǐ shōu xiànjīn.",
+        "translation": "यह दुकान हमेशा सिर्फ़ नकद लेती रही है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-126"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-125",
+    "no": 125,
+    "standard_no": 549,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "尚",
+    "meaning": "尚: लिखित 'अभी भी'।",
+    "formation": "尚 + Verb",
+    "notes": [
+      "औपचारिक 还। यह क्रिया से पहले आता है, जैसे 尚待 और 尚无।"
+    ],
+    "examples": [
+      {
+        "zh": "部分细节尚待核实。",
+        "pinyin": "Bùfen xìjié shàng dài héshí.",
+        "translation": "कुछ विवरण अभी जाँच की प्रतीक्षा में हैं।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-126",
+    "no": 126,
+    "standard_no": 550,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "向来",
+    "meaning": "向来: 'हमेशा', स्थिर आदत या तथ्य।",
+    "formation": "向来 + Verb",
+    "notes": [
+      "यह समेटता है जो शुरू से ऐसा रहा है, सकारात्मक में या 向来不 में।"
+    ],
+    "examples": [
+      {
+        "zh": "他向来把钥匙挂在门后。",
+        "pinyin": "Tā xiànglái bǎ yàoshi guà zài mén hòu.",
+        "translation": "वह चाबी हमेशा दरवाज़े के पीछे टाँगता रहा है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-124"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-127",
+    "no": 127,
+    "standard_no": 551,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "当着",
+    "meaning": "当着: 'के सामने', किसी के आमने-सामने।",
+    "formation": "当着 + Person + 的面 + Verb",
+    "notes": [
+      "काम वहाँ होता है जहाँ वह व्यक्ति देख या सुन सके। 当着……的面 सामान्य आकार है।"
+    ],
+    "examples": [
+      {
+        "zh": "别当着孩子的面吵架。",
+        "pinyin": "Bié dāngzhe háizi de miàn chǎojià.",
+        "translation": "बच्चे के सामने मत झगड़ो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-128",
+    "no": 128,
+    "standard_no": 552,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "就5",
+    "meaning": "पूर्वसर्ग के रूप में 就: 'के संबंध में', विषय पर।",
+    "formation": "就 + Topic; 就……而言/来说; 就……所知",
+    "notes": [
+      "यह अर्थ चर्चा के विषय का नाम लेता है। 就我所知 'जितना मुझे पता है' है।"
+    ],
+    "examples": [
+      {
+        "zh": "就退货的事，请找售后处。",
+        "pinyin": "Jiù tuìhuò de shì, qǐng zhǎo shòuhòu chù.",
+        "translation": "वापसी के संबंध में कृपया सेवा-डेस्क देखें।"
+      },
+      {
+        "zh": "就我所知，场地改在西楼了。",
+        "pinyin": "Jiù wǒ suǒ zhī, chǎngdì gǎi zài xīlóu le.",
+        "translation": "जितना मुझे पता है, स्थान पश्चिमी भवन में बदल गया है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-129",
+    "no": 129,
+    "standard_no": 553,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "趁",
+    "meaning": "趁: 'जब तक' अनुकूल क्षण बना रहे।",
+    "formation": "趁 + Situation + Verb",
+    "notes": [
+      "वह शर्त बीतने से पहले काम कर लो।"
+    ],
+    "examples": [
+      {
+        "zh": "趁馆里人少，我们把字练完吧。",
+        "pinyin": "Chèn guǎn lǐ rén shǎo, wǒmen bǎ zì liàn wán ba.",
+        "translation": "जब तक हॉल शांत है, लेखन-अभ्यास खत्म कर लें।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-130",
+    "no": 130,
+    "standard_no": 554,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "基于",
+    "meaning": "基于: 'के आधार पर', इन आधारों को देखते हुए।",
+    "formation": "基于 + Noun/Clause",
+    "notes": [
+      "औपचारिक। यह उस प्रमाण या कारण का नाम लेता है जिस पर निर्णय टिका है।"
+    ],
+    "examples": [
+      {
+        "zh": "基于现有的数据，我们暂不改价。",
+        "pinyin": "Jīyú xiànyǒu de shùjù, wǒmen zàn bù gǎi jià.",
+        "translation": "जो आँकड़े हमारे पास हैं उनके आधार पर हम अभी दाम नहीं बदल रहे।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-131",
+    "no": 131,
+    "standard_no": 555,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依",
+    "meaning": "依: नियम, नज़र या मापदंड के 'अनुसार'।",
+    "formation": "依 + Noun",
+    "notes": [
+      "依我看 'मेरी नज़र में' है। 依法 और 依此类推 नियम का पालन करते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "依现在的票价，走路比打车值。",
+        "pinyin": "Yī xiànzài de piàojià, zǒulù bǐ dǎchē zhí.",
+        "translation": "आज के किरायों पर पैदल चलना टैक्सी से बेहतर सौदा है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-132",
+    "no": 132,
+    "standard_no": 556,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "白白",
+    "meaning": "白白: 'व्यर्थ', दिखाने को कुछ नहीं।",
+    "formation": "白白 + Verb",
+    "notes": [
+      "समय, चक्कर या मेहनत का कोई परिणाम नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "车提前开了，我们白白跑了一趟。",
+        "pinyin": "Chē tíqián kāi le, wǒmen báibái pǎo le yí tàng.",
+        "translation": "बस पहले ही जा चुकी थी, और हम व्यर्थ चक्कर लगा आए।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-133",
+    "no": 133,
+    "standard_no": 557,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "反倒",
+    "meaning": "反倒: 'इसके बजाय', उम्मीद के विरुद्ध।",
+    "formation": "反倒 + Verb",
+    "notes": [
+      "परिणाम पहले हिस्से के सुझाव से उलटी दिशा में जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "道歉以后，他反倒生气了。",
+        "pinyin": "Dàoqiàn yǐhòu, tā fǎndào shēngqì le.",
+        "translation": "माफ़ी के बाद वह उलटे नाराज़ हो गया।"
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-134",
+    "no": 134,
+    "standard_no": 558,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "分明",
+    "meaning": "分明: 'साफ़-साफ़', बिना ग़लती।",
+    "formation": "分明 + Verb/是",
+    "notes": [
+      "तथ्य स्पष्ट है, और वक्ता इनकार के विरुद्ध धकेल रहा है।"
+    ],
+    "examples": [
+      {
+        "zh": "这笔字分明是你写的，怎么说不是？",
+        "pinyin": "Zhè bǐ zì fēnmíng shì nǐ xiě de, zěnme shuō bú shì?",
+        "translation": "यह लिखावट साफ़ तुम्हारी है। तुम कैसे कह सकते हो नहीं?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-135",
+    "no": 135,
+    "standard_no": 559,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "怪不得",
+    "meaning": "怪不得: 'कोई आश्चर्य नहीं', अब जब कारण पता है।",
+    "formation": "Reason，怪不得 + Result",
+    "notes": [
+      "कारण साफ़ होते ही पहले का तथ्य अजीब नहीं रहता। बोलचाल।"
+    ],
+    "examples": [
+      {
+        "zh": "电梯停了，怪不得楼道都堵着。",
+        "pinyin": "Diàntī tíng le, guàibude lóudào dōu dǔzhe.",
+        "translation": "लिफ़्ट रुक गई है। कोई आश्चर्य नहीं सीढ़ियाँ भरी हैं।"
+      }
+    ],
+    "related": [
+      "hsk7-9-138"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-136",
+    "no": 136,
+    "standard_no": 560,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "好在",
+    "meaning": "好在: 'अच्छी बात यह है', जो चीज़ों को चलने लायक बनाए।",
+    "formation": "好在 + Clause",
+    "notes": [
+      "यह अटपटी स्थिति में पहले से मौजूद संतुलन वाला फ़ायदा बताता है।"
+    ],
+    "examples": [
+      {
+        "zh": "离公寓很远，好在地铁直达。",
+        "pinyin": "Lí gōngyù hěn yuǎn, hǎozài dìtiě zhídá.",
+        "translation": "फ़्लैट से रास्ता लंबा है, पर मेट्रो सीधे वहाँ जाती है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-145"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-137",
+    "no": 137,
+    "standard_no": 561,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "乃",
+    "meaning": "乃: साहित्यिक 'है', या 'तभी / तब'।",
+    "formation": "乃 + Noun; 乃 + Verb",
+    "notes": [
+      "संज्ञा से पहले यह बराबर करता है, जैसे लिखित 是। क्रिया से पहले यह बयान आगे बढ़ाता है: 'तभी'।"
+    ],
+    "examples": [
+      {
+        "zh": "此乃去年的原始记录。",
+        "pinyin": "Cǐ nǎi qùnián de yuánshǐ jìlù.",
+        "translation": "यह पिछले साल का मूल रिकॉर्ड है।"
+      },
+      {
+        "zh": "他沉默了很久，乃把缘故说出。",
+        "pinyin": "Tā chénmò le hěn jiǔ, nǎi bǎ yuángù shuō chū.",
+        "translation": "वह देर तक चुप रहा, और तभी कारण बताया।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-138",
+    "no": 138,
+    "standard_no": 562,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "难怪",
+    "meaning": "难怪: 'कोई आश्चर्य नहीं', परिणाम समझ में आता है।",
+    "formation": "Reason，难怪 + Result",
+    "notes": [
+      "怪不得 के करीब। कारण पता होते ही परिणाम वही है जिसकी अपेक्षा हो।"
+    ],
+    "examples": [
+      {
+        "zh": "原来今晚没有早班，难怪车站空荡荡的。",
+        "pinyin": "Yuánlái jīnwǎn méiyǒu zǎobān, nánguài chēzhàn kōngdàngdàng de.",
+        "translation": "तो आज रात जल्दी वाली बस नहीं है। कोई आश्चर्य नहीं स्टेशन सूना है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-135"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-139",
+    "no": 139,
+    "standard_no": 563,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "偏偏",
+    "meaning": "偏偏: 'उसी बात', इच्छा या रुझान के विरुद्ध।",
+    "formation": "偏偏 + Verb",
+    "notes": [
+      "यह व्यक्ति का उलटा चुनाव हो सकता है, या अटपटा संयोग जो अनचाहे मामले को चुन ले।"
+    ],
+    "examples": [
+      {
+        "zh": "到处都在降价，这家偏偏涨价。",
+        "pinyin": "Dàochù dōu zài jiàngjià, zhè jiā piānpiān zhǎngjià.",
+        "translation": "हर जगह दाम गिर रहे हैं, और यही दुकान उन्हें बढ़ा रही है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-140",
+    "no": 140,
+    "standard_no": 564,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "索性",
+    "meaning": "索性: 'पूरा ही कर लो'।",
+    "formation": "索性 + Verb",
+    "notes": [
+      "आधा उपाय बेकार है, इसलिए पूरा काम कर लिया जाता है।"
+    ],
+    "examples": [
+      {
+        "zh": "剩下的菜已经凉了，我们索性到外面吃。",
+        "pinyin": "Shèng xià de cài yǐjīng liáng le, wǒmen suǒxìng dào wàimiàn chī.",
+        "translation": "बचा खाना पहले ही ठंडा है, तो बाहर ही खा लें।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-141",
+    "no": 141,
+    "standard_no": 565,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "万万",
+    "meaning": "万万: 'बिल्कुल', नकारात्मक को बंद करना।",
+    "formation": "万万 + 不/没 + Verb",
+    "notes": [
+      "万万不能 'कभी नहीं करना चाहिए' है। 万万没想到 'कभी सोचा नहीं था' है।"
+    ],
+    "examples": [
+      {
+        "zh": "这种错万万不能再犯。",
+        "pinyin": "Zhè zhǒng cuò wànwàn bùnéng zài fàn.",
+        "translation": "इस तरह की गलती फिर कभी नहीं होनी चाहिए।"
+      },
+      {
+        "zh": "我万万没想到门锁坏在这一天。",
+        "pinyin": "Wǒ wànwàn méi xiǎng dào ménsuǒ huài zài zhè yì tiān.",
+        "translation": "मैंने कभी नहीं सोचा था ताला ठीक इसी दिन फेल हो जाएगा।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-142",
+    "no": 142,
+    "standard_no": 566,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "未免",
+    "meaning": "未免: 'कुछ ज़्यादा', अति का हल्का निर्णय।",
+    "formation": "未免 + （太/有点儿）+ Adjective/Verb",
+    "notes": [
+      "यह आलोचना को नरम करता है कि कुछ हद से आगे है। 太 अक्सर बाद में आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "这么晚还打电话，未免太打扰了。",
+        "pinyin": "Zhème wǎn hái dǎ diànhuà, wèimiǎn tài dǎrǎo le.",
+        "translation": "इतनी देर फ़ोन करना कुछ ज़्यादा दखल है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-143",
+    "no": 143,
+    "standard_no": 567,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "无非",
+    "meaning": "无非: 'इससे ज़्यादा कुछ नहीं', बात को छोटा करना।",
+    "formation": "无非（是）+ Clause",
+    "notes": [
+      "पूरी बात इतनी ही है, और कुछ नहीं। 而已 अक्सर यही विचार बंद करता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他这样做，无非是想早点儿下班。",
+        "pinyin": "Tā zhèyàng zuò, wúfēi shì xiǎng zǎo diǎnr xiàbān.",
+        "translation": "यह करके वह बस थोड़ा जल्दी काम छोड़ना चाहता है।"
+      }
+    ],
+    "related": [
+      "hsk7-9-147",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-144",
+    "no": 144,
+    "standard_no": 568,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸好",
+    "meaning": "幸好: 'अच्छा हुआ', वह अच्छा मोड़ जो मुसीबत टाले।",
+    "formation": "幸好 + Clause",
+    "notes": [
+      "भाग्यशाली विवरण आमतौर पर छोटा और तत्काल होता है।"
+    ],
+    "examples": [
+      {
+        "zh": "幸好口袋里还有一张地铁卡。",
+        "pinyin": "Xìnghǎo kǒudài lǐ hái yǒu yì zhāng dìtiěkǎ.",
+        "translation": "अच्छा हुआ जेब में अभी भी एक मेट्रो कार्ड था।"
+      }
+    ],
+    "related": [
+      "hsk7-9-145",
+      "hsk7-9-136"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-145",
+    "no": 145,
+    "standard_no": 569,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸亏",
+    "meaning": "幸亏: 'अच्छा हुआ', बदतर परिणाम पास ही।",
+    "formation": "幸亏 + Clause，不然/否则……",
+    "notes": [
+      "भाग्यशाली तथ्य पहले आता है। 不然, 否则 या 要不然 अक्सर बताता है क्या टला।"
+    ],
+    "examples": [
+      {
+        "zh": "幸亏有人把着门，不然风把纸全刮走了。",
+        "pinyin": "Xìngkuī yǒu rén bǎzhe mén, bùrán fēng bǎ zhǐ quán guā zǒu le.",
+        "translation": "अच्छा हुआ कोई दरवाज़ा थामे था, वरना हवा हर पन्ना उड़ा ले जाती।"
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-055"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-146",
+    "no": 146,
+    "standard_no": 570,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "终究",
+    "meaning": "终究: 'आखिर', वह तथ्य जो रहता है।",
+    "formation": "终究 + Verb/是",
+    "notes": [
+      "终究 वह सच है जो अभी भी है। 终于 वह प्रतीक्षित क्षण है जो आखिर आता है।"
+    ],
+    "examples": [
+      {
+        "zh": "他终究还是个新手，别把全部交给他。",
+        "pinyin": "Tā zhōngjiū hái shì ge xīnshǒu, bié bǎ quánbù jiāo gěi tā.",
+        "translation": "आखिर वह अभी भी नया है। पूरा काम उसी को मत सौंपो।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-147",
+    "no": 147,
+    "standard_no": 571,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "而已",
+    "meaning": "而已: वाक्य-अंत का 'और बस इतना'।",
+    "formation": "（只是/不过/无非）Clause + 而已",
+    "notes": [
+      "यह दावे को छोटा करता है, और 只是, 不过 या 无非 अक्सर उसकी ओर ले जाते हैं। दोनों अक्षर अपना स्वर रखते हैं।"
+    ],
+    "examples": [
+      {
+        "zh": "这不过是一个草稿而已。",
+        "pinyin": "Zhè búguò shì yí gè cǎogǎo éryǐ.",
+        "translation": "यह सिर्फ़ एक मसौदा है, और कुछ नहीं।"
+      }
+    ],
+    "related": [
+      "hsk7-9-143",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-148",
+    "no": 148,
+    "standard_no": 572,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "矣",
+    "meaning": "矣: शास्त्रीय वाक्य-अंत, पहुँचा बिंदु, लिखित 了 जैसा।",
+    "formation": "Clause + 矣",
+    "notes": [
+      "बदलाव पूरा है, या निर्णय आ गया है। 矣 यी है, पूरा अक्षर, तटस्थ कण नहीं।"
+    ],
+    "examples": [
+      {
+        "zh": "稿子改了三遍，可以交矣。",
+        "pinyin": "Gǎozi gǎi le sān biàn, kěyǐ jiāo yǐ.",
+        "translation": "मसौदा तीन बार सुधारा जा चुका है। अब जमा किया जा सकता है।"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  }
+]
