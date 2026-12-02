@@ -8,7 +8,8 @@
       "band": "初等",
       "vocabulary": 500,
       "characters": 300,
-      "grammar": 48
+      "grammar": 48,
+      "syllables": 269
     },
     {
       "id": "L2",
@@ -16,7 +17,8 @@
       "band": "初等",
       "vocabulary": 772,
       "characters": 300,
-      "grammar": 82
+      "grammar": 81,
+      "syllables": 199
     },
     {
       "id": "L3",
@@ -24,7 +26,8 @@
       "band": "初等",
       "vocabulary": 973,
       "characters": 300,
-      "grammar": 81
+      "grammar": 81,
+      "syllables": 140
     },
     {
       "id": "L4",
@@ -32,7 +35,8 @@
       "band": "中等",
       "vocabulary": 1000,
       "characters": 300,
-      "grammar": 76
+      "grammar": 76,
+      "syllables": 116
     },
     {
       "id": "L5",
@@ -40,7 +44,8 @@
       "band": "中等",
       "vocabulary": 1071,
       "characters": 300,
-      "grammar": 71
+      "grammar": 71,
+      "syllables": 98
     },
     {
       "id": "L6",
@@ -48,7 +53,8 @@
       "band": "中等",
       "vocabulary": 1140,
       "characters": 300,
-      "grammar": 67
+      "grammar": 67,
+      "syllables": 86
     },
     {
       "id": "L7-9",
@@ -56,12 +62,14 @@
       "band": "高等",
       "vocabulary": 5636,
       "characters": 1200,
-      "grammar": 148
+      "grammar": 148,
+      "syllables": 202
     }
   ],
   "sections": [
     "vocabulary",
     "characters",
+    "syllables",
     "grammar"
   ],
   "handwriting": {

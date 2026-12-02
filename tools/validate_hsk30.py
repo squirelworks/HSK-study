@@ -99,6 +99,24 @@ def main():
                 fail(errors, f"{cpath}: {len(cbody)} rows, manifest {want}")
             print(f"{level} characters rows={len(cbody)}")
 
+        spath = os.path.join(root, level, "syllables", "syllables.csv")
+        sbody = check_rows(
+            load_csv(spath, errors) or [],
+            ["no", "syllable", "example"],
+            spath,
+            errors,
+            key_cols=(0, 1, 2),
+        )
+        if sbody is not None:
+            for n, row in enumerate(sbody, 1):
+                if row[0] != str(n):
+                    fail(errors, f"{spath}: no {row[0]!r} at position {n}")
+                    break
+            want = expected[level].get("syllables")
+            if want is not None and len(sbody) != want:
+                fail(errors, f"{spath}: {len(sbody)} rows, manifest {want}")
+            print(f"{level} syllables rows={len(sbody)}")
+
         gpath = os.path.join(root, level, "grammar", "grammar.json")
         try:
             items = json.loads(open(gpath, encoding="utf-8").read())

@@ -6,7 +6,9 @@ Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, cha
 
 | Piece | State |
 | --- | --- |
-| Vocabulary, characters, grammar patterns, levels 1–6 and the 7–9 band | Headwords, pinyin, part of speech, and official grammar patterns are in. Glosses and explainers are not. |
+| Vocabulary and characters, levels 1–6 and the 7–9 band | Headwords, pinyin, and part of speech are in. Glosses are not. |
+| Syllables | 1,110, one example character each, in level order. |
+| Grammar patterns | 572 points, matching the standard's table. Explainers are not written. |
 | Handwriting character lists (初等, 中等, 高等) | In. |
 | Fourteen language folders | Not started. |
 | PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |

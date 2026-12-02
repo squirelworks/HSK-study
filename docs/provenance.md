@@ -39,7 +39,9 @@ Pinyin (tone marks) and the part-of-speech code come from [ivankra/hsk30](https:
 
 The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. No English gloss has been written yet.
 
-Grammar patterns are taken from `hsk30-grammar.csv` in the same repository. When that file's Content cell is empty, the point itself is in Details or Category (for example a fixed frame such as 越……越……, or a list of numerals). `pattern` is that text. The standard's table says 572 grammar points and 81 new points at level 2. The transcription has 573 points and 82 at level 2. The standard's table says 572 grammar points and 81 new points at level 2. The transcription has 573 points and 82 at level 2. Every transcribed point is kept. Nothing was dropped to force the printed total. See the flag below.
+Grammar patterns follow [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System) `HSK 3.0-Yufa 2025 final.csv` (MIT, copyright 2021 Shawky). That file has 572 points, and the level cuts match the table: level 2 is points 49–129 (81 points), and the last point is 572. When 语法内容 is empty, `pattern` is 细目 or 类别. [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30-grammar.csv` has 573 points. The extra point splits one emphasis note into its own row, and two wordings differ (level-2 能愿动词 includes （3）会 in the 572-point file; 存现句1 includes a 处所+是 clause there). The files here follow the 572-point outline.
+
+Syllables are `音节 2022.csv` from the same repository: 1,110 rows, tone marks, one example character each, in level order (269, 199, 140, 116, 98, 86, 202). That file is an export from chinesetest.cn, not an OCR of the PDF. The Pleco OCR writes the higher band heading as 七一九级; an open note on that repository says the PDF has 七至九级. The band is the same.
 
 `no` is the position in the level list, from 1, which is the number printed in the OCR except for one row.
 
