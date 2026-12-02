@@ -5,7 +5,7 @@ no,hanzi,pinyin,pos,gloss
 4,哀求,āiqiú,V,plead in distress
 5,挨家挨户,āijiā-āihù,,from one home to the next
 6,癌,ái,N,cancer
-7,癌症,áizhèng,N,a cancer illness
+7,癌症,áizhèng,N,a cancer condition
 8,艾滋病,àizībìng,N,AIDS
 9,唉,ài,Intj,a sigh of regret
 10,爱不释手,àibùshìshǒu,,too fond to set it down
@@ -25,12 +25,12 @@ no,hanzi,pinyin,pos,gloss
 24,按说,ànshuō,Adv,by rights
 25,案件,ànjiàn,N,a legal case
 26,暗地里,àndìlǐ,N,in secret
-27,暗杀,ànshā,V,kill in secret
+27,暗杀,ànshā,V,assassinate
 28,暗中,ànzhōng,N,from the shadows
 29,昂贵,ángguì,Adj,very costly
 30,凹,āo,Adj,sunken inward
 31,熬,áo,V,simmer long; endure
-32,熬夜,áoyè,,stay up all night
+32,熬夜,áoyè,,stay up late
 33,傲,ào,Adj,proud and haughty
 34,傲慢,àomàn,Adj,arrogant
 35,奥秘,àomì,N,a hidden mystery
@@ -61,8 +61,8 @@ no,hanzi,pinyin,pos,gloss
 60,拜年,bàinián,,pay a New Year visit
 61,拜托,bàituō,V,please; entrust a favor
 62,扳,bān,V,pull or wrench
-63,颁布,bānbù,V,issue an official order
-64,颁发,bānfā,V,confer an award
+63,颁布,bānbù,V,proclaim officially
+64,颁发,bānfā,V,issue a certificate or award
 65,颁奖,bānjiǎng,,give out prizes
 66,斑点,bāndiǎn,N,spots; speckles
 67,搬迁,bānqiān,V,move to a new place
@@ -97,14 +97,14 @@ no,hanzi,pinyin,pos,gloss
 96,饱满,bǎomǎn,Adj,full and plump
 97,宝库,bǎokù,N,a storehouse of treasures
 98,宝藏,bǎozàng,N,buried treasure
-99,保管,bǎoguǎn,V/N,keep in custody; a keeper
+99,保管,bǎoguǎn,V/N,keep safe; a caretaker
 100,保姆,bǎomǔ,N,a nanny; a housekeeper
 101,保暖,bǎonuǎn,,keep warm
 102,保鲜,bǎoxiān,V,keep fresh
 103,保修,bǎoxiū,V,repair under warranty
 104,保佑,bǎoyòu,V,bless and watch over
 105,保障,bǎozhàng,V/N,safeguard; a guarantee
-106,保质期,bǎozhìqī,N,the date quality holds
+106,保质期,bǎozhìqī,N,quality-guarantee period
 107,保重,bǎozhòng,V,take care of yourself
 108,堡垒,bǎolěi,N,a fortress
 109,报,bào,V,report; announce
@@ -120,14 +120,14 @@ no,hanzi,pinyin,pos,gloss
 119,暴风骤雨,bàofēng-zhòuyǔ,,a violent storm
 120,暴利,bàolì,N,an excessive profit
 121,暴躁,bàozào,Adj,hot-tempered
-122,曝光,bàoguāng,,bring into the open
+122,曝光,bàoguāng,,expose; bring to light
 123,爆冷门,bào lěngmén,,spring an upset result
 124,爆满,bàomǎn,V,be packed full
 125,爆竹,bàozhú,N,a firecracker
 126,卑鄙,bēibǐ,Adj,low and mean
 127,悲哀,bēi'āi,Adj,deeply sad
 128,悲观,bēiguān,Adj,pessimistic
-129,悲欢离合,bēihuān-líhé,,"joy, sorrow, parting, reunion"
+129,悲欢离合,bēihuān-líhé,,sorrow joy parting and reunion
 130,悲痛,bēitòng,Adj,stricken with grief
 131,碑,bēi,N,a stone tablet
 132,贝壳,bèiké,N,a seashell
@@ -138,7 +138,7 @@ no,hanzi,pinyin,pos,gloss
 137,背叛,bèipàn,V,betray
 138,背诵,bèisòng,V,recite from memory
 139,被捕,bèibǔ,V,be taken into custody
-140,奔波,bēnbō,V,rush about on errands
+140,奔波,bēnbō,V,rush about busily
 141,奔赴,bēnfù,V,hurry off to
 142,本分,běnfèn,N/Adj,one's proper duty; dutiful
 143,本能,běnnéng,N,instinct
@@ -183,7 +183,7 @@ no,hanzi,pinyin,pos,gloss
 182,鞭策,biāncè,V,spur onward
 183,鞭炮,biānpào,N,strings of firecrackers
 184,贬值,biǎnzhí,V,fall in value
-185,变革,biàngé,V,a deep change
+185,变革,biàngé,V,make a deep change
 186,变幻莫测,biànhuàn-mòcè,,shifting past prediction
 187,变迁,biànqiān,V/N,change over time
 188,变异,biànyì,V,change form; mutate
@@ -244,7 +244,7 @@ no,hanzi,pinyin,pos,gloss
 243,剥夺,bōduó,V,strip away
 244,剥削,bōxuē,V/N,live off others' labor
 245,伯伯,bóbo,N,father's elder brother
-246,伯父,bófù,N,"uncle, father's elder brother"
+246,伯父,bófù,N,formal term for father's elder brother
 247,伯母,bómǔ,N,wife of father's elder brother
 248,驳回,bóhuí,V,turn down a request
 249,脖子,bózi,N,the neck
@@ -277,7 +277,7 @@ no,hanzi,pinyin,pos,gloss
 276,不假思索,bùjiǎ-sīsuǒ,,without stopping to think
 277,不解,bùjiě,V,fail to understand
 278,不经意,bùjīngyì,V,do without noticing
-279,不景气,bùjǐngqì,Adj,in an economic slump
+279,不景气,bùjǐngqì,Adj,in a slump
 280,不堪,bùkān,V/Adj,more than one can bear
 281,不可避免,bùkě-bìmiǎn,,no way to avoid
 282,不可思议,bùkě-sīyì,,beyond what one can imagine
@@ -294,7 +294,7 @@ no,hanzi,pinyin,pos,gloss
 293,不惜,bùxī,V,not grudge the cost
 294,不相上下,bùxiāng-shàngxià,,about even with each other
 295,不宜,bùyí,V,not fitting to
-296,不已,bùyǐ,V,on and on
+296,不已,bùyǐ,V,without ceasing
 297,不以为然,bùyǐwéirán,,not think it is so
 298,不由得,bùyóude,V/Adv,cannot help but
 299,不由自主,bùyóuzìzhǔ,,not under one's own will
@@ -310,8 +310,8 @@ no,hanzi,pinyin,pos,gloss
 309,部件,bùjiàn,N,a component
 310,部署,bùshǔ,V,station and arrange
 311,猜谜,cāimí,,guess a riddle
-312,猜想,cāixiǎng,V,suppose a guess
-313,才华,cáihuá,N,artistic talent
+312,猜想,cāixiǎng,V,venture a guess
+313,才华,cáihuá,N,outstanding talent
 314,财经,cáijīng,N,finance and the economy
 315,财力,cáilì,N,financial means
 316,财务,cáiwù,N,financial affairs
@@ -356,7 +356,7 @@ no,hanzi,pinyin,pos,gloss
 355,侧面,cèmiàn,N,the side face
 356,侧重,cèzhòng,V,give extra weight to
 357,测算,cèsuàn,V,estimate by measuring
-358,测验,cèyàn,V/N,a test; test
+358,测验,cèyàn,V/N,give a test; a test
 359,层出不穷,céngchū-bùqióng,,keep appearing without end
 360,蹭,cèng,V,rub against; freeload
 361,差错,chācuò,N,a slip; an error
@@ -386,7 +386,7 @@ no,hanzi,pinyin,pos,gloss
 385,阐述,chǎnshù,V,set forth in words
 386,颤抖,chàndǒu,V,shake and quiver
 387,猖狂,chāngkuáng,Adj,wildly aggressive
-388,长达,cháng dá,,as long as; up to
+388,长达,cháng dá,,extending as far as
 389,长期以来,chángqī yǐlái,,for a long time till now
 390,长效,chángxiào,N/Adj,long-lasting in effect
 391,长征,chángzhēng,N,the Long March
@@ -438,7 +438,7 @@ no,hanzi,pinyin,pos,gloss
 437,陈列,chénliè,V,set out on display
 438,陈述,chénshù,V,state the facts
 439,衬托,chèntuō,V,set off by contrast
-440,趁,chèn,Prep,while; taking the chance of
+440,趁,chèn,Prep,while taking advantage of
 441,趁机,chènjī,Adv,seize the opening
 442,趁早,chènzǎo,Adv,before it gets late
 443,趁着,chènzhe,,while the chance lasts
@@ -470,11 +470,11 @@ no,hanzi,pinyin,pos,gloss
 469,逞能,chěngnéng,,show off one's skill
 470,逞强,chěngqiáng,,act tougher than one is
 471,秤,chèng,N,a weighing scale
-472,吃不上,chī bushàng,V,not get enough to eat
+472,吃不上,chī bushàng,V,unable to get food
 473,吃喝玩乐,chī-hē-wán-lè,,feast and make merry
 474,吃苦,chīkǔ,,bear hardship
 475,吃亏,chīkuī,,come off the worse
-476,痴呆,chīdāi,Adj,mentally dull
+476,痴呆,chīdāi,Adj,demented
 477,痴迷,chīmí,V,be crazed about
 478,痴心,chīxīn,N,foolish devoted love
 479,池塘,chítáng,N,a pond
@@ -485,7 +485,7 @@ no,hanzi,pinyin,pos,gloss
 484,持,chí,V,hold; grip
 485,持久,chíjiǔ,Adj,lasting
 486,持之以恒,chízhī-yǐhéng,,keep at it without wavering
-487,尺度,chǐdù,N,a yardstick
+487,尺度,chǐdù,N,a measure or standard
 488,耻辱,chǐrǔ,N,disgrace
 489,耻笑,chǐxiào,V,laugh in scorn
 490,赤字,chìzì,N,a budget deficit
@@ -514,7 +514,7 @@ no,hanzi,pinyin,pos,gloss
 513,仇,chóu,N,enmity
 514,仇恨,chóuhèn,V/N,hate; hatred
 515,仇人,chóurén,N,a personal enemy
-516,稠,chóu,Adj,"thick, of a liquid"
+516,稠,chóu,Adj,thick and viscous
 517,稠密,chóumì,Adj,dense
 518,愁眉苦脸,chóuméi-kǔliǎn,,a face knit in misery
 519,筹,chóu,V,plan and raise
@@ -543,7 +543,7 @@ no,hanzi,pinyin,pos,gloss
 542,出难题,chū nántí,,set a hard problem
 543,出人意料,chūrényìliào,,beyond what people expect
 544,出任,chūrèn,V,take up a post
-545,出山,chūshān,,come out to serve
+545,出山,chūshān,,leave seclusion to serve
 546,出身,chūshēn,V/N,one's family origin
 547,出示,chūshì,V,produce for inspection
 548,出手,chūshǒu,,make a move
@@ -638,7 +638,7 @@ no,hanzi,pinyin,pos,gloss
 637,从今以后,cóng jīn yǐhòu,,from this day on
 638,从来不,cónglái bù,,never
 639,从容,cóngróng,Adj,calm and unhurried
-640,从容不迫,cóngróng-bùpò,,"calm, never pressed"
+640,从容不迫,cóngróng-bùpò,,calm and unpressed
 641,从头,cóngtóu,Adv,from the start
 642,从未,cóngwèi,Adv,never yet
 643,从业,cóngyè,V,work in an occupation
@@ -713,7 +713,7 @@ no,hanzi,pinyin,pos,gloss
 712,大肆,dàsì,Adv,without restraint
 713,大体,dàtǐ,Adv,in the main
 714,大体上,dàtǐ shang,,on the whole
-715,大同小异,dàtóng-xiǎoyì,,"alike in large, unlike in small"
+715,大同小异,dàtóng-xiǎoyì,,largely alike with small differences
 716,大腕儿,dàwànr,N,a top star
 717,大选,dàxuǎn,V,a general election
 718,大雁,dàyàn,N,a wild goose
@@ -748,7 +748,7 @@ no,hanzi,pinyin,pos,gloss
 747,但愿,dànyuàn,V,if only; I hope
 748,担,dàn,M,a shoulder-pole load
 749,担子,dànzi,N,a carried burden
-750,诞辰,dànchén,N,"a birthday, formal"
+750,诞辰,dànchén,N,a formal birthday
 751,淡化,dànhuà,V,play down; dilute
 752,淡季,dànjì,N,the slack season
 753,蛋白质,dànbáizhì,N,protein
@@ -1100,7 +1100,7 @@ no,hanzi,pinyin,pos,gloss
 1099,绯闻,fēiwén,N,talk of a love affair
 1100,肥料,féiliào,N,fertilizer
 1101,肥胖,féipàng,Adj,fat in body
-1102,肥沃,féiwò,Adj,"rich, of soil"
+1102,肥沃,féiwò,Adj,fertile
 1103,肥皂,féizào,N,soap
 1104,诽谤,fěibàng,V,spread damaging lies
 1105,废,fèi,Adj/V,scrap; useless
@@ -1143,14 +1143,14 @@ no,hanzi,pinyin,pos,gloss
 1142,丰富多彩,fēngfù-duōcǎi,,rich and varied
 1143,丰厚,fēnghòu,Adj,ample and generous
 1144,丰满,fēngmǎn,Adj,plump and full
-1145,丰盛,fēngshèng,Adj,"lavish, of a meal"
+1145,丰盛,fēngshèng,Adj,sumptuous
 1146,丰硕,fēngshuò,Adj,rich in results
 1147,风波,fēngbō,N,a squall of trouble
 1148,风采,fēngcǎi,N,grace and presence
-1149,风餐露宿,fēngcān-lùsù,,"eat in the wind, sleep outdoors"
+1149,风餐露宿,fēngcān-lùsù,,dine in the wind and sleep in the open
 1150,风范,fēngfàn,N,an admirable manner
 1151,风风雨雨,fēngfēngyǔyǔ,N,storms one has lived through
-1152,风和日丽,fēnghé-rìlì,,"a mild, bright day"
+1152,风和日丽,fēnghé-rìlì,,mild wind and bright sun
 1153,风浪,fēnglàng,N,wind and waves
 1154,风力,fēnglì,N,the force of the wind
 1155,风流,fēngliú,Adj,dashing and amorous
@@ -1216,7 +1216,7 @@ no,hanzi,pinyin,pos,gloss
 1215,赴,fù,V,set off for
 1216,复查,fùchá,V,check again
 1217,复发,fùfā,V,break out again
-1218,复合,fùhé,V,form a compound
+1218,复合,fùhé,V,combine; make composite
 1219,复活,fùhuó,V,live again
 1220,复兴,fùxīng,V,rise again
 1221,复原,fùyuán,,return to the former state
