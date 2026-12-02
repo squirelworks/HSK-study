@@ -10,7 +10,7 @@ Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, cha
 | Syllables | 1,110, one example character each, in level order. |
 | Grammar patterns | 572 points, matching the standard's table. Explainers are not written. |
 | Handwriting character lists (初等, 中等, 高等) | In. |
-| English glosses | L1–L4 are written. L5 and L6 are not. For the 7–9 band, parts covering rows 1–1409, 2819–4227, and 4228–5636 are written; rows 1410–2818 are not, so the band file is not assembled. |
+| English glosses | L1–L4 and the 7–9 band (5,636) are written. L5 and L6 are not. One 7–9 gloss is marked uncertain. |
 | PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |
 
 There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
