@@ -1,0 +1,2299 @@
+[
+  {
+    "id": "hsk2-001",
+    "no": 1,
+    "standard_no": 49,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "（1）可能；（2）可以；（3）会",
+    "meaning": "Πιθανότητα και άδεια: 可能, 可以, και 会 για το πιθανό.",
+    "formation": "可能/可以/会 + Verb",
+    "notes": [
+      "可能 είναι «ίσως». 可以 είναι άδεια. Αυτό το 会 σημαίνει ότι κάτι είναι πιθανό, όχι δεξιότητα που έμαθες."
+    ],
+    "examples": [
+      {
+        "zh": "明天可能会下雨。",
+        "pinyin": "Míngtiān kěnéng huì xià yǔ.",
+        "translation": "Ίσως βρέξει αύριο."
+      },
+      {
+        "zh": "可以进来吗？",
+        "pinyin": "Kěyǐ jìn lái ma?",
+        "translation": "Μπορώ να μπω;"
+      }
+    ],
+    "related": [
+      "hsk1-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-002",
+    "no": 2,
+    "standard_no": 50,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "该、应该",
+    "meaning": "应该 και 该: «πρέπει».",
+    "formation": "该/应该 + Verb",
+    "notes": [
+      "应该 είναι η πλήρης λέξη. 该 είναι ο πιο σύντομος προφορικός τύπος. Και τα δύο δείχνουν συμβουλή ή καθήκον."
+    ],
+    "examples": [
+      {
+        "zh": "你应该休息。",
+        "pinyin": "Nǐ yīnggāi xiūxi.",
+        "translation": "Πρέπει να ξεκουραστείς."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-003",
+    "no": 3,
+    "standard_no": 51,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "愿意",
+    "meaning": "愿意: θέλω, είμαι πρόθυμος να κάνω κάτι.",
+    "formation": "愿意 + Verb",
+    "notes": [
+      "愿意 αφορά προθυμία, όχι ικανότητα. 不愿意 είναι άρνηση."
+    ],
+    "examples": [
+      {
+        "zh": "我愿意帮你。",
+        "pinyin": "Wǒ yuànyì bāng nǐ.",
+        "translation": "Είμαι πρόθυμος να σε βοηθήσω."
+      }
+    ],
+    "related": [
+      "hsk1-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-004",
+    "no": 4,
+    "standard_no": 52,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "动词重叠",
+    "pattern": "动词重叠：AA、A一A、A了A、ABAB",
+    "meaning": "Διπλασιασμός ρήματος: σύντομη δοκιμή, ή μικρή πράξη που έγινε ήδη.",
+    "formation": "AA; A一A; A了A; ABAB",
+    "notes": [
+      "AA και A一A μαλακώνουν την πράξη. A了A σημαίνει ότι η μικρή πράξη έγινε. Δισύλλαβο ρήμα διπλασιάζεται ως ABAB, όχι AABB."
+    ],
+    "examples": [
+      {
+        "zh": "你看看。",
+        "pinyin": "Nǐ kànkan.",
+        "translation": "Ρίξε μια ματιά."
+      },
+      {
+        "zh": "我想想。",
+        "pinyin": "Wǒ xiǎngxiang.",
+        "translation": "Άσε με να σκεφτώ."
+      }
+    ],
+    "related": [
+      "hsk2-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-005",
+    "no": 5,
+    "standard_no": 53,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "多久、为什么、怎么样、怎样",
+    "meaning": "Ερωτηματικές λέξεις για πόσο καιρό, γιατί και πώς.",
+    "formation": "多久 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "多久 ρωτά για διάρκεια. 怎么样 και 怎样 ρωτούν για τρόπο, ή ζητούν γνώμη."
+    ],
+    "examples": [
+      {
+        "zh": "你学了多久？",
+        "pinyin": "Nǐ xué le duō jiǔ?",
+        "translation": "Πόσο καιρό σπουδάζεις;"
+      },
+      {
+        "zh": "为什么不去？",
+        "pinyin": "Wèishénme bú qù?",
+        "translation": "Γιατί να μην πάμε;"
+      }
+    ],
+    "related": [
+      "hsk1-004",
+      "hsk2-076"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-006",
+    "no": 6,
+    "standard_no": 54,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "别人、大家、它、它们、咱、咱们、自己",
+    "meaning": "Αντωνυμίες για άλλους, όλους, αυτό, το «εμείς» που σε περιλαμβάνει, και τον εαυτό.",
+    "formation": "别人 / 大家 / 它 / 它们 / 咱 / 咱们 / 自己",
+    "notes": [
+      "咱们 περιλαμβάνει τον ακροατή. 它 είναι για ζώο ή πράγμα. 自己 γυρίζει πίσω στο υποκείμενο."
+    ],
+    "examples": [
+      {
+        "zh": "咱们走吧。",
+        "pinyin": "Zánmen zǒu ba.",
+        "translation": "Πάμε."
+      },
+      {
+        "zh": "你自己看。",
+        "pinyin": "Nǐ zìjǐ kàn.",
+        "translation": "Δες το μόνος σου."
+      }
+    ],
+    "related": [
+      "hsk1-005"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-007",
+    "no": 7,
+    "standard_no": 55,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "那么、那样、这么、这样",
+    "meaning": "这么 και 这样 είναι «έτσι»· 那么 και 那样 είναι «έτσι, εκείνο».",
+    "formation": "这么/那么 + Adjective/Verb; 这样/那样",
+    "notes": [
+      "这么 και 那么 στέκονται πριν από επίθετο ή ρήμα. 这样 και 那样 μπορούν να σταθούν μόνα ως «μ' αυτόν τον τρόπο» και «μ' εκείνον τον τρόπο»."
+    ],
+    "examples": [
+      {
+        "zh": "这么大。",
+        "pinyin": "Zhème dà.",
+        "translation": "Τόσο μεγάλο."
+      },
+      {
+        "zh": "不要那样说。",
+        "pinyin": "Bú yào nàyàng shuō.",
+        "translation": "Μην το λες έτσι."
+      }
+    ],
+    "related": [
+      "hsk1-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-008",
+    "no": 8,
+    "standard_no": 56,
+    "level": "2",
+    "group": "词类",
+    "category": "形容词",
+    "details": "形容词重叠",
+    "pattern": "AA、AABB",
+    "meaning": "Τα διπλασιασμένα επίθετα ακούγονται πιο ζωντανά.",
+    "formation": "AA; AABB",
+    "notes": [
+      "Μονοσύλλαβο επίθετο διπλασιάζεται ως AA. Δισύλλαβο επίθετο διπλασιάζεται ως AABB, όχι ABAB."
+    ],
+    "examples": [
+      {
+        "zh": "他慢慢地走。",
+        "pinyin": "Tā mànmàn de zǒu.",
+        "translation": "Περπατάει αργά."
+      },
+      {
+        "zh": "孩子们高高兴兴的。",
+        "pinyin": "Háizimen gāogāoxìngxìng de.",
+        "translation": "Τα παιδιά είναι σε κέφια."
+      }
+    ],
+    "related": [
+      "hsk2-004"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-009",
+    "no": 9,
+    "standard_no": 57,
+    "level": "2",
+    "group": "词类",
+    "category": "数词",
+    "details": "",
+    "pattern": "千、万、亿",
+    "meaning": "Μεγάλοι αριθμοί: χίλια, δέκα χιλιάδες και εκατό εκατομμύρια.",
+    "formation": "Number + 千/万/亿",
+    "notes": [
+      "万 είναι 10.000. 亿 είναι 100.000.000. 两万 χρησιμοποιεί 两 και σημαίνει 20.000."
+    ],
+    "examples": [
+      {
+        "zh": "三千人。",
+        "pinyin": "Sān qiān rén.",
+        "translation": "Τρεις χιλιάδες άνθρωποι."
+      },
+      {
+        "zh": "学校有一万个学生。",
+        "pinyin": "Xuéxiào yǒu yí wàn gè xuéshēng.",
+        "translation": "Το σχολείο έχει δέκα χιλιάδες μαθητές."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-010",
+    "no": 10,
+    "standard_no": 58,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "层、封、件、条、位",
+    "meaning": "Μετρήσεις για ορόφους, γράμματα, κομμάτια, μακριά πράγματα και ανθρώπους.",
+    "formation": "Number + 层/封/件/条/位 + Noun",
+    "notes": [
+      "位 είναι ευγενική μέτρηση για ανθρώπους. 条 είναι για μακριά λεπτά πράγματα. 封 είναι για γράμματα. 层 είναι όροφος ή στρώση."
+    ],
+    "examples": [
+      {
+        "zh": "两位老师。",
+        "pinyin": "Liǎng wèi lǎoshī.",
+        "translation": "Δύο δάσκαλοι."
+      },
+      {
+        "zh": "一封信。",
+        "pinyin": "Yì fēng xìn.",
+        "translation": "Ένα γράμμα."
+      }
+    ],
+    "related": [
+      "hsk1-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-011",
+    "no": 11,
+    "standard_no": 59,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "动量词",
+    "pattern": "遍、次、场、回、下",
+    "meaning": "Ρηματικές μετρήσεις: πόσες φορές γίνεται μια πράξη.",
+    "formation": "Verb + Number + 遍/次/场/回/下",
+    "notes": [
+      "遍 είναι μία φορά ως το τέλος. 下 είναι ένα ελαφρύ «μία φορά». 次 είναι η γενική λέξη. 场 είναι μία παράσταση ή ένα επεισόδιο."
+    ],
+    "examples": [
+      {
+        "zh": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "translation": "Πες το άλλη μία φορά, σε παρακαλώ."
+      },
+      {
+        "zh": "我去了一次。",
+        "pinyin": "Wǒ qù le yí cì.",
+        "translation": "Πήγα μία φορά."
+      }
+    ],
+    "related": [
+      "hsk2-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-012",
+    "no": 12,
+    "standard_no": 60,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "时量词",
+    "pattern": "分钟、年、天、周",
+    "meaning": "Χρονικές μετρήσεις: λεπτά, χρόνια, μέρες και εβδομάδες.",
+    "formation": "Number + 分钟/年/天/周",
+    "notes": [
+      "Η μονάδα ακολουθεί τον αριθμό κατευθείαν. Το 半 μπορεί να γεμίσει τη θέση του αριθμού, όπως στο 半天."
+    ],
+    "examples": [
+      {
+        "zh": "三天。",
+        "pinyin": "Sān tiān.",
+        "translation": "Τρεις μέρες."
+      },
+      {
+        "zh": "请等五分钟。",
+        "pinyin": "Qǐng děng wǔ fēnzhōng.",
+        "translation": "Περίμενε πέντε λεπτά, σε παρακαλώ."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-013",
+    "no": 13,
+    "standard_no": 61,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "多、多么、好、更、十分、特别、挺、有（一）点儿",
+    "meaning": "Περισσότερες λέξεις βαθμού, από «λίγο» ως «εξαιρετικά», και «ακόμα πιο».",
+    "formation": "多/多么/好/更/十分/特别/挺 + Adjective; 有（一）点儿 + Adjective",
+    "notes": [
+      "有点儿 συνήθως ονομάζει κάτι ανεπιθύμητο. 更 είναι «ακόμα πιο». 多么 και 好 είναι επιφωνηματικά."
+    ],
+    "examples": [
+      {
+        "zh": "今天有点儿冷。",
+        "pinyin": "Jīntiān yǒudiǎnr lěng.",
+        "translation": "Σήμερα κάνει λίγο κρύο."
+      },
+      {
+        "zh": "他比我更高。",
+        "pinyin": "Tā bǐ wǒ gèng gāo.",
+        "translation": "Είναι ακόμα πιο ψηλός από μένα."
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-014",
+    "no": 14,
+    "standard_no": 62,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "全、一共、只",
+    "meaning": "全 «ολόκληρο», 一共 «συνολικά», 只 «μόνο».",
+    "formation": "全 + Verb; 一共 + Number; 只 + Verb",
+    "notes": [
+      "只 περιορίζει αυτό που καλύπτει το ρήμα. 一共 αθροίζει ένα νούμερο. 全 πιάνει όλη την ομάδα."
+    ],
+    "examples": [
+      {
+        "zh": "一共十个人。",
+        "pinyin": "Yígòng shí gè rén.",
+        "translation": "Δέκα άτομα συνολικά."
+      },
+      {
+        "zh": "我只喝水。",
+        "pinyin": "Wǒ zhǐ hē shuǐ.",
+        "translation": "Πίνω μόνο νερό."
+      }
+    ],
+    "related": [
+      "hsk1-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-015",
+    "no": 15,
+    "standard_no": 63,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "刚、刚刚、还2、忽然、一直、已经",
+    "meaning": "Χρονικές λέξεις: μόλις, ακόμη, ξαφνικά, όλη την ώρα, και ήδη.",
+    "formation": "刚/刚刚/还/忽然/一直/已经 + Verb",
+    "notes": [
+      "刚刚 είναι πριν από λίγο. 还 εδώ σημαίνει «ακόμη», όχι «επίσης». 已经 πάει με 了."
+    ],
+    "examples": [
+      {
+        "zh": "他刚走。",
+        "pinyin": "Tā gāng zǒu.",
+        "translation": "Μόλις έφυγε."
+      },
+      {
+        "zh": "我已经吃了。",
+        "pinyin": "Wǒ yǐjīng chī le.",
+        "translation": "Έχω ήδη φάει."
+      }
+    ],
+    "related": [
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-016",
+    "no": 16,
+    "standard_no": 64,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "重新、经常、老、老是、又",
+    "meaning": "又 για επανάληψη που έγινε ήδη· 老 και 经常 για «συχνά» ή «πάντα».",
+    "formation": "重新/经常/老/老是/又 + Verb",
+    "notes": [
+      "又 είναι επανάληψη στο παρελθόν. 再 είναι μεταγενέστερη. 重新 σημαίνει να το ξανακάνεις από την αρχή."
+    ],
+    "examples": [
+      {
+        "zh": "他又来了。",
+        "pinyin": "Tā yòu lái le.",
+        "translation": "Ήρθε πάλι."
+      },
+      {
+        "zh": "我经常走路。",
+        "pinyin": "Wǒ jīngcháng zǒu lù.",
+        "translation": "Περπατάω συχνά."
+      }
+    ],
+    "related": [
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-017",
+    "no": 17,
+    "standard_no": 65,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "就1",
+    "meaning": "就 συνδέει προτάσεις: «τότε», ή «μόλις».",
+    "formation": "Clause, 就 + Verb",
+    "notes": [
+      "就 λέει ότι η επόμενη πράξη ακολουθεί αμέσως. Στέκεται πριν από το ρήμα της δεύτερης πρότασης."
+    ],
+    "examples": [
+      {
+        "zh": "我回家就吃饭。",
+        "pinyin": "Wǒ huí jiā jiù chī fàn.",
+        "translation": "Μόλις γυρίσω σπίτι, τρώω."
+      }
+    ],
+    "related": [
+      "hsk2-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-018",
+    "no": 18,
+    "standard_no": 66,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "故意",
+    "meaning": "故意: επίτηδες.",
+    "formation": "故意 + Verb",
+    "notes": [
+      "故意 λέει ότι η πράξη ήταν σκόπιμη. Δεν ήταν ατύχημα."
+    ],
+    "examples": [
+      {
+        "zh": "他故意不问我。",
+        "pinyin": "Tā gùyì bú wèn wǒ.",
+        "translation": "Επίτηδες δεν με ρώτησε."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-019",
+    "no": 19,
+    "standard_no": 67,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必须、差不多、好像、也许",
+    "meaning": "必须 «πρέπει», 差不多 «σχεδόν», 好像 «φαίνεται», 也许 «ίσως».",
+    "formation": "必须/差不多/好像/也许 + Verb or Adjective",
+    "notes": [
+      "必须 είναι ισχυρό καθήκον. 也许 είναι εικασία. 好像 είναι πώς φαίνεται. 差不多 είναι «πάνω κάτω»."
+    ],
+    "examples": [
+      {
+        "zh": "你必须来。",
+        "pinyin": "Nǐ bìxū lái.",
+        "translation": "Πρέπει να έρθεις."
+      },
+      {
+        "zh": "他好像病了。",
+        "pinyin": "Tā hǎoxiàng bìng le.",
+        "translation": "Φαίνεται άρρωστος."
+      }
+    ],
+    "related": [
+      "hsk2-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-020",
+    "no": 20,
+    "standard_no": 68,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "才1、都2、就2、正好",
+    "meaning": "才 «μόνο τότε», 都 «ήδη», 就 «κιόλας», 正好 «ακριβώς σωστά».",
+    "formation": "才/都/就/正好 + Verb or Time",
+    "notes": [
+      "才 δείχνει καθυστέρηση. 就 δείχνει πρωιμότητα ή μικρή ποσότητα. 都 εδώ σημαίνει «ήδη», συχνά με 了."
+    ],
+    "examples": [
+      {
+        "zh": "他九点才来。",
+        "pinyin": "Tā jiǔ diǎn cái lái.",
+        "translation": "Δεν ήρθε παρά στις εννιά."
+      },
+      {
+        "zh": "现在都十二点了。",
+        "pinyin": "Xiànzài dōu shí'èr diǎn le.",
+        "translation": "Είναι ήδη δώδεκα."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-021",
+    "no": 21,
+    "standard_no": 69,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "当",
+    "meaning": "当: «όταν», εισάγει χρόνο.",
+    "formation": "当 + Clause + 的时候",
+    "notes": [
+      "当 πλαισιώνει τη στιγμή της κύριας πρότασης. 的时候 συχνά κλείνει αυτή τη χρονική πρόταση."
+    ],
+    "examples": [
+      {
+        "zh": "当我到的时候，他走了。",
+        "pinyin": "Dāng wǒ dào de shíhou, tā zǒu le.",
+        "translation": "Όταν έφτασα, είχε φύγει."
+      }
+    ],
+    "related": [
+      "hsk2-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-022",
+    "no": 22,
+    "standard_no": 70,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "往",
+    "meaning": "往: προς μια κατεύθυνση.",
+    "formation": "往 + Direction + Verb",
+    "notes": [
+      "往 ονομάζει πού κατευθύνεται η κίνηση. Η λέξη κατεύθυνσης είναι 前, 后, 东 και τα σχετικά."
+    ],
+    "examples": [
+      {
+        "zh": "往前走。",
+        "pinyin": "Wǎng qián zǒu.",
+        "translation": "Πήγαινε ίσια μπροστά."
+      }
+    ],
+    "related": [
+      "hsk2-023",
+      "hsk1-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-023",
+    "no": 23,
+    "standard_no": 71,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "向1",
+    "meaning": "向: προς μια κατεύθυνση.",
+    "formation": "向 + Direction or Place + Verb",
+    "notes": [
+      "向 και 往 στοχεύουν και τα δύο μια κίνηση. Προς πρόσωπο, το 向 είναι μεταγενέστερο σημείο."
+    ],
+    "examples": [
+      {
+        "zh": "向东看。",
+        "pinyin": "Xiàng dōng kàn.",
+        "translation": "Κοίτα ανατολικά."
+      }
+    ],
+    "related": [
+      "hsk2-022",
+      "hsk3-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-024",
+    "no": 24,
+    "standard_no": 72,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "从2",
+    "meaning": "从 για τη διαδρομή από την οποία περνάς.",
+    "formation": "从 + Place + Verb",
+    "notes": [
+      "Αυτό το 从 είναι η διαδρομή, όχι μόνο χρόνος εκκίνησης. Συχνά πάει με ρήμα περάσματος."
+    ],
+    "examples": [
+      {
+        "zh": "从桥上过。",
+        "pinyin": "Cóng qiáo shàng guò.",
+        "translation": "Πέρνα από τη γέφυρα."
+      }
+    ],
+    "related": [
+      "hsk1-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-025",
+    "no": 25,
+    "standard_no": 73,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "对",
+    "meaning": "对: «προς» πρόσωπο ή θέμα.",
+    "formation": "对 + Person or Matter + Verb or Adjective",
+    "notes": [
+      "对 εισάγει σε ποιον απευθύνεται ένα συναίσθημα ή ένα σχόλιο. Δεν είναι το επίθετο 对 «σωστό»."
+    ],
+    "examples": [
+      {
+        "zh": "他对我很好。",
+        "pinyin": "Tā duì wǒ hěn hǎo.",
+        "translation": "Είναι πολύ καλός μαζί μου."
+      }
+    ],
+    "related": [
+      "hsk3-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-026",
+    "no": 26,
+    "standard_no": 74,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "给",
+    "meaning": "给: «σε» ή «για» τον παραλήπτη.",
+    "formation": "给 + Person + Verb; Verb + 给 + Person",
+    "notes": [
+      "给 ονομάζει ποιος δέχεται το πράγμα ή τη χάρη. Μπορεί να σταθεί πριν από το ρήμα ή μετά από αυτό."
+    ],
+    "examples": [
+      {
+        "zh": "我给妈妈打电话。",
+        "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+        "translation": "Τηλεφωνώ στη μαμά μου."
+      },
+      {
+        "zh": "送给你。",
+        "pinyin": "Sòng gěi nǐ.",
+        "translation": "Αυτό είναι για σένα."
+      }
+    ],
+    "related": [
+      "hsk2-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-027",
+    "no": 27,
+    "standard_no": 75,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "离",
+    "meaning": "离: απόσταση από τόπο ή χρόνο.",
+    "formation": "A + 离 + B + 远/近",
+    "notes": [
+      "离 μετρά το κενό. Το επίθετο είναι συνήθως 远 ή 近."
+    ],
+    "examples": [
+      {
+        "zh": "学校离我家很近。",
+        "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+        "translation": "Το σχολείο είναι κοντά στο σπίτι μου."
+      }
+    ],
+    "related": [
+      "hsk1-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-028",
+    "no": 28,
+    "standard_no": 76,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "为1",
+    "meaning": "为: για σκοπό, λόγο, ή χάρη κάποιου.",
+    "formation": "为 + Noun or Clause",
+    "notes": [
+      "为 λέει γιατί, ή για ποιον είναι. Το 为了, μεταγενέστερη λέξη, κάνει τον σκοπό πιο σαφή."
+    ],
+    "examples": [
+      {
+        "zh": "我为你高兴。",
+        "pinyin": "Wǒ wèi nǐ gāoxìng.",
+        "translation": "Χαίρομαι για σένα."
+      }
+    ],
+    "related": [
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-029",
+    "no": 29,
+    "standard_no": 77,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "或、或者",
+    "meaning": "或 και 或者: «ή» σε δήλωση.",
+    "formation": "A + 或/或者 + B",
+    "notes": [
+      "或者 ενώνει επιλογές όταν δεν ρωτάς. Σε ερώτηση, η λέξη είναι 还是."
+    ],
+    "examples": [
+      {
+        "zh": "今天或者明天。",
+        "pinyin": "Jīntiān huòzhě míngtiān.",
+        "translation": "Σήμερα ή αύριο."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-030",
+    "no": 30,
+    "standard_no": 78,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "不过、但、但是、而且、那、如果、虽然、只要",
+    "meaning": "Σύνδεσμοι που ενώνουν προτάσεις: αντίθεση, προσθήκη, αποτέλεσμα και όρος.",
+    "formation": "虽然……但是……; 如果……; 只要……; ……，不过/而且/那……",
+    "notes": [
+      "虽然 πάει με 但是. 如果 θέτει όρο. 只要 είναι «αρκεί». 不过 μαλακώνει μια αντίθεση. 那 είναι «τότε, σ' αυτή την περίπτωση»."
+    ],
+    "examples": [
+      {
+        "zh": "虽然很忙，但是我很高兴。",
+        "pinyin": "Suīrán hěn máng, dànshì wǒ hěn gāoxìng.",
+        "translation": "Είμαι απασχολημένος, αλλά είμαι χαρούμενος."
+      },
+      {
+        "zh": "如果你有时间，请来。",
+        "pinyin": "Rúguǒ nǐ yǒu shíjiān, qǐng lái.",
+        "translation": "Αν έχεις χρόνο, έλα σε παρακαλώ."
+      }
+    ],
+    "related": [
+      "hsk2-065",
+      "hsk2-066",
+      "hsk2-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-031",
+    "no": 31,
+    "standard_no": 79,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "得",
+    "meaning": "得 οδηγεί συμπλήρωμα που λέει πώς βγήκε η πράξη.",
+    "formation": "Verb or Adjective + 得 + Complement",
+    "notes": [
+      "得 ακολουθεί το ρήμα. Δεν είναι το ονοματικό μόριο 的 ούτε το μόριο τρόπου 地."
+    ],
+    "examples": [
+      {
+        "zh": "他说得很快。",
+        "pinyin": "Tā shuō de hěn kuài.",
+        "translation": "Μιλάει πολύ γρήγορα."
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-032",
+    "no": 32,
+    "standard_no": 80,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "动态助词",
+    "pattern": "过",
+    "meaning": "过 μετά το ρήμα: έχει βιωθεί τουλάχιστον μία φορά.",
+    "formation": "Verb + 过",
+    "notes": [
+      "过 είναι εμπειρία, όχι ολοκλήρωση. 没 + ρήμα + 过 το αρνείται, και το 过 μένει."
+    ],
+    "examples": [
+      {
+        "zh": "我去过北京。",
+        "pinyin": "Wǒ qù guo Běijīng.",
+        "translation": "Έχω πάει στο Πεκίνο."
+      }
+    ],
+    "related": [
+      "hsk2-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-033",
+    "no": 33,
+    "standard_no": 81,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "",
+    "pattern": "着",
+    "meaning": "着: κατάσταση ή πράξη που μένει ανοιχτή.",
+    "formation": "Verb + 着",
+    "notes": [
+      "着 κρατά την πράξη ανολοκλήρωτη. Πριν από δεύτερο ρήμα δείχνει τρόπο: ρήμα + 着 + ρήμα."
+    ],
+    "examples": [
+      {
+        "zh": "门开着。",
+        "pinyin": "Mén kāi zhe.",
+        "translation": "Η πόρτα είναι ανοιχτή."
+      },
+      {
+        "zh": "坐着说。",
+        "pinyin": "Zuò zhe shuō.",
+        "translation": "Πες το καθιστός."
+      }
+    ],
+    "related": [
+      "hsk2-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-034",
+    "no": 34,
+    "standard_no": 82,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "啊1、吧2、的2",
+    "meaning": "啊 μαλακώνει τον τόνο, 吧 δείχνει εικασία ή αποδοχή, και 的 επιβεβαιώνει.",
+    "formation": "Sentence + 啊/吧/的",
+    "notes": [
+      "Αυτό το 吧 δεν είναι το 吧 της παρότρυνσης. Δείχνει ότι είσαι αρκετά σίγουρος, ή ότι αποδέχεσαι. Το τελικό 的 επιμένει ότι το γεγονός είναι έτσι."
+    ],
+    "examples": [
+      {
+        "zh": "好啊。",
+        "pinyin": "Hǎo a.",
+        "translation": "Εντάξει!"
+      },
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "Χθες ήταν που ήρθα."
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-035",
+    "no": 35,
+    "standard_no": 83,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "的话、等",
+    "meaning": "的话 δείχνει «αν»· 等 σημαίνει «και τα σχετικά».",
+    "formation": "Clause + 的话; Noun + 等",
+    "notes": [
+      "的话 ακολουθεί τον όρο και συχνά πάει με 如果. 等 μετά από δύο ή τρία στοιχεία αφήνει τη λίστα ανοιχτή."
+    ],
+    "examples": [
+      {
+        "zh": "有时间的话，给我打电话。",
+        "pinyin": "Yǒu shíjiān de huà, gěi wǒ dǎ diànhuà.",
+        "translation": "Αν έχεις χρόνο, πάρε με τηλέφωνο."
+      },
+      {
+        "zh": "茶、水等。",
+        "pinyin": "Chá, shuǐ děng.",
+        "translation": "Τσάι, νερό και τα σχετικά."
+      }
+    ],
+    "related": [
+      "hsk2-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-036",
+    "no": 36,
+    "standard_no": 84,
+    "level": "2",
+    "group": "词类",
+    "category": "叹词",
+    "details": "",
+    "pattern": "喂",
+    "meaning": "喂: εμπρός στο τηλέφωνο, ή κάλεσμα για προσοχή.",
+    "formation": "喂",
+    "notes": [
+      "喂 ανοίγει ένα τηλεφώνημα. Μπορεί επίσης να φωνάξει κάποιον που δεν σε πρόσεξε."
+    ],
+    "examples": [
+      {
+        "zh": "喂，你好。",
+        "pinyin": "Wéi, nǐ hǎo.",
+        "translation": "Εμπρός;"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-037",
+    "no": 37,
+    "standard_no": 85,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "基本结构类型：（1）联合短语（2）偏正短语（3）动宾短语（4）动补短语（5）主谓短语",
+    "meaning": "Πέντε βασικά σχήματα φράσης: παράταξη, προσδιορισμός-κεφαλή, ρήμα-αντικείμενο, ρήμα-συμπλήρωμα, υποκείμενο-κατηγόρημα.",
+    "formation": "A和B; Modifier + Head; Verb + Object; Verb + Complement; Subject + Predicate",
+    "notes": [
+      "Μια φράση δεν είναι ακόμα πλήρης πρόταση. Τα ίδια σχήματα ξανάρχονται ως μέρη πρότασης."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶。",
+        "pinyin": "Hē chá.",
+        "translation": "Πίνω τσάι."
+      },
+      {
+        "zh": "我的朋友。",
+        "pinyin": "Wǒ de péngyou.",
+        "translation": "Ο φίλος μου."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-038",
+    "no": 38,
+    "standard_no": 86,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "其他结构类型1：（1）“的”字短语（2）连谓短语",
+    "meaning": "Μια φράση με 的 στέκεται για το παραλειπόμενο ουσιαστικό· μια σειριακή φράση στοιβάζει ρηματικές φράσεις.",
+    "formation": "Modifier + 的; Verb phrase + Verb phrase",
+    "notes": [
+      "喝茶的 είναι «αυτός που πίνει τσάι». Σειριακή φράση είναι δύο πράξεις ενός υποκειμένου."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶的是我。",
+        "pinyin": "Hē chá de shì wǒ.",
+        "translation": "Αυτός που πίνει τσάι είμαι εγώ."
+      },
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "Άνοιξε την πόρτα και μπήκε."
+      }
+    ],
+    "related": [
+      "hsk2-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-039",
+    "no": 39,
+    "standard_no": 87,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "名词性短语",
+    "meaning": "Μια ονοματική φράση γεμίζει τη θέση ουσιαστικού.",
+    "formation": "Modifier + Noun; Number + Measure + Noun",
+    "notes": [
+      "Όλη η φράση λειτουργεί ως ένα ουσιαστικό. Μπορεί να είναι υποκείμενο ή αντικείμενο."
+    ],
+    "examples": [
+      {
+        "zh": "我的中国朋友来了。",
+        "pinyin": "Wǒ de Zhōngguó péngyou lái le.",
+        "translation": "Ο Κινέζος φίλος μου έφτασε."
+      }
+    ],
+    "related": [
+      "hsk1-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-040",
+    "no": 40,
+    "standard_no": 88,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "动词性短语",
+    "meaning": "Ρηματική φράση είναι ρήμα συν το αντικείμενο, το συμπλήρωμα ή το επιρρηματικό του.",
+    "formation": "Adverb + Verb; Verb + Object; Verb + Complement",
+    "notes": [
+      "Σ' αυτό το επίπεδο η ρηματική φράση είναι κυρίως το κατηγόρημα. Το αντικείμενο μένει μέσα της."
+    ],
+    "examples": [
+      {
+        "zh": "他在家看书。",
+        "pinyin": "Tā zài jiā kàn shū.",
+        "translation": "Διαβάζει στο σπίτι."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-041",
+    "no": 41,
+    "standard_no": 89,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "形容词性短语",
+    "meaning": "Επιθετική φράση είναι λέξη βαθμού συν επίθετο.",
+    "formation": "Degree + Adjective (+ 的 + Noun)",
+    "notes": [
+      "Πριν από ουσιαστικό, πρόσθεσε 的. Ως κατηγόρημα, μην προσθέτεις 的."
+    ],
+    "examples": [
+      {
+        "zh": "很大的书。",
+        "pinyin": "Hěn dà de shū.",
+        "translation": "Ένα πολύ μεγάλο βιβλίο."
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-042",
+    "no": 42,
+    "standard_no": 90,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不一会儿",
+    "meaning": "不一会儿: πριν περάσει πολλή ώρα.",
+    "formation": "不一会儿",
+    "notes": [
+      "Το επόμενο γεγονός έρχεται μετά από σύντομη μόνο αναμονή. Η φράση είναι σταθερή."
+    ],
+    "examples": [
+      {
+        "zh": "不一会儿，他就来了。",
+        "pinyin": "Bù yíhuìr, tā jiù lái le.",
+        "translation": "Λίγο αργότερα, έφτασε."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-043",
+    "no": 43,
+    "standard_no": 91,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "什么的",
+    "meaning": "什么的: «και τέτοια», μετά από λίγα παραδείγματα.",
+    "formation": "Item + 什么的",
+    "notes": [
+      "什么的 κλείνει ανοιχτή λίστα στον προφορικό λόγο. Είναι πιο ελαφρύ από το 等."
+    ],
+    "examples": [
+      {
+        "zh": "我买了茶、水果什么的。",
+        "pinyin": "Wǒ mǎi le chá, shuǐguǒ shénme de.",
+        "translation": "Αγόρασα τσάι, φρούτα και τέτοια."
+      }
+    ],
+    "related": [
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-044",
+    "no": 44,
+    "standard_no": 92,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "越来越",
+    "meaning": "越来越: όλο και πιο.",
+    "formation": "越来越 + Adjective or Verb",
+    "notes": [
+      "Η αλλαγή συνεχίζεται. Αυτό το σχήμα δεν χρησιμοποιεί 比."
+    ],
+    "examples": [
+      {
+        "zh": "天气越来越冷。",
+        "pinyin": "Tiānqì yuè lái yuè lěng.",
+        "translation": "Ο καιρός κρυώνει όλο και πιο πολύ."
+      }
+    ],
+    "related": [
+      "hsk3-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-045",
+    "no": 45,
+    "standard_no": 93,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "还是……吧",
+    "meaning": "还是……吧: με δεύτερη σκέψη, αυτή η επιλογή είναι καλύτερη.",
+    "formation": "还是 + Choice + 吧",
+    "notes": [
+      "Ο ομιλητής καταλήγει σε μία επιλογή. Το 吧 κρατά την απόφαση μαλακή."
+    ],
+    "examples": [
+      {
+        "zh": "还是坐车吧。",
+        "pinyin": "Háishi zuò chē ba.",
+        "translation": "Ας πάρουμε καλύτερα το λεωφορείο."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-046",
+    "no": 46,
+    "standard_no": 94,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "又……又……",
+    "meaning": "又……又……: και τα δύο μαζί.",
+    "formation": "又 + Adjective or Verb + 又 + Adjective or Verb",
+    "notes": [
+      "Τα δύο μέρη είναι το ίδιο είδος λέξης, και ισχύουν και τα δύο την ίδια στιγμή."
+    ],
+    "examples": [
+      {
+        "zh": "他又高又大。",
+        "pinyin": "Tā yòu gāo yòu dà.",
+        "translation": "Είναι και ψηλός και φαρδύς."
+      }
+    ],
+    "related": [
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-047",
+    "no": 47,
+    "standard_no": 95,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "（在）……以前/以后/前/后",
+    "meaning": "以前 και 以后: πριν και μετά από χρόνο ή πράξη.",
+    "formation": "(在) + Time or Verb + 以前/以后",
+    "notes": [
+      "Ρήμα πριν από το 以前 μένει στον απλό τύπο. Το 在 είναι προαιρετικό."
+    ],
+    "examples": [
+      {
+        "zh": "吃饭以前洗手。",
+        "pinyin": "Chī fàn yǐqián xǐ shǒu.",
+        "translation": "Πλύνε τα χέρια σου πριν φας."
+      },
+      {
+        "zh": "三天以后。",
+        "pinyin": "Sān tiān yǐhòu.",
+        "translation": "Τρεις μέρες αργότερα."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-048",
+    "no": 48,
+    "standard_no": 96,
+    "level": "2",
+    "group": "句子成分",
+    "category": "谓语",
+    "details": "",
+    "pattern": "名词、代词、数词、数量短语、名词性短语作谓语",
+    "meaning": "Ουσιαστικό, αριθμός ή ονοματική φράση μπορεί να είναι κατηγόρημα, χωρίς 是.",
+    "formation": "Subject + Noun, pronoun, number or quantity",
+    "notes": [
+      "Ηλικία, ημερομηνίες και τιμές συχνά δουλεύουν έτσι. Ο προφορικός λόγος παραλείπει το 是."
+    ],
+    "examples": [
+      {
+        "zh": "今天星期三。",
+        "pinyin": "Jīntiān xīngqīsān.",
+        "translation": "Σήμερα είναι Τετάρτη."
+      },
+      {
+        "zh": "他二十岁。",
+        "pinyin": "Tā èrshí suì.",
+        "translation": "Είναι είκοσι χρονών."
+      }
+    ],
+    "related": [
+      "hsk2-054",
+      "hsk1-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-049",
+    "no": 49,
+    "standard_no": 97,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "结果补语",
+    "pattern": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+    "meaning": "Συμπλήρωμα αποτελέσματος λέει πώς βγήκε η πράξη.",
+    "formation": "Verb + 错/懂/干净/好/会/清楚/完",
+    "notes": [
+      "Το συμπλήρωμα κολλάει στο ρήμα. 完 είναι «τελείωσε». 懂 είναι «κατάλαβε». 会 εδώ είναι «έμαθε πώς»."
+    ],
+    "examples": [
+      {
+        "zh": "我看完了。",
+        "pinyin": "Wǒ kàn wán le.",
+        "translation": "Το διάβασα ως το τέλος."
+      },
+      {
+        "zh": "听懂了吗？",
+        "pinyin": "Tīng dǒng le ma?",
+        "translation": "Κατάλαβες;"
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-050",
+    "no": 50,
+    "standard_no": 98,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语1 简单趋向补语的趋向意义用法： （1）动词+来/去（2）动词+上/下/进/出/起/过/回/开",
+    "meaning": "Απλά συμπληρώματα κατεύθυνσης, ως προς τον ομιλητή ή κατά μήκος μιας διαδρομής.",
+    "formation": "Verb + 来/去; Verb + 上/下/进/出/起/过/回/开",
+    "notes": [
+      "来 κινείται προς τον ομιλητή και 去 απομακρύνεται. 上, 下, 进, 出 και τα υπόλοιπα ονομάζουν τη διαδρομή."
+    ],
+    "examples": [
+      {
+        "zh": "进来。",
+        "pinyin": "Jìn lái.",
+        "translation": "Έλα μέσα."
+      },
+      {
+        "zh": "走回去。",
+        "pinyin": "Zǒu huí qù.",
+        "translation": "Γύρνα πίσω περπατώντας."
+      }
+    ],
+    "related": [
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-051",
+    "no": 51,
+    "standard_no": 99,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语1：动词+得+形容词性词语",
+    "meaning": "Συμπλήρωμα μετά το 得 περιγράφει τον τρόπο ή τον βαθμό.",
+    "formation": "Verb + 得 + Adjective phrase",
+    "notes": [
+      "很 μπορεί να σταθεί στο επίθετο. Μην βάζεις αντικείμενο ανάμεσα στο ρήμα και το 得."
+    ],
+    "examples": [
+      {
+        "zh": "他跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "translation": "Τρέχει πολύ γρήγορα."
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-052",
+    "no": 52,
+    "standard_no": 100,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语1：动词+动量补语",
+    "meaning": "Ρηματική μέτρηση μετά το ρήμα μετρά τις φορές.",
+    "formation": "Verb + Number + 遍/次/回/下",
+    "notes": [
+      "Η μέτρηση ακολουθεί το ρήμα. Αντωνυμικό αντικείμενο μπορεί να σταθεί πριν από αυτή τη μέτρηση."
+    ],
+    "examples": [
+      {
+        "zh": "请等一下。",
+        "pinyin": "Qǐng děng yí xià.",
+        "translation": "Περίμενε λίγο, σε παρακαλώ."
+      }
+    ],
+    "related": [
+      "hsk2-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-053",
+    "no": 53,
+    "standard_no": 101,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语2：形容词+数量补语",
+    "meaning": "Ποσότητα μετά από επίθετο λέει κατά πόσο.",
+    "formation": "Adjective + Number + Measure",
+    "notes": [
+      "Αυτό είναι το μέγεθος της διαφοράς. Συχνά ακολουθεί το 比."
+    ],
+    "examples": [
+      {
+        "zh": "他高一点儿。",
+        "pinyin": "Tā gāo yìdiǎnr.",
+        "translation": "Είναι λίγο πιο ψηλός."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-054",
+    "no": 54,
+    "standard_no": 102,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句3：名词谓语句",
+    "meaning": "Πρόταση με ονοματική φράση ως κατηγόρημα.",
+    "formation": "Subject + Noun phrase",
+    "notes": [
+      "Οι συνηθισμένες περιπτώσεις είναι ηλικία, ημερομηνία, τιμή και τόπος γέννησης. Το 是 μπορεί να προστεθεί, και ο προφορικός λόγος συχνά το αφήνει έξω."
+    ],
+    "examples": [
+      {
+        "zh": "现在两点。",
+        "pinyin": "Xiànzài liǎng diǎn.",
+        "translation": "Είναι δύο η ώρα."
+      }
+    ],
+    "related": [
+      "hsk2-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-055",
+    "no": 55,
+    "standard_no": 103,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句2：（1）表示评价、达到； （2）表示比较（见“比较句 2-（4）”）",
+    "meaning": "有 για να φτάσει μια ποσότητα, ή για αξιολόγηση.",
+    "formation": "有 + Number + Measure",
+    "notes": [
+      "有三米 σημαίνει ότι το μέτρο φτάνει τα τρία μέτρα. Η σύγκριση «τόσο επίθετο όσο» είναι ξεχωριστό σχήμα."
+    ],
+    "examples": [
+      {
+        "zh": "他有一米八。",
+        "pinyin": "Tā yǒu yì mǐ bā.",
+        "translation": "Είναι ένα και ογδόντα."
+      }
+    ],
+    "related": [
+      "hsk1-037",
+      "hsk2-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-056",
+    "no": 56,
+    "standard_no": 104,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "存现句",
+    "pattern": "存现句1：表示存在 （1）处所+是（+数量短语）+名词（见“‘是’字句（3）”） （2）处所+有+数量短语+名词（见“‘有’字句1-（2）”） （3）处所+动词+着（+数量短语）+名词",
+    "meaning": "Ύπαρξη: πρώτα ο τόπος, μετά 是, 有, ή ρήμα με 着.",
+    "formation": "Place + 是 + Noun; Place + 有 + Noun; Place + Verb + 着 + Noun",
+    "notes": [
+      "是 ταυτίζει τι βρίσκεται στον τόπο. 有 λέει ότι κάτι είναι εκεί. Ρήμα + 着 δείχνει τον τρόπο που βρίσκεται εκεί."
+    ],
+    "examples": [
+      {
+        "zh": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+        "translation": "Υπάρχει ένα βιβλίο στο τραπέζι."
+      },
+      {
+        "zh": "门口站着一个人。",
+        "pinyin": "Ménkǒu zhàn zhe yí gè rén.",
+        "translation": "Ένας άνθρωπος στέκεται στην πόρτα."
+      }
+    ],
+    "related": [
+      "hsk1-036",
+      "hsk1-037",
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-057",
+    "no": 57,
+    "standard_no": 105,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句1：表示前后动作先后发生",
+    "meaning": "Πρόταση διαδοχικών ρημάτων: μία πράξη, και μετά η επόμενη.",
+    "formation": "Subject + Verb phrase + Verb phrase",
+    "notes": [
+      "Ένα υποκείμενο κάνει και τις δύο, με τη σειρά. Δεν υπάρχει 和 ανάμεσα στα ρήματα."
+    ],
+    "examples": [
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "Άνοιξε την πόρτα και μπήκε."
+      }
+    ],
+    "related": [
+      "hsk2-038",
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-058",
+    "no": 58,
+    "standard_no": 106,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句2： （1）A比B +形容词+数量补语（2）A比B +更/还+形容词（3）A不如B（+形容词）（4）A有B（+这么/那么）+形容词",
+    "meaning": "Περαιτέρω συγκρίσεις: μετρημένο κενό, 更 ή 还, 不如, και 有……这么.",
+    "formation": "A比B + Adjective + Quantity; A比B + 更/还 + Adjective; A不如B; A有B + 这么/那么 + Adjective",
+    "notes": [
+      "Η ποσότητα είναι το μέγεθος του κενού. 不如 είναι «δεν φτάνει». 有……这么 είναι «τόσο επίθετο όσο»."
+    ],
+    "examples": [
+      {
+        "zh": "他比我高一点儿。",
+        "pinyin": "Tā bǐ wǒ gāo yìdiǎnr.",
+        "translation": "Είναι λίγο πιο ψηλός από μένα."
+      },
+      {
+        "zh": "我不如他。",
+        "pinyin": "Wǒ bùrú tā.",
+        "translation": "Δεν είμαι τόσο καλός όσο αυτός."
+      }
+    ],
+    "related": [
+      "hsk1-038",
+      "hsk2-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-059",
+    "no": 59,
+    "standard_no": 107,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句3：（1）A跟B一样/相同（2）A跟B一样+形容词",
+    "meaning": "A跟B一样: το Α είναι ίδιο με το Β.",
+    "formation": "A + 跟 + B + 一样/相同; A + 跟 + B + 一样 + Adjective",
+    "notes": [
+      "一样 μόνο του σημαίνει «το ίδιο». 一样 συν επίθετο σημαίνει «εξίσου» αυτό το επίθετο."
+    ],
+    "examples": [
+      {
+        "zh": "我跟他一样高。",
+        "pinyin": "Wǒ gēn tā yíyàng gāo.",
+        "translation": "Είμαι το ίδιο ψηλός με αυτόν."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-060",
+    "no": 60,
+    "standard_no": 108,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是……的”句",
+    "pattern": "“是……的”句1：强调时间、地点、方式、动作者",
+    "meaning": "是……的 ξεχωρίζει πότε, πού, πώς, ή από ποιον έγινε ένα γνωστό γεγονός.",
+    "formation": "是 + Time, place, manner or doer + Verb + 的",
+    "notes": [
+      "Το γεγονός είναι ήδη γνωστό. Το σχήμα ζητά τη λεπτομέρεια, όχι αν έγινε. Το 是 μπορεί να πέσει στον προφορικό λόγο."
+    ],
+    "examples": [
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "Χθες ήρθα."
+      }
+    ],
+    "related": [
+      "hsk2-034",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-061",
+    "no": 61,
+    "standard_no": 109,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "双宾语句",
+    "pattern": "（1）主语+动词+宾语1+宾语2 （2）主语+动词+给+宾语1+宾语2",
+    "meaning": "Δύο αντικείμενα: πρώτα το πρόσωπο, μετά το πράγμα.",
+    "formation": "Subject + Verb + Person + Thing; Subject + Verb + 给 + Person + Thing",
+    "notes": [
+      "Το πρόσωπο μπαίνει πρώτο. Το 给 μπορεί να μπει πριν από το πρόσωπο με ρήματα όπως το 送."
+    ],
+    "examples": [
+      {
+        "zh": "他给我一本书。",
+        "pinyin": "Tā gěi wǒ yì běn shū.",
+        "translation": "Μου έδωσε ένα βιβλίο."
+      },
+      {
+        "zh": "老师教我们中文。",
+        "pinyin": "Lǎoshī jiāo wǒmen Zhōngwén.",
+        "translation": "Ο δάσκαλος μας διδάσκει κινεζικά."
+      }
+    ],
+    "related": [
+      "hsk2-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-062",
+    "no": 62,
+    "standard_no": 110,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：先……，再/然后……",
+    "meaning": "Προτάσεις σε χρονική σειρά, με ή χωρίς 先……再/然后.",
+    "formation": "先 + Verb, 再/然后 + Verb",
+    "notes": [
+      "先 είναι η προγενέστερη πράξη. 再 και 然后 είναι η επόμενη. Χωρίς σύνδεσμο, η σειρά μόνη της αρκεί."
+    ],
+    "examples": [
+      {
+        "zh": "我先洗手，然后吃饭。",
+        "pinyin": "Wǒ xiān xǐ shǒu, ránhòu chī fàn.",
+        "translation": "Πλένω πρώτα τα χέρια μου, και μετά τρώω."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-063",
+    "no": 63,
+    "standard_no": 111,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：……，更/还……；不但……，而且……",
+    "meaning": "Η δεύτερη πρόταση προχωρά πιο πέρα από την πρώτη.",
+    "formation": "不但……，而且……; Clause, 更/还……",
+    "notes": [
+      "而且 προσθέτει ισχυρότερο σημείο. 还 ή 更 μπορεί να κάνει αυτή τη δουλειά χωρίς 不但."
+    ],
+    "examples": [
+      {
+        "zh": "他不但会说中文，而且会写。",
+        "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě.",
+        "translation": "Όχι μόνο μπορεί να μιλήσει κινεζικά, μπορεί και να τα γράψει."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-064",
+    "no": 64,
+    "standard_no": 112,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：（是）……，还是……",
+    "meaning": "Επιλογή ανάμεσα σε δύο προτάσεις.",
+    "formation": "(是)……，还是……",
+    "notes": [
+      "还是 είναι το ερωτηματικό «ή». Μια δήλωση χρησιμοποιεί 或者."
+    ],
+    "examples": [
+      {
+        "zh": "你是喝茶，还是喝水？",
+        "pinyin": "Nǐ shì hē chá, háishi hē shuǐ?",
+        "translation": "Θα πάρεις τσάι, ή νερό;"
+      }
+    ],
+    "related": [
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-065",
+    "no": 65,
+    "standard_no": 113,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：虽然……，但是/可是……；……，不过……",
+    "meaning": "Αντίθεση: αν και, αλλά.",
+    "formation": "虽然……，但是/可是……; ……，不过……",
+    "notes": [
+      "虽然 και 但是 μπορούν να σταθούν στην ίδια πρόταση. 不过 είναι πιο ήπιο «όμως»."
+    ],
+    "examples": [
+      {
+        "zh": "虽然下雨，不过我们还去。",
+        "pinyin": "Suīrán xià yǔ, búguò wǒmen hái qù.",
+        "translation": "Βρέχει, αλλά πάμε κιόλας."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-066",
+    "no": 66,
+    "standard_no": 114,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：如果……，就……；……的话，就……",
+    "meaning": "Υπόθεση: αν, τότε.",
+    "formation": "如果……，就……; ……的话，就……",
+    "notes": [
+      "就 εισάγει το αποτέλεσμα. 的话 μπορεί να σταθεί αντί για 如果, ή μετά από αυτό."
+    ],
+    "examples": [
+      {
+        "zh": "如果明天下雨，我就不去。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+        "translation": "Αν βρέξει αύριο, δεν θα πάω."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-067",
+    "no": 67,
+    "standard_no": 115,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "只要……，就……",
+    "meaning": "只要……就: αρκεί να ισχύει αυτό, και ακολουθεί εκείνο.",
+    "formation": "只要……，就……",
+    "notes": [
+      "只要 δίνει έναν επαρκή όρο. Αυτή η μία απαίτηση αρκεί."
+    ],
+    "examples": [
+      {
+        "zh": "只要你来，我就高兴。",
+        "pinyin": "Zhǐyào nǐ lái, wǒ jiù gāoxìng.",
+        "translation": "Αρκεί να έρθεις, και θα χαρώ."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-068",
+    "no": 68,
+    "standard_no": 116,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：因为……，所以……",
+    "meaning": "Αιτία και αποτέλεσμα, με ή χωρίς 因为……所以.",
+    "formation": "因为……，所以……",
+    "notes": [
+      "因为 είναι η αιτία και 所以 το αποτέλεσμα. Ο προφορικός λόγος συχνά κρατά μόνο το ένα."
+    ],
+    "examples": [
+      {
+        "zh": "因为很冷，所以我在家。",
+        "pinyin": "Yīnwèi hěn lěng, suǒyǐ wǒ zài jiā.",
+        "translation": "Κάνει κρύο, γι' αυτό είμαι στο σπίτι."
+      }
+    ],
+    "related": [
+      "hsk2-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-069",
+    "no": 69,
+    "standard_no": 117,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "一……就……",
+    "meaning": "一……就……: η δεύτερη πράξη ακολουθεί μόλις γίνει η πρώτη.",
+    "formation": "一 + Verb, 就 + Verb",
+    "notes": [
+      "Η πρόταση είναι συμπυκνωμένη. 就 σημαίνει «αμέσως»."
+    ],
+    "examples": [
+      {
+        "zh": "他一来就开始。",
+        "pinyin": "Tā yì lái jiù kāishǐ.",
+        "translation": "Αρχίζει τη στιγμή που φτάνει."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-070",
+    "no": 70,
+    "standard_no": 118,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "持续态",
+    "pattern": "动词+着 （1）表示状态的持续（2）表示动作的持续",
+    "meaning": "着 για κατάσταση που συνεχίζεται, ή πράξη που ακόμη διαρκεί.",
+    "formation": "Verb + 着",
+    "notes": [
+      "开, 坐, 穿 και παρόμοια ρήματα συν 着 περιγράφουν πώς είναι τα πράγματα. Ρήμα πράξης συν 着 είναι δραστηριότητα που δεν έχει τελειώσει."
+    ],
+    "examples": [
+      {
+        "zh": "他穿着大衣。",
+        "pinyin": "Tā chuān zhe dàyī.",
+        "translation": "Φοράει παλτό."
+      },
+      {
+        "zh": "他们说着话。",
+        "pinyin": "Tāmen shuō zhe huà.",
+        "translation": "Μιλούν."
+      }
+    ],
+    "related": [
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-071",
+    "no": 71,
+    "standard_no": 119,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "经历态",
+    "pattern": "用动态助词“过”表示",
+    "meaning": "过 δείχνει εμπειρία: έχει συμβεί πιο πριν.",
+    "formation": "Verb + 过",
+    "notes": [
+      "Το ζητούμενο είναι αν έχει συμβεί ποτέ, όχι ένα τελειωμένο γεγονός. Η άρνηση είναι 没……过."
+    ],
+    "examples": [
+      {
+        "zh": "你吃过中国菜吗？",
+        "pinyin": "Nǐ chī guo Zhōngguó cài ma?",
+        "translation": "Έχεις φάει ποτέ κινεζικό φαγητό;"
+      }
+    ],
+    "related": [
+      "hsk2-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-072",
+    "no": 72,
+    "standard_no": 120,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "序数表示法",
+    "meaning": "第 κάνει τακτικό.",
+    "formation": "第 + Number (+ Measure)",
+    "notes": [
+      "第一 είναι «πρώτος». Πριν από ουσιαστικό, συνήθως ακολουθεί μέτρηση: 第一个."
+    ],
+    "examples": [
+      {
+        "zh": "他是第一个。",
+        "pinyin": "Tā shì dì yí gè.",
+        "translation": "Είναι ο πρώτος."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-073",
+    "no": 73,
+    "standard_no": 121,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法1： （1）数词+多+量词（2）数词+量词+多",
+    "meaning": "多 κάνει στρογγυλό νούμερο, πριν ή μετά τη μέτρηση.",
+    "formation": "Number + 多 + Measure; Number + Measure + 多",
+    "notes": [
+      "十多个 είναι «δέκα και λίγα ακόμη». Μετά τη μέτρηση, 一个多小时 είναι «πάνω από μία ώρα»."
+    ],
+    "examples": [
+      {
+        "zh": "十多个人。",
+        "pinyin": "Shí duō gè rén.",
+        "translation": "Καμιά δωδεκαριά άτομα."
+      },
+      {
+        "zh": "一个多小时。",
+        "pinyin": "Yí gè duō xiǎoshí.",
+        "translation": "Πάνω από μία ώρα."
+      }
+    ],
+    "related": [
+      "hsk3-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-074",
+    "no": 74,
+    "standard_no": 122,
+    "level": "2",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“就”表示强调 ※“是……的”表示强调 (见【二60】“‘是......的’ 句1”和【四42 】“‘是......的’句2\")",
+    "meaning": "就 ξεχωρίζει ακριβώς αυτό.",
+    "formation": "就 + Verb; 就是",
+    "notes": [
+      "就 τονίζει ότι είναι αυτό και όχι άλλο. Η έμφαση με 是……的 είναι ξεχωριστό σχήμα."
+    ],
+    "examples": [
+      {
+        "zh": "我就要这本。",
+        "pinyin": "Wǒ jiù yào zhè běn.",
+        "translation": "Θέλω ειδικά αυτό."
+      }
+    ],
+    "related": [
+      "hsk2-060",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-075",
+    "no": 75,
+    "standard_no": 123,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“好吗/可以吗/行吗/怎么样”提问",
+    "meaning": "Ερωτήσεις-ουρές που ζητούν ναι: 好吗, 可以吗, 行吗, 怎么样.",
+    "formation": "Suggestion + 好吗/可以吗/行吗/怎么样",
+    "notes": [
+      "Η ουρά ζητά από τον ακροατή να δεχτεί ένα σχέδιο. 怎么样 ρωτά επίσης τι γνώμη έχει."
+    ],
+    "examples": [
+      {
+        "zh": "我们走吧，好吗？",
+        "pinyin": "Wǒmen zǒu ba, hǎo ma?",
+        "translation": "Πάμε, εντάξει;"
+      }
+    ],
+    "related": [
+      "hsk1-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-076",
+    "no": 76,
+    "standard_no": 124,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“什么时候、什么样、为什么、怎么样、怎样”提问",
+    "meaning": "Ερωτηματικές λέξεις για πότε, τι είδους, γιατί και πώς.",
+    "formation": "什么时候 / 什么样 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "什么样 ζητά περιγραφή. Η ερωτηματική λέξη μένει εκεί που θα στεκόταν η απάντηση."
+    ],
+    "examples": [
+      {
+        "zh": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "translation": "Πότε έρχεσαι;"
+      },
+      {
+        "zh": "什么样的书？",
+        "pinyin": "Shénme yàng de shū?",
+        "translation": "Τι είδους βιβλίο;"
+      }
+    ],
+    "related": [
+      "hsk2-005",
+      "hsk1-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-077",
+    "no": 77,
+    "standard_no": 125,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+    "meaning": "Ουσιαστικό ή αντωνυμία συν 呢: «και τι γίνεται με...;»",
+    "formation": "Pronoun or Noun + 呢",
+    "notes": [
+      "呢 στρέφει την προηγούμενη ερώτηση σε νέο θέμα. Τα υπόλοιπα μένουν ανείπωτα."
+    ],
+    "examples": [
+      {
+        "zh": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "translation": "Είμαι καλά. Εσύ;"
+      }
+    ],
+    "related": [
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-078",
+    "no": 78,
+    "standard_no": 126,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“是不是”提问",
+    "meaning": "是不是 ζητά επιβεβαίωση.",
+    "formation": "是不是 + Predicate; Subject + 是不是 + Predicate",
+    "notes": [
+      "Είναι η θετική-αρνητική ερώτηση πάνω στο 是. Ο ομιλητής συχνά περιμένει συμφωνία."
+    ],
+    "examples": [
+      {
+        "zh": "你是不是学生？",
+        "pinyin": "Nǐ shì bu shì xuéshēng?",
+        "translation": "Είσαι μαθητής, έτσι;"
+      }
+    ],
+    "related": [
+      "hsk1-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-079",
+    "no": 79,
+    "standard_no": 127,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“吧”提问",
+    "meaning": "吧 κάνει μια δήλωση εικασία που ζητά επιβεβαίωση.",
+    "formation": "Statement + 吧",
+    "notes": [
+      "Αυτό δεν είναι παρότρυνση. Ο ομιλητής είναι αρκετά σίγουρος και θέλει ένα ναι."
+    ],
+    "examples": [
+      {
+        "zh": "你是老师吧？",
+        "pinyin": "Nǐ shì lǎoshī ba?",
+        "translation": "Δάσκαλος είσαι, έτσι;"
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-080",
+    "no": 80,
+    "standard_no": 128,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "该……了",
+    "meaning": "该……了: είναι ώρα να.",
+    "formation": "该 + Verb + 了",
+    "notes": [
+      "了 λέει ότι η στιγμή έφτασε. 该 εδώ είναι κοντά στο «πρέπει»."
+    ],
+    "examples": [
+      {
+        "zh": "该走了。",
+        "pinyin": "Gāi zǒu le.",
+        "translation": "Είναι ώρα να φύγουμε."
+      }
+    ],
+    "related": [
+      "hsk2-002",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-081",
+    "no": 81,
+    "standard_no": 129,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要/快要/就要……了",
+    "meaning": "要, 快要 ή 就要, συν 了: πρόκειται να συμβεί.",
+    "formation": "要/快要/就要 + Verb + 了",
+    "notes": [
+      "Το 了 είναι υποχρεωτικό. 快要 και 就要 είναι πιο άμεσα από το 要 μόνο του."
+    ],
+    "examples": [
+      {
+        "zh": "要下雨了。",
+        "pinyin": "Yào xià yǔ le.",
+        "translation": "Πρόκειται να βρέξει."
+      },
+      {
+        "zh": "车就要来了。",
+        "pinyin": "Chē jiù yào lái le.",
+        "translation": "Το λεωφορείο πρόκειται να έρθει."
+      }
+    ],
+    "related": [
+      "hsk1-003",
+      "hsk1-040"
+    ],
+    "review": "original"
+  }
+]
