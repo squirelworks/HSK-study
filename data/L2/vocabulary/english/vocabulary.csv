@@ -1,0 +1,773 @@
+no,hanzi,pinyin,pos,gloss
+1,啊,a,Aux,mood particle
+2,爱情,àiqíng,N,romantic love
+3,爱人,àiren,N,spouse
+4,安静,ānjìng,Adj/V,quiet; to quiet down
+5,安全,ānquán,Adj/N,safe; safety
+6,白色,báisè,N,the color white
+7,班长,bānzhǎng,N,class monitor
+8,办,bàn,V,to handle
+9,办法,bànfǎ,N,a way
+10,办公室,bàngōngshì,N,office
+11,半夜,bànyè,N,midnight
+12,帮助,bāngzhù,V,to help
+13,饱,bǎo,Adj,full from eating
+14,报名,bàomíng,,to sign up
+15,报纸,bàozhǐ,N,newspaper
+16,北方,běifāng,N,the north
+17,背,bèi,V,to recite from memory
+18,比如,bǐrú,V,for example
+19,比如说,bǐrú shuō,,for instance
+20,笔,bǐ,N/M,pen; a sum of money
+21,笔记,bǐjì,N,notes
+22,笔记本,bǐjìběn,N,notebook
+23,必须,bìxū,Adv,must
+24,边,biān,N,side or edge
+25,变,biàn,V,to change
+26,变成,biànchéng,,to turn into
+27,遍,biàn,M,a full repetition
+28,表,biǎo,N,watch or chart
+29,表示,biǎoshì,V/N,to express; an expression
+30,不错,bùcuò,Adj,pretty good
+31,不但,bùdàn,Conj,not only
+32,不够,bùgòu,V/Adv,not enough
+33,不过,bùguò,Conj,however
+34,不太,bù tài,,not very
+35,不要,bùyào,Adv,do not
+36,不好意思,bù hǎoyìsi,,sorry or embarrassed
+37,不久,bùjiǔ,Adj,soon
+38,不满,bùmǎn,Adj,displeased
+39,不如,bùrú,V,not as good as
+40,不少,bù shǎo,,quite a few
+41,不同,bù tóng,,different
+42,不行,bùxíng,V/Adj,no good
+43,不一定,bùyīdìng,Adv,not necessarily
+44,不一会儿,bù yīhuìr,,in a short while
+45,部分,bùfen,N,a part
+46,才,cái,Adv,not until
+47,菜单,càidān,N,menu
+48,参观,cānguān,V,to visit and look around
+49,参加,cānjiā,V,to take part
+50,草,cǎo,N,grass
+51,草地,cǎodì,N,lawn
+52,层,céng,M,floor or layer
+53,查,chá,V,to look up
+54,差不多,chàbuduō,Adj/Adv,nearly the same
+55,长,cháng,Adj,long
+56,常见,cháng jiàn,,commonly seen
+57,常用,cháng yòng,,commonly used
+58,场,chǎng,M,a round of an event
+59,超过,chāoguò,V,to surpass
+60,超市,chāoshì,N,supermarket
+61,车辆,chēliàng,N,vehicles
+62,称1,chēng,V,to call by a name
+63,成,chéng,V,to succeed or become
+64,成绩,chéngjì,N,score or result
+65,成为,chéngwéi,V,to become
+66,重复,chóngfù,V,to repeat
+67,重新,chóngxīn,Adv,again from the start
+68,出发,chūfā,V,to set off
+69,出国,chūguó,,to go abroad
+70,出口,chūkǒu,N,exit
+71,出门,chūmén,,to go out
+72,出生,chūshēng,V,to be born
+73,出现,chūxiàn,V,to appear
+74,出院,chūyuàn,,to leave the hospital
+75,出租,chūzū,V,to rent out
+76,出租车,chūzūchē,N,taxi
+77,船,chuán,N,boat
+78,吹,chuī,V,to blow
+79,春节,Chūnjié,N,Spring Festival
+80,春天,chūntiān,N,spring
+81,词,cí,N,word
+82,词典,cídiǎn,N,word dictionary
+83,词语,cíyǔ,N,word or phrase
+84,从小,cóngxiǎo,Adv,from childhood
+85,答应,dāying,V,to agree or promise
+86,打工,dǎgōng,,to work a paid job
+87,打算,dǎsuàn,V/N,to intend; an intention
+88,打印,dǎyìn,V,to print
+89,大部分,dàbùfen,N,the greater part
+90,大大,dàdà,Adv,greatly
+91,大多数,dàduōshù,N,the great majority
+92,大海,dàhǎi,N,the sea
+93,大家,dàjiā,Pron,everyone
+94,大量,dàliàng,Adj,in great quantity
+95,大门,dàmén,N,main door
+96,大人,dàren,N,grown-up
+97,大声,dà shēng,,in a loud voice
+98,大小,dàxiǎo,N,size
+99,大衣,dàyī,N,overcoat
+100,大自然,dàzìrán,N,nature
+101,带,dài,V,to bring along
+102,带来,dàilái,,to bring here
+103,单位,dānwèi,N,workplace or unit
+104,但,dàn,Conj,but
+105,但是,dànshì,Conj,but
+106,蛋,dàn,N,egg
+107,当,dāng,V/Prep,to serve as; when
+108,当时,dāngshí,N,at that time
+109,倒,dǎo,V,to fall over
+110,到处,dàochù,Adv,everywhere
+111,倒,dào,V,to pour
+112,道,dào,M,"a dish, question, or order"
+113,道理,dàolǐ,N,principle
+114,道路,dàolù,N,road
+115,得,dé,V,to get
+116,得出,déchū,,to come to a result
+117,的话,dehuà,Aux,conditional particle
+118,得,de,Aux,marker before a complement
+119,灯,dēng,N,lamp
+120,等,děng,Aux/N,and so on; a grade
+121,等到,děngdào,Prep,by the time
+122,等于,děngyú,V,to be equal to
+123,低,dī,Adj/V,low; to lower
+124,地球,dìqiú,N,the earth
+125,地铁,dìtiě,N,subway
+126,地铁站,dìtiězhàn,N,subway station
+127,点头,diǎntóu,,to nod
+128,店,diàn,N,shop
+129,掉,diào,V,to fall or lose
+130,东北,dōngběi,N,northeast
+131,东方,dōngfāng,N,the east
+132,东南,dōngnán,N,southeast
+133,冬天,dōngtiān,N,winter
+134,懂,dǒng,V,to understand
+135,懂得,dǒngde,V,to know the meaning
+136,动物,dòngwù,N,animal
+137,动物园,dòngwùyuán,N,zoo
+138,读音,dúyīn,N,pronunciation
+139,度,dù,N/M,degree
+140,短,duǎn,Adj,short
+141,短信,duǎnxìn,N,text message
+142,段,duàn,M,a section
+143,队,duì,N,team
+144,队长,duìzhǎng,N,team leader
+145,对,duì,Prep/V,toward; to face
+146,对话,duìhuà,V/N,to converse; a dialogue
+147,对面,duìmiàn,N,the opposite side
+148,多,duō,Adv,to what degree
+149,多久,duōjiǔ,Pron,how long
+150,多么,duōme,Adv,how very
+151,多数,duōshù,N,the majority
+152,多云,duōyún,N,cloudy weather
+153,而且,érqiě,Conj,and also
+154,发,fā,V,to send out
+155,发现,fāxiàn,V/N,to discover; a discovery
+156,饭馆,fànguǎn,N,restaurant
+157,方便,fāngbiàn,Adj,convenient
+158,方便面,fāngbiànmiàn,N,instant noodles
+159,方法,fāngfǎ,N,method
+160,方面,fāngmiàn,N,aspect
+161,方向,fāngxiàng,N,direction
+162,放下,fàngxia,,to put down
+163,放心,fàngxīn,,to feel relieved
+164,分,fēn,V,to divide
+165,分开,fēnkāi,,to separate
+166,分数,fēnshù,N,score
+167,分钟,fēnzhōng,M,minute
+168,份,fèn,M,a portion or copy
+169,封,fēng,M,a piece of mail
+170,服务,fúwù,V,to serve
+171,复习,fùxí,V,to review
+172,该,gāi,V,"should, or one's turn"
+173,改,gǎi,V,to alter
+174,改变,gǎibiàn,V/N,to change; a change
+175,干杯,gānbēi,,to drink a toast
+176,感到,gǎndào,V,to feel
+177,感动,gǎndòng,Adj/V,touched; to touch emotionally
+178,感觉,gǎnjué,V/N,to feel; a feeling
+179,感谢,gǎnxiè,V,to thank
+180,干活儿,gànhuór,,to do tasks
+181,刚,gāng,Adv,just
+182,刚才,gāngcái,N,just now
+183,刚刚,gānggāng,Adv,only just
+184,高级,gāojí,Adj,advanced
+185,高中,gāozhōng,N,senior high school
+186,个子,gèzi,N,body height
+187,更,gèng,Adv,even more
+188,公共汽车,gōnggòng qìchē,,public bus
+189,公交车,gōngjiāochē,N,bus
+190,公斤,gōngjīn,M,kilogram
+191,公里,gōnglǐ,M,kilometer
+192,公路,gōnglù,N,highway
+193,公平,gōngpíng,Adj,fair
+194,公司,gōngsī,N,company
+195,公园,gōngyuán,N,park
+196,狗,gǒu,N,dog
+197,够,gòu,V/Adv,enough
+198,故事,gùshi,N,story
+199,故意,gùyì,Adv,on purpose
+200,顾客,gùkè,N,customer
+201,关机,guānjī,,to switch off
+202,关心,guānxīn,V,to care about
+203,观点,guāndiǎn,N,point of view
+204,广场,guǎngchǎng,N,public square
+205,广告,guǎnggào,N,advertisement
+206,国际,guójì,N,international
+207,过来,guòlái,V,to come over
+208,过年,guònián,,to spend the New Year
+209,过去,guòqù,V,to go over
+210,过,guo,Aux,experience marker
+211,海,hǎi,N,sea
+212,海边,hǎi biān,,seaside
+213,喊,hǎn,V,to call out
+214,好,hǎo,Adv,very
+215,好处,hǎochù,N,advantage
+216,好多,hǎoduō,Num,a lot
+217,好久,hǎojiǔ,Adj,a long time
+218,好人,hǎorén,N,good person
+219,好事,hǎoshì,N,good thing
+220,好像,hǎoxiàng,Adv/V,seemingly; to seem
+221,合适,héshì,Adj,suitable
+222,河,hé,N,river
+223,黑,hēi,Adj,black
+224,黑板,hēibǎn,N,blackboard
+225,黑色,hēisè,N,the color black
+226,红,hóng,Adj,red
+227,红色,hóngsè,N,the color red
+228,后来,hòulái,N,afterwards
+229,忽然,hūrán,Adv,suddenly
+230,湖,hú,N,lake
+231,护照,hùzhào,N,passport
+232,花,huā,V,to spend
+233,花园,huāyuán,N,garden
+234,画,huà,V,to draw
+235,画家,huàjiā,N,painter
+236,画儿,huàr,N,picture
+237,坏处,huàichù,N,disadvantage
+238,坏人,huàirén,N,bad person
+239,欢迎,huānyíng,V,to welcome
+240,换,huàn,V,to exchange
+241,黄,huáng,Adj,yellow
+242,黄色,huángsè,N,the color yellow
+243,回,huí,M,an occurrence
+244,回国,huí guó,,to return to one's country
+245,会,huì,N,meeting
+246,活动,huódòng,V/N,to be active; an activity
+247,或,huò,Conj,or
+248,或者,huòzhě,Conj,or
+249,机会,jīhuì,N,opportunity
+250,鸡,jī,N,chicken
+251,级,jí,N,grade or rank
+252,急,jí,Adj,anxious or urgent
+253,计划,jìhuà,N/V,a plan; to plan
+254,计算机,jìsuànjī,N,computer
+255,加,jiā,V,to add
+256,加油,jiāyóu,,to cheer on; to refuel
+257,家（科学家）,jiā (kēxuéjiā),Suffix,suffix for an expert
+258,家庭,jiātíng,N,family
+259,家长,jiāzhǎng,N,parent
+260,假,jiǎ,Adj,fake
+261,假期,jiàqī,N,vacation
+262,检查,jiǎnchá,V/N,to inspect; an inspection
+263,见到,jiàndào,,to see
+264,见过,jiànguo,,to have seen
+265,件,jiàn,M,an item
+266,健康,jiànkāng,Adj/N,healthy; health
+267,讲,jiǎng,V,to tell
+268,讲话,jiǎnghuà,,to give a talk
+269,交,jiāo,V,to hand over
+270,交给,jiāo gěi,,to hand over to
+271,交朋友,jiāo péngyou,,to make friends
+272,交通,jiāotōng,N,traffic
+273,角,jiǎo,M/N,a tenth of a yuan; a corner
+274,角度,jiǎodù,N,angle or viewpoint
+275,饺子,jiǎozi,N,dumpling
+276,脚,jiǎo,N,foot
+277,叫作,jiàozuò,V,to be called
+278,教师,jiàoshī,N,teacher
+279,教室,jiàoshì,N,classroom
+280,教学,jiàoxué,N,teaching
+281,教育,jiàoyù,V/N,to educate; education
+282,接,jiē,V,to meet or catch
+283,接到,jiēdào,,to receive
+284,接受,jiēshòu,V,to accept
+285,接下来,jiē xiàlái,,next
+286,接着,jiēzhe,V/Adv,to continue; then
+287,街,jiē,N,street
+288,节,jié,N/M,festival; a class period
+289,节目,jiémù,N,program
+290,节日,jiérì,N,holiday
+291,结果,jiéguǒ,N/Conj,result; as a result
+292,借,jiè,V,to borrow or lend
+293,斤,jīn,M,half a kilogram
+294,今后,jīnhòu,N,from now on
+295,进入,jìnrù,V,to enter
+296,进行,jìnxíng,V,to carry out
+297,近,jìn,Adj,near
+298,经常,jīngcháng,Adv,often
+299,经过,jīngguò,V/N,to pass through; a course
+300,经理,jīnglǐ,N,manager
+301,酒,jiǔ,N,alcohol
+302,酒店,jiǔdiàn,N,hotel
+303,就要,jiùyào,Adv,about to
+304,举,jǔ,V,to lift
+305,举手,jǔshǒu,V,to put up a hand
+306,举行,jǔxíng,V,to hold an event
+307,句,jù,M,a sentence
+308,句子,jùzi,N,sentence
+309,卡,kǎ,N,card
+310,开机,kāijī,,to switch on
+311,开心,kāixīn,Adj/V,happy; to feel happy
+312,开学,kāixué,,to start the school term
+313,看法,kànfǎ,N,opinion
+314,考生,kǎoshēng,N,test candidate
+315,靠,kào,V,to lean or rely
+316,科,kē,N,field of study
+317,科学,kēxué,N/Adj,science; scientific
+318,可爱,kě'ài,Adj,cute
+319,可能,kěnéng,V/Adj/N,may; possible; possibility
+320,可怕,kěpà,Adj,frightening
+321,可是,kěshì,Conj,but
+322,可以,kěyǐ,V,may
+323,克,kè,M,gram
+324,刻,kè,M,a quarter of an hour
+325,客人,kèrén,N,guest
+326,课堂,kètáng,N,class
+327,空气,kōngqì,N,air
+328,哭,kū,V,to cry
+329,快餐,kuàicān,N,fast food
+330,快点儿,kuài diǎnr,,hurry up
+331,快乐,kuàilè,Adj,happy
+332,快要,kuàiyào,Adv,about to
+333,筷子,kuàizi,N,chopsticks
+334,拉,lā,V,to pull
+335,来自,láizì,V,to come from
+336,蓝,lán,Adj,blue
+337,蓝色,lánsè,N,the color blue
+338,篮球,lánqiú,N,basketball
+339,老,lǎo,Adv,always
+340,老（老王）,lǎo (Lǎo Wáng),Prefix,familiar prefix before a surname
+341,老年,lǎonián,N,old age
+342,老朋友,lǎo péngyou,,old friend
+343,老是,lǎoshì,Adv,always
+344,离,lí,V/Prep,distant from
+345,离开,líkāi,,to leave
+346,礼物,lǐwù,N,gift
+347,里头,lǐtou,N,inside
+348,理想,lǐxiǎng,N,ideal
+349,例如,lìrú,V,for example
+350,例子,lìzi,N,example
+351,脸,liǎn,N,face
+352,练,liàn,V,to practice
+353,练习,liànxí,V/N,to practice; an exercise
+354,凉,liáng,Adj,cool
+355,凉快,liángkuai,Adj,pleasantly cool
+356,两,liǎng,M,small Chinese weight unit
+357,亮,liàng,Adj/V,bright; to shine
+358,辆,liàng,M,a vehicle
+359,零下,líng xià,,below zero
+360,留,liú,V,to keep or stay
+361,留下,liúxia,,to leave behind
+362,留学生,liúxuéshēng,N,student studying abroad
+363,流,liú,V,to flow
+364,流利,liúlì,Adj,fluent
+365,流行,liúxíng,V/Adj,to be popular; popular
+366,路边,lù biān,,roadside
+367,旅客,lǚkè,N,traveler
+368,旅行,lǚxíng,V,to travel
+369,旅游,lǚyóu,V,to tour
+370,绿,lǜ,Adj,green
+371,绿色,lǜsè,N,the color green
+372,卖,mài,V,to sell
+373,满,mǎn,Adj,full
+374,满意,mǎnyì,V,to be satisfied
+375,猫,māo,N,cat
+376,米,mǐ,M,meter
+377,面1,miàn,N/M,flour or noodles; flat things
+378,面2,miàn,N,face or surface
+379,面前,miànqián,N,in front of
+380,名,míng,N/M,name; a place in rank
+381,名称,míngchēng,N,the name of a thing
+382,名单,míngdān,N,list of names
+383,明星,míngxīng,N,celebrity
+384,目的,mùdì,N,purpose
+385,拿出,náchū,,to take out
+386,拿到,nádào,,to get hold of
+387,那,nà,Conj,in that case
+388,那会儿,nàhuìr,Pron,back then
+389,那么,nàme,Pron,so
+390,那时候|那时,nà shíhou|nà shí,,at that time
+391,那样,nàyàng,Pron,that way
+392,南方,nánfāng,N,the south
+393,难过,nánguò,Adj,sad
+394,难看,nánkàn,Adj,ugly
+395,难受,nánshòu,Adj,unwell
+396,难题,nántí,N,a hard problem
+397,难听,nántīng,Adj,unpleasant to hear
+398,能够,nénggòu,V,to be able to
+399,年级,niánjí,N,grade in school
+400,年轻,niánqīng,Adj,young
+401,鸟,niǎo,N,bird
+402,弄,nòng,V,to handle
+403,努力,nǔlì,Adj,hardworking
+404,爬,pá,V,to climb or crawl
+405,爬山,pá shān,,to climb a mountain
+406,怕,pà,V,to fear
+407,排,pái,N/M,a row
+408,排队,páiduì,,to line up
+409,排球,páiqiú,N,volleyball
+410,碰,pèng,V,to bump into
+411,碰到,pèngdào,,to run into
+412,碰见,pèngjiàn,,to meet by chance
+413,篇,piān,M,a piece of writing
+414,便宜,piányi,Adj/N,cheap; a small advantage
+415,片,piàn,M,a slice
+416,漂亮,piàoliang,Adj,pretty
+417,平,píng,Adj,flat
+418,平安,píng'ān,Adj,safe and sound
+419,平常,píngcháng,N/Adj,ordinary times; ordinary
+420,平等,píngděng,Adj,equal
+421,平时,píngshí,N,usual times
+422,瓶,píng,N/M,bottle
+423,瓶子,píngzi,N,bottle
+424,普通,pǔtōng,Adj,ordinary
+425,普通话,pǔtōnghuà,N,Mandarin
+426,其他,qítā,Pron,the others
+427,其中,qízhōng,N,among them
+428,骑,qí,V,to ride
+429,骑车,qí chē,,to ride a bike
+430,起飞,qǐfēi,V,to take off
+431,气,qì,V/N,to anger; air or temper
+432,气温,qìwēn,N,air temperature
+433,千,qiān,Num,thousand
+434,千克,qiānkè,M,kilogram
+435,前年,qiánnián,N,the year before last
+436,墙,qiáng,N,wall
+437,青年,qīngnián,N,youth
+438,青少年,qīng-shàonián,N,adolescents
+439,轻,qīng,Adj,light
+440,清楚,qīngchu,Adj,clear
+441,晴,qíng,Adj,sunny
+442,晴天,qíngtiān,N,a sunny day
+443,请客,qǐngkè,,to treat someone to a meal
+444,请求,qǐngqiú,V/N,to request; a request
+445,秋天,qiūtiān,N,autumn
+446,求,qiú,V,to seek
+447,球场,qiúchǎng,N,sports ground
+448,球队,qiúduì,N,sports team
+449,球鞋,qiúxié,N,sports shoes
+450,取,qǔ,V,to fetch
+451,取得,qǔdé,V,to obtain
+452,全,quán,Adv/Adj,entirely; whole
+453,全部,quánbù,N,the whole
+454,全国,quánguó,N,the whole country
+455,全家,quánjiā,N,the whole family
+456,全年,quánnián,N,the whole year
+457,全身,quánshēn,N,the whole body
+458,全体,quántǐ,N,all the members
+459,然后,ránhòu,Conj,then
+460,让,ràng,V/Prep,to let; by
+461,热情,rèqíng,N/Adj,warmth; warm
+462,人口,rénkǒu,N,population
+463,人们,rénmen,N,people
+464,人数,rénshù,N,number of people
+465,认为,rènwéi,V,to consider
+466,日报,rìbào,N,daily newspaper
+467,日子,rìzi,N,"a day, or daily life"
+468,如果,rúguǒ,Conj,if
+469,入口,rùkǒu,N,entrance
+470,商量,shāngliang,V,to talk over
+471,商人,shāngrén,N,merchant
+472,上周,shàng zhōu,,last week
+473,少数,shǎoshù,N,a small number
+474,少年,shàonián,N,youngster
+475,身边,shēnbiān,N,at one's side
+476,什么样,shénmeyàng,Pron,what kind
+477,生,shēng,V,to give birth or grow
+478,生词,shēngcí,N,new word
+479,生活,shēnghuó,N/V,life; to live
+480,声音,shēngyīn,N,sound or voice
+481,省,shěng,N,province
+482,省,shěng,V,to economize
+483,十分,shífēn,Adv,extremely
+484,实际,shíjì,N/Adj,reality; real
+485,实习,shíxí,V/N,to practice a job; job practice
+486,实现,shíxiàn,V,to achieve
+487,实在,shízài,Adv,really
+488,实在,shízai,Adj,honest
+489,食物,shíwù,N,food
+490,使用,shǐyòng,V,to use
+491,市,shì,N,city
+492,市长,shìzhǎng,N,mayor
+493,事情,shìqing,N,matter
+494,收,shōu,V,to collect
+495,收到,shōudào,,to get what was sent
+496,收入,shōurù,V/N,to take in; income
+497,手表,shǒubiǎo,N,wristwatch
+498,受到,shòudào,,to undergo
+499,舒服,shūfu,Adj,comfortable
+500,熟,shú/shóu,Adj,"ripe, cooked, or familiar"
+501,数,shǔ,V,to count
+502,数字,shùzì,N,numeral
+503,水平,shuǐpíng,N,level of ability
+504,顺利,shùnlì,Adj,going smoothly
+505,说明,shuōmíng,V/N,to explain; an explanation
+506,司机,sījī,N,driver
+507,送到,sòngdào,,to deliver to
+508,送给,sòng gěi,,to give to
+509,算,suàn,V,to reckon
+510,虽然,suīrán,Conj,although
+511,随便,suíbiàn,Adj,as one pleases
+512,随时,suíshí,Adv,at any time
+513,所以,suǒyǐ,Conj,so
+514,所有,suǒyǒu,Adj,all
+515,它,tā,Pron,it
+516,它们,tāmen,Pron,"they, for animals or things"
+517,太太,tàitai,N,wife
+518,太阳,tàiyáng,N,the sun
+519,态度,tàidù,N,attitude
+520,讨论,tǎolùn,V,to discuss
+521,套,tào,M,a set
+522,特别,tèbié,Adj/Adv,special; especially
+523,特点,tèdiǎn,N,feature
+524,疼,téng,V,to hurt or dote on
+525,提,tí,V,to lift or mention
+526,提出,tíchū,,to put forward
+527,提到,tídào,,to mention
+528,提高,tígāo,,to improve
+529,题,tí,N,topic or test item
+530,体育,tǐyù,N,sports
+531,体育场,tǐyùchǎng,N,stadium
+532,体育馆,tǐyùguǎn,N,sports hall
+533,天上,tiānshàng,N,in the sky
+534,条,tiáo,M,a long thing
+535,条件,tiáojiàn,N,condition
+536,听讲,tīngjiǎng,,to listen to a lesson
+537,听说,tīngshuō,V,to hear that
+538,停,tíng,V,to stop
+539,停车,tíngchē,,to park
+540,停车场,tíngchēchǎng,N,parking lot
+541,挺,tǐng,Adv,quite
+542,挺好,tǐng hǎo,,quite good
+543,通,tōng,V/Adj,to get through; open
+544,通过,tōngguò,Prep/V,by means of; to pass
+545,通知,tōngzhī,V/N,to notify; a notice
+546,同时,tóngshí,Conj/N,at the same time
+547,同事,tóngshì,N,colleague
+548,同样,tóngyàng,Adj/Conj,the same; likewise
+549,头,tóu,N/M,head; an animal
+550,头（里头）,tou (lǐtou),Suffix,noun suffix
+551,头发,tóufa,N,hair
+552,图片,túpiàn,N,an image
+553,推,tuī,V,to push
+554,腿,tuǐ,N,leg
+555,外地,wàidì,N,out of town
+556,外卖,wàimài,N/V,takeout; to sell takeout
+557,完,wán,V,to finish
+558,完成,wánchéng,,to complete
+559,完全,wánquán,Adj/Adv,complete; completely
+560,晚安,wǎn'ān,V,good night
+561,晚报,wǎnbào,N,evening newspaper
+562,晚餐,wǎncān,N,dinner
+563,晚会,wǎnhuì,N,evening party
+564,碗,wǎn,N,bowl
+565,万,wàn,Num,ten thousand
+566,网,wǎng,N,net or the web
+567,网球,wǎngqiú,N,tennis
+568,网站,wǎngzhàn,N,website
+569,往,wǎng,V/Prep,to head toward
+570,为,wèi,Prep,for the sake of
+571,为什么,wèi shénme,,why
+572,位,wèi,M,"a person, politely"
+573,味道,wèidào,N,taste or smell
+574,喂,wèi,Intj,hey or hello
+575,温度,wēndù,N,temperature
+576,闻,wén,V,to smell
+577,问路,wènlù,V,to ask the way
+578,问题,wèntí,N,question or problem
+579,午餐,wǔcān,N,lunch
+580,午睡,wǔshuì,N/V,a midday nap; to nap at midday
+581,西北,xīběi,N,northwest
+582,西餐,xīcān,N,Western food
+583,西方,xīfāng,N,the West
+584,西南,xīnán,N,southwest
+585,西医,xīyī,N,Western medicine
+586,习惯,xíguàn,N/V,a habit; to be used to
+587,洗衣机,xǐyījī,N,washing machine
+588,洗澡,xǐzǎo,,to wash oneself
+589,下,xià,M,a brief action
+590,下雪,xià xuě,,to snow
+591,下周,xià zhōu,,next week
+592,夏天,xiàtiān,N,summer
+593,相同,xiāngtóng,Adj,the same
+594,相信,xiāngxìn,V,to believe
+595,响,xiǎng,Adj,loud
+596,想到,xiǎngdào,,to think of
+597,想法,xiǎngfǎ,N,idea
+598,想起,xiǎngqǐ,,to recall
+599,向,xiàng,Prep/V,toward; to face
+600,相机,xiàngjī,N,camera
+601,像,xiàng,V,to resemble
+602,小（小王）,xiǎo (Xiǎo Wáng),Prefix,young prefix before a surname
+603,小声,xiǎo shēng,,in a low voice
+604,小时候,xiǎoshíhou,N,in childhood
+605,小说,xiǎoshuō,N,novel
+606,小心,xiǎoxīn,Adj/V,careful; to be careful
+607,小组,xiǎozǔ,N,small group
+608,校园,xiàoyuán,N,campus
+609,校长,xiàozhǎng,N,head of a school
+610,笑话,xiàohua,V,to laugh at
+611,笑话儿,xiàohuar,N,joke
+612,鞋,xié,N,shoe
+613,心里,xīnlǐ,N,in the mind
+614,心情,xīnqíng,N,mood
+615,心中,xīnzhōng,N,in the heart
+616,新闻,xīnwén,N,news
+617,信,xìn,N,letter
+618,信号,xìnhào,N,signal
+619,信息,xìnxī,N,information
+620,信心,xìnxīn,N,confidence
+621,信用卡,xìnyòngkǎ,N,credit card
+622,星星,xīngxing,N,star
+623,行动,xíngdòng,V/N,to act; an action
+624,行人,xíngrén,N,pedestrian
+625,行为,xíngwéi,N,behavior
+626,姓,xìng,N/V,a surname; to be surnamed
+627,姓名,xìngmíng,N,full name
+628,休假,xiūjià,,to take leave
+629,许多,xǔduō,Num,many
+630,选,xuǎn,V,to choose
+631,学期,xuéqī,N,school term
+632,雪,xuě,N,snow
+633,颜色,yánsè,N,color
+634,眼,yǎn,N/M,eye; a glance
+635,眼睛,yǎnjing,N,eye
+636,养,yǎng,V,to raise or keep
+637,样子,yàngzi,N,look or manner
+638,要求,yāoqiú,V/N,to require; a requirement
+639,药,yào,N,medicine
+640,药店,yàodiàn,N,pharmacy
+641,药片,yàopiàn,N,pill
+642,药水,yàoshuǐ,N,liquid medicine
+643,也许,yěxǔ,Adv,perhaps
+644,夜,yè,N,night
+645,夜里,yèlǐ,N,at night
+646,一部分,yī bùfen,,a portion
+647,一定,yīdìng,Adj/Adv,certain; certainly
+648,一共,yīgòng,Adv,in total
+649,一会儿,yīhuìr,Adv,a little while
+650,一路平安,yīlù-píng'ān,,have a safe trip
+651,一路顺风,yīlù-shùnfēng,,have a smooth trip
+652,已经,yǐjīng,Adv,already
+653,以后,yǐhòu,N,after
+654,以前,yǐqián,N,before
+655,以上,yǐshàng,N,above
+656,以外,yǐwài,N,apart from
+657,以为,yǐwéi,V,to assume
+658,以下,yǐxià,N,below
+659,椅子,yǐzi,N,chair
+660,一般,yībān,Adj,ordinary
+661,一点点,yī diǎndiǎn,,a little bit
+662,一生,yīshēng,N,a lifetime
+663,一直,yīzhí,Adv,the whole time
+664,亿,yì,Num,a hundred million
+665,意见,yìjiàn,N,a view or suggestion
+666,意思,yìsi,N,meaning
+667,因为,yīnwèi,Conj/Prep,because
+668,阴,yīn,Adj,overcast
+669,阴天,yīntiān,N,an overcast day
+670,音节,yīnjié,N,syllable
+671,音乐,yīnyuè,N,music
+672,音乐会,yīnyuèhuì,N,concert
+673,银行,yínháng,N,bank
+674,银行卡,yínhángkǎ,N,bank card
+675,应该,yīnggāi,V,ought to
+676,英文,Yīngwén,N,written English
+677,英语,Yīngyǔ,N,English
+678,影片,yǐngpiàn,N,film
+679,影响,yǐngxiǎng,V/N,to affect; an effect
+680,永远,yǒngyuǎn,Adv,forever
+681,油,yóu,N,oil
+682,游客,yóukè,N,tourist
+683,友好,yǒuhǎo,Adj,friendly
+684,有空儿,yǒukòngr,V,to be free
+685,有人,yǒu rén,,someone
+686,有（一）点儿,yǒu(yī)diǎnr,Adv,slightly
+687,有意思,yǒu yìsi,,interesting
+688,又,yòu,Adv,again or both
+689,鱼,yú,N,fish
+690,语言,yǔyán,N,language
+691,原来,yuánlái,Adj/Adv,original; as it turns out
+692,原因,yuányīn,N,cause
+693,院,yuàn,N,courtyard or institute
+694,院长,yuànzhǎng,N,head of a hospital or college
+695,院子,yuànzi,N,courtyard
+696,愿意,yuànyì,V,to be willing
+697,月份,yuèfèn,N,month
+698,月亮,yuèliang,N,the moon
+699,越,yuè,Adv,the more
+700,越来越,yuè lái yuè,,more and more
+701,云,yún,N,cloud
+702,运动,yùndòng,V/N,to exercise; exercise
+703,咱,zán,Pron,"we, including you"
+704,咱们,zánmen,Pron,"we, including you"
+705,脏,zāng,Adj,dirty
+706,早餐,zǎocān,N,breakfast
+707,早晨,zǎochen,N,early morning
+708,早就,zǎo jiù,,long since
+709,怎么办,zěnme bàn,,what to do
+710,怎么样,zěnmeyàng,Pron,how about it
+711,怎样,zěnyàng,Pron,in what way
+712,占,zhàn,V,to take up
+713,站,zhàn,V,to stand
+714,站住,zhànzhù,,to halt
+715,长,zhǎng,V,to grow
+716,长大,zhǎngdà,,to grow up
+717,找出,zhǎochū,,to find
+718,照顾,zhàogù,V,to look after
+719,照片,zhàopiàn,N,photo
+720,照相,zhàoxiàng,,to take a photo
+721,这么,zhème,Pron,so
+722,这时候|这时,zhè shíhou|zhè shí,,at this time
+723,这样,zhèyàng,Pron,this way
+724,真正,zhēnzhèng,Adj,genuine
+725,正常,zhèngcháng,Adj,normal
+726,正好,zhènghǎo,Adj/Adv,just right; as it happens
+727,正确,zhèngquè,Adj,correct
+728,正是,zhèngshì,V,to be exactly
+729,直接,zhíjiē,Adj,direct
+730,只,zhǐ,Adv,only
+731,只能,zhǐ néng,,can only
+732,只要,zhǐyào,Conj,as long as
+733,纸,zhǐ,N,paper
+734,中餐,zhōngcān,N,Chinese food
+735,中级,zhōngjí,Adj,intermediate
+736,中年,zhōngnián,N,middle age
+737,中小学,zhōng-xiǎoxué,,primary and secondary schools
+738,中心,zhōngxīn,N,center
+739,中医,zhōngyī,N,traditional Chinese medicine
+740,重点,zhòngdiǎn,N/Adv,key point; with emphasis
+741,重视,zhòngshì,V,to take seriously
+742,周,zhōu,M,week
+743,周末,zhōumò,N,weekend
+744,周年,zhōunián,N,anniversary
+745,主人,zhǔrén,N,host or owner
+746,主要,zhǔyào,Adj,main
+747,住房,zhùfáng,N,housing
+748,住院,zhùyuàn,,to be in hospital
+749,装,zhuāng,V,to load; to pretend
+750,准确,zhǔnquè,Adj,accurate
+751,自己,zìjǐ,Pron,oneself
+752,自行车,zìxíngchē,N,bicycle
+753,自由,zìyóu,N/Adj,freedom; free
+754,字典,zìdiǎn,N,character dictionary
+755,走过,zǒuguò,,to walk past
+756,走进,zǒujìn,,to walk into
+757,走开,zǒukāi,,to walk away
+758,租,zū,V,to rent
+759,组,zǔ,V/N,to form a group; a group
+760,组成,zǔchéng,V,to make up
+761,组长,zǔzhǎng,N,group leader
+762,嘴,zuǐ,N,mouth
+763,最近,zuìjìn,N,recently
+764,作家,zuòjiā,N,writer
+765,作文,zuòwén,N,composition
+766,作业,zuòyè,N,homework
+767,作用,zuòyòng,N,effect or role
+768,座,zuò,M,a large fixed thing
+769,座位,zuòwèi,N,seat
+770,做到,zuòdào,,to manage to do
+771,做法,zuòfǎ,N,way of doing
+772,做饭,zuòfàn,,to cook a meal
