@@ -11,7 +11,7 @@ Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, cha
 | Grammar patterns | 572 points, matching the standard's table. Explainers are not written. |
 | Handwriting character lists (初等, 中等, 高等) | In. |
 | English glosses | Every level is written: 500, 772, 973, 1,000, 1,071, 1,140, and 5,636. One 7–9 gloss, 罗, is marked uncertain. |
-| Other languages | Traditional Chinese vocabulary glosses are in for every level (11,092; one uncertain, 罗). Japanese, German, Korean, Vietnamese, and Kazakh are in for L1–L6 only. Simplified Chinese explanations are in for L1–L4 only. Latin, Russian, Greek, Hindi, Arabic, and Mongolian are not in yet. None is marked complete. |
+| Other languages | Traditional Chinese and Korean vocabulary glosses are in for every level (11,092 each). Korean has no uncertain glosses. Traditional Chinese still has one, 罗. Japanese, German, Vietnamese, and Kazakh are in for L1–L6 only. Simplified Chinese explanations are in for L1–L5 only. Latin, Russian, Greek, Hindi, Arabic, and Mongolian are not in yet. None is marked complete. |
 | PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |
 
 There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
