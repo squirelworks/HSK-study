@@ -14,7 +14,13 @@ import os
 import sys
 
 LEVELS = ["L1", "L2", "L3", "L4", "L5", "L6", "L7-9"]
-VOCAB_HEADER = ["no", "hanzi", "pinyin", "pos"]
+VOCAB_HEADER = ["no", "hanzi", "traditional", "pinyin", "pos"]
+GLOSS_HEADER = VOCAB_HEADER + ["gloss"]
+LANG_FOLDERS = [
+    "english", "japanese", "german", "latin", "chinese", "chinese-traditional",
+    "korean", "russian", "vietnamese", "greek", "hindi", "arabic", "kazakh", "mongolian",
+]
+RTL_FOLDERS = {"arabic"}
 CHAR_HEADER = ["no", "hanzi"]
 HAND_HEADER = ["band", "no", "hanzi"]
 
@@ -71,18 +77,33 @@ def main():
 
     for level in LEVELS:
         vpath = os.path.join(root, level, "vocabulary", "vocabulary.csv")
-        body = check_rows(load_csv(vpath, errors) or [], VOCAB_HEADER, vpath, errors, key_cols=(0, 1, 2))
+        body = check_rows(load_csv(vpath, errors) or [], VOCAB_HEADER, vpath, errors, key_cols=(0, 1, 2, 3))
         if body is not None:
             for n, row in enumerate(body, 1):
                 if row[0] != str(n):
                     fail(errors, f"{vpath}: no {row[0]!r} at position {n}")
                     break
-                if not row[3].strip():
+                if not row[4].strip():
                     empty_pos += 1
             want = expected[level]["vocabulary"]
             if len(body) != want:
                 fail(errors, f"{vpath}: {len(body)} rows, manifest {want}")
             print(f"{level} vocabulary rows={len(body)}")
+            for folder in LANG_FOLDERS:
+                lpath = os.path.join(root, level, "vocabulary", folder, "vocabulary.csv")
+                if not os.path.exists(lpath):
+                    continue
+                lbody = check_rows(load_csv(lpath, errors) or [], GLOSS_HEADER, lpath, errors, key_cols=(0, 1, 2, 3, 5))
+                if lbody is None:
+                    continue
+                if len(lbody) != len(body):
+                    fail(errors, f"{lpath}: {len(lbody)} rows, master has {len(body)}")
+                else:
+                    for n, (src, row) in enumerate(zip(body, lbody), 2):
+                        if row[:5] != src:
+                            fail(errors, f"{lpath}:{n}: official columns differ from the master")
+                            break
+                print(f"{level} vocabulary {folder} rows={len(lbody)}")
 
         cpath = os.path.join(root, level, "characters", "characters.csv")
         cbody = check_rows(load_csv(cpath, errors) or [], CHAR_HEADER, cpath, errors, key_cols=(0, 1))
@@ -156,6 +177,13 @@ def main():
             print(f"handwriting {band} rows={len(rows)}")
             if want is not None and len(rows) != want:
                 fail(errors, f"{hpath}: {band} has {len(rows)}, manifest {want}")
+
+    for lang in manifest.get("languages", []):
+        folder = lang.get("folder")
+        if folder in RTL_FOLDERS and lang.get("direction") != "rtl":
+            fail(errors, f"manifest: {folder} must be marked rtl")
+        if folder == "arabic" and lang.get("direction") == "rtl":
+            print("arabic direction=rtl")
 
     print(f"empty part-of-speech cells: {empty_pos}")
     print(f"grammar items without a meaning yet: {empty_meaning}")

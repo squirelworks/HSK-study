@@ -46,6 +46,8 @@ Syllables are `音节 2022.csv` from the same repository: 1,110 rows, tone marks
 
 `no` is the position in the level list, from 1, which is the number printed in the OCR except for one row.
 
+The `traditional` column is this project's conversion of the simplified headword with OpenCC `s2tw` (Taiwan characters, not the phrase-level `s2twp` list). It is the same in every language file. One-to-many characters keep OpenCC's default (for example 发→發, 干→幹, 钟→鍾, 后→後) and have not been hand-reviewed. Taiwan wording belongs in the Traditional Chinese gloss, and only where it keeps the same meaning.
+
 ### Flags, not corrections
 
 - `data/L7-9` vocabulary position 1836 is 火药. The OCR file printed the number 1856 on that line, between 1835 火焰 and 1837 伙食, and printed 1856 again later on 肌肤. The word stays where it is. `no` is the position, 1836.
