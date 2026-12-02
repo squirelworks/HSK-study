@@ -1,0 +1,1141 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,挨着,挨著,āizhe,,ngay bên cạnh
+2,挨,挨,ái,V,chịu đựng
+3,挨打,捱打,áidǎ,V,bị đánh
+4,安检,安檢,ānjiǎn,V,qua kiểm tra an ninh
+5,罢工,罷工,bàgōng,,đình công
+6,罢了,罷了,bàle,Aux,dấu chỉ không hơn thế
+7,白领,白領,báilǐng,N,nhân viên văn phòng
+8,百分点,百分點,bǎifēndiǎn,N,một điểm phần trăm
+9,办公,辦公,bàngōng,,làm việc văn phòng
+10,办事处,辦事處,bànshìchù,N,văn phòng chi nhánh
+11,办学,辦學,bànxué,V,mở một trường
+12,半决赛,半決賽,bànjuésài,N,trận bán kết
+13,傍晚,傍晚,bàngwǎn,N,chiều tối
+14,保健,保健,bǎojiàn,V,chăm sóc sức khỏe của mình
+15,报刊,報刊,bàokān,N,báo và tạp chí
+16,报考,報考,bàokǎo,V,đăng ký một kỳ thi
+17,抱歉,抱歉,bàoqiàn,Adj,xin lỗi
+18,暴风雨,暴風雨,bàofēngyǔ,N,cơn bão mưa
+19,暴力,暴力,bàolì,N,bạo lực
+20,暴露,暴露,bàolù,V,phơi ra
+21,暴雨,暴雨,bàoyǔ,N,trận mưa lớn
+22,爆,爆,bào,V,vỡ bung
+23,爆发,爆發,bàofā,V,bùng phát
+24,爆炸,爆炸,bàozhà,V,nổ tung
+25,悲惨,悲慘,bēicǎn,Adj,bi thảm
+26,背心,背心,bèixīn,N,áo không tay
+27,背着,揹著,bèizhe,,giấu không cho biết
+28,被告,被告,bèigào,N,bị cáo
+29,奔跑,奔跑,bēnpǎo,V,chạy hết sức
+30,本,本,běn,Pron/Adv,này; vốn dĩ
+31,本地,本地,běndì,N,địa phương này
+32,本期,本期,běn qī,,số kỳ này
+33,本身,本身,běnshēn,Pron,bản thân nó
+34,本土,本土,běntǔ,N,đất của chính mình
+35,本质,本質,běnzhì,N,bản chất thật
+36,逼,逼,bī,V,ép buộc
+37,笔试,筆試,bǐshì,V,thi viết
+38,必将,必將,bìjiāng,Adv,chắc sẽ
+39,必修,必修,bìxiū,Adj,bắt buộc phải học
+40,闭,閉,bì,V,khép lại
+41,边缘,邊緣,biānyuán,N,mép rìa
+42,编制,編制,biānzhì,V,soạn lập
+43,扁,扁,biǎn,Adj,bẹp
+44,变更,變更,biàngēng,V,thay đổi
+45,变换,變換,biànhuàn,V,đổi sang
+46,变形,變形,biànxíng,,đổi hình dạng
+47,便,便,biàn,Adv/Conj,thì; nên
+48,便是,便是,biàn shì,,chính là
+49,遍地,遍地,biàndì,Adv,khắp mặt đất
+50,表面上,表面上,biǎomiàn shang,,trên bề mặt
+51,病房,病房,bìngfáng,N,phòng bệnh viện
+52,病情,病情,bìngqíng,N,tình trạng của bệnh
+53,拨打,撥打,bōdǎ,V,bấm một số
+54,波动,波動,bōdòng,V,lên và xuống
+55,波浪,波浪,bōlàng,N,một con sóng
+56,播,播,bō,V,gieo; phát sóng
+57,不便,不便,bùbiàn,Adj/V,bất tiện; gây phiền
+58,不见,不見,bùjiàn,V,khuất khỏi tầm mắt
+59,不料,不料,bùliào,Conj,trái với dự liệu
+60,不再,不再,bùzài,V,không còn nữa
+61,不至于,不至於,bùzhìyú,V,không đến mức ấy
+62,补考,補考,bǔkǎo,V,thi lại
+63,补课,補課,bǔkè,,học bù một bài
+64,补习,補習,bǔxí,V,học thêm
+65,补助,補助,bǔzhù,V/N,trợ cấp; một khoản trợ cấp
+66,捕,捕,bǔ,V,bắt lấy
+67,不成,不成,bùchéng,V/Adj,không thành; không ổn
+68,不禁,不禁,bùjīn,Adv,không kìm nổi
+69,不仅仅,不僅僅,bù jǐnjǐn,,không chỉ đơn thuần
+70,不通,不通,bùtōng,V,tắc; không rõ
+71,不怎么,不怎麼,bùzěnme,Adv,không mấy
+72,不怎么样,不怎麼樣,bùzěnmeyàng,,khá kém
+73,不值,不值,bùzhí,V,không đáng
+74,布满,佈滿,bùmǎn,,phủ kín hết
+75,部队,部隊,bùduì,N,đội quân
+76,采纳,採納,cǎinà,V,chọn dùng
+77,踩,踩,cǎi,V,giẫm lên
+78,参赛,參賽,cānsài,V,tham gia cuộc thi
+79,参展,參展,cānzhǎn,V,trưng bày tại triển lãm
+80,餐,餐,cān,M,một bữa ăn
+81,残疾,殘疾,cánjí,N,một khuyết tật
+82,残疾人,殘疾人,cánjírén,N,người khuyết tật
+83,残酷,殘酷,cánkù,Adj,tàn khốc
+84,惨,慘,cǎn,Adj,thảm hại
+85,仓库,倉庫,cāngkù,N,nhà kho
+86,藏,藏,cáng,V,giấu
+87,操纵,操縱,cāozòng,V,vận hành; thao túng
+88,厕所,廁所,cèsuǒ,N,nhà vệ sinh
+89,侧,側,cè,N/V,phía bên; quay sang bên
+90,测定,測定,cèdìng,V,xác định bằng cách đo
+91,策划,策劃,cèhuà,V,vạch ra kế hoạch
+92,策略,策略,cèlüè,N,một sách lược
+93,层面,層面,céngmiàn,N,một tầng mức
+94,差异,差異,chāyì,N,một sự khác biệt
+95,查出,查出,cháchū,,tìm ra khi kiểm tra
+96,查看,查看,chákàn,V,xem xét
+97,拆迁,拆遷,chāiqiān,V,phá dỡ và di dời
+98,产量,產量,chǎnliàng,N,lượng sản xuất
+99,昌盛,昌盛,chāngshèng,Adj,thịnh vượng
+100,长短,長短,chángduǎn,N,chiều dài ngắn
+101,长假,長假,chángjià,N,kỳ nghỉ dài
+102,长久,長久,chángjiǔ,Adj,lâu bền
+103,长跑,長跑,chángpǎo,N,chạy đường dài
+104,长远,長遠,chángyuǎn,Adj,dài hạn
+105,常规,常規,chángguī,N,cách thông thường
+106,常年,常年,chángnián,Adv/N,quanh năm; cả năm
+107,厂商,廠商,chǎngshāng,N,nhà sản xuất
+108,场地,場地,chǎngdì,N,một địa điểm
+109,场馆,場館,chǎngguǎn,N,nhà cho sự kiện
+110,场景,場景,chǎngjǐng,N,một cảnh
+111,畅通,暢通,chàngtōng,Adj,thông và chảy
+112,超,超,chāo,V,vượt qua
+113,超出,超出,chāochū,V,vượt một giới hạn
+114,炒,炒,chǎo,V,xào
+115,炒股,炒股,chǎogǔ,,mua bán cổ phiếu
+116,炒作,炒作,chǎozuò,V,thổi phồng lên
+117,车号,車號,chēhào,N,số của xe
+118,车牌,車牌,chēpái,N,biển số xe
+119,车展,車展,chēzhǎn,N,triển lãm ô tô
+120,撤离,撤離,chèlí,V,rút lui
+121,撤销,撤銷,chèxiāo,V,thu hồi hủy
+122,撑,撐,chēng,V,chống đỡ
+123,成,成,chéng,M,một phần mười
+124,成分,成分,chéngfèn,N,một thành phần
+125,成品,成品,chéngpǐn,N,sản phẩm đã xong
+126,承诺,承諾,chéngnuò,V,đưa ra lời hứa của mình
+127,城区,城區,chéngqū,N,khu nội thành
+128,城乡,城鄉,chéng xiāng,,thành thị và nông thôn
+129,城镇,城鎮,chéngzhèn,N,các thị trấn
+130,持有,持有,chíyǒu,V,cầm giữ trong tay
+131,冲击,衝擊,chōngjī,V/N,đánh mạnh; một cú sốc
+132,重建,重建,chóngjiàn,V,xây dựng lại
+133,重组,重組,chóngzǔ,V,sắp xếp lại từ đầu
+134,崇拜,崇拜,chóngbài,V,sùng bái
+135,宠物,寵物,chǒngwù,N,thú cưng
+136,冲,衝,chòng,Prep/V,về phía; lao tới
+137,出场,出場,chūchǎng,,bước ra
+138,出动,出動,chūdòng,V,xuất hành hành động
+139,出访,出訪,chūfǎng,V,thăm chính thức
+140,出路,出路,chūlù,N,một lối thoát
+141,出面,出面,chūmiàn,,đứng ra
+142,出名,出名,chūmíng,,trở nên có tiếng
+143,出入,出入,chūrù,V/N,ra vào; sự không khớp
+144,出事,出事,chūshì,,xảy ra sự cố
+145,出台,出臺,chūtái,,ban hành thành chính sách
+146,出行,出行,chūxíng,V,lên đường đi chơi
+147,初等,初等,chūděng,Adj,sơ đẳng
+148,除,除,chú,Prep/V,ngoài ra; loại bỏ
+149,厨师,廚師,chúshī,N,đầu bếp
+150,储存,儲存,chǔcún,V,cất vào kho
+151,处处,處處,chùchù,Adv,ở mọi chỗ
+152,处长,處長,chùzhǎng,N,trưởng ban
+153,传出,傳出,chuánchū,,lọt ra ngoài
+154,传媒,傳媒,chuánméi,N,truyền thông tin tức
+155,传输,傳輸,chuánshū,V,truyền đi qua
+156,传言,傳言,chuányán,N/V,tin đồn; truyền tin đồn
+157,船员,船員,chuányuán,N,một thuyền viên
+158,船长,船長,chuánzhǎng,N,thuyền trưởng của tàu
+159,船只,船隻,chuánzhī,N,các con tàu
+160,串,串,chuàn,M/V,một xâu; xâu lại với nhau
+161,窗口,窗口,chuāngkǒu,N,cửa phục vụ
+162,创办,創辦,chuàngbàn,V,sáng lập
+163,创建,創建,chuàngjiàn,V,tạo nên
+164,创意,創意,chuàngyì,N/V,một ý mới; nghĩ ra một ý
+165,此处,此處,cǐ chù,,chỗ này
+166,此次,此次,cǐ cì,,dịp này
+167,此前,此前,cǐqián,N,trước việc này
+168,此事,此事,cǐshì,N,việc này
+169,此致,此致,cǐzhì,V,lời kết thư
+170,次数,次數,cìshù,N,số lần
+171,从不,從不,cóng bù,,chưa từng làm
+172,从没,從沒,cóng méi,,chưa hề có
+173,醋,醋,cù,N,giấm
+174,村庄,村莊,cūnzhuāng,N,một ngôi làng
+175,错过,錯過,cuòguò,V,để vuột mất
+176,搭,搭,dā,V,dựng lên; đi nhờ
+177,搭档,搭檔,dādàng,V/N,bắt cặp; một người cộng sự
+178,搭配,搭配,dāpèi,V,phối cho hợp
+179,打动,打動,dǎdòng,V,lay động tình cảm
+180,打断,打斷,dǎduàn,V,cắt ngang
+181,打发,打發,dǎfa,V,đuổi đi; qua thời gian
+182,打官司,打官司,dǎ guānsi,,đưa việc ra tòa
+183,打牌,打牌,dǎpái,V,đánh bài
+184,打印机,打印機,dǎyìnjī,N,máy in
+185,打造,打造,dǎzào,V,rèn đúc
+186,大道,大道,dàdào,N,đường lớn
+187,大街,大街,dàjiē,N,phố chính
+188,大力,大力,dàlì,Adv,với toàn bộ nỗ lực
+189,大米,大米,dàmǐ,N,gạo đã xay
+190,大批,大批,dàpī,Adj,một loạt lớn
+191,大赛,大賽,dàsài,N,cuộc thi lớn
+192,大师,大師,dàshī,N,bậc thầy lớn
+193,大使,大使,dàshǐ,N,một đại sứ
+194,待会儿,待會兒,dāihuìr,,một lát nữa
+195,担忧,擔憂,dānyōu,V,cảm thấy lo
+196,单打,單打,dāndǎ,N,môn đánh đơn
+197,诞生,誕生,dànshēng,V,chào đời
+198,党,黨,dǎng,N,một đảng chính trị
+199,当,當,dàng,V,coi như
+200,当成,當成,dàngchéng,V,coi thành
+201,当天,當天,dàngtiān,N,ngay ngày ấy
+202,当作,當作,dàngzuò,V,đối xử như
+203,档,檔,dàng,N,một hạng; một ngăn hồ sơ
+204,档案,檔案,dàng'àn,N,hồ sơ lưu trữ
+205,岛,島,dǎo,N,một hòn đảo
+206,到期,到期,dàoqī,,đến hạn
+207,盗版,盜版,dàobǎn,N,một bản lậu
+208,道教,道教,Dàojiào,N,Đạo giáo
+209,道歉,道歉,dàoqiàn,,nói rằng mình xin lỗi
+210,低头,低頭,dītóu,,cúi đầu
+211,低温,低溫,dīwēn,N,nhiệt độ thấp
+212,滴,滴,dī,V/M,nhỏ giọt; một giọt
+213,抵达,抵達,dǐdá,V,tới nơi
+214,抵抗,抵抗,dǐkàng,V,chống giữ
+215,地板,地板,dìbǎn,N,sàn nhà
+216,地名,地名,dìmíng,N,tên một nơi
+217,地下室,地下室,dìxiàshì,N,tầng hầm
+218,电车,電車,diànchē,N,xe điện đường phố
+219,电动,電動,diàndòng,Adj,chạy bằng điện
+220,电力,電力,diànlì,N,điện lực
+221,电器,電器,diànqì,N,một thiết bị điện
+222,吊,吊,diào,V,treo từ phía trên
+223,调研,調研,diàoyán,V,nghiên cứu bằng khảo sát
+224,跌,跌,diē,V,bị một cú ngã
+225,定价,定價,dìngjià,N,giá đã ấn định
+226,定时,定時,dìngshí,V/N,hẹn giờ; một giờ cố định
+227,定位,定位,dìngwèi,,chốt một vị trí
+228,动画,動畫,dònghuà,N,hoạt hình
+229,斗争,鬥爭,dòuzhēng,V/N,đấu tranh; một cuộc đấu
+230,都市,都市,dūshì,N,một thành phố lớn
+231,毒品,毒品,dúpǐn,N,chất ma túy bất hợp pháp
+232,赌,賭,dǔ,V,đặt cược
+233,赌博,賭博,dǔbó,V,đánh bạc
+234,渡,渡,dù,V,qua vùng nước
+235,端,端,duān,V,bưng ngang bằng hai tay
+236,端午节,端午節,Duānwǔ Jié,N,Tết Đoan ngọ
+237,短片,短片,duǎnpiàn,N,một phim ngắn
+238,队伍,隊伍,duìwu,N,một đội ngũ người
+239,对抗,對抗,duìkàng,V,đứng đối kháng
+240,对外,對外,duìwài,V,hướng ra phía ngoài
+241,蹲,蹲,dūn,V,ngồi xổm
+242,多半,多半,duōbàn,Num/Adv,hơn một nửa; có lẽ
+243,多方面,多方面,duō fāngmiàn,,nhiều mặt
+244,多媒体,多媒體,duōméitǐ,N,đa phương tiện
+245,夺,奪,duó,V,đoạt lấy
+246,夺取,奪取,duóqǔ,V,giành bằng sức mạnh
+247,恩人,恩人,ēnrén,N,người mình mang ơn
+248,儿科,兒科,érkē,N,y khoa trẻ em
+249,发病,發病,fābìng,,phát bệnh
+250,发电,發電,fādiàn,,phát ra điện
+251,发放,發放,fāfàng,V,phát cho
+252,发怒,發怒,fānù,,bùng lên giận
+253,发起,發起,fāqǐ,V,khởi xướng
+254,发言人,發言人,fāyánrén,N,người phát ngôn
+255,发炎,發炎,fāyán,V,bị viêm
+256,法庭,法庭,fǎtíng,N,một tòa án
+257,法语,法語,Fǎyǔ,N,tiếng Pháp
+258,番,番,fān,M,một vòng
+259,番茄,番茄,fānqié,N,một quả cà chua
+260,凡是,凡是,fánshì,Adv,mọi trường hợp của
+261,繁殖,繁殖,fánzhí,V,sinh sôi
+262,反抗,反抗,fǎnkàng,V,chống trả
+263,反问,反問,fǎnwèn,V,hỏi lại
+264,反响,反響,fǎnxiǎng,N,cách người ta đáp lại
+265,犯,犯,fàn,V,phạm một lỗi
+266,犯规,犯規,fànguī,,phạm luật cuộc chơi
+267,犯罪,犯罪,fànzuì,,làm một hành vi phạm tội
+268,防范,防範,fángfàn,V,phòng ngừa
+269,防守,防守,fángshǒu,V,canh giữ một vị trí
+270,房价,房價,fángjià,N,giá nhà ở
+271,仿佛,彷彿,fǎngfú,Adv,dường như
+272,飞船,飛船,fēichuán,N,một tàu vũ trụ
+273,飞行员,飛行員,fēixíngyuán,N,một phi công
+274,肺,肺,fèi,N,một lá phổi
+275,分工,分工,fēngōng,,chia các việc
+276,分裂,分裂,fēnliè,V,vỡ tan ra
+277,愤怒,憤怒,fènnù,Adj,đầy cơn giận
+278,风暴,風暴,fēngbào,N,một cơn bão gió
+279,峰会,峰會,fēnghuì,N,hội nghị thượng đỉnh của lãnh đạo
+280,奉献,奉獻,fèngxiàn,V,hiến mình
+281,佛,佛,fó,N,Đức Phật
+282,佛教,佛教,Fójiào,N,Phật giáo
+283,服,服,fú,V,uống một liều; chịu thua
+284,浮,浮,fú,V,nổi
+285,父女,父女,fùnǚ,N,cha và con gái
+286,父子,父子,fùzǐ,N,cha và con trai
+287,负,負,fù,V,gánh vác; ở mức âm
+288,妇女,婦女,fùnǚ,N,phụ nữ
+289,复苏,復甦,fùsū,V,sống lại
+290,副,副,fù,Adj,phó; thứ yếu
+291,副,副,fù,M,một bộ
+292,富人,富人,fùrén,N,một người giàu
+293,富有,富有,fùyǒu,Adj/V,giàu; đầy ắp
+294,改装,改裝,gǎizhuāng,V,lắp lại cho khác
+295,干涉,干涉,gānshè,V,xen vào việc của người khác
+296,肝,肝,gān,N,lá gan
+297,杆,杆,gǎn,N,một cái cán
+298,赶不上,趕不上,gǎnbushàng,V,không đuổi kịp
+299,赶忙,趕忙,gǎnmáng,Adv,vội vàng
+300,赶上,趕上,gǎnshàng,,đuổi kịp
+301,敢于,敢於,gǎnyú,V,dám làm
+302,感人,感人,gǎnrén,Adj,gây xúc động
+303,刚好,剛好,gānghǎo,Adv,vừa đúng vậy
+304,岗位,崗位,gǎngwèi,N,một vị trí công việc
+305,港口,港口,gǎngkǒu,N,một bến cảng
+306,高层,高層,gāocéng,N/Adj,các tầng cao; cấp cao
+307,高档,高檔,gāodàng,Adj,cao cấp
+308,高等,高等,gāoděng,Adj,thuộc bậc cao
+309,高峰,高峰,gāofēng,N,một đỉnh
+310,高考,高考,gāokǎo,N,kỳ thi vào đại học
+311,高科技,高科技,gāokējì,N,công nghệ tiên tiến
+312,高手,高手,gāoshǒu,N,một tay giỏi
+313,稿子,稿子,gǎozi,N,một bản thảo
+314,歌唱,歌唱,gēchàng,V,hát ca
+315,歌词,歌詞,gēcí,N,lời của bài hát
+316,歌星,歌星,gēxīng,N,một ngôi sao ca hát
+317,革新,革新,géxīn,V/N,làm mới; một sự đổi mới
+318,更是,更是,gèng shì,,càng là như vậy
+319,工商,工商,gōngshāng,N,công nghiệp và thương mại
+320,公,公,gōng,Adj,công; đực
+321,公安,公安,gōng'ān,N,an ninh công cộng
+322,公鸡,公雞,gōngjī,N,một con gà trống
+323,公众,公眾,gōngzhòng,N,công chúng
+324,公主,公主,gōngzhǔ,N,một công chúa
+325,攻击,攻擊,gōngjī,V,đánh vào
+326,供给,供給,gōngjǐ,V,cung ứng
+327,宫,宮,gōng,N,một cung điện
+328,巩固,鞏固,gǒnggù,Adj/V,vững; làm cho vững
+329,贡献,貢獻,gòngxiàn,V/N,đóng góp; một sự đóng góp
+330,构建,構建,gòujiàn,V,dựng một khung
+331,孤独,孤獨,gūdú,Adj,cô đơn
+332,孤儿,孤兒,gū'ér,N,một trẻ mồ côi
+333,姑姑,姑姑,gūgu,N,chị hoặc em gái của cha
+334,古典,古典,gǔdiǎn,Adj,thuộc kinh điển cũ
+335,股,股,gǔ,M,một sợi hoặc một cổ phần
+336,股东,股東,gǔdōng,N,chủ sở hữu cổ phần
+337,股票,股票,gǔpiào,N,một cổ phiếu công ty
+338,故障,故障,gùzhàng,N,một lỗi của máy
+339,顾,顧,gù,V,để tâm đến
+340,刮,刮,guā,V,cạo
+341,拐,拐,guǎi,V,rẽ một góc
+342,关爱,關愛,guān'ài,V,thể hiện sự quan tâm
+343,关联,關聯,guānlián,V,có một mối liên hệ
+344,观光,觀光,guānguāng,V,đi xem cảnh
+345,官司,官司,guānsi,N,một vụ kiện
+346,管道,管道,guǎndào,N,một đường ống
+347,光辉,光輝,guānghuī,N/Adj,ánh sáng; sáng
+348,广阔,廣闊,guǎngkuò,Adj,rộng và mở
+349,轨道,軌道,guǐdào,N,một đường ray cố định
+350,跪,跪,guì,V,quỳ
+351,国产,國產,guóchǎn,Adj,sản xuất trong nước này
+352,国歌,國歌,guógē,N,một bài quốc ca
+353,国会,國會,guóhuì,N,một quốc hội
+354,国旗,國旗,guóqí,N,một lá quốc kỳ
+355,国王,國王,guówáng,N,một vị vua
+356,果酱,果醬,guǒjiàng,N,mứt trái cây
+357,果树,果樹,guǒshù,N,một cây ăn quả
+358,过渡,過渡,guòdù,V,bắc qua một sự đổi
+359,过后,過後,guòhòu,N,sau việc đó
+360,过时,過時,guòshí,Adj,không còn hợp thời
+361,海报,海報,hǎibào,N,một áp phích
+362,海底,海底,hǎidǐ,N,đáy biển
+363,海军,海軍,hǎijūn,N,hải quân
+364,海浪,海浪,hǎilàng,N,sóng của biển
+365,海外,海外,hǎiwài,N,các vùng ở nước ngoài
+366,海湾,海灣,hǎiwān,N,một vịnh
+367,海洋,海洋,hǎiyáng,N,đại dương
+368,好（不）容易,好（不）容易,hǎo(bù)róngyì,Adj,chỉ nhờ rất nhiều cố gắng
+369,好似,好似,hǎosì,V,có vẻ như
+370,好转,好轉,hǎozhuǎn,V,chuyển sang tốt hơn
+371,好学,好學,hàoxué,V,ham học
+372,合约,合約,héyuē,N,một thỏa thuận viết
+373,和谐,和諧,héxié,Adj,hài hòa
+374,核心,核心,héxīn,N,phần lõi
+375,黑夜,黑夜,hēiyè,N,bóng tối của đêm
+376,很难说,很難說,hěn nánshuō,,khó mà nói
+377,狠,狠,hěn,Adj,dữ dằn
+378,横,橫,héng,V/Adj,nằm ngang; theo chiều ngang
+379,衡量,衡量,héngliáng,V,cân và phán xét
+380,宏大,宏大,hóngdà,Adj,to lớn về quy mô
+381,洪水,洪水,hóngshuǐ,N,nước lũ
+382,忽略,忽略,hūlüè,V,bỏ qua không kể
+383,壶,壺,hú,N/M,một ấm; một ấm đầy
+384,互动,互動,hùdòng,V,tác động lẫn nhau
+385,户外,戶外,hùwài,N,khoảng trời mở
+386,护,護,hù,V,che chắn
+387,花费,花費,huāfèi,V,bỏ tiền ra
+388,花瓶,花瓶,huāpíng,N,một bình cắm hoa
+389,花生,花生,huāshēng,N,một củ lạc
+390,化解,化解,huàjiě,V,hóa giải một vấn đề
+391,幻想,幻想,huànxiǎng,V/N,tưởng tượng ra; một ý viển vông
+392,患者,患者,huànzhě,N,một bệnh nhân
+393,皇帝,皇帝,huángdì,N,một hoàng đế
+394,回应,回應,huíyìng,V,đưa ra câu trả lời
+395,毁,毀,huǐ,V,phá hỏng
+396,会见,會見,huìjiàn,V,gặp chính thức
+397,会长,會長,huìzhǎng,N,người đứng đầu một hội
+398,绘画,繪畫,huìhuà,V,vẽ tranh
+399,昏,昏,hūn,V,ngất đi
+400,混,混,hùn,V/Adv,trộn; một cách tùy tiện
+401,混合,混合,hùnhé,V,hòa lẫn
+402,混乱,混亂,hùnluàn,Adj,lộn xộn
+403,活跃,活躍,huóyuè,Adj/V,sôi nổi; khuấy cho sống
+404,火箭,火箭,huǒjiàn,N,một tên lửa
+405,机动车,機動車,jīdòngchē,N,một xe có động cơ
+406,机关,機關,jīguān,N,một cơ quan nhà nước; một thiết bị
+407,机械,機械,jīxiè,N,máy móc
+408,基督教,基督教,Jīdūjiào,N,Kitô giáo
+409,激情,激情,jīqíng,N,cảm xúc mạnh
+410,吉利,吉利,jílì,Adj,có điềm tốt
+411,吉祥,吉祥,jíxiáng,Adj,đầy dấu tốt lành
+412,极端,極端,jíduān,N/Adj,cực điểm; cực đoan
+413,急救,急救,jíjiù,V,cấp cứu khẩn
+414,疾病,疾病,jíbìng,N,bệnh tật
+415,集,集,jí,N/M,một tuyển tập; một tập
+416,给予,給予,jǐyǔ,V,ban cho
+417,加盟,加盟,jiāméng,V,gia nhập làm thành viên
+418,家电,家電,jiādiàn,N,đồ điện dùng trong nhà
+419,家园,家園,jiāyuán,N,mảnh đất quê của mình
+420,嘉宾,嘉賓,jiābīn,N,một khách danh dự
+421,假日,假日,jiàrì,N,một ngày nghỉ
+422,尖,尖,jiān,Adj,nhọn
+423,监测,監測,jiāncè,V,theo dõi và đo
+424,监督,監督,jiāndū,V/N,giám sát; sự giám sát
+425,捡,撿,jiǎn,V,nhặt lên
+426,简介,簡介,jiǎnjiè,V/N,giới thiệu ngắn; một bài kể ngắn
+427,剑,劍,jiàn,N,một thanh kiếm
+428,鉴定,鑑定,jiàndìng,V/N,đánh giá giá trị; một phán định
+429,箭,箭,jiàn,N,một mũi tên
+430,将军,將軍,jiāngjūn,N,một tướng quân sự
+431,讲课,講課,jiǎngkè,,giảng một buổi học
+432,酱,醬,jiàng,N,một thứ sốt đặc
+433,酱油,醬油,jiàngyóu,N,nước tương
+434,骄傲,驕傲,jiāo'ào,Adj/N,kiêu hãnh; lòng kiêu
+435,焦点,焦點,jiāodiǎn,N,nơi sự chú ý tụ lại
+436,脚印,腳印,jiǎoyìn,N,một dấu chân
+437,觉,覺,jiào,N,một khoảng ngủ
+438,教堂,教堂,jiàotáng,N,một nhà thờ
+439,教育部,教育部,jiàoyùbù,N,bộ giáo dục
+440,接收,接收,jiēshōu,V,tiếp nhận cái được gửi tới
+441,揭,揭,jiē,V,lật lớp che ra
+442,街头,街頭,jiētóu,N,ngoài đường phố
+443,节,節,jié,V,dùng dè sẻn
+444,节假日,節假日,jiéjiàrì,N,ngày lễ và ngày nghỉ
+445,节能,節能,jiénéng,V,dùng ít năng lượng hơn
+446,节奏,節奏,jiézòu,N,nhịp điệu
+447,杰出,傑出,jiéchū,Adj,vượt xa hẳn
+448,截止,截止,jiézhǐ,V,chốt vào hạn cuối
+449,截至,截至,jiézhì,V,tính đến
+450,解,解,jiě,V,cởi nút
+451,解说,解說,jiěshuō,V,giải thích trong lúc diễn ra
+452,界,界,jiè,N,một ranh giới
+453,界（文艺界）,界（文藝界）,jiè(wényìjiè),Suffix,hậu tố chỉ một giới
+454,借鉴,借鑑,jièjiàn,V,lấy làm mẫu
+455,金额,金額,jīn'é,N,một khoản tiền
+456,金钱,金錢,jīnqián,N,tiền bạc
+457,金融,金融,jīnróng,N,ngân hàng và tiền tệ
+458,尽,盡,jìn,V/Adv,dùng đến hết; hoàn toàn
+459,进攻,進攻,jìngōng,V,tiến công
+460,近日,近日,jìnrì,N,những ngày gần đây
+461,近视,近視,jìnshì,Adj,không nhìn được xa
+462,惊人,驚人,jīngrén,Adj,đáng giật mình
+463,惊喜,驚喜,jīngxǐ,Adj/N,vui vì bất ngờ; một niềm vui bất ngờ
+464,精,精,jīng,Adj,tinh chọn; thành thạo
+465,精美,精美,jīngměi,Adj,tinh và đẹp
+466,精品,精品,jīngpǐn,N,một món tinh tuyển
+467,井,井,jǐng,N,một giếng nước
+468,景,景,jǐng,N,một cảnh nhìn
+469,景点,景點,jǐngdiǎn,N,một nơi đáng xem
+470,净,淨,jìng,Adj/Adv,sạch; chỉ mỗi
+471,纠纷,糾紛,jiūfēn,N,một cuộc cãi rối
+472,纠正,糾正,jiūzhèng,V,sửa cho ngay
+473,酒水,酒水,jiǔshuǐ,N,đồ uống
+474,救命,救命,jiùmìng,,cứu một mạng
+475,救援,救援,jiùyuán,V,đến ứng cứu
+476,救助,救助,jiùzhù,V,đem sự cứu giúp
+477,就是说,就是說,jiùshìshuō,,nghĩa là nói
+478,就算,就算,jiùsuàn,Conj,cho dù
+479,局,局,jú,M,một ván
+480,剧,劇,jù,N,một vở kịch
+481,据,據,jù,Prep,theo như
+482,捐,捐,juān,V,cho vì một việc
+483,捐款,捐款,juānkuǎn,N,tiền đã cho
+484,捐赠,捐贈,juānzèng,V,tặng như một khoản quyên
+485,捐助,捐助,juānzhù,V,giúp bằng cách cho
+486,决策,決策,juécè,V/N,chọn một hướng đi; hướng đã chọn
+487,觉悟,覺悟,juéwù,V/N,nhận ra; sự nhận biết
+488,绝,絕,jué,Adj/Adv,tuyệt đối; tuyệt đối không
+489,绝大多数,絕大多數,jué dàduōshù,,đại đa số
+490,军队,軍隊,jūnduì,N,lực lượng vũ trang
+491,军舰,軍艦,jūnjiàn,N,một tàu chiến
+492,军事,軍事,jūnshì,N,việc quân sự
+493,开创,開創,kāichuàng,V,là người đầu tiên khởi sự
+494,开关,開關,kāiguān,N,một công tắc bật tắt
+495,开设,開設,kāishè,V,mở và lập ra
+496,开通,開通,kāitōng,V,đưa vào phục vụ
+497,开头,開頭,kāitóu,N,phần mở đầu
+498,开夜车,開夜車,kāi yèchē,,làm việc đến khuya
+499,看,看,kān,V,để mắt trông
+500,看管,看管,kānguǎn,V,trông nom và canh giữ
+501,看得见,看得見,kàndejiàn,V,nhìn thấy được
+502,看得起,看得起,kàndeqǐ,V,coi là đáng kể
+503,看好,看好,kànhǎo,V,đánh giá là có triển vọng
+504,看作,看作,kànzuò,V,xem thành
+505,康复,康復,kāngfù,V,trở lại khỏe mạnh
+506,抗议,抗議,kàngyì,V,lên tiếng phản đối
+507,考场,考場,kǎochǎng,N,một phòng thi
+508,考题,考題,kǎotí,N,một câu hỏi thi
+509,科研,科研,kēyán,V/N,làm nghiên cứu; nghiên cứu
+510,客车,客車,kèchē,N,một xe chở khách
+511,肯,肯,kěn,V,chịu làm
+512,空军,空軍,kōngjūn,N,không quân
+513,口试,口試,kǒushì,V,thi vấn đáp
+514,扣,扣,kòu,V,cài; khấu trừ
+515,酷,酷,kù,Adj,ngầu theo mốt
+516,跨,跨,kuà,V,bước ngang qua
+517,快车,快車,kuàichē,N,một chuyến tốc hành
+518,宽阔,寬闊,kuānkuò,Adj,rộng thoáng
+519,矿,礦,kuàng,N,một mỏ
+520,阔,闊,kuò,Adj,rộng; khá giả
+521,啦,啦,la,Aux,trợ từ tình thái sôi nổi
+522,来往,來往,láiwǎng,V,đi lại thăm nhau
+523,赖,賴,lài,V/Adj,trông cậy; lưu manh
+524,栏目,欄目,lánmù,N,một chuyên mục chương trình
+525,蓝领,藍領,lánlǐng,N,một công nhân cổ xanh
+526,蓝天,藍天,lán tiān,,bầu trời xanh
+527,懒,懶,lǎn,Adj,lười biếng
+528,牢,牢,láo,Adj,chắc và vững
+529,老乡,老鄉,lǎoxiāng,N,người cùng quê
+530,冷气,冷氣,lěngqì,N,không khí đã làm lạnh
+531,冷水,冷水,lěngshuǐ,N,nước lạnh
+532,礼堂,禮堂,lǐtáng,N,một hội trường
+533,理,理,lǐ,V/N,để ý; lẽ phải
+534,理财,理財,lǐcái,,lo tiền của mình
+535,理智,理智,lǐzhì,N/Adj,lý trí; biết điều
+536,力（影响力）,力（影響力）,lì(yǐngxiǎnglì),Suffix,hậu tố chỉ một lực
+537,利,利,lì,N,mối lợi
+538,联盟,聯盟,liánméng,N,một liên minh
+539,联赛,聯賽,liánsài,N,một mùa các trận đấu
+540,联手,聯手,liánshǒu,V,hành động như một
+541,凉鞋,涼鞋,liángxié,N,giày hở
+542,两侧,兩側,liǎngcè,N,hai phía bên
+543,两手,兩手,liǎngshǒu,N,hai bàn tay
+544,聊,聊,liáo,V,trò chuyện
+545,聊天儿,聊天兒,liáotiānr,,ngồi nói chuyện
+546,料,料,liào,V,liệu trước
+547,料,料,liào,N,nguyên liệu thô
+548,裂,裂,liè,V,nứt mở ra
+549,灵活,靈活,línghuó,Adj,mau thích nghi
+550,领取,領取,lǐngqǔ,V,đến để nhận
+551,领袖,領袖,lǐngxiù,N,một nhân vật dẫn đầu
+552,另,另,lìng,Pron/Adv,một cái khác; riêng ra
+553,留言,留言,liúyán,V/N,để lại lời; lời đã để
+554,流感,流感,liúgǎn,N,bệnh cúm
+555,楼道,樓道,lóudào,N,một lối đi của tầng
+556,楼房,樓房,lóufáng,N,một nhà nhiều tầng
+557,露,露,lòu,V,để lộ vào tầm nhìn
+558,陆军,陸軍,lùjūn,N,lục quân
+559,录像,錄像,lùxiàng,V/N,ghi hình; một bản ghi
+560,录音机,錄音機,lùyīnjī,N,một máy ghi âm
+561,路过,路過,lùguò,V,đi ngang qua
+562,露,露,lù,V,phơi ra giữa chỗ trống
+563,旅店,旅店,lǚdiàn,N,một nhà trọ
+564,绿化,綠化,lǜhuà,V,phủ bằng cây
+565,马车,馬車,mǎchē,N,một xe kéo bằng ngựa
+566,嘛,嘛,ma,Aux,dấu chỉ điều hiển nhiên
+567,埋,埋,mái,V,chôn
+568,馒头,饅頭,mántou,N,một bánh bao hấp
+569,慢车,慢車,mànchē,N,một tàu chạy chậm
+570,盲人,盲人,mángrén,N,một người không nhìn thấy được
+571,梅花,梅花,méihuā,N,hoa mai
+572,美容,美容,měiróng,V,chăm để trông đẹp hơn
+573,蒙,蒙,mēng,V,lừa bịp; đoán bừa
+574,蒙,蒙,méng,V,che lại; nhận lấy
+575,猛,猛,měng,Adj,đột ngột và mạnh
+576,棉,棉,mián,N,bông vải
+577,免得,免得,miǎnde,Conj,để khỏi phải
+578,面对面,面對面,miànduìmiàn,,mặt đối mặt
+579,面向,面向,miànxiàng,V,nhắm tới
+580,妙,妙,miào,Adj,khéo và đúng
+581,灭,滅,miè,V,dập tắt
+582,民歌,民歌,míngē,N,một bài dân ca
+583,民工,民工,míngōng,N,một công nhân từ nông thôn
+584,民警,民警,mínjǐng,N,một cảnh sát địa phương
+585,民意,民意,mínyì,N,điều dân chúng nghĩ
+586,民主,民主,mínzhǔ,N/Adj,cai trị bởi dân; dân chủ
+587,名额,名額,míng'é,N,một suất được phân
+588,名胜,名勝,míngshèng,N,một nơi cảnh đẹp nổi tiếng
+589,名义,名義,míngyì,N,cái tên một việc mang
+590,名誉,名譽,míngyù,N/Adj,danh tiếng; danh dự
+591,明日,明日,míngrì,N,ngày hôm sau
+592,命,命,mìng,N,mạng sống; số phận
+593,膜,膜,mó,N,một màng mỏng
+594,磨,磨,mó,V,mài mòn
+595,没收,沒收,mòshōu,V,tịch thu theo lệnh
+596,墨水,墨水,mòshuǐ,N,mực
+597,母,母,mǔ,Adj/N,cái; một người mẹ
+598,母鸡,母雞,mǔjī,N,một gà mái
+599,母女,母女,mǔnǚ,N,mẹ và con gái
+600,母子,母子,mǔzǐ,N,mẹ và con trai
+601,墓,墓,mù,N,một ngôi mộ
+602,拿走,拿走,názǒu,,cầm mang đi
+603,奶粉,奶粉,nǎifěn,N,sữa bột
+604,奶牛,奶牛,nǎiniú,N,một bò nuôi lấy sữa
+605,难忘,難忘,nánwàng,V,khó quên
+606,内地,內地,nèidì,N,vùng nội địa
+607,内外,內外,nèiwài,N,phía trong và phía ngoài
+608,内衣,內衣,nèiyī,N,quần áo mặc bên trong
+609,能否,能否,néngfǒu,V,có thể hay không thể
+610,泥,泥,ní,N,bùn
+611,扭,扭,niǔ,V,vặn mạnh
+612,排行榜,排行榜,páihángbǎng,N,một bảng theo thứ hạng
+613,派出,派出,pàichū,,phái một người đi
+614,判,判,pàn,V,đưa ra phán quyết
+615,盼望,盼望,pànwàng,V,mong ngóng
+616,泡,泡,pào,V/N,ngâm; một bong bóng
+617,炮,炮,pào,N,một khẩu đại bác
+618,陪同,陪同,péitóng,V,đi cùng trên danh nghĩa chính thức
+619,配置,配置,pèizhì,V,bố trí và phân công
+620,皮球,皮球,píqiú,N,một quả bóng cao su
+621,偏,偏,piān,Adj/Adv,lệch một bên; cố ý
+622,贫困,貧困,pínkùn,Adj,trong cảnh nghèo
+623,品牌,品牌,pǐnpái,N,một tên thương hiệu
+624,聘请,聘請,pìnqǐng,V,mời vào một chức
+625,平凡,平凡,píngfán,Adj,không có gì đặc biệt
+626,平方米,平方米,píngfāngmǐ,M,một mét vuông
+627,平衡,平衡,pínghéng,Adj,thăng bằng đều
+628,平台,平臺,píngtái,N,một nền tảng
+629,评,評,píng,V,đưa ra một đánh giá
+630,评选,評選,píngxuǎn,V,chọn sau khi xét
+631,屏幕,屏幕,píngmù,N,một màn hình hiển thị
+632,坡,坡,pō,N,một dốc
+633,扑,撲,pū,V,lao mình vào
+634,铺,鋪,pū,V,trải cho phẳng
+635,欺负,欺負,qīfu,V,bắt nạt
+636,奇妙,奇妙,qímiào,Adj,lạ và tuyệt
+637,企图,企圖,qǐtú,V/N,cố đạt; một mục đích
+638,起点,起點,qǐdiǎn,N,nơi một việc bắt đầu
+639,起诉,起訴,qǐsù,V,đưa ra kiện
+640,气氛,氣氛,qìfēn,N,không khí quanh mọi người
+641,恰当,恰當,qiàdàng,Adj,vừa khéo hợp
+642,恰好,恰好,qiàhǎo,Adv,vừa đúng lúc
+643,恰恰,恰恰,qiàqià,Adv,chính xác là
+644,牵,牽,qiān,V,dắt bằng tay
+645,铅笔,鉛筆,qiānbǐ,N,một cây bút chì
+646,谦虚,謙虛,qiānxū,Adj,khiêm nhường
+647,前方,前方,qiánfāng,N,khu vực phía trước
+648,前来,前來,qiánlái,V,đến đây
+649,潜力,潛力,qiánlì,N,năng lực chưa dùng
+650,强盗,強盜,qiángdào,N,một kẻ cướp
+651,强化,強化,qiánghuà,V,làm cho mạnh hơn
+652,强势,強勢,qiángshì,N/Adj,một vị thế mạnh; chiếm ưu
+653,强壮,強壯,qiángzhuàng,Adj/V,khỏe mạnh; làm cho khỏe
+654,桥梁,橋樑,qiáoliáng,N,một cây cầu
+655,巧妙,巧妙,qiǎomiào,Adj,làm một cách khéo
+656,茄子,茄子,qiézi,N,cà tím
+657,切实,切實,qièshí,Adj,thực và thiết thực
+658,侵犯,侵犯,qīnfàn,V,xâm phạm vào
+659,亲属,親屬,qīnshǔ,N,họ hàng
+660,亲眼,親眼,qīnyǎn,Adv,bằng chính mắt mình
+661,倾向,傾向,qīngxiàng,V/N,nghiêng về; một sự nghiêng
+662,清,清,qīng,Adj/V,trong; làm cho trong
+663,清洁,清潔,qīngjié,Adj,sạch sẽ
+664,清洁工,清潔工,qīngjiégōng,N,một công nhân vệ sinh
+665,清明节,清明節,Qīngmíng Jié,N,Tết Thanh minh
+666,清洗,清洗,qīngxǐ,V,rửa cho thật sạch
+667,情绪,情緒,qíngxù,N,tâm trạng
+668,求职,求職,qiúzhí,V,tìm việc làm
+669,球拍,球拍,qiúpāi,N,một cây vợt
+670,球星,球星,qiúxīng,N,một ngôi sao môn bóng
+671,球员,球員,qiúyuán,N,một cầu thủ trong đội
+672,区分,區分,qūfēn,V,phân ra cho khác
+673,渠道,渠道,qúdào,N,một đường cho việc đi qua
+674,取款,取款,qǔkuǎn,V,rút tiền ra
+675,取款机,取款機,qǔkuǎnjī,N,một máy rút tiền
+676,去掉,去掉,qùdiào,,bỏ đi
+677,权,權,quán,N,một quyền
+678,权力,權力,quánlì,N,quyền ra lệnh
+679,全力,全力,quánlì,N,mọi chút sức lực
+680,全新,全新,quánxīn,Adj,hoàn toàn mới
+681,券,券,quàn,N,một phiếu
+682,缺陷,缺陷,quēxiàn,N,một khiếm khuyết
+683,却是,卻是,què shì,,thế nhưng lại là
+684,让座,讓座,ràngzuò,,nhường chỗ ngồi của mình
+685,热点,熱點,rèdiǎn,N,một điểm được quan tâm
+686,热水,熱水,rèshuǐ,N,nước nóng
+687,热水器,熱水器,rèshuǐqì,N,một máy đun nước
+688,热线,熱線,rèxiàn,N,một đường dây nóng
+689,人权,人權,rénquán,N,các quyền của con người
+690,认同,認同,rèntóng,V,chấp nhận là đúng
+691,日夜,日夜,rìyè,N,ngày và đêm
+692,日语,日語,Rìyǔ,N,tiếng Nhật
+693,融合,融合,rónghé,V,hòa thành một
+694,融入,融入,róngrù,,trở thành một phần
+695,如,如,rú,V/Conj,như; nếu
+696,如一,如一,rúyī,V,giữ nguyên như một
+697,乳制品,乳製品,rǔzhìpǐn,N,thức ăn làm từ sữa
+698,入,入,rù,V,đi vào
+699,入学,入學,rùxué,,nhập học
+700,若,若,ruò,Conj,nếu
+701,塞,塞,sāi,V,nhét vào
+702,赛,賽,sài,V,thi đua
+703,赛场,賽場,sàichǎng,N,một sân thi đấu
+704,三明治,三明治,sānmíngzhì,N,một bánh kẹp
+705,丧失,喪失,sàngshī,V,mất hẳn
+706,山峰,山峰,shānfēng,N,một đỉnh núi
+707,山谷,山谷,shāngǔ,N,một thung lũng núi
+708,山坡,山坡,shānpō,N,một sườn đồi
+709,伤口,傷口,shāngkǒu,N,một vết thương hở
+710,伤亡,傷亡,shāngwáng,V/N,bị thương hoặc chết; thương vong
+711,伤员,傷員,shāngyuán,N,một người bị thương
+712,商城,商城,shāngchéng,N,một trung tâm mua sắm
+713,上当,上當,shàngdàng,,mắc phải một trò lừa
+714,上帝,上帝,Shàngdì,N,Chúa
+715,上市,上市,shàngshì,,đưa ra thị trường
+716,上台,上臺,shàngtái,,bước lên sân khấu
+717,上演,上演,shàngyǎn,V,được đem diễn
+718,勺,勺,sháo,N,một cái thìa
+719,少儿,少兒,shào'ér,N,trẻ nhỏ
+720,舌头,舌頭,shétou,N,cái lưỡi
+721,设计师,設計師,shèjìshī,N,một nhà thiết kế
+722,涉及,涉及,shèjí,V,đụng chạm tới
+723,深化,深化,shēnhuà,V,làm cho sâu hơn
+724,深深,深深,shēnshēn,,một cách sâu
+725,审查,審查,shěnchá,V,xem xét chính thức
+726,升级,升級,shēngjí,,lên một bậc
+727,升学,升學,shēngxué,,vào trường cao hơn
+728,升值,升值,shēngzhí,V,tăng về giá trị
+729,生活费,生活費,shēnghuófèi,N,tiền để sống
+730,省钱,省錢,shěngqián,,tiêu ít tiền hơn
+731,圣诞节,聖誕節,Shèngdàn Jié,N,Lễ Giáng sinh
+732,盛行,盛行,shèngxíng,V,đang thịnh hành rộng
+733,师父,師父,shīfu,N,một thầy mình học theo
+734,师生,師生,shīshēng,N,thầy và trò
+735,时而,時而,shí'ér,Adv,thỉnh thoảng
+736,时节,時節,shíjié,N,một tiết trong năm
+737,时期,時期,shíqī,N,một khoảng thời gian
+738,时时,時時,shíshí,Adv,mọi lúc
+739,时装,時裝,shízhuāng,N,trang phục thời trang
+740,识,識,shí,V,nhận ra
+741,识字,識字,shízì,,biết chữ viết
+742,实践,實踐,shíjiàn,V/N,thực hiện; thực hành thật
+743,食欲,食慾,shíyù,N,sự thèm ăn
+744,市民,市民,shìmín,N,một người ở thành phố
+745,事后,事後,shìhòu,N,sau khi việc đã xảy ra
+746,试点,試點,shìdiǎn,V/N,thử ở quy mô nhỏ; một điểm thử
+747,适当,適當,shìdàng,Adj,vừa vặn hợp
+748,收藏,收藏,shōucáng,V,giữ như một bộ sưu tập
+749,收取,收取,shōuqǔ,V,thu một khoản phí
+750,收养,收養,shōuyǎng,V,nhận về làm của mình
+751,手续费,手續費,shǒuxùfèi,N,một khoản phí thủ tục
+752,首,首,shǒu,N,cái đầu
+753,首次,首次,shǒucì,,lần đầu tiên
+754,首脑,首腦,shǒunǎo,N,một lãnh đạo cao nhất
+755,首席,首席,shǒuxí,N/Adj,ghế đầu; người đứng đầu
+756,首相,首相,shǒuxiàng,N,một thủ tướng
+757,书房,書房,shūfáng,N,một phòng học sách
+758,薯片,薯片,shǔpiàn,N,khoai tây lát chiên
+759,薯条,薯條,shǔtiáo,N,que khoai tây chiên
+760,双打,雙打,shuāngdǎ,N,môn đánh đôi
+761,爽,爽,shuǎng,Adj,mát mẻ dễ chịu
+762,水泥,水泥,shuǐní,N,xi măng
+763,税,稅,shuì,N,một khoản thuế
+764,顺,順,shùn,Adj/V/Prep,thuận; theo; dọc theo
+765,说明书,說明書,shuōmíngshū,N,một cuốn hướng dẫn
+766,说实话,說實話,shuō shíhuà,,nói cho thật
+767,司长,司長,sīzhǎng,N,người đứng đầu một vụ
+768,死亡,死亡,sǐwáng,V,chết
+769,四处,四處,sìchù,N,khắp bốn phía
+770,寺,寺,sì,N,một ngôi chùa
+771,送礼,送禮,sònglǐ,,dâng một món quà
+772,送行,送行,sòngxíng,,tiễn người đi đường
+773,素质,素質,sùzhì,N,phẩm chất bên trong của một người
+774,算了,算了,suànle,V,thôi bỏ đi
+775,算是,算是,suànshì,Adv,có thể coi là
+776,虽,雖,suī,Conj,tuy rằng
+777,岁数,歲數,suìshu,N,số tuổi của mình
+778,所,所,suǒ,Aux,trợ từ danh hóa
+779,踏实,踏實,tāshi,Adj,chân thực; được yên lòng
+780,塔,塔,tǎ,N,một cái tháp
+781,踏,踏,tà,V,đặt bàn chân
+782,台灯,檯燈,táidēng,N,một đèn để bàn
+783,太阳能,太陽能,tàiyángnéng,N,năng lượng từ mặt trời
+784,叹气,嘆氣,tànqì,,thở ra một tiếng thở dài
+785,探索,探索,tànsuǒ,V,tìm vào bên trong
+786,探讨,探討,tàntǎo,V,bàn một câu hỏi cho ra
+787,趟,趟,tàng,M,một chuyến đi
+788,掏,掏,tāo,V,móc ra từ bên trong
+789,特,特,tè,Adv,đặc biệt
+790,特大,特大,tèdà,Adj,lớn bất thường
+791,特地,特地,tèdì,Adv,vì mục đích đặc biệt này
+792,特快,特快,tèkuài,Adj,cực nhanh
+793,特意,特意,tèyì,Adv,với chủ ý riêng
+794,疼痛,疼痛,téngtòng,Adj,đang đau
+795,踢,踢,tī,V,đá
+796,提交,提交,tíjiāo,V,nộp vào
+797,提升,提升,tíshēng,V,nâng cao hơn
+798,天然,天然,tiānrán,Adj,từ thiên nhiên
+799,天堂,天堂,tiāntáng,N,thiên đường
+800,天下,天下,tiānxià,N,cả thiên hạ
+801,添,添,tiān,V,thêm vào thêm
+802,田,田,tián,N,ruộng đất
+803,田径,田徑,tiánjìng,N,điền kinh
+804,跳水,跳水,tiàoshuǐ,V,nhảy xuống nước
+805,听取,聽取,tīngqǔ,V,nghe và tiếp nhận
+806,通报,通報,tōngbào,V/N,gửi một thông báo; một thông báo
+807,通道,通道,tōngdào,N,một lối đi xuyên
+808,通红,通紅,tōnghóng,Adj,đỏ khắp
+809,通话,通話,tōnghuà,,nói chuyện qua điện thoại
+810,通行,通行,tōngxíng,V,được phép đi qua
+811,通讯,通訊,tōngxùn,N,tin nhắn gửi từ xa
+812,同,同,tóng,Adj/Adv/Prep,cùng; cùng nhau; với
+813,同胞,同胞,tóngbāo,N,một người trong dân mình
+814,同行,同行,tóngháng,N,một người cùng nghề
+815,同期,同期,tóngqī,N,kỳ tương ứng
+816,同一,同一,tóngyī,Adj,một và cùng một
+817,铜牌,銅牌,tóngpái,N,một huy chương đồng
+818,头疼,頭疼,tóuténg,Adj,đau đầu
+819,投票,投票,tóupiào,,bỏ một lá phiếu
+820,透露,透露,tòulù,V,để tin tức lọt ra
+821,图书,圖書,túshū,N,sách
+822,徒弟,徒弟,túdì,N,một người học nghề
+823,途径,途徑,tújìng,N,một cách để đạt tới
+824,土,土,tǔ,Adj,mang tính quê
+825,团队,團隊,tuánduì,N,một nhóm làm việc
+826,推出,推出,tuīchū,V,đưa ra mắt
+827,退票,退票,tuìpiào,,trả lại vé
+828,吞,吞,tūn,V,nuốt xuống
+829,托,託,tuō,V,đỡ từ bên dưới; giao phó
+830,拖,拖,tuō,V,kéo theo
+831,拖鞋,拖鞋,tuōxié,N,giày xỏ chân
+832,挖,挖,wā,V,đào ra
+833,娃娃,娃娃,wáwa,N,một đứa trẻ; một con búp bê
+834,哇,哇,wa,Aux,dấu cảm thán
+835,外币,外幣,wàibì,N,tiền của nước khác
+836,外部,外部,wàibù,N,phần bên ngoài
+837,外出,外出,wàichū,V,đi khỏi nhà
+838,外观,外觀,wàiguān,N,vẻ nhìn bên ngoài
+839,外科,外科,wàikē,N,y khoa phẫu thuật
+840,外来,外來,wàilái,Adj,đến từ nơi khác
+841,外头,外頭,wàitou,N,phía ngoài
+842,外衣,外衣,wàiyī,N,một áo khoác
+843,外资,外資,wàizī,N,tiền từ nước ngoài
+844,弯曲,彎曲,wānqū,Adj,uốn thành đường cong
+845,顽皮,頑皮,wánpí,Adj,đầy sự nghịch
+846,顽强,頑強,wánqiáng,Adj,không chịu khuất phục
+847,王后,王后,wánghòu,N,vợ của vua
+848,王子,王子,wángzǐ,N,con trai của vua
+849,网吧,網吧,wǎngbā,N,một quán internet
+850,网页,網頁,wǎngyè,N,một trang trên web
+851,往后,往後,wǎnghòu,N,từ đây trở đi
+852,往来,往來,wǎnglái,V,sự qua lại
+853,往年,往年,wǎngnián,N,những năm đã qua
+854,望见,望見,wàngjiàn,,nhìn thấy từ xa
+855,危机,危機,wēijī,N,một cuộc khủng hoảng
+856,威胁,威脅,wēixié,V,đưa ra một lời đe dọa
+857,微波炉,微波爐,wēibōlú,N,một lò dùng vi sóng
+858,维生素,維生素,wéishēngsù,N,một sinh tố
+859,为此,為此,wèicǐ,Conj,vì lý do này
+860,为何,為何,wèihé,Adv,vì sao
+861,文娱,文娛,wényú,N,nghệ thuật và trò giải trí
+862,卧铺,臥鋪,wòpù,N,một giường trên tàu
+863,乌云,烏雲,wūyún,N,mây bão tối
+864,无边,無邊,wúbiān,V,không có giới hạn
+865,无关,無關,wúguān,V,không liên quan
+866,无效,無效,wúxiào,V,không có tác dụng
+867,舞蹈,舞蹈,wǔdǎo,N,điệu múa
+868,物品,物品,wùpǐn,N,một đồ vật
+869,误,誤,wù,V,lỡ; làm chậm vì nhầm
+870,西班牙语,西班牙語,Xībānyáyǔ,N,tiếng Tây Ban Nha
+871,吸毒,吸毒,xīdú,,dùng chất gây nghiện
+872,牺牲,犧牲,xīshēng,V/N,từ bỏ; một sự hy sinh
+873,洗衣粉,洗衣粉,xǐyīfěn,N,bột giặt quần áo
+874,戏曲,戲曲,xìqǔ,N,hí kịch truyền thống
+875,细胞,細胞,xìbāo,N,một tế bào sống
+876,细菌,細菌,xìjūn,N,vi khuẩn
+877,先锋,先鋒,xiānfēng,N,những người đi trước
+878,嫌,嫌,xián,V,thấy khó chịu
+879,显出,顯出,xiǎnchū,,bắt đầu hiện ra
+880,险,險,xiǎn,Adj,rủi ro
+881,线路,線路,xiànlù,N,một tuyến đi
+882,陷入,陷入,xiànrù,V,sa vào kẹt
+883,响声,響聲,xiǎngshēng,N,một tiếng động
+884,想不到,想不到,xiǎngbudào,V,không thể nào nghĩ tới
+885,消耗,消耗,xiāohào,V/N,tiêu hao; cái bị tiêu hao
+886,消灭,消滅,xiāomiè,V,xóa khỏi tồn tại
+887,小费,小費,xiǎofèi,N,tiền thêm cho dịch vụ
+888,小麦,小麥,xiǎomài,N,lúa mì
+889,小于,小於,xiǎoyú,V,nhỏ hơn
+890,晓得,曉得,xiǎode,V,biết đến
+891,笑脸,笑臉,xiàoliǎn,N,một khuôn mặt có nụ cười
+892,笑容,笑容,xiàoróng,N,vẻ đang cười
+893,笑声,笑聲,xiàoshēng,N,tiếng cười
+894,协会,協會,xiéhuì,N,một hội của các thành viên
+895,协商,協商,xiéshāng,V,bàn để đi tới thỏa thuận
+896,协调,協調,xiétiáo,V/Adj,đưa vào nhịp; khớp nhau
+897,协助,協助,xiézhù,V,giúp với vai phụ
+898,写字楼,寫字樓,xiězìlóu,N,một tòa nhà văn phòng
+899,写字台,寫字檯,xiězìtái,N,một bàn để viết
+900,心灵,心靈,xīnlíng,N,tinh thần bên trong
+901,心愿,心願,xīnyuàn,N,điều trái tim muốn
+902,心脏,心臟,xīnzàng,N,cơ quan tim
+903,心脏病,心臟病,xīnzàngbìng,N,bệnh của tim
+904,新人,新人,xīnrén,N,một người mới đến
+905,新兴,新興,xīnxīng,Adj,vừa mới nổi lên
+906,薪水,薪水,xīnshui,N,tiền công việc làm
+907,信仰,信仰,xìnyǎng,V,giữ là đúng
+908,信用,信用,xìnyòng,N,sự tin đặt vào một người
+909,兴旺,興旺,xīngwàng,Adj,nhộn nhịp và thịnh vượng
+910,行程,行程,xíngchéng,N,hành trình của một chuyến
+911,形,形,xíng,N,một hình dạng
+912,凶,兇,xiōng,Adj,đáng sợ
+913,凶手,兇手,xiōngshǒu,N,người đã gây việc giết
+914,修车,修車,xiū chē,,sửa một xe
+915,袖珍,袖珍,xiùzhēn,Adj,nhỏ vừa bỏ túi
+916,悬,懸,xuán,V,treo lơ lửng
+917,旋转,旋轉,xuánzhuǎn,V,xoay theo vòng
+918,选拔,選拔,xuǎnbá,V,chọn ra người có năng lực
+919,选举,選舉,xuǎnjǔ,V/N,chọn bằng phiếu; một cuộc bầu cử
+920,学会,學會,xuéhuì,N,một hội của chuyên gia
+921,学员,學員,xuéyuán,N,người đã ghi danh để học
+922,血管,血管,xuèguǎn,N,một mạch máu
+923,血液,血液,xuèyè,N,máu
+924,循环,循環,xúnhuán,V,đi vòng theo chu kỳ
+925,压迫,壓迫,yāpò,V,đè xuống bằng sức mạnh
+926,烟花,煙花,yānhuā,N,pháo hoa
+927,沿,沿,yán,Prep,men theo
+928,沿海,沿海,yánhǎi,N,vành đai ven biển
+929,沿着,沿著,yánzhe,,men theo đường của
+930,研发,研發,yánfā,V,sáng chế qua nghiên cứu
+931,眼看,眼看,yǎnkàn,V/Adv,nhìn theo; bất cứ lúc nào
+932,演奏,演奏,yǎnzòu,V,chơi một bản nhạc
+933,宴会,宴會,yànhuì,N,một bữa tiệc trang trọng
+934,洋,洋,yáng,Adj,theo kiểu nước ngoài
+935,仰,仰,yǎng,V,ngẩng mặt lên
+936,养老,養老,yǎnglǎo,,lo cho người già
+937,氧气,氧氣,yǎngqì,N,ô xy
+938,样,樣,yàng,N/M,một vẻ; một loại
+939,药品,藥品,yàopǐn,N,thuốc chữa bệnh
+940,要不然,要不然,yàobùrán,Conj,nếu không thì
+941,要好,要好,yàohǎo,Adj,thân thiết với nhau
+942,要么,要麼,yàome,Conj,hoặc là; hoặc
+943,要素,要素,yàosù,N,một phần cơ bản
+944,野,野,yě,Adj,chưa thuần
+945,野生,野生,yěshēng,Adj,mọc hoang dã
+946,医药,醫藥,yīyào,N,y học và thuốc
+947,依次,依次,yīcì,Adv,lần lượt theo thứ tự
+948,依赖,依賴,yīlài,V,dựa vào để được đỡ
+949,一次性,一次性,yīcìxìng,Adj,dùng cho một lần
+950,一代,一代,yīdài,N,một thế hệ
+951,一道,一道,yīdào,Adv,sóng vai nhau
+952,一贯,一貫,yīguàn,Adj,luôn cùng một cách
+953,一路上,一路上,yīlù shang,,suốt cả chuyến đi
+954,仪器,儀器,yíqì,N,một dụng cụ đo
+955,仪式,儀式,yíshì,N,một nghi lễ trang trọng
+956,遗憾,遺憾,yíhàn,Adj/N,tiếc về việc ấy; sự hối tiếc
+957,一番,一番,yīfān,,một vòng trọn
+958,一模一样,一模一樣,yīmú-yīyàng,,giống nhau ở mọi chi tiết
+959,一齐,一齊,yīqí,Adv,cùng một lúc
+960,一时,一時,yīshí,N/Adv,một lúc ngắn; trong lúc này
+961,一同,一同,yītóng,Adv,trong cùng một đoàn
+962,一行,一行,yīxíng,N,một nhóm đi cùng một chuyến
+963,艺人,藝人,yìrén,N,một nghệ sĩ sân khấu
+964,议题,議題,yìtí,N,một câu hỏi trên nghị trình
+965,异常,異常,yìcháng,Adj/Adv,khác thường; một cách lạ
+966,意想不到,意想不到,yìxiǎng bù dào,,vượt quá điều mình tưởng
+967,意愿,意願,yìyuàn,N,ước muốn của chính mình
+968,因,因,yīn,Prep/Conj,vì; bởi vì
+969,因素,因素,yīnsù,N,một nguyên nhân góp phần
+970,阴谋,陰謀,yīnmóu,N,một mưu đồ giấu
+971,阴影,陰影,yīnyǐng,N,một bóng tối
+972,音量,音量,yīnliàng,N,mức độ to của âm
+973,音像,音像,yīnxiàng,N,âm thanh và hình đã ghi
+974,隐藏,隱藏,yǐncáng,V,giữ ngoài tầm nhìn
+975,隐私,隱私,yǐnsī,N,điều mình giữ riêng tư
+976,印,印,yìn,V,đóng một dấu
+977,英雄,英雄,yīngxióng,N,một anh hùng
+978,迎来,迎來,yínglái,,đón sự đến của
+979,影迷,影迷,yǐngmí,N,một người mê phim
+980,影星,影星,yǐngxīng,N,một ngôi sao màn ảnh
+981,应对,應對,yìngduì,V,đón và xử lý
+982,应急,應急,yìngjí,,đáp một nhu cầu đột ngột
+983,用处,用處,yòngchù,N,cái một thứ dùng được vào
+984,用得着,用得著,yòngdezháo,V,có dịp phải dùng
+985,用法,用法,yòngfǎ,N,cách sử dụng
+986,用品,用品,yòngpǐn,N,đồ vật để dùng
+987,用心,用心,yòngxīn,N,sự để tâm; một động cơ
+988,优质,優質,yōuzhì,Adj,thuộc hạng cao cấp
+989,游人,遊人,yóurén,N,một người đi ngắm cảnh
+990,游玩,遊玩,yóuwán,V,đi chơi cho vui
+991,游戏机,遊戲機,yóuxìjī,N,một máy để chơi trò
+992,游行,遊行,yóuxíng,V,diễu hành trong đoàn
+993,有关,有關,yǒuguān,V,có liên quan tới
+994,有没有,有沒有,yǒu méiyǒu,,có hay không có
+995,有事,有事,yǒushì,V,có việc phải lo
+996,于,於,yú,Prep,ở; bởi; hơn
+997,娱乐,娛樂,yúlè,V/N,giải trí; niềm vui
+998,愉快,愉快,yúkuài,Adj,trong tâm trạng tốt
+999,与,與,yǔ,Prep/Conj,với; và
+1000,宇航员,宇航員,yǔhángyuán,N,một người du hành vũ trụ
+1001,雨衣,雨衣,yǔyī,N,một áo cho mưa
+1002,预约,預約,yùyuē,V,sắp một giờ trước
+1003,元素,元素,yuánsù,N,một nguyên tố cơ bản
+1004,园,園,yuán,N,một khu vườn đã trồng
+1005,园地,園地,yuándì,N,một mảnh vườn
+1006,原,原,yuán,Adj,nguyên bản
+1007,原告,原告,yuángào,N,người đứng ra kiện
+1008,原谅,原諒,yuánliàng,V,cho một lỗi qua
+1009,圆珠笔,圓珠筆,yuánzhūbǐ,N,một bút có đầu lăn
+1010,援助,援助,yuánzhù,V,gửi sự giúp đỡ
+1011,缘故,緣故,yuángù,N,lý do đằng sau
+1012,远方,遠方,yuǎnfāng,N,một nơi xa xôi
+1013,远离,遠離,yuǎnlí,V,giữ khoảng cách dài
+1014,远远,遠遠,yuǎnyuǎn,,một quãng rất xa
+1015,约定,約定,yuēdìng,V,ấn định bằng thỏa thuận
+1016,乐曲,樂曲,yuèqǔ,N,một bản nhạc
+1017,晕,暈,yūn,V/Adj,cảm thấy chóng; chóng mặt
+1018,允许,允許,yǔnxǔ,V,cho phép
+1019,运作,運作,yùnzuò,V,đang được vận hành
+1020,晕车,暈車,yùnchē,,bị say xe
+1021,杂,雜,zá,Adj,lộn xộn lẫn lộn
+1022,再生,再生,zàishēng,V,sống trở lại
+1023,再说,再說,zàishuō,V/Conj,nói tới sau; ngoài ra
+1024,遭到,遭到,zāodào,,bị đánh trúng bởi
+1025,遭受,遭受,zāoshòu,V,chịu sự hại
+1026,遭遇,遭遇,zāoyù,V/N,gặp phải sự hại; một số phận khó
+1027,早晚,早晚,zǎowǎn,N/Adv,sáng và tối; sớm hay muộn
+1028,增进,增進,zēngjìn,V,giúp cho lớn thêm
+1029,增值,增值,zēngzhí,V,làm tăng giá trị
+1030,扎,扎,zhā,V,đâm một nhát
+1031,扎实,紮實,zhāshi,Adj,đặt nền vững
+1032,炸,炸,zhà,V,cho nổ một vụ
+1033,炸弹,炸彈,zhàdàn,N,một quả bom
+1034,炸药,炸藥,zhàyào,N,vật liệu gây nổ
+1035,债,債,zhài,N,tiền đang nợ
+1036,占据,佔據,zhànjù,V,chiếm và giữ một chỗ
+1037,战场,戰場,zhànchǎng,N,nơi một trận đánh diễn ra
+1038,战略,戰略,zhànlüè,N,một kế hoạch hành động dài hạn
+1039,战术,戰術,zhànshù,N,cách thức của một trận
+1040,战友,戰友,zhànyǒu,N,một bạn cùng chiến đấu
+1041,站台,站臺,zhàntái,N,một sân ga
+1042,章,章,zhāng,M,một chương
+1043,长（秘书长）,長（秘書長）,zhǎng (mìshūzhǎng),Suffix,hậu tố chỉ người đứng đầu
+1044,掌声,掌聲,zhǎngshēng,N,tiếng vỗ tay
+1045,账,賬,zhàng,N,một hóa đơn
+1046,账户,賬戶,zhànghù,N,một tài khoản tiền
+1047,涨,漲,zhàng,V,sưng phồng lên
+1048,障碍,障礙,zhàng'ài,N/V,một vật cản; cản đường
+1049,招,招,zhāo,V,vẫy gọi; nhận vào
+1050,招聘,招聘,zhāopìn,V,tìm nhân sự công khai
+1051,照样,照樣,zhàoyàng,Adv,theo cách cũ y nguyên
+1052,照耀,照耀,zhàoyào,V,chiếu ánh sáng lên
+1053,哲学,哲學,zhéxué,N,triết học
+1054,这就是说,這就是說,zhè jiùshì shuō,,nghĩa là như vậy
+1055,镇,鎮,zhèn,V/N,làm dịu; một thị trấn
+1056,争夺,爭奪,zhēngduó,V,tranh để giành được
+1057,整顿,整頓,zhěngdùn,V,chỉnh đốn cho ngay
+1058,整治,整治,zhěngzhì,V,đưa vào quy định
+1059,正当,正當,zhèngdàng,Adj,đúng và phải
+1060,政策,政策,zhèngcè,N,một chính sách đã nêu
+1061,政党,政黨,zhèngdǎng,N,một đảng trong chính trị
+1062,政权,政權,zhèngquán,N,quyền cai trị
+1063,症状,症狀,zhèngzhuàng,N,một dấu hiệu của bệnh
+1064,之类,之類,zhīlèi,N,và loại ấy
+1065,支撑,支撐,zhīchēng,V,chịu sức nặng
+1066,支援,支援,zhīyuán,V/N,đến cứu giúp; sự giúp đã cho
+1067,枝,枝,zhī,N/M,một cành nhỏ; một thân
+1068,知名,知名,zhīmíng,Adj,được biết đến tên
+1069,织,織,zhī,V,dệt
+1070,直升机,直升機,zhíshēngjī,N,một máy bay trực thăng
+1071,职责,職責,zhízé,N,điều một chức đòi hỏi
+1072,止,止,zhǐ,V,đi đến chỗ dừng
+1073,只得,只得,zhǐdé,Adv,không còn cách nào khác ngoài
+1074,只顾,只顧,zhǐgù,Adv,chỉ quan tâm đến
+1075,只管,只管,zhǐguǎn,Adv,cứ thoải mái mà
+1076,指定,指定,zhǐdìng,V,nêu tên là người ấy
+1077,指数,指數,zhǐshù,N,một con số theo dõi sự đổi
+1078,指头,指頭,zhǐtou,N,một ngón tay
+1079,指着,指著,zhǐzhe,,đang chỉ vào
+1080,至于,至於,zhìyú,V/Prep,còn về phần; đi đến mức
+1081,治病,治病,zhì bìng,,chữa một bệnh
+1082,智慧,智慧,zhìhuì,N,trí tuệ
+1083,中等,中等,zhōngděng,Adj,thuộc hạng giữa
+1084,中华,中華,Zhōnghuá,N,dân tộc Trung Hoa
+1085,中期,中期,zhōngqī,N,khoảng giữa
+1086,中外,中外,zhōngwài,N,Trung Quốc và bên ngoài
+1087,忠心,忠心,zhōngxīn,N,lòng trung thành
+1088,钟头,鐘頭,zhōngtóu,N,một giờ đồng hồ
+1089,肿,腫,zhǒng,V,trở nên phồng
+1090,种种,種種,zhǒngzhǒng,Pron,mọi loại
+1091,粥,粥,zhōu,N,cháo ngũ cốc
+1092,珠宝,珠寶,zhūbǎo,N,đá quý và châu báu
+1093,诸位,諸位,zhūwèi,Pron,tất cả quý vị ở đây
+1094,主持人,主持人,zhǔchírén,N,người chủ trì
+1095,主角,主角,zhǔjué,N,vai diễn chính
+1096,主流,主流,zhǔliú,N,dòng chính
+1097,煮,煮,zhǔ,V,nấu trong nước sôi
+1098,住宅,住宅,zhùzhái,N,một nơi để ở
+1099,驻,駐,zhù,V,được cử đóng tại
+1100,柱子,柱子,zhùzi,N,một cột đứng
+1101,祝愿,祝願,zhùyuàn,V,bày tỏ lời chúc tốt
+1102,专用,專用,zhuānyòng,V,dành riêng cho một việc dùng
+1103,转,轉,zhuàn,V,quay tít
+1104,转动,轉動,zhuàndòng,V,xoay quanh
+1105,赚,賺,zhuàn,V,kiếm được lợi
+1106,赚钱,賺錢,zhuànqián,,mang tiền về
+1107,装备,裝備,zhuāngbèi,V/N,trang bị cho; đồ trang bị
+1108,壮观,壯觀,zhuàngguān,Adj/N,hoành tráng khi nhìn; một cảnh hoành tráng
+1109,追究,追究,zhuījiū,V,truy cho ra nguyên nhân
+1110,捉,捉,zhuō,V,tóm chặt lấy
+1111,咨询,諮詢,zīxún,V,xin lời khuyên
+1112,自来水,自來水,zìláishuǐ,N,nước từ vòi
+1113,自我,自我,zìwǒ,Pron,bản ngã
+1114,自学,自學,zìxué,V,học không có thầy
+1115,自言自语,自言自語,zìyán-zìyǔ,,nói với chính mình
+1116,自在,自在,zìzai,Adj,thoải mái tự do
+1117,宗教,宗教,zōngjiào,N,một đức tin
+1118,总部,總部,zǒngbù,N,văn phòng chính
+1119,总监,總監,zǒngjiān,N,một giám đốc đứng đầu
+1120,总经理,總經理,zǒngjīnglǐ,N,người quản lý cao nhất
+1121,总量,總量,zǒngliàng,N,toàn bộ lượng
+1122,走私,走私,zǒusī,,buôn lậu
+1123,奏,奏,zòu,V,tấu một bản nhạc
+1124,租金,租金,zūjīn,N,tiền trả như tiền thuê
+1125,足,足,zú,Adj/Adv,đủ; đầy đủ
+1126,足以,足以,zúyǐ,V,đủ để làm
+1127,族,族,zú,N,một dân tộc
+1128,族（上班族）,族（上班族）,zú (shàngbānzú),Suffix,hậu tố chỉ một nhóm
+1129,祖父,祖父,zǔfù,N,ông nội
+1130,祖国,祖國,zǔguó,N,đất nước của chính mình
+1131,祖母,祖母,zǔmǔ,N,bà nội
+1132,钻,鑽,zuān,V,khoan vào
+1133,最佳,最佳,zuìjiā,Adj,tốt nhất trong tất cả
+1134,最终,最終,zuìzhōng,N,cái kết cuối cùng
+1135,罪,罪,zuì,N,một tội trong luật
+1136,罪恶,罪惡,zuì'è,N,điều ác độc
+1137,作,作,zuò,V,soạn; làm
+1138,作废,作廢,zuòfèi,V,làm cho mất hiệu lực
+1139,作战,作戰,zuòzhàn,V,tiến hành một trận đánh
+1140,座谈会,座談會,zuòtánhuì,N,một buổi thảo luận ngồi lại

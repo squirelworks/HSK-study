@@ -1,0 +1,773 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,啊,啊,a,Aux,Stimmungspartikel
+2,爱情,愛情,àiqíng,N,romantische Liebe
+3,爱人,愛人,àiren,N,jmds. Ehepartner
+4,安静,安靜,ānjìng,Adj/V,ruhig; still werden
+5,安全,安全,ānquán,Adj/N,sicher; Sicherheit
+6,白色,白色,báisè,N,Weiß
+7,班长,班長,bānzhǎng,N,Klassensprecher
+8,办,辦,bàn,V,erledigen; regeln
+9,办法,辦法,bànfǎ,N,ein Weg
+10,办公室,辦公室,bàngōngshì,N,Büro
+11,半夜,半夜,bànyè,N,Mitternacht
+12,帮助,幫助,bāngzhù,V,helfen
+13,饱,飽,bǎo,Adj,satt
+14,报名,報名,bàomíng,,sich anmelden
+15,报纸,報紙,bàozhǐ,N,Zeitung
+16,北方,北方,běifāng,N,Norden
+17,背,背,bèi,V,auswendig aufsagen
+18,比如,比如,bǐrú,V,zum Beispiel
+19,比如说,比如說,bǐrú shuō,,zum Beispiel sagen
+20,笔,筆,bǐ,N/M,Stift; eine Geldsumme
+21,笔记,筆記,bǐjì,N,Notizen
+22,笔记本,筆記本,bǐjìběn,N,Notizbuch
+23,必须,必須,bìxū,Adv,müssen
+24,边,邊,biān,N,Seite; Rand
+25,变,變,biàn,V,sich ändern
+26,变成,變成,biànchéng,,werden zu
+27,遍,遍,biàn,M,ein Durchgang
+28,表,表,biǎo,N,Tabelle; Uhr
+29,表示,表示,biǎoshì,V/N,zeigen; Anzeichen
+30,不错,不錯,bùcuò,Adj,ganz gut
+31,不但,不但,bùdàn,Conj,nicht nur
+32,不够,不夠,bùgòu,V/Adv,nicht genug
+33,不过,不過,bùguò,Conj,allerdings
+34,不太,不太,bù tài,,nicht sehr
+35,不要,不要,bùyào,Adv,nicht tun
+36,不好意思,不好意思,bù hǎoyìsi,,verlegen sein
+37,不久,不久,bùjiǔ,Adj,bald
+38,不满,不滿,bùmǎn,Adj,unzufrieden
+39,不如,不如,bùrú,V,nicht so gut wie
+40,不少,不少,bù shǎo,,etliche
+41,不同,不同,bù tóng,,nicht gleich
+42,不行,不行,bùxíng,V/Adj,geht nicht
+43,不一定,不一定,bùyīdìng,Adv,nicht unbedingt
+44,不一会儿,不一會兒,bù yīhuìr,,in kurzer Zeit
+45,部分,部分,bùfen,N,Teil
+46,才,才,cái,Adv,erst dann; bloß
+47,菜单,菜單,càidān,N,Speisekarte
+48,参观,參觀,cānguān,V,besichtigen
+49,参加,參加,cānjiā,V,teilnehmen
+50,草,草,cǎo,N,Gras
+51,草地,草地,cǎodì,N,Rasen
+52,层,層,céng,M,Stockwerk; Schicht
+53,查,查,chá,V,nachschlagen; prüfen
+54,差不多,差不多,chàbuduō,Adj/Adv,fast; ungefähr gleich
+55,长,長,cháng,Adj,lang
+56,常见,常見,cháng jiàn,,oft zu sehen
+57,常用,常用,cháng yòng,,oft benutzt
+58,场,場,chǎng,M,Zählwort für Vorstellung oder Regen
+59,超过,超過,chāoguò,V,überschreiten
+60,超市,超市,chāoshì,N,Supermarkt
+61,车辆,車輛,chēliàng,N,Fahrzeuge
+62,称1,稱1,chēng,V,wiegen
+63,成,成,chéng,V,werden; gelingen
+64,成绩,成績,chéngjì,N,Note; Ergebnis
+65,成为,成為,chéngwéi,V,werden
+66,重复,重複,chóngfù,V,wiederholen
+67,重新,重新,chóngxīn,Adv,von vorn
+68,出发,出發,chūfā,V,aufbrechen
+69,出国,出國,chūguó,,ins Ausland gehen
+70,出口,出口,chūkǒu,N,Ausgang
+71,出门,出門,chūmén,,aus dem Haus gehen
+72,出生,出生,chūshēng,V,geboren werden
+73,出现,出現,chūxiàn,V,erscheinen
+74,出院,出院,chūyuàn,,aus dem Krankenhaus
+75,出租,出租,chūzū,V,vermieten
+76,出租车,出租車,chūzūchē,N,Taxi
+77,船,船,chuán,N,Boot
+78,吹,吹,chuī,V,blasen
+79,春节,春節,Chūnjié,N,Frühlingsfest
+80,春天,春天,chūntiān,N,Frühling
+81,词,詞,cí,N,Wort
+82,词典,詞典,cídiǎn,N,Wörterbuch
+83,词语,詞語,cíyǔ,N,Wort oder Wendung
+84,从小,從小,cóngxiǎo,Adv,von klein auf
+85,答应,答應,dāying,V,zustimmen; versprechen
+86,打工,打工,dǎgōng,,jobben
+87,打算,打算,dǎsuàn,V/N,vorhaben; Plan
+88,打印,打印,dǎyìn,V,drucken
+89,大部分,大部分,dàbùfen,N,Großteil
+90,大大,大大,dàdà,Adv,sehr
+91,大多数,大多數,dàduōshù,N,große Mehrheit
+92,大海,大海,dàhǎi,N,Ozean
+93,大家,大家,dàjiā,Pron,alle
+94,大量,大量,dàliàng,Adj,in großer Menge
+95,大门,大門,dàmén,N,Haupttor
+96,大人,大人,dàren,N,Erwachsener
+97,大声,大聲,dà shēng,,mit lauter Stimme
+98,大小,大小,dàxiǎo,N,Größe
+99,大衣,大衣,dàyī,N,Mantel
+100,大自然,大自然,dàzìrán,N,Natur
+101,带,帶,dài,V,mitbringen; führen
+102,带来,帶來,dàilái,,mitbringen
+103,单位,單位,dānwèi,N,Arbeitsstelle; Einheit
+104,但,但,dàn,Conj,aber
+105,但是,但是,dànshì,Conj,jedoch
+106,蛋,蛋,dàn,N,Ei
+107,当,當,dāng,V/Prep,dienen als; wenn
+108,当时,當時,dāngshí,N,damals
+109,倒,倒,dǎo,V,umfallen
+110,到处,到處,dàochù,Adv,überall
+111,倒,倒,dào,V,gießen; umkehren
+112,道,道,dào,M,Zählwort für Gericht oder Frage
+113,道理,道理,dàolǐ,N,Grund; Sinn
+114,道路,道路,dàolù,N,Weg
+115,得,得,dé,V,bekommen
+116,得出,得出,déchū,,herausbekommen
+117,的话,的話,dehuà,Aux,Konditionalpartikel
+118,得,得,de,Aux,Gradpartikel
+119,灯,燈,dēng,N,Lampe
+120,等,等,děng,Aux/N,und so weiter; Rang
+121,等到,等到,děngdào,Prep,bis
+122,等于,等於,děngyú,V,gleich sein
+123,低,低,dī,Adj/V,niedrig; senken
+124,地球,地球,dìqiú,N,Erde
+125,地铁,地鐵,dìtiě,N,U-Bahn
+126,地铁站,地鐵站,dìtiězhàn,N,U-Bahnhof
+127,点头,點頭,diǎntóu,,nicken
+128,店,店,diàn,N,Laden
+129,掉,掉,diào,V,fallen; fallen lassen
+130,东北,東北,dōngběi,N,Nordosten
+131,东方,東方,dōngfāng,N,Osten
+132,东南,東南,dōngnán,N,Südosten
+133,冬天,冬天,dōngtiān,N,Winter
+134,懂,懂,dǒng,V,verstehen
+135,懂得,懂得,dǒngde,V,wissen; verstehen
+136,动物,動物,dòngwù,N,Tier
+137,动物园,動物園,dòngwùyuán,N,Zoo
+138,读音,讀音,dúyīn,N,Aussprache
+139,度,度,dù,N/M,Grad; Mal
+140,短,短,duǎn,Adj,kurz
+141,短信,短信,duǎnxìn,N,Textnachricht
+142,段,段,duàn,M,Abschnitt; Strecke
+143,队,隊,duì,N,Mannschaft
+144,队长,隊長,duìzhǎng,N,Mannschaftskapitän
+145,对,對,duì,Prep/V,gegenüber; behandeln
+146,对话,對話,duìhuà,V/N,Dialog; sich unterhalten
+147,对面,對面,duìmiàn,N,gegenüber
+148,多,多,duō,Adv,wie; mehr
+149,多久,多久,duōjiǔ,Pron,wie lange
+150,多么,多麼,duōme,Adv,wie
+151,多数,多數,duōshù,N,Mehrheit
+152,多云,多雲,duōyún,N,bewölktes Wetter
+153,而且,而且,érqiě,Conj,und auch
+154,发,發,fā,V,aussenden; herausgeben
+155,发现,發現,fāxiàn,V/N,entdecken; Entdeckung
+156,饭馆,飯館,fànguǎn,N,Lokal
+157,方便,方便,fāngbiàn,Adj,praktisch
+158,方便面,方便麵,fāngbiànmiàn,N,Instantnudeln
+159,方法,方法,fāngfǎ,N,Methode
+160,方面,方面,fāngmiàn,N,Aspekt
+161,方向,方向,fāngxiàng,N,Richtung
+162,放下,放下,fàngxia,,hinlegen
+163,放心,放心,fàngxīn,,beruhigt sein
+164,分,分,fēn,V,teilen; trennen
+165,分开,分開,fēnkāi,,trennen
+166,分数,分數,fēnshù,N,Punktzahl
+167,分钟,分鐘,fēnzhōng,M,Minute
+168,份,份,fèn,M,Portion
+169,封,封,fēng,M,Zählwort für Briefe
+170,服务,服務,fúwù,V,dienen
+171,复习,複習,fùxí,V,wiederholen
+172,该,該,gāi,V,sollen
+173,改,改,gǎi,V,ändern; korrigieren
+174,改变,改變,gǎibiàn,V/N,ändern; Änderung
+175,干杯,乾杯,gānbēi,,anstoßen
+176,感到,感到,gǎndào,V,empfinden
+177,感动,感動,gǎndòng,Adj/V,gerührt; rühren
+178,感觉,感覺,gǎnjué,V/N,fühlen; Gefühl
+179,感谢,感謝,gǎnxiè,V,danken
+180,干活儿,幹活兒,gànhuór,,arbeiten
+181,刚,剛,gāng,Adv,gerade
+182,刚才,剛才,gāngcái,N,eben gerade
+183,刚刚,剛剛,gānggāng,Adv,gerade erst
+184,高级,高級,gāojí,Adj,hochklassig
+185,高中,高中,gāozhōng,N,Oberstufe
+186,个子,個子,gèzi,N,jmds. Größe
+187,更,更,gèng,Adv,noch mehr
+188,公共汽车,公共汽車,gōnggòng qìchē,,Linienbus
+189,公交车,公交車,gōngjiāochē,N,Stadtbus
+190,公斤,公斤,gōngjīn,M,Kilogramm
+191,公里,公里,gōnglǐ,M,Kilometer
+192,公路,公路,gōnglù,N,Fernstraße
+193,公平,公平,gōngpíng,Adj,gerecht
+194,公司,公司,gōngsī,N,Firma
+195,公园,公園,gōngyuán,N,Park
+196,狗,狗,gǒu,N,Hund
+197,够,夠,gòu,V/Adv,reichen; genug
+198,故事,故事,gùshi,N,Geschichte
+199,故意,故意,gùyì,Adv,absichtlich
+200,顾客,顧客,gùkè,N,Kunde
+201,关机,關機,guānjī,,ausschalten
+202,关心,關心,guānxīn,V,sich kümmern um
+203,观点,觀點,guāndiǎn,N,Standpunkt
+204,广场,廣場,guǎngchǎng,N,Platz
+205,广告,廣告,guǎnggào,N,Werbung
+206,国际,國際,guójì,N,international
+207,过来,過來,guòlái,V,herüberkommen
+208,过年,過年,guònián,,Frühlingsfest feiern
+209,过去,過去,guòqù,V,hinübergehen
+210,过,過,guo,Aux,Erfahrungspartikel
+211,海,海,hǎi,N,Meer
+212,海边,海邊,hǎi biān,,Meeresufer
+213,喊,喊,hǎn,V,schreien
+214,好,好,hǎo,Adv,sehr; so
+215,好处,好處,hǎochù,N,Vorteil
+216,好多,好多,hǎoduō,Num,eine Menge
+217,好久,好久,hǎojiǔ,Adj,lange
+218,好人,好人,hǎorén,N,guter Mensch
+219,好事,好事,hǎoshì,N,gute Sache
+220,好像,好像,hǎoxiàng,Adv/V,scheinen; als ob
+221,合适,合適,héshì,Adj,passend
+222,河,河,hé,N,Fluss
+223,黑,黑,hēi,Adj,schwarz
+224,黑板,黑板,hēibǎn,N,Tafel
+225,黑色,黑色,hēisè,N,Schwarz
+226,红,紅,hóng,Adj,rot
+227,红色,紅色,hóngsè,N,Rot
+228,后来,後來,hòulái,N,später
+229,忽然,忽然,hūrán,Adv,plötzlich
+230,湖,湖,hú,N,See
+231,护照,護照,hùzhào,N,Reisepass
+232,花,花,huā,V,ausgeben
+233,花园,花園,huāyuán,N,Garten
+234,画,畫,huà,V,zeichnen; malen
+235,画家,畫家,huàjiā,N,Maler
+236,画儿,畫兒,huàr,N,Bild
+237,坏处,壞處,huàichù,N,Nachteil
+238,坏人,壞人,huàirén,N,schlechter Mensch
+239,欢迎,歡迎,huānyíng,V,willkommen heißen
+240,换,換,huàn,V,tauschen; wechseln
+241,黄,黃,huáng,Adj,gelb
+242,黄色,黃色,huángsè,N,Gelb
+243,回,回,huí,M,ein Mal
+244,回国,回國,huí guó,,in jmds. Land zurückkehren
+245,会,會,huì,N,Treffen
+246,活动,活動,huódòng,V/N,sich bewegen; Aktivität
+247,或,或,huò,Conj,oder
+248,或者,或者,huòzhě,Conj,oder
+249,机会,機會,jīhuì,N,Gelegenheit
+250,鸡,雞,jī,N,Huhn
+251,级,級,jí,N,Stufe; Niveau
+252,急,急,jí,Adj,ungeduldig; dringend
+253,计划,計劃,jìhuà,N/V,Plan; planen
+254,计算机,計算機,jìsuànjī,N,Computer
+255,加,加,jiā,V,dazugeben
+256,加油,加油,jiāyóu,,anfeuern; tanken
+257,家（科学家）,家（科學家）,jiā (kēxuéjiā),Suffix,Fachleutesuffix
+258,家庭,家庭,jiātíng,N,Familie
+259,家长,家長,jiāzhǎng,N,Elternteil
+260,假,假,jiǎ,Adj,unecht
+261,假期,假期,jiàqī,N,Ferien
+262,检查,檢查,jiǎnchá,V/N,prüfen; Untersuchung
+263,见到,見到,jiàndào,,zu sehen bekommen
+264,见过,見過,jiànguo,,schon gesehen oder getroffen
+265,件,件,jiàn,M,Zählwort für Dinge
+266,健康,健康,jiànkāng,Adj/N,gesund; Gesundheit
+267,讲,講,jiǎng,V,sprechen; erklären
+268,讲话,講話,jiǎnghuà,,einen Vortrag halten
+269,交,交,jiāo,V,übergeben; Umgang haben
+270,交给,交給,jiāo gěi,,übergeben an
+271,交朋友,交朋友,jiāo péngyou,,Freundschaft schließen
+272,交通,交通,jiāotōng,N,Verkehr
+273,角,角,jiǎo,M/N,Zehntel Yuan; Ecke
+274,角度,角度,jiǎodù,N,Winkel; Blickwinkel
+275,饺子,餃子,jiǎozi,N,Teigtaschen
+276,脚,腳,jiǎo,N,Fuß
+277,叫作,叫作,jiàozuò,V,genannt werden
+278,教师,教師,jiàoshī,N,Lehrer
+279,教室,教室,jiàoshì,N,Klassenzimmer
+280,教学,教學,jiàoxué,N,Unterricht
+281,教育,教育,jiàoyù,V/N,Bildung; bilden
+282,接,接,jiē,V,entgegennehmen; abholen
+283,接到,接到,jiēdào,,erhalten
+284,接受,接受,jiēshòu,V,annehmen
+285,接下来,接下來,jiē xiàlái,,als Nächstes
+286,接着,接著,jiēzhe,V/Adv,dann; weitermachen
+287,街,街,jiē,N,Straße
+288,节,節,jié,N/M,Fest; Unterrichtsstunde
+289,节目,節目,jiémù,N,Programmpunkt
+290,节日,節日,jiérì,N,Fest
+291,结果,結果,jiéguǒ,N/Conj,Ergebnis; am Ende
+292,借,借,jiè,V,leihen
+293,斤,斤,jīn,M,ein halbes Kilogramm
+294,今后,今後,jīnhòu,N,von nun an
+295,进入,進入,jìnrù,V,betreten
+296,进行,進行,jìnxíng,V,durchführen
+297,近,近,jìn,Adj,nah
+298,经常,經常,jīngcháng,Adv,oft
+299,经过,經過,jīngguò,V/N,durchqueren; Verlauf
+300,经理,經理,jīnglǐ,N,Leiter
+301,酒,酒,jiǔ,N,Alkohol
+302,酒店,酒店,jiǔdiàn,N,Hotel
+303,就要,就要,jiùyào,Adv,bald
+304,举,舉,jǔ,V,heben; hochheben
+305,举手,舉手,jǔshǒu,V,die Hand heben
+306,举行,舉行,jǔxíng,V,veranstalten
+307,句,句,jù,M,Zählwort für Sätze
+308,句子,句子,jùzi,N,Satz
+309,卡,卡,kǎ,N,Karte
+310,开机,開機,kāijī,,einschalten
+311,开心,開心,kāixīn,Adj/V,froh; aufheitern
+312,开学,開學,kāixué,,Schulbeginn
+313,看法,看法,kànfǎ,N,Meinung
+314,考生,考生,kǎoshēng,N,Prüfling
+315,靠,靠,kào,V,sich lehnen; sich verlassen
+316,科,科,kē,N,Fach; Abteilung
+317,科学,科學,kēxué,N/Adj,Wissenschaft; wissenschaftlich
+318,可爱,可愛,kě'ài,Adj,niedlich
+319,可能,可能,kěnéng,V/Adj/N,vielleicht; möglich; Möglichkeit
+320,可怕,可怕,kěpà,Adj,beängstigend
+321,可是,可是,kěshì,Conj,aber
+322,可以,可以,kěyǐ,V,dürfen; können
+323,克,克,kè,M,Gramm
+324,刻,刻,kè,M,Viertelstunde
+325,客人,客人,kèrén,N,Gast
+326,课堂,課堂,kètáng,N,Unterrichtszeit
+327,空气,空氣,kōngqì,N,Luft
+328,哭,哭,kū,V,weinen
+329,快餐,快餐,kuàicān,N,Schnellgericht
+330,快点儿,快點兒,kuài diǎnr,,beeil dich
+331,快乐,快樂,kuàilè,Adj,glücklich
+332,快要,快要,kuàiyào,Adv,kurz davor
+333,筷子,筷子,kuàizi,N,Essstäbchen
+334,拉,拉,lā,V,ziehen
+335,来自,來自,láizì,V,stammen aus
+336,蓝,藍,lán,Adj,blau
+337,蓝色,藍色,lánsè,N,Blau
+338,篮球,籃球,lánqiú,N,Basketball
+339,老,老,lǎo,Adv,immer
+340,老（老王）,老（老王）,lǎo (Lǎo Wáng),Prefix,vertrautes Namenspräfix
+341,老年,老年,lǎonián,N,Alter
+342,老朋友,老朋友,lǎo péngyou,,alter Freund
+343,老是,老是,lǎoshì,Adv,immer wieder
+344,离,離,lí,V/Prep,entfernt von
+345,离开,離開,líkāi,,verlassen
+346,礼物,禮物,lǐwù,N,Geschenk
+347,里头,裡頭,lǐtou,N,innen
+348,理想,理想,lǐxiǎng,N,Ideal
+349,例如,例如,lìrú,V,beispielsweise
+350,例子,例子,lìzi,N,Beispiel
+351,脸,臉,liǎn,N,Gesicht
+352,练,練,liàn,V,üben
+353,练习,練習,liànxí,V/N,üben; Übung
+354,凉,涼,liáng,Adj,kühl
+355,凉快,涼快,liángkuai,Adj,angenehm kühl
+356,两,兩,liǎng,M,fünfzig Gramm
+357,亮,亮,liàng,Adj/V,hell; aufleuchten
+358,辆,輛,liàng,M,Zählwort für Fahrzeuge
+359,零下,零下,líng xià,,unter null
+360,留,留,liú,V,bleiben; behalten
+361,留下,留下,liúxia,,hinterlassen
+362,留学生,留學生,liúxuéshēng,N,Auslandsstudent
+363,流,流,liú,V,fließen
+364,流利,流利,liúlì,Adj,fließend
+365,流行,流行,liúxíng,V/Adj,in Mode kommen; beliebt
+366,路边,路邊,lù biān,,Straßenrand
+367,旅客,旅客,lǚkè,N,Reisender
+368,旅行,旅行,lǚxíng,V,reisen
+369,旅游,旅遊,lǚyóu,V,verreisen
+370,绿,綠,lǜ,Adj,grün
+371,绿色,綠色,lǜsè,N,Grün
+372,卖,賣,mài,V,verkaufen
+373,满,滿,mǎn,Adj,voll
+374,满意,滿意,mǎnyì,V,zufrieden sein
+375,猫,貓,māo,N,Katze
+376,米,米,mǐ,M,Meter
+377,面1,面1,miàn,N/M,Seite oder Fläche; Zählwort für Flaches
+378,面2,面2,miàn,N,Nudeln; Mehl
+379,面前,面前,miànqián,N,vor einem
+380,名,名,míng,N/M,Name; Platz
+381,名称,名稱,míngchēng,N,Bezeichnung
+382,名单,名單,míngdān,N,Namensliste
+383,明星,明星,míngxīng,N,Star
+384,目的,目的,mùdì,N,Zweck
+385,拿出,拿出,náchū,,herausnehmen
+386,拿到,拿到,nádào,,in die Hand bekommen
+387,那,那,nà,Conj,dann
+388,那会儿,那會兒,nàhuìr,Pron,damals
+389,那么,那麼,nàme,Pron,so
+390,那时候|那时,那時候|那時,nà shíhou|nà shí,,damals
+391,那样,那樣,nàyàng,Pron,so
+392,南方,南方,nánfāng,N,Süden
+393,难过,難過,nánguò,Adj,traurig
+394,难看,難看,nánkàn,Adj,hässlich
+395,难受,難受,nánshòu,Adj,sich elend fühlen
+396,难题,難題,nántí,N,schwieriges Problem
+397,难听,難聽,nántīng,Adj,unangenehm zu hören
+398,能够,能夠,nénggòu,V,können
+399,年级,年級,niánjí,N,Jahrgang
+400,年轻,年輕,niánqīng,Adj,jung
+401,鸟,鳥,niǎo,N,Vogel
+402,弄,弄,nòng,V,hantieren; erledigen
+403,努力,努力,nǔlì,Adj,fleißig
+404,爬,爬,pá,V,klettern; kriechen
+405,爬山,爬山,pá shān,,bergsteigen
+406,怕,怕,pà,V,fürchten
+407,排,排,pái,N/M,Reihe; Schlange
+408,排队,排隊,páiduì,,anstehen
+409,排球,排球,páiqiú,N,Volleyball
+410,碰,碰,pèng,V,stoßen; berühren
+411,碰到,碰到,pèngdào,,stoßen auf
+412,碰见,碰見,pèngjiàn,,zufällig treffen
+413,篇,篇,piān,M,Zählwort für Texte
+414,便宜,便宜,piányi,Adj/N,billig; kleiner Vorteil
+415,片,片,piàn,M,Scheibe
+416,漂亮,漂亮,piàoliang,Adj,hübsch
+417,平,平,píng,Adj,flach; eben
+418,平安,平安,píng'ān,Adj,wohlbehalten
+419,平常,平常,píngcháng,N/Adj,üblich; gewöhnlich
+420,平等,平等,píngděng,Adj,gleich
+421,平时,平時,píngshí,N,sonst
+422,瓶,瓶,píng,N/M,Flasche; Flaschenfüllung
+423,瓶子,瓶子,píngzi,N,Flasche
+424,普通,普通,pǔtōng,Adj,gewöhnlich
+425,普通话,普通話,pǔtōnghuà,N,Hochchinesisch
+426,其他,其他,qítā,Pron,die anderen
+427,其中,其中,qízhōng,N,darunter
+428,骑,騎,qí,V,reiten
+429,骑车,騎車,qí chē,,Rad fahren
+430,起飞,起飛,qǐfēi,V,abheben
+431,气,氣,qì,V/N,wütend werden; Luft
+432,气温,氣溫,qìwēn,N,Lufttemperatur
+433,千,千,qiān,Num,tausend
+434,千克,千克,qiānkè,M,Kilogramm
+435,前年,前年,qiánnián,N,vorletztes Jahr
+436,墙,牆,qiáng,N,Wand
+437,青年,青年,qīngnián,N,junger Erwachsener
+438,青少年,青少年,qīng-shàonián,N,Jugendliche
+439,轻,輕,qīng,Adj,leicht
+440,清楚,清楚,qīngchu,Adj,klar
+441,晴,晴,qíng,Adj,sonnig
+442,晴天,晴天,qíngtiān,N,Sonnentag
+443,请客,請客,qǐngkè,,einladen
+444,请求,請求,qǐngqiú,V/N,bitten; Bitte
+445,秋天,秋天,qiūtiān,N,Herbst
+446,求,求,qiú,V,bitten; suchen
+447,球场,球場,qiúchǎng,N,Sportplatz
+448,球队,球隊,qiúduì,N,Mannschaft
+449,球鞋,球鞋,qiúxié,N,Sportschuhe
+450,取,取,qǔ,V,holen; nehmen
+451,取得,取得,qǔdé,V,erlangen
+452,全,全,quán,Adv/Adj,ganz; vollständig
+453,全部,全部,quánbù,N,das Ganze
+454,全国,全國,quánguó,N,ganzes Land
+455,全家,全家,quánjiā,N,ganze Familie
+456,全年,全年,quánnián,N,ganzes Jahr
+457,全身,全身,quánshēn,N,ganzer Körper
+458,全体,全體,quántǐ,N,alle zusammen
+459,然后,然後,ránhòu,Conj,und dann
+460,让,讓,ràng,V/Prep,lassen; von
+461,热情,熱情,rèqíng,N/Adj,Wärme; herzlich
+462,人口,人口,rénkǒu,N,Bevölkerung
+463,人们,人們,rénmen,N,Leute
+464,人数,人數,rénshù,N,Personenzahl
+465,认为,認為,rènwéi,V,meinen; der Ansicht sein
+466,日报,日報,rìbào,N,Tageszeitung
+467,日子,日子,rìzi,N,ein Tag; jmds. Tage
+468,如果,如果,rúguǒ,Conj,wenn
+469,入口,入口,rùkǒu,N,Eingang
+470,商量,商量,shāngliang,V,besprechen
+471,商人,商人,shāngrén,N,Kaufmann
+472,上周,上週,shàng zhōu,,letzte Woche
+473,少数,少數,shǎoshù,N,kleine Zahl
+474,少年,少年,shàonián,N,Jugendlicher
+475,身边,身邊,shēnbiān,N,an jmds. Seite
+476,什么样,什麼樣,shénmeyàng,Pron,was für ein
+477,生,生,shēng,V,gebären; wachsen
+478,生词,生詞,shēngcí,N,neues Wort
+479,生活,生活,shēnghuó,N/V,Leben; leben
+480,声音,聲音,shēngyīn,N,Ton
+481,省,省,shěng,N,Provinz
+482,省,省,shěng,V,sparen; weniger verbrauchen
+483,十分,十分,shífēn,Adv,sehr
+484,实际,實際,shíjì,N/Adj,Wirklichkeit; tatsächlich
+485,实习,實習,shíxí,V/N,Praktikum machen; Praktikum
+486,实现,實現,shíxiàn,V,verwirklichen
+487,实在,實在,shízài,Adv,wirklich
+488,实在,實在,shízai,Adj,ehrlich; solide
+489,食物,食物,shíwù,N,Nahrung
+490,使用,使用,shǐyòng,V,verwenden
+491,市,市,shì,N,Stadt
+492,市长,市長,shìzhǎng,N,Bürgermeister
+493,事情,事情,shìqing,N,Angelegenheit
+494,收,收,shōu,V,erhalten; sammeln
+495,收到,收到,shōudào,,erhalten
+496,收入,收入,shōurù,V/N,einnehmen; Einkommen
+497,手表,手錶,shǒubiǎo,N,Armbanduhr
+498,受到,受到,shòudào,,erfahren; erleiden
+499,舒服,舒服,shūfu,Adj,bequem
+500,熟,熟,shú/shóu,Adj,reif; gar; vertraut
+501,数,數,shǔ,V,zählen
+502,数字,數字,shùzì,N,Zahl
+503,水平,水平,shuǐpíng,N,Niveau
+504,顺利,順利,shùnlì,Adj,reibungslos; glatt
+505,说明,說明,shuōmíng,V/N,erklären; Erklärung
+506,司机,司機,sījī,N,Fahrer
+507,送到,送到,sòngdào,,liefern an
+508,送给,送給,sòng gěi,,schenken an
+509,算,算,suàn,V,rechnen; gelten als
+510,虽然,雖然,suīrán,Conj,obwohl
+511,随便,隨便,suíbiàn,Adj,ungezwungen; wie man will
+512,随时,隨時,suíshí,Adv,jederzeit
+513,所以,所以,suǒyǐ,Conj,also
+514,所有,所有,suǒyǒu,Adj,alle
+515,它,它,tā,Pron,es
+516,它们,它們,tāmen,Pron,sie
+517,太太,太太,tàitai,N,Ehefrau; Frau
+518,太阳,太陽,tàiyáng,N,Sonne
+519,态度,態度,tàidù,N,Haltung
+520,讨论,討論,tǎolùn,V,diskutieren
+521,套,套,tào,M,Set
+522,特别,特別,tèbié,Adj/Adv,besonders; vor allem
+523,特点,特點,tèdiǎn,N,Merkmal
+524,疼,疼,téng,V,schmerzen; wehtun
+525,提,提,tí,V,heben; erwähnen
+526,提出,提出,tíchū,,vorbringen
+527,提到,提到,tídào,,erwähnen
+528,提高,提高,tígāo,,erhöhen; verbessern
+529,题,題,tí,N,Frage; Thema
+530,体育,體育,tǐyù,N,Sport
+531,体育场,體育場,tǐyùchǎng,N,Stadion
+532,体育馆,體育館,tǐyùguǎn,N,Sporthalle
+533,天上,天上,tiānshàng,N,am Himmel
+534,条,條,tiáo,M,Zählwort für Langes
+535,条件,條件,tiáojiàn,N,Bedingung
+536,听讲,聽講,tīngjiǎng,,einem Vortrag zuhören
+537,听说,聽說,tīngshuō,V,"hören, dass"
+538,停,停,tíng,V,anhalten
+539,停车,停車,tíngchē,,parken
+540,停车场,停車場,tíngchēchǎng,N,Parkplatz
+541,挺,挺,tǐng,Adv,ziemlich
+542,挺好,挺好,tǐng hǎo,,ganz gut
+543,通,通,tōng,V/Adj,durchkommen; offen
+544,通过,通過,tōngguò,Prep/V,mittels; bestehen
+545,通知,通知,tōngzhī,V/N,benachrichtigen; Mitteilung
+546,同时,同時,tóngshí,Conj/N,gleichzeitig
+547,同事,同事,tóngshì,N,Kollege
+548,同样,同樣,tóngyàng,Adj/Conj,gleich; ebenso
+549,头,頭,tóu,N/M,Kopf; Zählwort für Tiere
+550,头（里头）,頭（裡頭）,tou (lǐtou),Suffix,Ortssuffix
+551,头发,頭髮,tóufa,N,Haar
+552,图片,圖片,túpiàn,N,Bild
+553,推,推,tuī,V,schieben
+554,腿,腿,tuǐ,N,Bein
+555,外地,外地,wàidì,N,anderer Ort
+556,外卖,外賣,wàimài,N/V,zum Mitnehmen; zum Mitnehmen verkaufen
+557,完,完,wán,V,fertig werden
+558,完成,完成,wánchéng,,abschließen
+559,完全,完全,wánquán,Adj/Adv,vollständig; ganz
+560,晚安,晚安,wǎn'ān,V,gute Nacht sagen
+561,晚报,晚報,wǎnbào,N,Abendzeitung
+562,晚餐,晚餐,wǎncān,N,Abendessen
+563,晚会,晚會,wǎnhuì,N,Abendveranstaltung
+564,碗,碗,wǎn,N,Schale
+565,万,萬,wàn,Num,zehntausend
+566,网,網,wǎng,N,Netz; Internet
+567,网球,網球,wǎngqiú,N,Tennis
+568,网站,網站,wǎngzhàn,N,Webseite
+569,往,往,wǎng,V/Prep,in Richtung
+570,为,為,wèi,Prep,für; wegen
+571,为什么,為什麼,wèi shénme,,warum
+572,位,位,wèi,M,Zählwort für Personen
+573,味道,味道,wèidào,N,Geschmack; Geruch
+574,喂,喂,wèi,Intj,he; hallo
+575,温度,溫度,wēndù,N,Temperatur
+576,闻,聞,wén,V,riechen
+577,问路,問路,wènlù,V,nach dem Weg fragen
+578,问题,問題,wèntí,N,Frage; Problem
+579,午餐,午餐,wǔcān,N,Mittagessen
+580,午睡,午睡,wǔshuì,N/V,Mittagsschlaf; mittags schlafen
+581,西北,西北,xīběi,N,Nordwesten
+582,西餐,西餐,xīcān,N,westliches Essen
+583,西方,西方,xīfāng,N,Westen
+584,西南,西南,xīnán,N,Südwesten
+585,西医,西醫,xīyī,N,westliche Medizin
+586,习惯,習慣,xíguàn,N/V,Gewohnheit; sich gewöhnen
+587,洗衣机,洗衣機,xǐyījī,N,Waschmaschine
+588,洗澡,洗澡,xǐzǎo,,baden
+589,下,下,xià,M,eine kurze Handlung
+590,下雪,下雪,xià xuě,,es schneit
+591,下周,下週,xià zhōu,,nächste Woche
+592,夏天,夏天,xiàtiān,N,Sommer
+593,相同,相同,xiāngtóng,Adj,gleich
+594,相信,相信,xiāngxìn,V,glauben
+595,响,響,xiǎng,Adj,laut
+596,想到,想到,xiǎngdào,,denken an
+597,想法,想法,xiǎngfǎ,N,Idee
+598,想起,想起,xiǎngqǐ,,sich erinnern
+599,向,向,xiàng,Prep/V,nach; sich wenden
+600,相机,相機,xiàngjī,N,Kamera
+601,像,像,xiàng,V,ähneln
+602,小（小王）,小（小王）,xiǎo (Xiǎo Wáng),Prefix,lockeres Namenspräfix
+603,小声,小聲,xiǎo shēng,,mit leiser Stimme
+604,小时候,小時候,xiǎoshíhou,N,in der Kindheit
+605,小说,小說,xiǎoshuō,N,Roman
+606,小心,小心,xiǎoxīn,Adj/V,vorsichtig; aufpassen
+607,小组,小組,xiǎozǔ,N,Kleingruppe
+608,校园,校園,xiàoyuán,N,Campus
+609,校长,校長,xiàozhǎng,N,Schulleiter
+610,笑话,笑話,xiàohua,V,auslachen
+611,笑话儿,笑話兒,xiàohuar,N,Witz
+612,鞋,鞋,xié,N,Schuh
+613,心里,心裡,xīnlǐ,N,im Inneren
+614,心情,心情,xīnqíng,N,Stimmung
+615,心中,心中,xīnzhōng,N,im Herzen
+616,新闻,新聞,xīnwén,N,Nachrichten
+617,信,信,xìn,N,Brief
+618,信号,信號,xìnhào,N,Signal
+619,信息,信息,xìnxī,N,Information
+620,信心,信心,xìnxīn,N,Zuversicht
+621,信用卡,信用卡,xìnyòngkǎ,N,Kreditkarte
+622,星星,星星,xīngxing,N,Stern
+623,行动,行動,xíngdòng,V/N,handeln; Handlung
+624,行人,行人,xíngrén,N,Fußgänger
+625,行为,行為,xíngwéi,N,Verhalten
+626,姓,姓,xìng,N/V,Familienname; heißen
+627,姓名,姓名,xìngmíng,N,voller Name
+628,休假,休假,xiūjià,,Urlaub nehmen
+629,许多,許多,xǔduō,Num,viele
+630,选,選,xuǎn,V,auswählen
+631,学期,學期,xuéqī,N,Semester
+632,雪,雪,xuě,N,Schnee
+633,颜色,顏色,yánsè,N,Farbe
+634,眼,眼,yǎn,N/M,Auge; Blick
+635,眼睛,眼睛,yǎnjing,N,Auge
+636,养,養,yǎng,V,aufziehen; halten
+637,样子,樣子,yàngzi,N,Aussehen; Art
+638,要求,要求,yāoqiú,V/N,verlangen; Forderung
+639,药,藥,yào,N,Medikament
+640,药店,藥店,yàodiàn,N,Apotheke
+641,药片,藥片,yàopiàn,N,Tablette
+642,药水,藥水,yàoshuǐ,N,flüssige Arznei
+643,也许,也許,yěxǔ,Adv,vielleicht
+644,夜,夜,yè,N,Nacht
+645,夜里,夜裡,yèlǐ,N,nachts
+646,一部分,一部分,yī bùfen,,ein Teil
+647,一定,一定,yīdìng,Adj/Adv,sicher; bestimmt
+648,一共,一共,yīgòng,Adv,insgesamt
+649,一会儿,一會兒,yīhuìr,Adv,eine Weile
+650,一路平安,一路平安,yīlù-píng'ān,,gute Reise
+651,一路顺风,一路順風,yīlù-shùnfēng,,gute Fahrt
+652,已经,已經,yǐjīng,Adv,schon
+653,以后,以後,yǐhòu,N,danach
+654,以前,以前,yǐqián,N,vorher
+655,以上,以上,yǐshàng,N,darüber
+656,以外,以外,yǐwài,N,außerdem; darüber hinaus
+657,以为,以為,yǐwéi,V,annehmen
+658,以下,以下,yǐxià,N,darunter
+659,椅子,椅子,yǐzi,N,Stuhl
+660,一般,一般,yībān,Adj,gewöhnlich; allgemein
+661,一点点,一點點,yī diǎndiǎn,,ein kleines bisschen
+662,一生,一生,yīshēng,N,ein Leben
+663,一直,一直,yīzhí,Adv,die ganze Zeit; geradeaus
+664,亿,億,yì,Num,hundert Millionen
+665,意见,意見,yìjiàn,N,Ansicht
+666,意思,意思,yìsi,N,Bedeutung
+667,因为,因為,yīnwèi,Conj/Prep,weil
+668,阴,陰,yīn,Adj,bedeckt
+669,阴天,陰天,yīntiān,N,bedeckter Tag
+670,音节,音節,yīnjié,N,Silbe
+671,音乐,音樂,yīnyuè,N,Musik
+672,音乐会,音樂會,yīnyuèhuì,N,Konzert
+673,银行,銀行,yínháng,N,Bank
+674,银行卡,銀行卡,yínhángkǎ,N,Bankkarte
+675,应该,應該,yīnggāi,V,sollte
+676,英文,英文,Yīngwén,N,geschriebenes Englisch
+677,英语,英語,Yīngyǔ,N,Englisch
+678,影片,影片,yǐngpiàn,N,Film
+679,影响,影響,yǐngxiǎng,V/N,beeinflussen; Wirkung
+680,永远,永遠,yǒngyuǎn,Adv,für immer
+681,油,油,yóu,N,Öl
+682,游客,遊客,yóukè,N,Tourist
+683,友好,友好,yǒuhǎo,Adj,freundlich
+684,有空儿,有空兒,yǒukòngr,V,Zeit haben
+685,有人,有人,yǒu rén,,jemand
+686,有（一）点儿,有（一）點兒,yǒu(yī)diǎnr,Adv,ein bisschen; etwas
+687,有意思,有意思,yǒu yìsi,,interessant
+688,又,又,yòu,Adv,wieder; auch
+689,鱼,魚,yú,N,Fisch
+690,语言,語言,yǔyán,N,Sprache
+691,原来,原來,yuánlái,Adj/Adv,ursprünglich; es stellt sich heraus
+692,原因,原因,yuányīn,N,Grund
+693,院,院,yuàn,N,Hof; Institut
+694,院长,院長,yuànzhǎng,N,Leiter einer Hochschule oder Klinik
+695,院子,院子,yuànzi,N,Hof
+696,愿意,願意,yuànyì,V,bereit sein
+697,月份,月份,yuèfèn,N,Monat
+698,月亮,月亮,yuèliang,N,Mond
+699,越,越,yuè,Adv,je mehr
+700,越来越,越來越,yuè lái yuè,,immer mehr
+701,云,雲,yún,N,Wolke
+702,运动,運動,yùndòng,V/N,sich bewegen; Sportart
+703,咱,咱,zán,Pron,ich oder wir
+704,咱们,咱們,zánmen,Pron,wir mit dir
+705,脏,髒,zāng,Adj,schmutzig
+706,早餐,早餐,zǎocān,N,Frühstück
+707,早晨,早晨,zǎochen,N,früher Morgen
+708,早就,早就,zǎo jiù,,längst
+709,怎么办,怎麼辦,zěnme bàn,,was tun
+710,怎么样,怎麼樣,zěnmeyàng,Pron,wie; wie wäre es
+711,怎样,怎樣,zěnyàng,Pron,wie
+712,占,佔,zhàn,V,besetzen; einnehmen
+713,站,站,zhàn,V,stehen
+714,站住,站住,zhànzhù,,stehen bleiben
+715,长,長,zhǎng,V,wachsen
+716,长大,長大,zhǎngdà,,aufwachsen
+717,找出,找出,zhǎochū,,herausfinden
+718,照顾,照顧,zhàogù,V,sich kümmern um
+719,照片,照片,zhàopiàn,N,Foto
+720,照相,照相,zhàoxiàng,,fotografieren
+721,这么,這麼,zhème,Pron,so
+722,这时候|这时,這時候|這時,zhè shíhou|zhè shí,,zu dieser Zeit
+723,这样,這樣,zhèyàng,Pron,so
+724,真正,真正,zhēnzhèng,Adj,echt
+725,正常,正常,zhèngcháng,Adj,normal
+726,正好,正好,zhènghǎo,Adj/Adv,genau richtig; gerade
+727,正确,正確,zhèngquè,Adj,richtig
+728,正是,正是,zhèngshì,V,genau sein
+729,直接,直接,zhíjiē,Adj,direkt
+730,只,只,zhǐ,Adv,nur
+731,只能,只能,zhǐ néng,,nur können
+732,只要,只要,zhǐyào,Conj,solange
+733,纸,紙,zhǐ,N,Papier
+734,中餐,中餐,zhōngcān,N,chinesisches Essen
+735,中级,中級,zhōngjí,Adj,Mittelstufe
+736,中年,中年,zhōngnián,N,mittleres Alter
+737,中小学,中小學,zhōng-xiǎoxué,,Grund- und Mittelschule
+738,中心,中心,zhōngxīn,N,Zentrum
+739,中医,中醫,zhōngyī,N,chinesische Medizin
+740,重点,重點,zhòngdiǎn,N/Adv,Schwerpunkt; hauptsächlich
+741,重视,重視,zhòngshì,V,ernst nehmen
+742,周,周,zhōu,M,Woche
+743,周末,週末,zhōumò,N,Wochenende
+744,周年,週年,zhōunián,N,Jahrestag
+745,主人,主人,zhǔrén,N,Gastgeber; Besitzer
+746,主要,主要,zhǔyào,Adj,hauptsächlich
+747,住房,住房,zhùfáng,N,Wohnung
+748,住院,住院,zhùyuàn,,im Krankenhaus liegen
+749,装,裝,zhuāng,V,einpacken; einbauen
+750,准确,準確,zhǔnquè,Adj,genau
+751,自己,自己,zìjǐ,Pron,sich selbst
+752,自行车,自行車,zìxíngchē,N,Fahrrad
+753,自由,自由,zìyóu,N/Adj,Freiheit; frei
+754,字典,字典,zìdiǎn,N,Zeichenwörterbuch
+755,走过,走過,zǒuguò,,vorbeigehen
+756,走进,走進,zǒujìn,,hineingehen
+757,走开,走開,zǒukāi,,weggehen
+758,租,租,zū,V,mieten
+759,组,組,zǔ,V/N,Gruppe; gruppieren
+760,组成,組成,zǔchéng,V,bilden
+761,组长,組長,zǔzhǎng,N,Gruppenleiter
+762,嘴,嘴,zuǐ,N,Mund
+763,最近,最近,zuìjìn,N,kürzlich; der nächste
+764,作家,作家,zuòjiā,N,Schriftsteller
+765,作文,作文,zuòwén,N,Aufsatz
+766,作业,作業,zuòyè,N,Hausaufgaben
+767,作用,作用,zuòyòng,N,Rolle; Wirkung
+768,座,座,zuò,M,Zählwort für große Bauwerke
+769,座位,座位,zuòwèi,N,Sitzplatz
+770,做到,做到,zuòdào,,schaffen
+771,做法,做法,zuòfǎ,N,Vorgehensweise
+772,做饭,做飯,zuòfàn,,kochen
