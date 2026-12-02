@@ -1,0 +1,2299 @@
+[
+  {
+    "id": "hsk2-001",
+    "no": 1,
+    "standard_no": 49,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "（1）可能；（2）可以；（3）会",
+    "meaning": "Мүмкіндік пен рұқсат: 可能, 可以 және ықтималдық үшін 会.",
+    "formation": "可能/可以/会 + Verb",
+    "notes": [
+      "可能 — «мүмкін». 可以 — рұқсат. Бұл 会 үйренген дағды емес, бір нәрсенің болуы ықтимал дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "明天可能会下雨。",
+        "pinyin": "Míngtiān kěnéng huì xià yǔ.",
+        "translation": "Ертең жаңбыр жаууы мүмкін."
+      },
+      {
+        "zh": "可以进来吗？",
+        "pinyin": "Kěyǐ jìn lái ma?",
+        "translation": "Кіруге бола ма?"
+      }
+    ],
+    "related": [
+      "hsk1-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-002",
+    "no": 2,
+    "standard_no": 50,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "该、应该",
+    "meaning": "应该 және 该: «керек».",
+    "formation": "该/应该 + Verb",
+    "notes": [
+      "应该 — толық сөз. 该 — қысқа ауызекі түрі. Екеуі де кеңес не міндетті білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "你应该休息。",
+        "pinyin": "Nǐ yīnggāi xiūxi.",
+        "translation": "Демалуың керек."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-003",
+    "no": 3,
+    "standard_no": 51,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "愿意",
+    "meaning": "愿意: бір нәрсені істеуге дайын болу.",
+    "formation": "愿意 + Verb",
+    "notes": [
+      "愿意 — ықылас туралы, қабілет туралы емес. 不愿意 — бас тарту."
+    ],
+    "examples": [
+      {
+        "zh": "我愿意帮你。",
+        "pinyin": "Wǒ yuànyì bāng nǐ.",
+        "translation": "Саған көмектесуге дайынмын."
+      }
+    ],
+    "related": [
+      "hsk1-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-004",
+    "no": 4,
+    "standard_no": 52,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "动词重叠",
+    "pattern": "动词重叠：AA、A一A、A了A、ABAB",
+    "meaning": "Етістікті қайталау: қысқа сынап көру не істеліп қойған шағын іс.",
+    "formation": "AA; A一A; A了A; ABAB",
+    "notes": [
+      "AA және A一A істі жұмсартады. A了A — сол шағын іс бітті дегенді білдіреді. Екі буынды етістік ABAB болып қайталанады, AABB емес."
+    ],
+    "examples": [
+      {
+        "zh": "你看看。",
+        "pinyin": "Nǐ kànkan.",
+        "translation": "Қарап көр."
+      },
+      {
+        "zh": "我想想。",
+        "pinyin": "Wǒ xiǎngxiang.",
+        "translation": "Ойланып көрейін."
+      }
+    ],
+    "related": [
+      "hsk2-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-005",
+    "no": 5,
+    "standard_no": 53,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "多久、为什么、怎么样、怎样",
+    "meaning": "Қанша уақыт, неге және қалай сұрайтын сөздер.",
+    "formation": "多久 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "多久 уақыт ұзақтығын сұрайды. 怎么样 мен 怎样 тәсілді не пікірді сұрайды."
+    ],
+    "examples": [
+      {
+        "zh": "你学了多久？",
+        "pinyin": "Nǐ xué le duō jiǔ?",
+        "translation": "Қанша уақыттан бері оқып жүрсің?"
+      },
+      {
+        "zh": "为什么不去？",
+        "pinyin": "Wèishénme bú qù?",
+        "translation": "Неге бармаймыз?"
+      }
+    ],
+    "related": [
+      "hsk1-004",
+      "hsk2-076"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-006",
+    "no": 6,
+    "standard_no": 54,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "别人、大家、它、它们、咱、咱们、自己",
+    "meaning": "Басқа адам, бәрі, заттың «ол»-ы, қоса алғандағы «біз» және өзі.",
+    "formation": "别人 / 大家 / 它 / 它们 / 咱 / 咱们 / 自己",
+    "notes": [
+      "咱们 тыңдаушыны қосады. 它 — жануар не зат. 自己 бастауышқа қайта нұсқайды."
+    ],
+    "examples": [
+      {
+        "zh": "咱们走吧。",
+        "pinyin": "Zánmen zǒu ba.",
+        "translation": "Жүрейік."
+      },
+      {
+        "zh": "你自己看。",
+        "pinyin": "Nǐ zìjǐ kàn.",
+        "translation": "Өзің көр."
+      }
+    ],
+    "related": [
+      "hsk1-005"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-007",
+    "no": 7,
+    "standard_no": 55,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "那么、那样、这么、这样",
+    "meaning": "这么 мен 这样 — «былай»; 那么 мен 那样 — «солай».",
+    "formation": "这么/那么 + Adjective/Verb; 这样/那样",
+    "notes": [
+      "这么 мен 那么 сын есім не етістіктің алдында тұрады. 这样 мен 那样 «осылай» және «солай» болып жалғыз тұра алады."
+    ],
+    "examples": [
+      {
+        "zh": "这么大。",
+        "pinyin": "Zhème dà.",
+        "translation": "Сонша үлкен."
+      },
+      {
+        "zh": "不要那样说。",
+        "pinyin": "Bú yào nàyàng shuō.",
+        "translation": "Олай айтпа."
+      }
+    ],
+    "related": [
+      "hsk1-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-008",
+    "no": 8,
+    "standard_no": 56,
+    "level": "2",
+    "group": "词类",
+    "category": "形容词",
+    "details": "形容词重叠",
+    "pattern": "AA、AABB",
+    "meaning": "Қайталанған сын есім әсерлірек естіледі.",
+    "formation": "AA; AABB",
+    "notes": [
+      "Бір буынды сын есім AA болып қайталанады. Екі буындысы AABB болып қайталанады, ABAB емес."
+    ],
+    "examples": [
+      {
+        "zh": "他慢慢地走。",
+        "pinyin": "Tā mànmàn de zǒu.",
+        "translation": "Ол баяу жүреді."
+      },
+      {
+        "zh": "孩子们高高兴兴的。",
+        "pinyin": "Háizimen gāogāoxìngxìng de.",
+        "translation": "Балалардың көңілі көтеріңкі."
+      }
+    ],
+    "related": [
+      "hsk2-004"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-009",
+    "no": 9,
+    "standard_no": 57,
+    "level": "2",
+    "group": "词类",
+    "category": "数词",
+    "details": "",
+    "pattern": "千、万、亿",
+    "meaning": "Ірі сандар: мың, он мың және жүз миллион.",
+    "formation": "Number + 千/万/亿",
+    "notes": [
+      "万 — 10 000. 亿 — 100 000 000. 两万-да 两 тұрады, ол 20 000 дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "三千人。",
+        "pinyin": "Sān qiān rén.",
+        "translation": "Үш мың адам."
+      },
+      {
+        "zh": "学校有一万个学生。",
+        "pinyin": "Xuéxiào yǒu yí wàn gè xuéshēng.",
+        "translation": "Мектепте он мың оқушы бар."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-010",
+    "no": 10,
+    "standard_no": 58,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "层、封、件、条、位",
+    "meaning": "Қабат, хат, зат, ұзын нәрсе және адам өлшемдері.",
+    "formation": "Number + 层/封/件/条/位 + Noun",
+    "notes": [
+      "位 — адамға сыпайы өлшем. 条 — ұзын жіңішке нәрсеге. 封 — хатқа. 层 — қабат."
+    ],
+    "examples": [
+      {
+        "zh": "两位老师。",
+        "pinyin": "Liǎng wèi lǎoshī.",
+        "translation": "Екі мұғалім."
+      },
+      {
+        "zh": "一封信。",
+        "pinyin": "Yì fēng xìn.",
+        "translation": "Бір хат."
+      }
+    ],
+    "related": [
+      "hsk1-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-011",
+    "no": 11,
+    "standard_no": 59,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "动量词",
+    "pattern": "遍、次、场、回、下",
+    "meaning": "Етістік өлшемдері: іс неше рет болатыны.",
+    "formation": "Verb + Number + 遍/次/场/回/下",
+    "notes": [
+      "遍 — бастан аяқ бір рет. 下 — жеңіл «бір рет». 次 — жалпы сөз. 场 — бір көрсету не бір дүркін."
+    ],
+    "examples": [
+      {
+        "zh": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "translation": "Тағы бір рет айтыңызшы."
+      },
+      {
+        "zh": "我去了一次。",
+        "pinyin": "Wǒ qù le yí cì.",
+        "translation": "Бір рет бардым."
+      }
+    ],
+    "related": [
+      "hsk2-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-012",
+    "no": 12,
+    "standard_no": 60,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "时量词",
+    "pattern": "分钟、年、天、周",
+    "meaning": "Уақыт өлшемдері: минут, жыл, күн және апта.",
+    "formation": "Number + 分钟/年/天/周",
+    "notes": [
+      "Бірлік санның тікелей артынан тұрады. 半 сан орнын толтыра алады, мысалы 半天."
+    ],
+    "examples": [
+      {
+        "zh": "三天。",
+        "pinyin": "Sān tiān.",
+        "translation": "Үш күн."
+      },
+      {
+        "zh": "请等五分钟。",
+        "pinyin": "Qǐng děng wǔ fēnzhōng.",
+        "translation": "Бес минут күте тұрыңыз."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-013",
+    "no": 13,
+    "standard_no": 61,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "多、多么、好、更、十分、特别、挺、有（一）点儿",
+    "meaning": "Тағы дәреже сөздері: «сәл»-ден «тым»-ға дейін және «одан да».",
+    "formation": "多/多么/好/更/十分/特别/挺 + Adjective; 有（一）点儿 + Adjective",
+    "notes": [
+      "有点儿 көбіне жағымсыз нәрсені атайды. 更 — «одан да». 多么 мен 好 леп білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "今天有点儿冷。",
+        "pinyin": "Jīntiān yǒudiǎnr lěng.",
+        "translation": "Бүгін сәл суық."
+      },
+      {
+        "zh": "他比我更高。",
+        "pinyin": "Tā bǐ wǒ gèng gāo.",
+        "translation": "Ол менен де ұзын."
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-014",
+    "no": 14,
+    "standard_no": 62,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "全、一共、只",
+    "meaning": "全 — «түгел», 一共 — «барлығы», 只 — «тек».",
+    "formation": "全 + Verb; 一共 + Number; 只 + Verb",
+    "notes": [
+      "只 етістік қамтитынды шектейді. 一共 санды қосады. 全 бүкіл топты алады."
+    ],
+    "examples": [
+      {
+        "zh": "一共十个人。",
+        "pinyin": "Yígòng shí gè rén.",
+        "translation": "Барлығы он адам."
+      },
+      {
+        "zh": "我只喝水。",
+        "pinyin": "Wǒ zhǐ hē shuǐ.",
+        "translation": "Мен тек су ішемін."
+      }
+    ],
+    "related": [
+      "hsk1-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-015",
+    "no": 15,
+    "standard_no": 63,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "刚、刚刚、还2、忽然、一直、已经",
+    "meaning": "Уақыт сөздері: жаңа ғана, әлі, кенет, басынан бері және әлдеқашан.",
+    "formation": "刚/刚刚/还/忽然/一直/已经 + Verb",
+    "notes": [
+      "刚刚 — жаңа ғана. Мұндағы 还 — «әлі», «да» емес. 已经 了-мен жұптасады."
+    ],
+    "examples": [
+      {
+        "zh": "他刚走。",
+        "pinyin": "Tā gāng zǒu.",
+        "translation": "Ол жаңа ғана кетті."
+      },
+      {
+        "zh": "我已经吃了。",
+        "pinyin": "Wǒ yǐjīng chī le.",
+        "translation": "Мен әлдеқашан тамақтандым."
+      }
+    ],
+    "related": [
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-016",
+    "no": 16,
+    "standard_no": 64,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "重新、经常、老、老是、又",
+    "meaning": "又 — әлдеқашан қайталанған іс; 老 мен 经常 — «жиі» не «әрдайым».",
+    "formation": "重新/经常/老/老是/又 + Verb",
+    "notes": [
+      "又 — өткен қайталау. 再 — кейінгісі. 重新 — басынан қайта істеу."
+    ],
+    "examples": [
+      {
+        "zh": "他又来了。",
+        "pinyin": "Tā yòu lái le.",
+        "translation": "Ол тағы келді."
+      },
+      {
+        "zh": "我经常走路。",
+        "pinyin": "Wǒ jīngcháng zǒu lù.",
+        "translation": "Мен жиі серуендеймін."
+      }
+    ],
+    "related": [
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-017",
+    "no": 17,
+    "standard_no": 65,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "就1",
+    "meaning": "就 сөйлемдерді жалғайды: «содан» не «салысымен».",
+    "formation": "Clause, 就 + Verb",
+    "notes": [
+      "就 келесі істің бірден еретінін айтады. Ол екінші сөйлемнің етістігінің алдында тұрады."
+    ],
+    "examples": [
+      {
+        "zh": "我回家就吃饭。",
+        "pinyin": "Wǒ huí jiā jiù chī fàn.",
+        "translation": "Үйге келе сала тамақтанамын."
+      }
+    ],
+    "related": [
+      "hsk2-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-018",
+    "no": 18,
+    "standard_no": 66,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "故意",
+    "meaning": "故意: әдейі.",
+    "formation": "故意 + Verb",
+    "notes": [
+      "故意 істің ниетпен болғанын айтады. Ол кездейсоқ емес."
+    ],
+    "examples": [
+      {
+        "zh": "他故意不问我。",
+        "pinyin": "Tā gùyì bú wèn wǒ.",
+        "translation": "Ол әдейі менен сұрамады."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-019",
+    "no": 19,
+    "standard_no": 67,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必须、差不多、好像、也许",
+    "meaning": "必须 — «міндетті», 差不多 — «шамамен», 好像 — «сияқты», 也许 — «мүмкін».",
+    "formation": "必须/差不多/好像/也许 + Verb or Adjective",
+    "notes": [
+      "必须 — қатаң міндет. 也许 — болжам. 好像 — қалай көрінетіні. 差不多 — «шамамен»."
+    ],
+    "examples": [
+      {
+        "zh": "你必须来。",
+        "pinyin": "Nǐ bìxū lái.",
+        "translation": "Келуің керек."
+      },
+      {
+        "zh": "他好像病了。",
+        "pinyin": "Tā hǎoxiàng bìng le.",
+        "translation": "Ол ауырып тұрған сияқты."
+      }
+    ],
+    "related": [
+      "hsk2-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-020",
+    "no": 20,
+    "standard_no": 68,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "才1、都2、就2、正好",
+    "meaning": "才 — «сонда ғана», 都 — «әлдеқашан», 就 — «ертеден-ақ», 正好 — «дәл».",
+    "formation": "才/都/就/正好 + Verb or Time",
+    "notes": [
+      "才 кешігуді белгілейді. 就 ертелікті не шағын мөлшерді белгілейді. Мұндағы 都 — «әлдеқашан», көбіне 了-мен."
+    ],
+    "examples": [
+      {
+        "zh": "他九点才来。",
+        "pinyin": "Tā jiǔ diǎn cái lái.",
+        "translation": "Ол сағат тоғызда ғана келді."
+      },
+      {
+        "zh": "现在都十二点了。",
+        "pinyin": "Xiànzài dōu shí'èr diǎn le.",
+        "translation": "Сағат әлдеқашан он екі."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-021",
+    "no": 21,
+    "standard_no": 69,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "当",
+    "meaning": "当: уақытты енгізетін «кезде».",
+    "formation": "当 + Clause + 的时候",
+    "notes": [
+      "当 басты сөйлемнің сәтін қоршайды. 的时候 сол уақыт сөйлемін көбіне жабады."
+    ],
+    "examples": [
+      {
+        "zh": "当我到的时候，他走了。",
+        "pinyin": "Dāng wǒ dào de shíhou, tā zǒu le.",
+        "translation": "Мен келгенде ол кетіп қалыпты."
+      }
+    ],
+    "related": [
+      "hsk2-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-022",
+    "no": 22,
+    "standard_no": 70,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "往",
+    "meaning": "往: бағытқа қарай.",
+    "formation": "往 + Direction + Verb",
+    "notes": [
+      "往 қозғалыстың қайда бет алғанын атайды. Бағыт сөзі — 前, 后, 东 және тағы сондай."
+    ],
+    "examples": [
+      {
+        "zh": "往前走。",
+        "pinyin": "Wǎng qián zǒu.",
+        "translation": "Тура алға жүр."
+      }
+    ],
+    "related": [
+      "hsk2-023",
+      "hsk1-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-023",
+    "no": 23,
+    "standard_no": 71,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "向1",
+    "meaning": "向: бағытқа қарай.",
+    "formation": "向 + Direction or Place + Verb",
+    "notes": [
+      "向 мен 往 екеуі де қозғалысты бағыттайды. Адамға қарай дегенде 向 — кейінгі тармақ."
+    ],
+    "examples": [
+      {
+        "zh": "向东看。",
+        "pinyin": "Xiàng dōng kàn.",
+        "translation": "Шығысқа қара."
+      }
+    ],
+    "related": [
+      "hsk2-022",
+      "hsk3-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-024",
+    "no": 24,
+    "standard_no": 72,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "从2",
+    "meaning": "Жол бойы өту үшін 从.",
+    "formation": "从 + Place + Verb",
+    "notes": [
+      "Бұл 从 — жол, тек басталу уақыты емес. Ол өту етістігімен көбіне жұптасады."
+    ],
+    "examples": [
+      {
+        "zh": "从桥上过。",
+        "pinyin": "Cóng qiáo shàng guò.",
+        "translation": "Көпірмен өт."
+      }
+    ],
+    "related": [
+      "hsk1-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-025",
+    "no": 25,
+    "standard_no": 73,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "对",
+    "meaning": "对: адамға не іске қатысты.",
+    "formation": "对 + Person or Matter + Verb or Adjective",
+    "notes": [
+      "对 сезім не сөз кімге бағытталғанын енгізеді. Бұл «дұрыс» деген сын есім 对 емес."
+    ],
+    "examples": [
+      {
+        "zh": "他对我很好。",
+        "pinyin": "Tā duì wǒ hěn hǎo.",
+        "translation": "Ол маған өте мейірімді."
+      }
+    ],
+    "related": [
+      "hsk3-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-026",
+    "no": 26,
+    "standard_no": 74,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "给",
+    "meaning": "给: алушыға, «үшін» не «ға».",
+    "formation": "给 + Person + Verb; Verb + 给 + Person",
+    "notes": [
+      "给 затты не жақсылықты кім алатынын атайды. Етістіктің алдында не артында тұра алады."
+    ],
+    "examples": [
+      {
+        "zh": "我给妈妈打电话。",
+        "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+        "translation": "Шешеме телефон соғамын."
+      },
+      {
+        "zh": "送给你。",
+        "pinyin": "Sòng gěi nǐ.",
+        "translation": "Бұл саған."
+      }
+    ],
+    "related": [
+      "hsk2-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-027",
+    "no": 27,
+    "standard_no": 75,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "离",
+    "meaning": "离: орын не уақыттан қашықтық.",
+    "formation": "A + 离 + B + 远/近",
+    "notes": [
+      "离 аралықты өлшейді. Сын есім әдетте 远 не 近."
+    ],
+    "examples": [
+      {
+        "zh": "学校离我家很近。",
+        "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+        "translation": "Мектеп үйіме жақын."
+      }
+    ],
+    "related": [
+      "hsk1-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-028",
+    "no": 28,
+    "standard_no": 76,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "为1",
+    "meaning": "为: мақсат, себеп не біреу үшін.",
+    "formation": "为 + Noun or Clause",
+    "notes": [
+      "为 не үшін не кім үшін екенін айтады. Кейінгі 为了 мақсатты айқынырақ етеді."
+    ],
+    "examples": [
+      {
+        "zh": "我为你高兴。",
+        "pinyin": "Wǒ wèi nǐ gāoxìng.",
+        "translation": "Сен үшін қуаныштымын."
+      }
+    ],
+    "related": [
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-029",
+    "no": 29,
+    "standard_no": 77,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "或、或者",
+    "meaning": "或 және 或者: хабардағы «немесе».",
+    "formation": "A + 或/或者 + B",
+    "notes": [
+      "或者 сұрамай тұрғанда нұсқаларды жалғайды. Сұрақта сөз — 还是."
+    ],
+    "examples": [
+      {
+        "zh": "今天或者明天。",
+        "pinyin": "Jīntiān huòzhě míngtiān.",
+        "translation": "Бүгін не ертең."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-030",
+    "no": 30,
+    "standard_no": 78,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "不过、但、但是、而且、那、如果、虽然、只要",
+    "meaning": "Сөйлемді жалғайтын жалғаулықтар: қарсылық, қосымша, нәтиже және шарт.",
+    "formation": "虽然……但是……; 如果……; 只要……; ……，不过/而且/那……",
+    "notes": [
+      "虽然 但是-мен жұптасады. 如果 шарт қояды. 只要 — «тек … болса». 不过 қарсылықты жұмсартады. 那 — «онда»."
+    ],
+    "examples": [
+      {
+        "zh": "虽然很忙，但是我很高兴。",
+        "pinyin": "Suīrán hěn máng, dànshì wǒ hěn gāoxìng.",
+        "translation": "Мен бос емеспін, бірақ қуаныштымын."
+      },
+      {
+        "zh": "如果你有时间，请来。",
+        "pinyin": "Rúguǒ nǐ yǒu shíjiān, qǐng lái.",
+        "translation": "Уақытың болса, келші."
+      }
+    ],
+    "related": [
+      "hsk2-065",
+      "hsk2-066",
+      "hsk2-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-031",
+    "no": 31,
+    "standard_no": 79,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "得",
+    "meaning": "得 істің қалай шыққанын айтатын толықтырғышты бастайды.",
+    "formation": "Verb or Adjective + 得 + Complement",
+    "notes": [
+      "得 етістіктің артынан тұрады. Бұл зат есім демеулігі 的 емес және тәсіл демеулігі 地 емес."
+    ],
+    "examples": [
+      {
+        "zh": "他说得很快。",
+        "pinyin": "Tā shuō de hěn kuài.",
+        "translation": "Ол өте жылдам сөйлейді."
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-032",
+    "no": 32,
+    "standard_no": 80,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "动态助词",
+    "pattern": "过",
+    "meaning": "Етістіктен кейінгі 过: кемінде бір рет бастан кешкен.",
+    "formation": "Verb + 过",
+    "notes": [
+      "过 — тәжірибе, аяқталу емес. 没 + етістік + 过 жоққа шығарады, 过 қалады."
+    ],
+    "examples": [
+      {
+        "zh": "我去过北京。",
+        "pinyin": "Wǒ qù guo Běijīng.",
+        "translation": "Мен Бейжіңде болдым."
+      }
+    ],
+    "related": [
+      "hsk2-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-033",
+    "no": 33,
+    "standard_no": 81,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "",
+    "pattern": "着",
+    "meaning": "着: ашық тұрған күй не іс.",
+    "formation": "Verb + 着",
+    "notes": [
+      "着 істі аяқталмай ұстайды. Екінші етістіктің алдында тәсілді көрсетеді: етістік + 着 + етістік."
+    ],
+    "examples": [
+      {
+        "zh": "门开着。",
+        "pinyin": "Mén kāi zhe.",
+        "translation": "Есік ашық."
+      },
+      {
+        "zh": "坐着说。",
+        "pinyin": "Zuò zhe shuō.",
+        "translation": "Отырып айт."
+      }
+    ],
+    "related": [
+      "hsk2-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-034",
+    "no": 34,
+    "standard_no": 82,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "啊1、吧2、的2",
+    "meaning": "啊 әуенді жұмсартады, 吧 болжам не қабылдауды білдіреді, 的 растайды.",
+    "formation": "Sentence + 啊/吧/的",
+    "notes": [
+      "Бұл 吧 ұсыныс 吧-сы емес. Сенімді екеніңді не қабылдағаныңды көрсетеді. Сөйлем соңындағы 的 істің солай екенін табанды айтады."
+    ],
+    "examples": [
+      {
+        "zh": "好啊。",
+        "pinyin": "Hǎo a.",
+        "translation": "Жарайды!"
+      },
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "Мен кеше келгенмін."
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-035",
+    "no": 35,
+    "standard_no": 83,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "的话、等",
+    "meaning": "的话 — «егер»; 等 — «тағы сол сияқты».",
+    "formation": "Clause + 的话; Noun + 等",
+    "notes": [
+      "的话 шарттан кейін тұрады және көбіне 如果-мен жұптасады. 等 екі-үш атаудан кейін тізімді ашық қалдырады."
+    ],
+    "examples": [
+      {
+        "zh": "有时间的话，给我打电话。",
+        "pinyin": "Yǒu shíjiān de huà, gěi wǒ dǎ diànhuà.",
+        "translation": "Уақытың болса, маған телефон соқ."
+      },
+      {
+        "zh": "茶、水等。",
+        "pinyin": "Chá, shuǐ děng.",
+        "translation": "Шай, су және тағы сондай."
+      }
+    ],
+    "related": [
+      "hsk2-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-036",
+    "no": 36,
+    "standard_no": 84,
+    "level": "2",
+    "group": "词类",
+    "category": "叹词",
+    "details": "",
+    "pattern": "喂",
+    "meaning": "喂: телефондағы сәлем не назар аудартқыш.",
+    "formation": "喂",
+    "notes": [
+      "喂 телефон сөзін ашады. Сені байқамаған адамды шақыруға да болады."
+    ],
+    "examples": [
+      {
+        "zh": "喂，你好。",
+        "pinyin": "Wéi, nǐ hǎo.",
+        "translation": "Алло?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-037",
+    "no": 37,
+    "standard_no": 85,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "基本结构类型：（1）联合短语（2）偏正短语（3）动宾短语（4）动补短语（5）主谓短语",
+    "meaning": "Бес негізгі тіркес түрі: салалас, анықтауышты, етістік-толықтауыш, етістік-толықтырғыш, бастауыш-баяндауыш.",
+    "formation": "A和B; Modifier + Head; Verb + Object; Verb + Complement; Subject + Predicate",
+    "notes": [
+      "Тіркес әлі толық сөйлем емес. Сол түрлер сөйлемнің бөлігі ретінде қайта келеді."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶。",
+        "pinyin": "Hē chá.",
+        "translation": "Шай іш."
+      },
+      {
+        "zh": "我的朋友。",
+        "pinyin": "Wǒ de péngyou.",
+        "translation": "Менің досым."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-038",
+    "no": 38,
+    "standard_no": 86,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "其他结构类型1：（1）“的”字短语（2）连谓短语",
+    "meaning": "的 тіркесі түсірілген зат есімнің орнын басады; тізбек тіркес етістіктерді қабаттастырады.",
+    "formation": "Modifier + 的; Verb phrase + Verb phrase",
+    "notes": [
+      "喝茶的 — «шай ішетін адам». Тізбек тіркес — бір бастауыштың екі ісі."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶的是我。",
+        "pinyin": "Hē chá de shì wǒ.",
+        "translation": "Шай ішіп отырған — мен."
+      },
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "Ол есікті ашып кірді."
+      }
+    ],
+    "related": [
+      "hsk2-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-039",
+    "no": 39,
+    "standard_no": 87,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "名词性短语",
+    "meaning": "Зат есім тіркесі зат есімнің орнын толтырады.",
+    "formation": "Modifier + Noun; Number + Measure + Noun",
+    "notes": [
+      "Тұтас тіркес бір зат есім болып жүреді. Ол бастауыш не толықтауыш бола алады."
+    ],
+    "examples": [
+      {
+        "zh": "我的中国朋友来了。",
+        "pinyin": "Wǒ de Zhōngguó péngyou lái le.",
+        "translation": "Менің қытай досым келді."
+      }
+    ],
+    "related": [
+      "hsk1-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-040",
+    "no": 40,
+    "standard_no": 88,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "动词性短语",
+    "meaning": "Етістік тіркесі — етістік пен оның толықтауышы, толықтырғышы не пысықтауышы.",
+    "formation": "Adverb + Verb; Verb + Object; Verb + Complement",
+    "notes": [
+      "Бұл деңгейде етістік тіркесі негізінен баяндауыш. Толықтауыш оның ішінде қалады."
+    ],
+    "examples": [
+      {
+        "zh": "他在家看书。",
+        "pinyin": "Tā zài jiā kàn shū.",
+        "translation": "Ол үйде оқып отыр."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-041",
+    "no": 41,
+    "standard_no": 89,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "形容词性短语",
+    "meaning": "Сын есім тіркесі — дәреже сөзі мен сын есім.",
+    "formation": "Degree + Adjective (+ 的 + Noun)",
+    "notes": [
+      "Зат есімнің алдында 的 қос. Баяндауыш болса, 的 қоспа."
+    ],
+    "examples": [
+      {
+        "zh": "很大的书。",
+        "pinyin": "Hěn dà de shū.",
+        "translation": "Өте үлкен кітап."
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-042",
+    "no": 42,
+    "standard_no": 90,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不一会儿",
+    "meaning": "不一会儿: көп уақыт өтпей.",
+    "formation": "不一会儿",
+    "notes": [
+      "Келесі оқиға қысқа күтуден кейін келеді. Тіркес тұрақты."
+    ],
+    "examples": [
+      {
+        "zh": "不一会儿，他就来了。",
+        "pinyin": "Bù yíhuìr, tā jiù lái le.",
+        "translation": "Сәлден соң ол келді."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-043",
+    "no": 43,
+    "standard_no": 91,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "什么的",
+    "meaning": "什么的: бірнеше мысалдан кейін «сондай нәрселер».",
+    "formation": "Item + 什么的",
+    "notes": [
+      "什么的 ауызекі тілде ашық тізімді жабады. Ол 等-тен жеңілірек."
+    ],
+    "examples": [
+      {
+        "zh": "我买了茶、水果什么的。",
+        "pinyin": "Wǒ mǎi le chá, shuǐguǒ shénme de.",
+        "translation": "Шай, жеміс және тағы сондай нәрсе алдым."
+      }
+    ],
+    "related": [
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-044",
+    "no": 44,
+    "standard_no": 92,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "越来越",
+    "meaning": "越来越: барған сайын.",
+    "formation": "越来越 + Adjective or Verb",
+    "notes": [
+      "Өзгеріс тоқтамайды. Бұл үлгіде 比 жоқ."
+    ],
+    "examples": [
+      {
+        "zh": "天气越来越冷。",
+        "pinyin": "Tiānqì yuè lái yuè lěng.",
+        "translation": "Ауа райы суыта түсуде."
+      }
+    ],
+    "related": [
+      "hsk3-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-045",
+    "no": 45,
+    "standard_no": 93,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "还是……吧",
+    "meaning": "还是……吧: ойлана келе осы таңдау жақсы.",
+    "formation": "还是 + Choice + 吧",
+    "notes": [
+      "Сөйлеуші бір нұсқаға тоқтайды. 吧 шешімді жұмсақ ұстайды."
+    ],
+    "examples": [
+      {
+        "zh": "还是坐车吧。",
+        "pinyin": "Háishi zuò chē ba.",
+        "translation": "Автобуспен жүрейік."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-046",
+    "no": 46,
+    "standard_no": 94,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "又……又……",
+    "meaning": "又……又……: екеуі де бірдей.",
+    "formation": "又 + Adjective or Verb + 又 + Adjective or Verb",
+    "notes": [
+      "Екі бөлік бір сөз табы, екеуі де бір мезгілде орындалады."
+    ],
+    "examples": [
+      {
+        "zh": "他又高又大。",
+        "pinyin": "Tā yòu gāo yòu dà.",
+        "translation": "Ол әрі ұзын, әрі кең иықты."
+      }
+    ],
+    "related": [
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-047",
+    "no": 47,
+    "standard_no": 95,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "（在）……以前/以后/前/后",
+    "meaning": "以前 және 以后: уақыт не істің алдында және соңында.",
+    "formation": "(在) + Time or Verb + 以前/以后",
+    "notes": [
+      "以前-дің алдындағы етістік жалаң түрде қалады. 在 міндетті емес."
+    ],
+    "examples": [
+      {
+        "zh": "吃饭以前洗手。",
+        "pinyin": "Chī fàn yǐqián xǐ shǒu.",
+        "translation": "Тамақтанар алдында қолыңды жу."
+      },
+      {
+        "zh": "三天以后。",
+        "pinyin": "Sān tiān yǐhòu.",
+        "translation": "Үш күннен соң."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-048",
+    "no": 48,
+    "standard_no": 96,
+    "level": "2",
+    "group": "句子成分",
+    "category": "谓语",
+    "details": "",
+    "pattern": "名词、代词、数词、数量短语、名词性短语作谓语",
+    "meaning": "Зат есім, сан не зат есім тіркесі 是-сыз баяндауыш бола алады.",
+    "formation": "Subject + Noun, pronoun, number or quantity",
+    "notes": [
+      "Жас, күн және баға көбіне осылай келеді. Ауызекі тіл 是-ды түсіреді."
+    ],
+    "examples": [
+      {
+        "zh": "今天星期三。",
+        "pinyin": "Jīntiān xīngqīsān.",
+        "translation": "Бүгін сәрсенбі."
+      },
+      {
+        "zh": "他二十岁。",
+        "pinyin": "Tā èrshí suì.",
+        "translation": "Ол жиырмада."
+      }
+    ],
+    "related": [
+      "hsk2-054",
+      "hsk1-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-049",
+    "no": 49,
+    "standard_no": 97,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "结果补语",
+    "pattern": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+    "meaning": "Нәтиже толықтырғышы істің қалай шыққанын айтады.",
+    "formation": "Verb + 错/懂/干净/好/会/清楚/完",
+    "notes": [
+      "Толықтырғыш етістікке жабысады. 完 — «бітті». 懂 — «түсінді». Мұндағы 会 — «үйреніп алды»."
+    ],
+    "examples": [
+      {
+        "zh": "我看完了。",
+        "pinyin": "Wǒ kàn wán le.",
+        "translation": "Оқып болдым."
+      },
+      {
+        "zh": "听懂了吗？",
+        "pinyin": "Tīng dǒng le ma?",
+        "translation": "Түсіндің бе?"
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-050",
+    "no": 50,
+    "standard_no": 98,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语1 简单趋向补语的趋向意义用法： （1）动词+来/去（2）动词+上/下/进/出/起/过/回/开",
+    "meaning": "Жай бағыт толықтырғыштары: сөйлеушіден не жол бойымен.",
+    "formation": "Verb + 来/去; Verb + 上/下/进/出/起/过/回/开",
+    "notes": [
+      "来 сөйлеушіге қарай, 去 одан әрі кетеді. 上, 下, 进, 出 және қалғаны жолды атайды."
+    ],
+    "examples": [
+      {
+        "zh": "进来。",
+        "pinyin": "Jìn lái.",
+        "translation": "Кір."
+      },
+      {
+        "zh": "走回去。",
+        "pinyin": "Zǒu huí qù.",
+        "translation": "Кері жүр."
+      }
+    ],
+    "related": [
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-051",
+    "no": 51,
+    "standard_no": 99,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语1：动词+得+形容词性词语",
+    "meaning": "得-ден кейінгі толықтырғыш тәсілді не дәрежені сипаттайды.",
+    "formation": "Verb + 得 + Adjective phrase",
+    "notes": [
+      "很 сын есімде тұруы мүмкін. Етістік пен 得-дің арасына толықтауыш қойма."
+    ],
+    "examples": [
+      {
+        "zh": "他跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "translation": "Ол өте жылдам жүгіреді."
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-052",
+    "no": 52,
+    "standard_no": 100,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语1：动词+动量补语",
+    "meaning": "Етістіктен кейінгі етістік өлшемі ретті санайды.",
+    "formation": "Verb + Number + 遍/次/回/下",
+    "notes": [
+      "Өлшем етістіктің артынан тұрады. Есімдік толықтауыш сол өлшемнің алдында тұра алады."
+    ],
+    "examples": [
+      {
+        "zh": "请等一下。",
+        "pinyin": "Qǐng děng yí xià.",
+        "translation": "Сәл күте тұрыңыз."
+      }
+    ],
+    "related": [
+      "hsk2-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-053",
+    "no": 53,
+    "standard_no": 101,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语2：形容词+数量补语",
+    "meaning": "Сын есімнен кейінгі мөлшер қаншаға екенін айтады.",
+    "formation": "Adjective + Number + Measure",
+    "notes": [
+      "Бұл айырманың көлемі. Ол көбіне 比-дан кейін тұрады."
+    ],
+    "examples": [
+      {
+        "zh": "他高一点儿。",
+        "pinyin": "Tā gāo yìdiǎnr.",
+        "translation": "Ол сәл ұзынырақ."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-054",
+    "no": 54,
+    "standard_no": 102,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句3：名词谓语句",
+    "meaning": "Баяндауышы зат есім тіркесі болатын сөйлем.",
+    "formation": "Subject + Noun phrase",
+    "notes": [
+      "Әдеттегі жағдайлар: жас, күн, баға және туған жер. 是 қосылуы мүмкін, ауызекі тілде көбіне түсіріледі."
+    ],
+    "examples": [
+      {
+        "zh": "现在两点。",
+        "pinyin": "Xiànzài liǎng diǎn.",
+        "translation": "Сағат екі."
+      }
+    ],
+    "related": [
+      "hsk2-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-055",
+    "no": 55,
+    "standard_no": 103,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句2：（1）表示评价、达到； （2）表示比较（见“比较句 2-（4）”）",
+    "meaning": "有 — мөлшерге жету не бағалау.",
+    "formation": "有 + Number + Measure",
+    "notes": [
+      "有三米 өлшем үш метрге жетеді дегенді білдіреді. «Сын есімде сондай» салыстыруы — бөлек үлгі."
+    ],
+    "examples": [
+      {
+        "zh": "他有一米八。",
+        "pinyin": "Tā yǒu yì mǐ bā.",
+        "translation": "Оның бойы бір метр сексен."
+      }
+    ],
+    "related": [
+      "hsk1-037",
+      "hsk2-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-056",
+    "no": 56,
+    "standard_no": 104,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "存现句",
+    "pattern": "存现句1：表示存在 （1）处所+是（+数量短语）+名词（见“‘是’字句（3）”） （2）处所+有+数量短语+名词（见“‘有’字句1-（2）”） （3）处所+动词+着（+数量短语）+名词",
+    "meaning": "Бар болу: алдымен орын, содан 是, 有 не 着-лы етістік.",
+    "formation": "Place + 是 + Noun; Place + 有 + Noun; Place + Verb + 着 + Noun",
+    "notes": [
+      "是 сол жерде не екенін атайды. 有 бір нәрсе бар дейді. Етістік + 着 қалай тұрғанын көрсетеді."
+    ],
+    "examples": [
+      {
+        "zh": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+        "translation": "Үстелдің үстінде кітап бар."
+      },
+      {
+        "zh": "门口站着一个人。",
+        "pinyin": "Ménkǒu zhàn zhe yí gè rén.",
+        "translation": "Есік алдында бір адам тұр."
+      }
+    ],
+    "related": [
+      "hsk1-036",
+      "hsk1-037",
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-057",
+    "no": 57,
+    "standard_no": 105,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句1：表示前后动作先后发生",
+    "meaning": "Тізбек етістікті сөйлем: бір іс, содан келесі.",
+    "formation": "Subject + Verb phrase + Verb phrase",
+    "notes": [
+      "Бір бастауыш екеуін де ретімен істейді. Етістіктердің арасында 和 жоқ."
+    ],
+    "examples": [
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "Ол есікті ашып кірді."
+      }
+    ],
+    "related": [
+      "hsk2-038",
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-058",
+    "no": 58,
+    "standard_no": 106,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句2： （1）A比B +形容词+数量补语（2）A比B +更/还+形容词（3）A不如B（+形容词）（4）A有B（+这么/那么）+形容词",
+    "meaning": "Қосымша салыстыру: өлшенген айырма, 更 не 还, 不如 және 有……这么.",
+    "formation": "A比B + Adjective + Quantity; A比B + 更/还 + Adjective; A不如B; A有B + 这么/那么 + Adjective",
+    "notes": [
+      "Мөлшер — айырманың көлемі. 不如 — «жете алмайды». 有……这么 — «сын есімде сондай»."
+    ],
+    "examples": [
+      {
+        "zh": "他比我高一点儿。",
+        "pinyin": "Tā bǐ wǒ gāo yìdiǎnr.",
+        "translation": "Ол менен сәл ұзын."
+      },
+      {
+        "zh": "我不如他。",
+        "pinyin": "Wǒ bùrú tā.",
+        "translation": "Мен оған жетпеймін."
+      }
+    ],
+    "related": [
+      "hsk1-038",
+      "hsk2-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-059",
+    "no": 59,
+    "standard_no": 107,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句3：（1）A跟B一样/相同（2）A跟B一样+形容词",
+    "meaning": "A跟B一样: A мен B бірдей.",
+    "formation": "A + 跟 + B + 一样/相同; A + 跟 + B + 一样 + Adjective",
+    "notes": [
+      "一样 жалғыз — «бірдей». 一样 мен сын есім — сол сын есімде тең."
+    ],
+    "examples": [
+      {
+        "zh": "我跟他一样高。",
+        "pinyin": "Wǒ gēn tā yíyàng gāo.",
+        "translation": "Менің бойым оның бойындай."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-060",
+    "no": 60,
+    "standard_no": 108,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是……的”句",
+    "pattern": "“是……的”句1：强调时间、地点、方式、动作者",
+    "meaning": "是……的 белгілі оқиғаның қашан, қайда, қалай не кім арқылы болғанын бөліп көрсетеді.",
+    "formation": "是 + Time, place, manner or doer + Verb + 的",
+    "notes": [
+      "Оқиға белгілі. Үлгі болғанын емес, егжейін сұрайды. Ауызекі тілде 是 түсуі мүмкін."
+    ],
+    "examples": [
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "Мен кеше келдім."
+      }
+    ],
+    "related": [
+      "hsk2-034",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-061",
+    "no": 61,
+    "standard_no": 109,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "双宾语句",
+    "pattern": "（1）主语+动词+宾语1+宾语2 （2）主语+动词+给+宾语1+宾语2",
+    "meaning": "Екі толықтауыш: алдымен адам, содан зат.",
+    "formation": "Subject + Verb + Person + Thing; Subject + Verb + 给 + Person + Thing",
+    "notes": [
+      "Адам бірінші келеді. 送 сияқты етістіктерде 给 адамның алдына қойылуы мүмкін."
+    ],
+    "examples": [
+      {
+        "zh": "他给我一本书。",
+        "pinyin": "Tā gěi wǒ yì běn shū.",
+        "translation": "Ол маған кітап берді."
+      },
+      {
+        "zh": "老师教我们中文。",
+        "pinyin": "Lǎoshī jiāo wǒmen Zhōngwén.",
+        "translation": "Мұғалім бізге қытай тілін үйретеді."
+      }
+    ],
+    "related": [
+      "hsk2-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-062",
+    "no": 62,
+    "standard_no": 110,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：先……，再/然后……",
+    "meaning": "Уақыт ретіндегі сөйлемдер, 先……再/然后 бар не жоқ.",
+    "formation": "先 + Verb, 再/然后 + Verb",
+    "notes": [
+      "先 — ертерек іс. 再 мен 然后 — келесісі. Жалғаулықсыз реттің өзі жеткілікті."
+    ],
+    "examples": [
+      {
+        "zh": "我先洗手，然后吃饭。",
+        "pinyin": "Wǒ xiān xǐ shǒu, ránhòu chī fàn.",
+        "translation": "Алдымен қолымды жуамын, содан тамақтанамын."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-063",
+    "no": 63,
+    "standard_no": 111,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：……，更/还……；不但……，而且……",
+    "meaning": "Екінші сөйлем біріншіден асып түседі.",
+    "formation": "不但……，而且……; Clause, 更/还……",
+    "notes": [
+      "而且 күштірек ой қосады. 还 не 更 бұл қызметті 不但-сыз да атқара алады."
+    ],
+    "examples": [
+      {
+        "zh": "他不但会说中文，而且会写。",
+        "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě.",
+        "translation": "Ол қытайша сөйлеп қана қоймай, жаза да алады."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-064",
+    "no": 64,
+    "standard_no": 112,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：（是）……，还是……",
+    "meaning": "Екі сөйлемнің арасындағы таңдау.",
+    "formation": "(是)……，还是……",
+    "notes": [
+      "还是 — сұрақтағы «немесе». Хабарда 或者 тұрады."
+    ],
+    "examples": [
+      {
+        "zh": "你是喝茶，还是喝水？",
+        "pinyin": "Nǐ shì hē chá, háishi hē shuǐ?",
+        "translation": "Шай ішесің бе, әлде су ма?"
+      }
+    ],
+    "related": [
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-065",
+    "no": 65,
+    "standard_no": 113,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：虽然……，但是/可是……；……，不过……",
+    "meaning": "Қарсылық: дегенмен, бірақ.",
+    "formation": "虽然……，但是/可是……; ……，不过……",
+    "notes": [
+      "虽然 мен 但是 бір сөйлемде тұруы мүмкін. 不过 — жұмсағырақ «дегенмен»."
+    ],
+    "examples": [
+      {
+        "zh": "虽然下雨，不过我们还去。",
+        "pinyin": "Suīrán xià yǔ, búguò wǒmen hái qù.",
+        "translation": "Жаңбыр жауып тұр, бірақ бәрібір барамыз."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-066",
+    "no": 66,
+    "standard_no": 114,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：如果……，就……；……的话，就……",
+    "meaning": "Болжам: егер, онда.",
+    "formation": "如果……，就……; ……的话，就……",
+    "notes": [
+      "就 нәтижені енгізеді. 的话 如果-дің орнына не одан кейін тұра алады."
+    ],
+    "examples": [
+      {
+        "zh": "如果明天下雨，我就不去。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+        "translation": "Ертең жаңбыр жауса, бармаймын."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-067",
+    "no": 67,
+    "standard_no": 115,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "只要……，就……",
+    "meaning": "只要……就: осылай болса, содан соңы шығады.",
+    "formation": "只要……，就……",
+    "notes": [
+      "只要 бір жеткілікті шарт береді. Сол бір талаптың өзі жетеді."
+    ],
+    "examples": [
+      {
+        "zh": "只要你来，我就高兴。",
+        "pinyin": "Zhǐyào nǐ lái, wǒ jiù gāoxìng.",
+        "translation": "Сен келсең болғаны, мен қуанамын."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-068",
+    "no": 68,
+    "standard_no": 116,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：因为……，所以……",
+    "meaning": "Себеп пен нәтиже, 因为……所以 бар не жоқ.",
+    "formation": "因为……，所以……",
+    "notes": [
+      "因为 — себеп, 所以 — нәтиже. Ауызекі тілде көбіне біреуі ғана қалады."
+    ],
+    "examples": [
+      {
+        "zh": "因为很冷，所以我在家。",
+        "pinyin": "Yīnwèi hěn lěng, suǒyǐ wǒ zài jiā.",
+        "translation": "Суық, сондықтан үйде отырмын."
+      }
+    ],
+    "related": [
+      "hsk2-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-069",
+    "no": 69,
+    "standard_no": 117,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "一……就……",
+    "meaning": "一……就……: бірінші іс болысымен екіншісі ереді.",
+    "formation": "一 + Verb, 就 + Verb",
+    "notes": [
+      "Сөйлем сығылған. 就 — «бірден»."
+    ],
+    "examples": [
+      {
+        "zh": "他一来就开始。",
+        "pinyin": "Tā yì lái jiù kāishǐ.",
+        "translation": "Ол келе сала кіріседі."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-070",
+    "no": 70,
+    "standard_no": 118,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "持续态",
+    "pattern": "动词+着 （1）表示状态的持续（2）表示动作的持续",
+    "meaning": "着 — созылып тұрған күй не әлі жүріп жатқан іс.",
+    "formation": "Verb + 着",
+    "notes": [
+      "开, 坐, 穿 және сондай етістіктерге 着 қосылса, заттың күйін сипаттайды. Іс етістігіне 着 — әлі бітпеген әрекет."
+    ],
+    "examples": [
+      {
+        "zh": "他穿着大衣。",
+        "pinyin": "Tā chuān zhe dàyī.",
+        "translation": "Ол күрте киіп жүр."
+      },
+      {
+        "zh": "他们说着话。",
+        "pinyin": "Tāmen shuō zhe huà.",
+        "translation": "Олар сөйлесіп отыр."
+      }
+    ],
+    "related": [
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-071",
+    "no": 71,
+    "standard_no": 119,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "经历态",
+    "pattern": "用动态助词“过”表示",
+    "meaning": "过 тәжірибені білдіреді: бұрын болған.",
+    "formation": "Verb + 过",
+    "notes": [
+      "Мәселе бір аяқталған оқиға емес, мүлде болған ба. Болымсыз түрі — 没……过."
+    ],
+    "examples": [
+      {
+        "zh": "你吃过中国菜吗？",
+        "pinyin": "Nǐ chī guo Zhōngguó cài ma?",
+        "translation": "Қытай тамағын жеп көрдің бе?"
+      }
+    ],
+    "related": [
+      "hsk2-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-072",
+    "no": 72,
+    "standard_no": 120,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "序数表示法",
+    "meaning": "第 реттік сан жасайды.",
+    "formation": "第 + Number (+ Measure)",
+    "notes": [
+      "第一 — «бірінші». Зат есімнің алдында әдетте өлшем тұрады: 第一个."
+    ],
+    "examples": [
+      {
+        "zh": "他是第一个。",
+        "pinyin": "Tā shì dì yí gè.",
+        "translation": "Ол бірінші."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-073",
+    "no": 73,
+    "standard_no": 121,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法1： （1）数词+多+量词（2）数词+量词+多",
+    "meaning": "多 жуық сан жасайды, өлшемнің алдында не артында.",
+    "formation": "Number + 多 + Measure; Number + Measure + 多",
+    "notes": [
+      "十多个 — «оннан бірнешеуі артық». Өлшемнен кейін 一个多小时 — «бір сағаттан астам»."
+    ],
+    "examples": [
+      {
+        "zh": "十多个人。",
+        "pinyin": "Shí duō gè rén.",
+        "translation": "Он шақты адам."
+      },
+      {
+        "zh": "一个多小时。",
+        "pinyin": "Yí gè duō xiǎoshí.",
+        "translation": "Бір сағаттан астам."
+      }
+    ],
+    "related": [
+      "hsk3-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-074",
+    "no": 74,
+    "standard_no": 122,
+    "level": "2",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“就”表示强调 ※“是……的”表示强调 (见【二60】“‘是......的’ 句1”和【四42 】“‘是......的’句2\")",
+    "meaning": "就 дәл осы біреуін бөліп көрсетеді.",
+    "formation": "就 + Verb; 就是",
+    "notes": [
+      "就 осы, басқасы емес деп баса айтады. 是……的-пен баса айту — бөлек үлгі."
+    ],
+    "examples": [
+      {
+        "zh": "我就要这本。",
+        "pinyin": "Wǒ jiù yào zhè běn.",
+        "translation": "Маған дәл осы керек."
+      }
+    ],
+    "related": [
+      "hsk2-060",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-075",
+    "no": 75,
+    "standard_no": 123,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“好吗/可以吗/行吗/怎么样”提问",
+    "meaning": "Иә күтетін қосқыш сұрақтар: 好吗, 可以吗, 行吗, 怎么样.",
+    "formation": "Suggestion + 好吗/可以吗/行吗/怎么样",
+    "notes": [
+      "Қосқыш тыңдаушыдан жоспарды қабылдауын сұрайды. 怎么样 не ойлайтынын да сұрайды."
+    ],
+    "examples": [
+      {
+        "zh": "我们走吧，好吗？",
+        "pinyin": "Wǒmen zǒu ba, hǎo ma?",
+        "translation": "Жүрейік, жарай ма?"
+      }
+    ],
+    "related": [
+      "hsk1-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-076",
+    "no": 76,
+    "standard_no": 124,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“什么时候、什么样、为什么、怎么样、怎样”提问",
+    "meaning": "Қашан, қандай, неге және қалай сұрайтын сөздер.",
+    "formation": "什么时候 / 什么样 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "什么样 сипаттама сұрайды. Сұрау сөзі жауап тұратын орында қалады."
+    ],
+    "examples": [
+      {
+        "zh": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "translation": "Қашан келесің?"
+      },
+      {
+        "zh": "什么样的书？",
+        "pinyin": "Shénme yàng de shū?",
+        "translation": "Қандай кітап?"
+      }
+    ],
+    "related": [
+      "hsk2-005",
+      "hsk1-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-077",
+    "no": 77,
+    "standard_no": 125,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+    "meaning": "Зат есім не есімдікке 呢: «ал … ше?»",
+    "formation": "Pronoun or Noun + 呢",
+    "notes": [
+      "呢 алдыңғы сұрақты жаңа тақырыпқа бұрады. Қалғаны айтылмай қалады."
+    ],
+    "examples": [
+      {
+        "zh": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "translation": "Мен жақсымын. Ал сен?"
+      }
+    ],
+    "related": [
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-078",
+    "no": 78,
+    "standard_no": 126,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“是不是”提问",
+    "meaning": "是不是 растау сұрайды.",
+    "formation": "是不是 + Predicate; Subject + 是不是 + Predicate",
+    "notes": [
+      "Бұл 是-тың болымды-болымсыз сұрағы. Сөйлеуші көбіне келісім күтеді."
+    ],
+    "examples": [
+      {
+        "zh": "你是不是学生？",
+        "pinyin": "Nǐ shì bu shì xuéshēng?",
+        "translation": "Сен оқушысың, солай ма?"
+      }
+    ],
+    "related": [
+      "hsk1-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-079",
+    "no": 79,
+    "standard_no": 127,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“吧”提问",
+    "meaning": "吧 хабарды растау сұрайтын болжамға айналдырады.",
+    "formation": "Statement + 吧",
+    "notes": [
+      "Бұл ұсыныс емес. Сөйлеуші біршама сенімді және иә күтеді."
+    ],
+    "examples": [
+      {
+        "zh": "你是老师吧？",
+        "pinyin": "Nǐ shì lǎoshī ba?",
+        "translation": "Сен мұғалімсің ғой?"
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-080",
+    "no": 80,
+    "standard_no": 128,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "该……了",
+    "meaning": "该……了: уақыты келді.",
+    "formation": "该 + Verb + 了",
+    "notes": [
+      "了 сәттің жеткенін айтады. Мұндағы 该 «керек»-ке жақын."
+    ],
+    "examples": [
+      {
+        "zh": "该走了。",
+        "pinyin": "Gāi zǒu le.",
+        "translation": "Жүретін уақыт болды."
+      }
+    ],
+    "related": [
+      "hsk2-002",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-081",
+    "no": 81,
+    "standard_no": 129,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要/快要/就要……了",
+    "meaning": "要, 快要 не 就要 және 了: болайын деп тұр.",
+    "formation": "要/快要/就要 + Verb + 了",
+    "notes": [
+      "了 міндетті. 快要 мен 就要 жалғыз 要-дан гөрі жақынырақ."
+    ],
+    "examples": [
+      {
+        "zh": "要下雨了。",
+        "pinyin": "Yào xià yǔ le.",
+        "translation": "Жаңбыр жауғалы тұр."
+      },
+      {
+        "zh": "车就要来了。",
+        "pinyin": "Chē jiù yào lái le.",
+        "translation": "Автобус жетіп қалды."
+      }
+    ],
+    "related": [
+      "hsk1-003",
+      "hsk1-040"
+    ],
+    "review": "original"
+  }
+]
