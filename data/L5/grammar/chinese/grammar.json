@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "hsk5-001",
+    "no": 1,
+    "standard_no": 287,
+    "level": "5",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "彼此、如此",
+    "meaning": "指示词：彼此是“互相”，如此是“像这样”。",
+    "formation": "彼此 + Verb; 如此 + Adjective/Verb",
+    "notes": [
+      "彼此把双方连起来，每一方对另一方做同样的事。如此是正式的“像这样”或“如此”。"
+    ],
+    "examples": [
+      {
+        "zh": "两位作者彼此改过对方的章节。",
+        "pinyin": "Liǎng wèi zuòzhě bǐcǐ gǎi guo duìfāng de zhāngjié.",
+        "translation": "两位作者彼此改过对方的章节。"
+      },
+      {
+        "zh": "试验已经如此顺利，不必再加一组。",
+        "pinyin": "Shìyàn yǐjīng rúcǐ shùnlì, búbì zài jiā yì zǔ.",
+        "translation": "试验进行得如此顺利，不必再加一组。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-002",
+    "no": 2,
+    "standard_no": 288,
+    "level": "5",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "册、朵、幅、届、颗、匹、扇",
+    "meaning": "量词：册、朵、幅、届、颗、匹，以及扇。",
+    "formation": "Number + 册/朵/幅/届/颗/匹/扇 + Noun",
+    "notes": [
+      "册数册或本，朵用于花和云，幅用于画，届是一届或同一批，颗用于小而圆的东西，匹用于马或一匹布。扇读 shàn，用来数门和窗。"
+    ],
+    "examples": [
+      {
+        "zh": "这套笔记一共三册，这一届人手一册。",
+        "pinyin": "Zhè tào bǐjì yígòng sān cè, zhè yí jiè rénshǒu yí cè.",
+        "translation": "这套笔记共三册，这一届每个人都有一套。"
+      },
+      {
+        "zh": "墙上挂着一幅素描，花瓶里有两朵白花。",
+        "pinyin": "Qiáng shàng guà zhe yì fú sùmiáo, huāpíng lǐ yǒu liǎng duǒ bái huā.",
+        "translation": "墙上挂着一幅素描，花瓶里有两朵白花。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-003",
+    "no": 3,
+    "standard_no": 289,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "过于、可1、稍、稍微、尤其",
+    "meaning": "程度：过于是“太”，可1是“相当”，稍和稍微是“一点儿”，尤其是“特别”。",
+    "formation": "过于/可1/稍/稍微/尤其 + Adjective or Verb",
+    "notes": [
+      "可1是“相当”，常常用了收住。稍微喜欢在动词后面加一点或一下；稍是它更短的书面形式。"
+    ],
+    "examples": [
+      {
+        "zh": "这篇说明过于简略，尤其是安全那一节。",
+        "pinyin": "Zhè piān shuōmíng guòyú jiǎnlüè, yóuqí shì ānquán nà yì jié.",
+        "translation": "这个说明过于简略，尤其是安全那一节。"
+      },
+      {
+        "zh": "实验室里可安静了，你把音量稍微调低一点。",
+        "pinyin": "Shíyànshì lǐ kě ānjìng le, nǐ bǎ yīnliàng shāowēi tiáo dī yìdiǎn.",
+        "translation": "实验室里可安静了，把音量稍微调低一点。"
+      }
+    ],
+    "related": [
+      "hsk5-008",
+      "hsk5-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-004",
+    "no": 4,
+    "standard_no": 290,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "大都",
+    "meaning": "大都：大多，一群里的大部分。",
+    "formation": "大都 + Verb/Adjective",
+    "notes": [
+      "大都覆盖这群里的大多数，放在动词或形容词前面。"
+    ],
+    "examples": [
+      {
+        "zh": "这个班的学员大都有过工作经验。",
+        "pinyin": "Zhège bān de xuéyuán dàdōu yǒu guo gōngzuò jīngyàn.",
+        "translation": "这个班的学员大都有过工作经验。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-005",
+    "no": 5,
+    "standard_no": 291,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "不时、将、将要、仍旧、时常、时刻、依旧、一向",
+    "meaning": "时间副词：不时、将要、仍、时常、时刻、一向。",
+    "formation": "不时/将/将要/仍旧/时常/时刻/依旧/一向 + Verb",
+    "notes": [
+      "将和将要是书面副词，表示将要发生的事；介词将是另一项。不时是时不时，时常是常常，时刻是不停地，仍旧和依旧是情况没有变，一向是一直如此。"
+    ],
+    "examples": [
+      {
+        "zh": "列车将要进站，请往后退一步。",
+        "pinyin": "Lièchē jiāngyào jìn zhàn, qǐng wǎng hòu tuì yí bù.",
+        "translation": "列车即将进站，请往后退。"
+      },
+      {
+        "zh": "新馆将在月底开放，开放时间依旧是九点。",
+        "pinyin": "Xīn guǎn jiāng zài yuèdǐ kāifàng, kāifàng shíjiān yījiù shì jiǔ diǎn.",
+        "translation": "新大厅月底开放，开门时间仍旧是九点。"
+      }
+    ],
+    "related": [
+      "hsk5-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-006",
+    "no": 6,
+    "standard_no": 292,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "偶尔、再次",
+    "meaning": "偶尔是“有时一次”；再次是“再来一次”。",
+    "formation": "偶尔/再次 + Verb",
+    "notes": [
+      "偶尔是偶尔一次。再次是再一次，比再更正式。"
+    ],
+    "examples": [
+      {
+        "zh": "他偶尔会把会议开到晚上。",
+        "pinyin": "Tā ǒu'ěr huì bǎ huìyì kāi dào wǎnshang.",
+        "translation": "他偶尔让会议开到晚上。"
+      },
+      {
+        "zh": "请你再次确认出发日期。",
+        "pinyin": "Qǐng nǐ zàicì quèrèn chūfā rìqī.",
+        "translation": "请再次确认出发日期。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-007",
+    "no": 7,
+    "standard_no": 293,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "偷偷",
+    "meaning": "偷偷：做的时候不让别人注意到。",
+    "formation": "偷偷（地） + Verb",
+    "notes": [
+      "偷偷表示动作瞒着别人。后面常常加地。"
+    ],
+    "examples": [
+      {
+        "zh": "他偷偷把最后一块蛋糕留给了妹妹。",
+        "pinyin": "Tā tōutōu bǎ zuìhòu yí kuài dàngāo liú gěi le mèimei.",
+        "translation": "他偷偷把最后一块蛋糕留给了妹妹。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-008",
+    "no": 8,
+    "standard_no": 294,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "毕竟、不免、差（一）点儿、倒是、干脆、就4、居然、可2、明明、总算",
+    "meaning": "语气副词，表示毕竟、必然、差一点、其实、简直、出乎意料、明摆着和终于。就和可用来加重。",
+    "formation": "毕竟/不免/差（一）点儿/倒是/干脆/就4/居然/可2/明明/总算 + Verb or Adjective",
+    "notes": [
+      "就4强调它后面的那个词，可2是用来加重的可。差（一）点儿是差一点没达到；在希望的结果前面，差点儿没表示差一点就没成、结果刚好成了。"
+    ],
+    "examples": [
+      {
+        "zh": "你可别催他，他就不肯改口。",
+        "pinyin": "Nǐ kě bié cuī tā, tā jiù bù kěn gǎi kǒu.",
+        "translation": "别逼他，他就是不收回自己说的话。"
+      },
+      {
+        "zh": "我们差点儿没赶上末班船，总算在开船前到了。",
+        "pinyin": "Wǒmen chàdiǎnr méi gǎn shàng mòbān chuán, zǒngsuàn zài kāichuán qián dào le.",
+        "translation": "我们差点儿没赶上最后一班船，还是在开船前到了。"
+      }
+    ],
+    "related": [
+      "hsk5-003",
+      "hsk2-017",
+      "hsk3-013"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-009",
+    "no": 9,
+    "standard_no": 295,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "随着",
+    "meaning": "随着：随着一种情况变化，另一件事也跟着变。",
+    "formation": "随着 + Situation + Clause",
+    "notes": [
+      "随着引出主句所跟随的那个变化。两边一起移动。"
+    ],
+    "examples": [
+      {
+        "zh": "随着水位下降，桥墩露出来了。",
+        "pinyin": "Suízhe shuǐwèi xiàjiàng, qiáodūn lòu chūlai le.",
+        "translation": "随着水位下降，桥墩露了出来。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-010",
+    "no": 10,
+    "standard_no": 296,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "将",
+    "meaning": "书面的将：把某物拿来，用于后面的动作。",
+    "formation": "将 + Noun + Verb",
+    "notes": [
+      "这不是副词将要。将加名词再加动词，点出被拿来用于下一步的东西。书面里，同一个格式常常承担正式的把的作用。"
+    ],
+    "examples": [
+      {
+        "zh": "她将假期用来整理旧稿。",
+        "pinyin": "Tā jiāng jiàqī yòng lái zhěnglǐ jiù gǎo.",
+        "translation": "她将假期用来整理一份旧稿。"
+      }
+    ],
+    "related": [
+      "hsk5-005",
+      "hsk3-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-011",
+    "no": 11,
+    "standard_no": 297,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出施事、受事",
+    "pattern": "由2",
+    "meaning": "由2：做这件事的人，或被交给这项工作的人。",
+    "formation": "Noun + 由 + Agent + Verb",
+    "notes": [
+      "动词性的由2引出执行者。前面的名词是这个人接手的事。"
+    ],
+    "examples": [
+      {
+        "zh": "开幕式由他主持。",
+        "pinyin": "Kāimùshì yóu tā zhǔchí.",
+        "translation": "开幕式由他主持。"
+      },
+      {
+        "zh": "下一班的记录由你来写。",
+        "pinyin": "Xià yì bān de jìlù yóu nǐ lái xiě.",
+        "translation": "下一班的记录由你来写。"
+      }
+    ],
+    "related": [
+      "hsk3-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-012",
+    "no": 12,
+    "standard_no": 298,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "凭",
+    "meaning": "凭：依靠证件、本事或理由。",
+    "formation": "凭 + Noun + Verb",
+    "notes": [
+      "凭点出你把动作安放在什么上面。凭什么是问某人凭什么这样说或这样做。"
+    ],
+    "examples": [
+      {
+        "zh": "凭这张工作证就能进车间。",
+        "pinyin": "Píng zhè zhāng gōngzuòzhèng jiù néng jìn chējiān.",
+        "translation": "这张工作证就够你进车间了。"
+      },
+      {
+        "zh": "剂量不能凭感觉来改。",
+        "pinyin": "Jìliàng bù néng píng gǎnjué lái gǎi.",
+        "translation": "剂量不能凭感觉改。"
+      }
+    ],
+    "related": [
+      "hsk5-013",
+      "hsk5-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-013",
+    "no": 13,
+    "standard_no": 299,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依据",
+    "meaning": "依据：以事实或规则为根据。",
+    "formation": "依据 + Noun/Clause + Verb",
+    "notes": [
+      "依据是正式说法。它点出动作所依据的证据或规则。"
+    ],
+    "examples": [
+      {
+        "zh": "依据上次的测量，地基还要加厚。",
+        "pinyin": "Yījù shàng cì de cèliáng, dìjī hái yào jiā hòu.",
+        "translation": "依据上次的测量，地基还要加厚。"
+      }
+    ],
+    "related": [
+      "hsk5-012",
+      "hsk4-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-014",
+    "no": 14,
+    "standard_no": 300,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依照",
+    "meaning": "依照：按照条文或程序。",
+    "formation": "依照 + Noun + Verb",
+    "notes": [
+      "依照是正式说法。它点出你行动时所遵循的约定或步骤。"
+    ],
+    "examples": [
+      {
+        "zh": "依照合同第三条支付运费。",
+        "pinyin": "Yīzhào hétong dì-sān tiáo zhīfù yùnfèi.",
+        "translation": "运费依照合同第三条支付。"
+      }
+    ],
+    "related": [
+      "hsk5-013",
+      "hsk3-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-015",
+    "no": 15,
+    "standard_no": 301,
+    "level": "5",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "从而、加上、完了、一旦",
+    "meaning": "从而是“因此而”，加上是“再加上”，完了是“然后”，一旦是“一到那种情况”。",
+    "formation": "Clause + 从而/加上 + Clause; Clause + 完了 + Clause; 一旦 + Clause",
+    "notes": [
+      "从而通向前面动作的结果，加上再添一个理由。口语的完了是“然后”；一旦是那种情况一到。"
+    ],
+    "examples": [
+      {
+        "zh": "他把步骤写成了清单，从而少了很多差错。",
+        "pinyin": "Tā bǎ bùzhòu xiě chéng le qīngdān, cóng'ér shǎo le hěn duō chācuò.",
+        "translation": "他把步骤写成清单，从而少了很多错误。"
+      },
+      {
+        "zh": "他先给机器断电，完了才打开盖子。",
+        "pinyin": "Tā xiān gěi jīqì duàn diàn, wánle cái dǎkāi gàizi.",
+        "translation": "他先切断电源，完了才打开盖子。"
+      }
+    ],
+    "related": [
+      "hsk5-046",
+      "hsk5-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-016",
+    "no": 16,
+    "standard_no": 302,
+    "level": "5",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "也好",
+    "meaning": "也好：哪个选项都可以，或两边得出同一个结论。",
+    "formation": "A + 也好，B + 也好",
+    "notes": [
+      "每个选项后面都加也好，表示后面的话两边都适用。单独一个也好也可以接受某一个选择。"
+    ],
+    "examples": [
+      {
+        "zh": "邮件也好，电话也好，今天得有个答复。",
+        "pinyin": "Yóujiàn yě hǎo, diànhuà yě hǎo, jīntiān děi yǒu gè dáfù.",
+        "translation": "用邮件也好，打电话也好，今天必须有个答复。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-017",
+    "no": 17,
+    "standard_no": 303,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "A来A去",
+    "meaning": "A来A去：同一个动作反复来回。",
+    "formation": "Verb + 来 + Verb + 去",
+    "notes": [
+      "动词在来和去两边重复。动作来回进行，常常没有新的结果。"
+    ],
+    "examples": [
+      {
+        "zh": "他把方案看来看去，还是定不了稿。",
+        "pinyin": "Tā bǎ fāng'àn kàn lái kàn qù, háishi dìng bù liǎo gǎo.",
+        "translation": "他把方案看来看去，草稿还是定不下来。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-018",
+    "no": 18,
+    "standard_no": 304,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "A着A着",
+    "meaning": "A着A着：动作正在进行时，另一件事插进来。",
+    "formation": "Verb + 着 + Verb + 着 + New event",
+    "notes": [
+      "动词带着重复。第二件事在这个动作的中途到来。"
+    ],
+    "examples": [
+      {
+        "zh": "孩子听着听着故事就睡着了。",
+        "pinyin": "Háizi tīng zhe tīng zhe gùshi jiù shuìzháo le.",
+        "translation": "孩子听着听着故事就睡着了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-019",
+    "no": 19,
+    "standard_no": 305,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "没A没B",
+    "meaning": "没A没B：一对都不存在，或事情没有限度地继续。",
+    "formation": "没 + A + 没 + B",
+    "notes": [
+      "A和B是自然的一对，常常是反义。有些组合是固定说法，比如没日没夜、没大没小。"
+    ],
+    "examples": [
+      {
+        "zh": "交稿前那一周，他没日没夜地改。",
+        "pinyin": "Jiāo gǎo qián nà yì zhōu, tā méi rì méi yè de gǎi.",
+        "translation": "交稿前的那一周，他没日没夜地改。"
+      },
+      {
+        "zh": "他说话没大没小，客户听了很不高兴。",
+        "pinyin": "Tā shuōhuà méi dà méi xiǎo, kèhù tīng le hěn bù gāoxìng.",
+        "translation": "他说话没大没小，客户不高兴。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-020",
+    "no": 20,
+    "standard_no": 306,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "说A就A",
+    "meaning": "说A就A：说了就做，几乎同时。",
+    "formation": "说 + A + 就 + A",
+    "notes": [
+      "决定和动作几乎是同一时刻。它也可以描写心情一下子就变了。"
+    ],
+    "examples": [
+      {
+        "zh": "天气说变就变，出门还是带上外套。",
+        "pinyin": "Tiānqì shuō biàn jiù biàn, chūmén háishi dài shàng wàitào.",
+        "translation": "天气说变就变，出门带件外套。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-021",
+    "no": 21,
+    "standard_no": 307,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "有A有B",
+    "meaning": "有A有B：一对的两边都有。",
+    "formation": "有 + A + 有 + B",
+    "notes": [
+      "A和B是一对。合在一起，画出热闹的场面，或一件两边都具备的事。"
+    ],
+    "examples": [
+      {
+        "zh": "讨论有来有往，结论才站得住。",
+        "pinyin": "Tǎolùn yǒu lái yǒu wǎng, jiélùn cái zhàn de zhù.",
+        "translation": "讨论有来有往，结论才站得住。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-022",
+    "no": 22,
+    "standard_no": 308,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不得了",
+    "meaning": "不得了：事情严重，或程度到了极点。",
+    "formation": "不得了；Adjective + 得 + 不得了",
+    "notes": [
+      "单独用时，不得了是情况已经失控。放在得后面，它把程度推到极点。"
+    ],
+    "examples": [
+      {
+        "zh": "仓库的温度计升到了红线，这可不得了。",
+        "pinyin": "Cāngkù de wēndùjì shēng dào le hóngxiàn, zhè kě bùdéliǎo.",
+        "translation": "仓库的温度计到了红线，这可不得了。"
+      }
+    ],
+    "related": [
+      "hsk5-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-023",
+    "no": 23,
+    "standard_no": 309,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不敢当",
+    "meaning": "不敢当：受之有愧，回答夸奖的客气话。",
+    "formation": "不敢当",
+    "notes": [
+      "不敢当回答夸奖，或过分尊敬的称呼。它客气地推掉这份荣誉。"
+    ],
+    "examples": [
+      {
+        "zh": "叫我老师，我可不敢当，我只是来帮忙的。",
+        "pinyin": "Jiào wǒ lǎoshī, wǒ kě bùgǎndāng, wǒ zhǐ shì lái bāngmáng de.",
+        "translation": "叫我老师不敢当，我只是来帮忙的。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-024",
+    "no": 24,
+    "standard_no": 310,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "得了",
+    "meaning": "得了：够了，或好了，就这样定了。",
+    "formation": "得了，+ Clause",
+    "notes": [
+      "口语的得了用来停下争论，或收住一个决定。它读 déle。"
+    ],
+    "examples": [
+      {
+        "zh": "得了，这笔账先记上，下周再对。",
+        "pinyin": "Déle, zhè bǐ zhàng xiān jì shàng, xiàzhōu zài duì.",
+        "translation": "得了，这笔先记上，下周再核对。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-025",
+    "no": 25,
+    "standard_no": 311,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "用不着",
+    "meaning": "用不着：没有必要。",
+    "formation": "用不着 + Verb",
+    "notes": [
+      "用不着表示这个动作不必要。这里的着读 zháo，是结果“达到”，不是助词 zhe。"
+    ],
+    "examples": [
+      {
+        "zh": "用不着把整箱工具都带上，一把扳手就够了。",
+        "pinyin": "Yòng bù zháo bǎ zhěng xiāng gōngjù dōu dài shàng, yì bǎ bānshou jiù gòu le.",
+        "translation": "用不着把整箱工具都带来，一把扳手就够了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-026",
+    "no": 26,
+    "standard_no": 312,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "从……来看",
+    "meaning": "从……来看：从某个事实或角度来判断。",
+    "formation": "从 + Noun/Clause + 来看",
+    "notes": [
+      "从……来看拿一项证据作为判断的根据。在……看来则点出这是谁的看法。"
+    ],
+    "examples": [
+      {
+        "zh": "从退货的原因来看，问题出在包装上。",
+        "pinyin": "Cóng tuìhuò de yuányīn lái kàn, wèntí chū zài bāozhuāng shàng.",
+        "translation": "从退货的原因来看，问题出在包装上。"
+      }
+    ],
+    "related": [
+      "hsk5-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-027",
+    "no": 27,
+    "standard_no": 313,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "到……为止",
+    "meaning": "到……为止：到某一点，而且这一点也包括在内。",
+    "formation": "到 + Time/Event + 为止",
+    "notes": [
+      "到……为止定出一段的终点。终点本身算在里面。"
+    ],
+    "examples": [
+      {
+        "zh": "到本周五为止，我们已经收到八十份申请。",
+        "pinyin": "Dào běn zhōuwǔ wéizhǐ, wǒmen yǐjīng shōu dào bāshí fèn shēnqǐng.",
+        "translation": "到这个星期五为止，我们已经收到八十份申请。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-028",
+    "no": 28,
+    "standard_no": 314,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "够……的",
+    "meaning": "够……的：真够可以的，常常超过人想要的程度。",
+    "formation": "够 + Adjective/Verb + 的",
+    "notes": [
+      "够……的把程度抬高，通常是抱怨或惊讶。的把这个短语收住。"
+    ],
+    "examples": [
+      {
+        "zh": "这段山路够难开的。",
+        "pinyin": "Zhè duàn shānlù gòu nán kāi de.",
+        "translation": "这段山路开起来够受的。"
+      },
+      {
+        "zh": "连续三班倒，真够累的。",
+        "pinyin": "Liánxù sān bān dǎo, zhēn gòu lèi de.",
+        "translation": "连着三班，真够累的。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-029",
+    "no": 29,
+    "standard_no": 315,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "拿……来说",
+    "meaning": "拿……来说：拿某事做例子。",
+    "formation": "拿 + Noun + 来说",
+    "notes": [
+      "拿……来说挑出一件来，从这里说起。这个例子代表更广的一点。"
+    ],
+    "examples": [
+      {
+        "zh": "拿电费来说，这个月就比上月多了一千。",
+        "pinyin": "Ná diànfèi lái shuō, zhège yuè jiù bǐ shàng yuè duō le yìqiān.",
+        "translation": "拿电费来说，光这个月就比上个月多一千。"
+      }
+    ],
+    "related": [
+      "hsk5-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-030",
+    "no": 30,
+    "standard_no": 316,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "A的A，B的B",
+    "meaning": "A的A，B的B：一群人分开，各做各的。",
+    "formation": "A + 的 + A，B + 的 + B",
+    "notes": [
+      "每个动词在的两边重复。有的人做一件，其他人做另一件。"
+    ],
+    "examples": [
+      {
+        "zh": "放假那天，大家睡的睡，收拾的收拾，屋里没人做饭。",
+        "pinyin": "Fàngjià nà tiān, dàjiā shuì de shuì, shōushi de shōushi, wū lǐ méi rén zuò fàn.",
+        "translation": "休息那天，他们睡的睡，收拾的收拾，屋里没人做饭。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-031",
+    "no": 31,
+    "standard_no": 317,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "在……看来",
+    "meaning": "在……看来：在某人看来。",
+    "formation": "在 + Person + 看来",
+    "notes": [
+      "在……看来点出后面是谁的意见。这是一个人的看法，不是拿来当证据的事实。"
+    ],
+    "examples": [
+      {
+        "zh": "在维修师傅看来，风扇的轴承该换了。",
+        "pinyin": "Zài wéixiū shīfu kàn lái, fēngshàn de zhóuchéng gāi huàn le.",
+        "translation": "在修理工看来，风扇的轴承该换了。"
+      }
+    ],
+    "related": [
+      "hsk5-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-032",
+    "no": 32,
+    "standard_no": 318,
+    "level": "5",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "宾语的语义类型1：（1）施事宾语；（2）受事宾语",
+    "meaning": "宾语可以是发出动作的，也可以是承受动作的。",
+    "formation": "Verb + Agent object; Verb + Patient object",
+    "notes": [
+      "施事宾语是做出这个动作的人或物，常常出现在表示到来的动词后面。受事宾语是动词所作用的普通事物。"
+    ],
+    "examples": [
+      {
+        "zh": "后院飞来了两只白鹤。",
+        "pinyin": "Hòuyuàn fēi lái le liǎng zhī bái hè.",
+        "translation": "两只白鹤飞进了后院。"
+      },
+      {
+        "zh": "编辑删掉了三个重复的例子。",
+        "pinyin": "Biānjí shān diào le sān gè chóngfù de lìzi.",
+        "translation": "编辑删掉了三个重复的例子。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-033",
+    "no": 33,
+    "standard_no": 319,
+    "level": "5",
+    "group": "句子成分",
+    "category": "状语",
+    "details": "",
+    "pattern": "多项状语",
+    "meaning": "几个状语放在同一个动词前面，顺序是固定的。",
+    "formation": "Time + Tone + Scope/Repetition + Manner + Verb",
+    "notes": [
+      "时间在最前，然后是说话人的语气，再是范围或重复，方式词离动词最近。"
+    ],
+    "examples": [
+      {
+        "zh": "他昨天居然又悄悄地来了。",
+        "pinyin": "Tā zuótiān jūrán yòu qiāoqiāo de lái le.",
+        "translation": "昨天他居然又溜进来了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-034",
+    "no": 34,
+    "standard_no": 320,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语4 表示时间意义（引申用法） （1）表示动作行为的开始：动词+上/起来（2）表示动作行为的持续：动词+下去/下来",
+    "meaning": "趋向补语用来表示开始，或继续下去。",
+    "formation": "Verb + 上/起来; Verb + 下去/下来",
+    "notes": [
+      "上和起来表示动作开始起来。下去是从现在起继续，下来是已经坚持下来了。"
+    ],
+    "examples": [
+      {
+        "zh": "两人一坐下来就聊上了。",
+        "pinyin": "Liǎng rén yí zuò xiàlai jiù liáo shàng le.",
+        "translation": "他们俩一坐下就说了起来。"
+      },
+      {
+        "zh": "这个发音他练下来了，还打算练下去。",
+        "pinyin": "Zhège fāyīn tā liàn xiàlai le, hái dǎsuàn liàn xiàqu.",
+        "translation": "这个发音他坚持下来了，还打算继续练下去。"
+      }
+    ],
+    "related": [
+      "hsk4-037",
+      "hsk6-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-035",
+    "no": 35,
+    "standard_no": 321,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "可能补语",
+    "pattern": "可能补语2：动词+得/不得",
+    "meaning": "动词加得或不得：这个动作允不允许。",
+    "formation": "Verb + 得; Verb + 不得",
+    "notes": [
+      "得表示动作可以做，或适合做。不得表示不可以做，或不能去冒这个险。"
+    ],
+    "examples": [
+      {
+        "zh": "河边的水现在喝不得。",
+        "pinyin": "Hé biān de shuǐ xiànzài hē bù dé.",
+        "translation": "这河水现在喝不得。"
+      },
+      {
+        "zh": "这种布料夏天穿得。",
+        "pinyin": "Zhè zhǒng bùliào xiàtiān chuān de.",
+        "translation": "这块布夏天穿得。"
+      }
+    ],
+    "related": [
+      "hsk3-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-036",
+    "no": 36,
+    "standard_no": 322,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语2： （1）形容词/心理动词+得+不得了/慌/厉害；（2）动词/形容词+坏/透+了",
+    "meaning": "极高的程度：得不得了、得慌、得厉害，以及坏了或透了。",
+    "formation": "Adjective/Verb + 得 + 不得了/慌/厉害; Verb/Adjective + 坏/透 + 了",
+    "notes": [
+      "不得了、慌、厉害需要得。坏和透直接挨着这个词，然后再加了，常常表示一种已经过分的感觉。"
+    ],
+    "examples": [
+      {
+        "zh": "等候室里热得不得了，孩子已经闷得慌。",
+        "pinyin": "Děnghòushì lǐ rè de bùdéliǎo, háizi yǐjīng mēn de huāng.",
+        "translation": "候车室热得不得了，孩子已经闷得慌。"
+      },
+      {
+        "zh": "这个漏洞把测试员愁坏了，也把原作者气透了。",
+        "pinyin": "Zhège lòudòng bǎ cèshìyuán chóu huài le, yě bǎ yuán zuòzhě qì tòu le.",
+        "translation": "这个故障把测试的人急坏了，也把原作者气透了。"
+      }
+    ],
+    "related": [
+      "hsk3-049",
+      "hsk5-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-037",
+    "no": 37,
+    "standard_no": 323,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语2：动词/形容词+得+短语 （1）动词/形容词+得+动词短语（2）动词/形容词+得+主谓短语（3）动词/形容词+得+固定短语",
+    "meaning": "状态补语可以是短语、分句或固定说法。",
+    "formation": "Verb/Adjective + 得 + Verb phrase / Clause / Set phrase",
+    "notes": [
+      "得后面的描写可以是动词短语、主语加动词，或一句固定的话。宾语不要放在动词和得中间。"
+    ],
+    "examples": [
+      {
+        "zh": "她高兴得唱了起来。",
+        "pinyin": "Tā gāoxìng de chàng le qǐlai.",
+        "translation": "她高兴得唱起歌来。"
+      },
+      {
+        "zh": "她说得大家都停了笔。",
+        "pinyin": "Tā shuō de dàjiā dōu tíng le bǐ.",
+        "translation": "她说得大家都停了笔。"
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-038",
+    "no": 38,
+    "standard_no": 324,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句3： （1）表示存在、具有：主语+有+着+宾语（2）表示附着：主语+动词+有+宾语",
+    "meaning": "有着表示具有的性质；动词加有表示留下、附着。",
+    "formation": "Subject + 有着 + Object; Subject + Verb + 有 + Object",
+    "notes": [
+      "有着是书面的有，表示某物所具有的，常常是抽象的。动词加有，表示这个动词留下了附着或存在的东西。"
+    ],
+    "examples": [
+      {
+        "zh": "这条老街有着很多手工作坊。",
+        "pinyin": "Zhè tiáo lǎo jiē yǒu zhe hěn duō shǒugōng zuōfang.",
+        "translation": "这条老街有着许多手工作坊。"
+      },
+      {
+        "zh": "通知栏上贴有停水安排。",
+        "pinyin": "Tōngzhīlán shàng tiē yǒu tíngshuǐ ānpái.",
+        "translation": "布告板上贴有停水通知。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-039",
+    "no": 39,
+    "standard_no": 325,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句3：表处置 （1）主语+把+宾语+状语+动词 （2）主语+把+宾语+一+动词 （3）主语+把+宾语+动词+了 （4）主语+把+宾语1+动词+宾语2",
+    "meaning": "处置的把，可以带副词、突然的一、了，或第二个名词。",
+    "formation": "把 + Noun + Adverb + Verb; 把 + Noun + 一 + Verb; 把 + Noun + Verb + 了; 把 + Noun1 + Verb + Noun2",
+    "notes": [
+      "把后面的名词由动词来处置。副词可以放在这个动词前面，一表示短而突然的动作，单独的了也可以收住，后面还可以再跟一个名词，比如一部分或一个数量。"
+    ],
+    "examples": [
+      {
+        "zh": "请把名单仔细核对。他把帽子一摘就出去了。",
+        "pinyin": "Qǐng bǎ míngdān zǐxì héduì. Tā bǎ màozi yì zhāi jiù chūqu le.",
+        "translation": "请把名单仔细核对一下。他摘了帽子就出去了。"
+      },
+      {
+        "zh": "妹妹把旧报纸扔了，又把信封贴上了邮票。",
+        "pinyin": "Mèimei bǎ jiù bàozhǐ rēng le, yòu bǎ xìnfēng tiē shàng le yóupiào.",
+        "translation": "妹妹把旧报纸扔了，又在信封上贴了一张邮票。"
+      }
+    ],
+    "related": [
+      "hsk3-054",
+      "hsk4-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-040",
+    "no": 40,
+    "standard_no": 326,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句3：意念被动句",
+    "meaning": "意义上的被动：主语承受动词，不用被。",
+    "formation": "Patient + Verb + Result/了",
+    "notes": [
+      "主语是动作落在上面的事物，不说出执行者。动词需要结果、方向或了，句子才完整。"
+    ],
+    "examples": [
+      {
+        "zh": "会议室的椅子摆好了。",
+        "pinyin": "Huìyìshì de yǐzi bǎi hǎo le.",
+        "translation": "会议室的椅子摆好了。"
+      },
+      {
+        "zh": "三份样本送走了。",
+        "pinyin": "Sān fèn yàngběn sòng zǒu le.",
+        "translation": "三件样品寄出去了。"
+      }
+    ],
+    "related": [
+      "hsk4-035",
+      "hsk4-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-041",
+    "no": 41,
+    "standard_no": 327,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句3：前后两个动词性词语具有因果、转折、条件关系",
+    "meaning": "连动的两部分是原因、对照或条件。",
+    "formation": "Subject + Verb phrase1 + Verb phrase2",
+    "notes": [
+      "两个动词部分共用一个主语，中间没有连词。前一个可以引起后一个、和它冲突，或为它设定条件。"
+    ],
+    "examples": [
+      {
+        "zh": "他发烧没参加演练。",
+        "pinyin": "Tā fāshāo méi cānjiā yǎnliàn.",
+        "translation": "他发烧，错过了演习。"
+      },
+      {
+        "zh": "有问题找前台。",
+        "pinyin": "Yǒu wèntí zhǎo qiántái.",
+        "translation": "有问题，去前台。"
+      }
+    ],
+    "related": [
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-042",
+    "no": 42,
+    "standard_no": 328,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "兼语句",
+    "pattern": "兼语句3 表致使：主语+叫/令/使/让+人称代词+动词短语",
+    "meaning": "叫、令、使或让加代词：某事使某人感到或去做。",
+    "formation": "Subject + 叫/令/使/让 + Pronoun + Verb phrase",
+    "notes": [
+      "这个代词既是叫、令、使、让的宾语，又是后面短语的主语。使和令更偏书面。"
+    ],
+    "examples": [
+      {
+        "zh": "迟到的消息让他改变了路线。",
+        "pinyin": "Chídào de xiāoxi ràng tā gǎibiàn le lùxiàn.",
+        "translation": "晚点的消息使他改了路线。"
+      },
+      {
+        "zh": "新的排班使她不得不改签。",
+        "pinyin": "Xīn de páibān shǐ tā bùdébù gǎiqiān.",
+        "translation": "新的排班让她只好改签。"
+      }
+    ],
+    "related": [
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-043",
+    "no": 43,
+    "standard_no": 329,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句5：（1）跟……相比 （2）A+形容词+B+数量补语",
+    "meaning": "跟……相比，以及形容词直接带数量差距。",
+    "formation": "跟 + B + 相比，A……; A + Adjective + B + Quantity",
+    "notes": [
+      "跟……相比点出比较的基准，判断放在后面。A加形容词加B加数量，说出A比B多出多少，中间不用比。"
+    ],
+    "examples": [
+      {
+        "zh": "跟海边那套相比，这套公寓采光更好。",
+        "pinyin": "Gēn hǎibiān nà tào xiāngbǐ, zhè tào gōngyù cǎiguāng gèng hǎo.",
+        "translation": "跟海边那套房子相比，这套采光更好。"
+      },
+      {
+        "zh": "哥哥高我半头。",
+        "pinyin": "Gēge gāo wǒ bàn tóu.",
+        "translation": "哥哥高我半个头。"
+      }
+    ],
+    "related": [
+      "hsk3-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-044",
+    "no": 44,
+    "standard_no": 330,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或是……，或是……",
+    "meaning": "或是……，或是……：不是这个，就是那个。",
+    "formation": "或是 + A，或是 + B",
+    "notes": [
+      "或是……或是……在陈述里列出两种可能。预期其中一种成立。"
+    ],
+    "examples": [
+      {
+        "zh": "或是你去车站接他，或是让他坐机场大巴。",
+        "pinyin": "Huòshì nǐ qù chēzhàn jiē tā, huòshì ràng tā zuò jīchǎng dàbā.",
+        "translation": "或是你去车站接他，或是让他坐机场大巴。"
+      }
+    ],
+    "related": [
+      "hsk4-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-045",
+    "no": 45,
+    "standard_no": 331,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "尽管……，但是/可是……",
+    "meaning": "尽管……，但是/可是……：事实虽然成立，对照仍然成立。",
+    "formation": "尽管 + Fact，但是/可是 + Contrast",
+    "notes": [
+      "尽管承认一个真实的情况。但是或可是引出仍然与它相反的结果。"
+    ],
+    "examples": [
+      {
+        "zh": "尽管证据还少，但是方向已经清楚了。",
+        "pinyin": "Jǐnguǎn zhèngjù hái shǎo, dànshì fāngxiàng yǐjīng qīngchu le.",
+        "translation": "尽管证据还不多，方向已经清楚了。"
+      }
+    ],
+    "related": [
+      "hsk5-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-046",
+    "no": 46,
+    "standard_no": 332,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "一旦……，就……",
+    "meaning": "一旦……，就……：那件事一发生，结果就跟上。",
+    "formation": "一旦 + Event，就 + Result",
+    "notes": [
+      "一旦把前一件事当作可能到来的情况。就表示结果随之而来，常常是警告或确定的后果。"
+    ],
+    "examples": [
+      {
+        "zh": "一旦冷却系统停机，生产线就得停下。",
+        "pinyin": "Yídàn lěngquè xìtǒng tíngjī, shēngchǎnxiàn jiù děi tíng xià.",
+        "translation": "一旦冷却系统停了，生产线就得停。"
+      }
+    ],
+    "related": [
+      "hsk5-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-047",
+    "no": 47,
+    "standard_no": 333,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "要是……，（就）……，否则……",
+    "meaning": "要是……就……，否则……：如果这样，就这样；不然，就是另一样。",
+    "formation": "要是 + Condition，（就） + Result，否则 + Alternative",
+    "notes": [
+      "要是给出条件，就给出你要的结果。否则说出这个条件不成立时会怎样。"
+    ],
+    "examples": [
+      {
+        "zh": "要是样品合格，下午就发货，否则得整批返工。",
+        "pinyin": "Yàoshi yàngpǐn hégé, xiàwǔ jiù fāhuò, fǒuzé děi zhěng pī fǎngōng.",
+        "translation": "要是样品合格，我们下午就发货；否则整批都得重做。"
+      }
+    ],
+    "related": [
+      "hsk3-069",
+      "hsk4-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-048",
+    "no": 48,
+    "standard_no": 334,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "除非……，才……",
+    "meaning": "除非……，才……：只有这样，才会那样。",
+    "formation": "除非 + Necessary condition，才 + Result",
+    "notes": [
+      "除非点出那一个必需的条件。才表示只有这个条件满足，结果才会发生。"
+    ],
+    "examples": [
+      {
+        "zh": "除非船长签字，船员才能离船。",
+        "pinyin": "Chúfēi chuánzhǎng qiānzì, chuányuán cái néng lí chuán.",
+        "translation": "除非船长签字，船员才能离船。"
+      }
+    ],
+    "related": [
+      "hsk5-049",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-049",
+    "no": 49,
+    "standard_no": 335,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "除非……，否则/不然……",
+    "meaning": "除非……，否则/不然……：除非这样，否则就那样。",
+    "formation": "除非 + Condition，否则/不然 + Unwanted result",
+    "notes": [
+      "除非仍然点出必要的条件。否则或不然说出它不满足时会发生什么。"
+    ],
+    "examples": [
+      {
+        "zh": "除非把电源拔掉，否则报警器还会响。",
+        "pinyin": "Chúfēi bǎ diànyuán bá diào, fǒuzé bàojǐngqì hái huì xiǎng.",
+        "translation": "除非拔掉电源，否则警报会一直响。"
+      }
+    ],
+    "related": [
+      "hsk5-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-050",
+    "no": 50,
+    "standard_no": 336,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，因而……",
+    "meaning": "因而：所以，书面的结果。",
+    "formation": "Cause，因而 + Result",
+    "notes": [
+      "因而在书面里引出结果。原因是它前面的分句。"
+    ],
+    "examples": [
+      {
+        "zh": "桥面结了冰，因而夜间只许单侧通行。",
+        "pinyin": "Qiáomiàn jié le bīng, yīn'ér yèjiān zhǐ xǔ dāncè tōngxíng.",
+        "translation": "桥面结了冰，因而夜里只开放一侧通行。"
+      }
+    ],
+    "related": [
+      "hsk5-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-051",
+    "no": 51,
+    "standard_no": 337,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "即使……，也……",
+    "meaning": "即使……，也……：就算那样，也仍然这样。",
+    "formation": "即使 + Supposition，也 + Unchanged result",
+    "notes": [
+      "即使承认一个也许并不真实的情况。也表示即使那样，结果也不会变。"
+    ],
+    "examples": [
+      {
+        "zh": "即使加班到半夜，他也要把数据核对完。",
+        "pinyin": "Jíshǐ jiābān dào bànyè, tā yě yào bǎ shùjù héduì wán.",
+        "translation": "即使要工作到半夜，他也要把数字核对完。"
+      }
+    ],
+    "related": [
+      "hsk4-057",
+      "hsk5-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-052",
+    "no": 52,
+    "standard_no": 338,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，为的是……",
+    "meaning": "为的是：刚才那个动作的目的。",
+    "formation": "Action，为的是 + Purpose",
+    "notes": [
+      "为的是跟在动作后面，点出为什么要做。它比用以便的目的分句更口语。"
+    ],
+    "examples": [
+      {
+        "zh": "他把闹钟调早了二十分钟，为的是不错过班车。",
+        "pinyin": "Tā bǎ nàozhōng tiáo zǎo le èrshí fēnzhōng, wèi de shì bú cuòguò bānchē.",
+        "translation": "他把闹钟提前了二十分钟，为的是不错过班车。"
+      }
+    ],
+    "related": [
+      "hsk5-053",
+      "hsk3-072"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-053",
+    "no": 53,
+    "standard_no": 339,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以便……",
+    "meaning": "以便：以便，书面的目的。",
+    "formation": "Action，以便 + Purpose",
+    "notes": [
+      "以便引出前面的动作使什么成为可能。它属于书面的说明和指示。"
+    ],
+    "examples": [
+      {
+        "zh": "请把附件用原名保存，以便对方核对。",
+        "pinyin": "Qǐng bǎ fùjiàn yòng yuánmíng bǎocún, yǐbiàn duìfāng héduì.",
+        "translation": "请按原名保存附件，以便对方核对。"
+      }
+    ],
+    "related": [
+      "hsk5-052",
+      "hsk4-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-054",
+    "no": 54,
+    "standard_no": 340,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "没有……就没有……",
+    "meaning": "没有……就没有……：没有前一个，就没有后一个。",
+    "formation": "没有 + A + 就没有 + B",
+    "notes": [
+      "这个紧缩句把A说成B的必要条件。它常常陈述一种一般的依赖关系。"
+    ],
+    "examples": [
+      {
+        "zh": "没有现场的照片，就没有办法写这份说明。",
+        "pinyin": "Méiyǒu xiànchǎng de zhàopiàn, jiù méiyǒu bànfǎ xiě zhè fèn shuōmíng.",
+        "translation": "没有现场的照片，就写不成这份说明。"
+      }
+    ],
+    "related": [
+      "hsk5-055",
+      "hsk4-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-055",
+    "no": 55,
+    "standard_no": 341,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "再……也……",
+    "meaning": "再……也……：再怎样更进一步，结果仍然成立。",
+    "formation": "再 + Adjective/Verb + 也 + Result",
+    "notes": [
+      "再把程度再往前推。也表示即使到了那个更进一步的程度，结果也不变。"
+    ],
+    "examples": [
+      {
+        "zh": "再忙也要把午饭吃了。",
+        "pinyin": "Zài máng yě yào bǎ wǔfàn chī le.",
+        "translation": "你再忙，也得吃午饭。"
+      },
+      {
+        "zh": "路再远他也自己送样品。",
+        "pinyin": "Lù zài yuǎn tā yě zìjǐ sòng yàngpǐn.",
+        "translation": "再远，他也要亲自把样品送去。"
+      }
+    ],
+    "related": [
+      "hsk5-051",
+      "hsk5-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-056",
+    "no": 56,
+    "standard_no": 342,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "多重复句",
+    "pattern": "二重复句1：单句+复句；复句+单句",
+    "meaning": "二重复句：一个简单分句接上一个复杂的。",
+    "formation": "Simple clause + Complex clause; Complex clause + Simple clause",
+    "notes": [
+      "一半是单个分句，另一半本身又是两个相连的分句，所以句子有两层。单个分句可以在前，也可以在后。"
+    ],
+    "examples": [
+      {
+        "zh": "他留下加班，不是因为任务多，而是因为夜里能用那台仪器。",
+        "pinyin": "Tā liú xià jiābān, bú shì yīnwèi rènwu duō, ér shì yīnwèi yèli néng yòng nà tái yíqì.",
+        "translation": "他留下来加班，不是因为事情多，而是因为晚上才能用那台仪器。"
+      },
+      {
+        "zh": "虽然船期推迟了，可是货物已经装完，客户这才同意不改港。",
+        "pinyin": "Suīrán chuánqī tuīchí le, kěshì huòwù yǐjīng zhuāng wán, kèhù zhè cái tóngyì bù gǎi gǎng.",
+        "translation": "虽然开船推迟了，货物已经装好，客户这才同意不改港口。"
+      }
+    ],
+    "related": [
+      "hsk6-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-057",
+    "no": 57,
+    "standard_no": 343,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“再也不/没”表示强调",
+    "meaning": "再也不或再也没：再也不，说得很坚决。",
+    "formation": "再也 + 不/没 + Verb",
+    "notes": [
+      "再不是关于以后不再发生的决定。再没是从过去某一点起，再也没有发生过。"
+    ],
+    "examples": [
+      {
+        "zh": "我再也不把备份留在办公室了。",
+        "pinyin": "Wǒ zài yě bù bǎ bèifèn liú zài bàngōngshì le.",
+        "translation": "我再也不把备份留在办公室了。"
+      },
+      {
+        "zh": "他离开小组以后再也没登录过那个账号。",
+        "pinyin": "Tā líkāi xiǎozǔ yǐhòu zài yě méi dēnglù guo nàge zhànghào.",
+        "translation": "他离开团队以后，再也没登录过那个账号。"
+      }
+    ],
+    "related": [
+      "hsk5-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-058",
+    "no": 58,
+    "standard_no": 344,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用副词“可”表示强调",
+    "meaning": "副词可加重警告、事实或感觉。",
+    "formation": "可 + Verb/Adjective",
+    "notes": [
+      "这个可就是用来强调的那个，和可2是同一个词。它把话压向听话人：千万记住，或事情确实如此。"
+    ],
+    "examples": [
+      {
+        "zh": "你可别把没保存的文件关了。",
+        "pinyin": "Nǐ kě bié bǎ méi bǎocún de wénjiàn guān le.",
+        "translation": "没保存的文件，你可别关。"
+      },
+      {
+        "zh": "这可是全组共用的密码。",
+        "pinyin": "Zhè kě shì quán zǔ gòngyòng de mìmǎ.",
+        "translation": "这可是全组共用的密码。"
+      }
+    ],
+    "related": [
+      "hsk5-008",
+      "hsk5-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-059",
+    "no": 59,
+    "standard_no": 345,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“怎么都/也+不/没”表示强调",
+    "meaning": "怎么都或怎么也，加不或没：不管怎样，仍然不行。",
+    "formation": "怎么都/也 + 不/没 + Verb",
+    "notes": [
+      "怎么都和怎么也表示每次尝试都失败。不用于眼下或一般的做不成；没用于没有做成。"
+    ],
+    "examples": [
+      {
+        "zh": "这个盖我怎么也拧不开。",
+        "pinyin": "Zhège gài wǒ zěnme yě nǐng bù kāi.",
+        "translation": "这个盖子我怎么都拧不开。"
+      },
+      {
+        "zh": "电话他怎么都打不通。",
+        "pinyin": "Diànhuà tā zěnme dōu dǎ bù tōng.",
+        "translation": "电话他怎么也打不通。"
+      }
+    ],
+    "related": [
+      "hsk5-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-060",
+    "no": 60,
+    "standard_no": 346,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也不是，Y也不是",
+    "meaning": "X也不是，Y也不是：哪个选择都觉得不对。",
+    "formation": "X + 也不是，Y + 也不是",
+    "notes": [
+      "两个动作都别扭，所以人夹在中间。这是口语里说进退两难的方式。"
+    ],
+    "examples": [
+      {
+        "zh": "答应也不是，拒绝也不是，他只好说再考虑一下。",
+        "pinyin": "Dāying yě bú shì, jùjué yě bú shì, tā zhǐhǎo shuō zài kǎolǜ yíxià.",
+        "translation": "答应也不是，拒绝也不是，他就说再想想。"
+      }
+    ],
+    "related": [
+      "hsk5-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-061",
+    "no": 61,
+    "standard_no": 347,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也X不得，Y也Y不得",
+    "meaning": "X也X不得，Y也Y不得：两个动作都不能做。",
+    "formation": "X + 也 + X + 不得，Y + 也 + Y + 不得",
+    "notes": [
+      "不得表示动作不可能，或不被允许。两边都堵住，就没有办法动。"
+    ],
+    "examples": [
+      {
+        "zh": "进也进不得，退也退不得，电梯停在了两层中间。",
+        "pinyin": "Jìn yě jìn bù dé, tuì yě tuì bù dé, diàntī tíng zài le liǎng céng zhōngjiān.",
+        "translation": "上也上不得，下也下不得，电梯停在两层中间。"
+      }
+    ],
+    "related": [
+      "hsk5-060",
+      "hsk5-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-062",
+    "no": 62,
+    "standard_no": 348,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X是它，Y也是它",
+    "meaning": "X是它，Y也是它：不同的场合，仍是同一样东西。",
+    "formation": "X + 是它，Y + 也是它",
+    "notes": [
+      "它指回已经说过的那一样。抱怨的是从一种情况到下一种，什么也没变。"
+    ],
+    "examples": [
+      {
+        "zh": "冰箱里只剩鸡蛋面，早餐是它，夜宵也是它。",
+        "pinyin": "Bīngxiāng lǐ zhǐ shèng jīdàn miàn, zǎocān shì tā, yèxiāo yě shì tā.",
+        "translation": "冰箱里只剩鸡蛋面了：早饭是它，半夜还是它。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-063",
+    "no": 63,
+    "standard_no": 349,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X着也是X着",
+    "meaning": "X着也是X着：反正正在这样，不如拿来用。",
+    "formation": "X + 着 + 也是 + X + 着",
+    "notes": [
+      "这个状态反正会继续。话通常接着说，怎样把这份等待或坐着用得更好。"
+    ],
+    "examples": [
+      {
+        "zh": "干等着也是等着，不如先把表格填了。",
+        "pinyin": "Gān děng zhe yě shì děng zhe, bùrú xiān bǎ biǎogé tián le.",
+        "translation": "等着也是等着，不如先把表填了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-064",
+    "no": 64,
+    "standard_no": 350,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X归X，Y归Y",
+    "meaning": "X归X，Y归Y：把两样分开。",
+    "formation": "X + 归 + X，Y + 归 + Y",
+    "notes": [
+      "每一边留在自己那边。承认其中一边，并不取消另一边。"
+    ],
+    "examples": [
+      {
+        "zh": "朋友归朋友，借出的镜头还是要登记。",
+        "pinyin": "Péngyou guī péngyou, jiè chū de jìngtóu háishi yào dēngjì.",
+        "translation": "朋友归朋友，借出去的镜头还是要登记。"
+      }
+    ],
+    "related": [
+      "hsk4-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-065",
+    "no": 65,
+    "standard_no": 351,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不管怎样说",
+    "meaning": "不管怎样说：不管还说什么，这一点仍然成立。",
+    "formation": "不管怎样说，+ Clause",
+    "notes": [
+      "不管怎样说打开一句口语的让步。后面的分句是说话人不肯放弃的那一点。"
+    ],
+    "examples": [
+      {
+        "zh": "不管怎样说，今晚的演出不能取消。",
+        "pinyin": "Bùguǎn zěnyàng shuō, jīn wǎn de yǎnchū bù néng qǔxiāo.",
+        "translation": "不管怎样说，今晚的演出不能取消。"
+      }
+    ],
+    "related": [
+      "hsk4-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-066",
+    "no": 66,
+    "standard_no": 352,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看你X的/瞧他X的",
+    "meaning": "看你X的 / 瞧他X的：看某人成了什么样子。",
+    "formation": "看/瞧 + Person + X + 的",
+    "notes": [
+      "这个格式感叹某人X成什么样子。可以是逗、责备，或赞叹。"
+    ],
+    "examples": [
+      {
+        "zh": "看你乐的，连工牌都戴反了。",
+        "pinyin": "Kàn nǐ lè de, lián gōngpái dōu dài fǎn le.",
+        "translation": "看你高兴的，徽章都戴反了。"
+      },
+      {
+        "zh": "瞧他急的，红笔都掉到地上了。",
+        "pinyin": "Qiáo tā jí de, hóng bǐ dōu diào dào dì shàng le.",
+        "translation": "瞧他慌的，红笔都掉到地上了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-067",
+    "no": 67,
+    "standard_no": 353,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "真有你/他/她的",
+    "meaning": "真有你的 / 真有他的 / 真有她的：你可真行。",
+    "formation": "真有 + 你/他/她 + 的",
+    "notes": [
+      "这个说法惊叹某人的胆量或本事。它可以是夸奖，也可以笑某种又出现了的习惯。"
+    ],
+    "examples": [
+      {
+        "zh": "真有你的，这么短的时间把样机做出来了。",
+        "pinyin": "Zhēn yǒu nǐ de, zhème duǎn de shíjiān bǎ yàngjī zuò chūlai le.",
+        "translation": "真有你的，这么短时间就把样机做出来了。"
+      },
+      {
+        "zh": "真有她的，又把会议室约到了午饭时间。",
+        "pinyin": "Zhēn yǒu tā de, yòu bǎ huìyìshì yuē dào le wǔfàn shíjiān.",
+        "translation": "真有她的，又把会议室订在午饭时间了。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-068",
+    "no": 68,
+    "standard_no": 354,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X什么X",
+    "meaning": "X什么X：不耐烦地打发掉对方的话。",
+    "formation": "X + 什么 + X",
+    "notes": [
+      "说话人把对方的动词或形容词扔回去。语气是说不必这么折腾。"
+    ],
+    "examples": [
+      {
+        "zh": "忙什么忙，离截止还有两天。",
+        "pinyin": "Máng shénme máng, lí jiézhǐ hái yǒu liǎng tiān.",
+        "translation": "急什么急，离截止还有两天。"
+      }
+    ],
+    "related": [
+      "hsk5-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-069",
+    "no": 69,
+    "standard_no": 355,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "什么X不X（的）",
+    "meaning": "什么X不X的：管它是不是X。",
+    "formation": "什么 + X + 不 + X + （的）",
+    "notes": [
+      "这个格式把“是X还是不是X”的选择拨到一边。的让它软一点，真正的话在后面。"
+    ],
+    "examples": [
+      {
+        "zh": "什么贵不贵的，安全标准不能降。",
+        "pinyin": "Shénme guì bu guì de, ānquán biāozhǔn bù néng jiàng.",
+        "translation": "什么贵不贵的，安全标准不能降。"
+      }
+    ],
+    "related": [
+      "hsk5-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-070",
+    "no": 70,
+    "standard_no": 356,
+    "level": "5",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "用代词复指",
+    "pattern": "（1）用人称代词复指（2）用指示代词复指（3）各种代词相间使用",
+    "meaning": "句群用代词接上前面的名词。",
+    "formation": "Sentence. Personal/Demonstrative pronoun + Sentence.",
+    "notes": [
+      "他、她或他们可以把一个人带进下一句，这或那可以把一件东西带过去。这些代词也可以在很短的一段里轮流出现。"
+    ],
+    "examples": [
+      {
+        "zh": "老周把样品留在了前台。他下午来取。",
+        "pinyin": "Lǎo Zhōu bǎ yàngpǐn liú zài le qiántái. Tā xiàwǔ lái qǔ.",
+        "translation": "老周把样品放在前台了。他下午来取。"
+      },
+      {
+        "zh": "门口停着一辆蓝车。那是客座老师的，我见过他。",
+        "pinyin": "Ménkǒu tíng zhe yí liàng lán chē. Nà shì kèzuò lǎoshī de, wǒ jiàn guo tā.",
+        "translation": "门口停着一辆蓝色的车。那是来访老师的；我见过他。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-071",
+    "no": 71,
+    "standard_no": 357,
+    "level": "5",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "带省略成分",
+    "pattern": "（1）省略主语（2）省略宾语",
+    "meaning": "句群省掉已经知道的主语或宾语。",
+    "formation": "Full sentence. （Subject/Object omitted） + Rest of the sentence.",
+    "notes": [
+      "后面的句子省掉附近句子已经提供的主语或宾语。缺的那一块从邻近的句子里读出来。"
+    ],
+    "examples": [
+      {
+        "zh": "小林推开门。放下背包。给大家倒了茶。",
+        "pinyin": "Xiǎo Lín tuī kāi mén. Fàng xià bēibāo. Gěi dàjiā dào le chá.",
+        "translation": "小林打开门，放下背包，给大家倒了茶。"
+      },
+      {
+        "zh": "我找了半天钥匙。终于找到了。放回抽屉里了。",
+        "pinyin": "Wǒ zhǎo le bàntiān yàoshi. Zhōngyú zhǎodào le. Fàng huí chōuti lǐ le.",
+        "translation": "我找了半天钥匙。终于找到了，又放回抽屉里。"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  }
+]
