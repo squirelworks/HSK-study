@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "hsk3-001",
+    "no": 1,
+    "standard_no": 130,
+    "level": "3",
+    "group": "语素",
+    "category": "前缀",
+    "details": "",
+    "pattern": "第-、老-、小-",
+    "meaning": "Praefixum est: 第 de ordinalibus, 老 et 小 ante nomina.",
+    "formation": "第 + Number; 老/小 + Person",
+    "notes": [
+      "第 numerum in locum ordinis vertit. 老 et 小 ante cognomen familiaris appellatio est, non adiectiva senis et parvi."
+    ],
+    "examples": [
+      {
+        "zh": "她考了第一名。",
+        "pinyin": "Tā kǎo le dì yī míng.",
+        "translation": "Prima venit."
+      },
+      {
+        "zh": "小李比老王高一点儿。",
+        "pinyin": "Xiǎo Lǐ bǐ Lǎo Wáng gāo yìdiǎnr.",
+        "translation": "Xiao Li paulo procerior est quam Lao Wang."
+      }
+    ],
+    "related": [
+      "hsk2-072",
+      "hsk3-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-002",
+    "no": 2,
+    "standard_no": 131,
+    "level": "3",
+    "group": "语素",
+    "category": "后缀",
+    "details": "",
+    "pattern": "-儿、-家、-们、-头、-子",
+    "meaning": "Suffixum nominis est: 儿, 家, 们, 头 et 子.",
+    "formation": "Noun/Verb + 儿/家/们/头/子",
+    "notes": [
+      "儿, 子 et 头 exitus nominum sunt, ut in 花儿, 瓶子 et 石头. 家 genus hominis notat, et 们 nomen hominis plurale facit."
+    ],
+    "examples": [
+      {
+        "zh": "花儿在瓶子里。",
+        "pinyin": "Huār zài píngzi lǐ.",
+        "translation": "Flos in lagoena est."
+      },
+      {
+        "zh": "画家们很忙。",
+        "pinyin": "Huàjiāmen hěn máng.",
+        "translation": "Pictores valde occupati sunt."
+      }
+    ],
+    "related": [
+      "hsk3-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-003",
+    "no": 3,
+    "standard_no": 132,
+    "level": "3",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "敢",
+    "meaning": "敢 modus audendi est.",
+    "formation": "敢 + Verb",
+    "notes": [
+      "敢 de audacia est, non de arte aut de licentia. 不敢 negatio usitata est."
+    ],
+    "examples": [
+      {
+        "zh": "我不敢问老师。",
+        "pinyin": "Wǒ bù gǎn wèn lǎoshī.",
+        "translation": "Magistrum rogare non audeo."
+      }
+    ],
+    "related": [
+      "hsk1-002",
+      "hsk2-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-004",
+    "no": 4,
+    "standard_no": 133,
+    "level": "3",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "需要",
+    "meaning": "需要 opus est, ante verbum aut nomen.",
+    "formation": "需要 + Verb/Noun",
+    "notes": [
+      "需要 aut actionem aut rem capit. 不需要 negatio est. Licentiam non dat."
+    ],
+    "examples": [
+      {
+        "zh": "我需要问你一件事。",
+        "pinyin": "Wǒ xūyào wèn nǐ yí jiàn shì.",
+        "translation": "Opus est te de quadam re rogare."
+      },
+      {
+        "zh": "植物需要阳光。",
+        "pinyin": "Zhíwù xūyào yángguāng.",
+        "translation": "Plantae sole indigent."
+      }
+    ],
+    "related": [
+      "hsk3-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-005",
+    "no": 5,
+    "standard_no": 134,
+    "level": "3",
+    "group": "词类",
+    "category": "动词",
+    "details": "离合词",
+    "pattern": "动宾式离合词：帮忙、点头、放假、干杯、见面、结婚、看病、睡觉、洗澡、理发、说话",
+    "meaning": "Verba obiecti in medio aperiuntur. Apertura est.",
+    "formation": "Verb + (了/过/Measure) + Object",
+    "notes": [
+      "帮忙, 见面, 睡觉 et cetera scinduntur. Aspectus, mensura aut modificans inter partes vadit. Hominem in medio pone, aut post 和: 见过她一面, 和她见面."
+    ],
+    "examples": [
+      {
+        "zh": "去年我见过她一面。",
+        "pinyin": "Qùnián wǒ jiàn guo tā yí miàn.",
+        "translation": "Anno priore semel eam conveni."
+      },
+      {
+        "zh": "朋友帮了我很大的忙。",
+        "pinyin": "Péngyou bāng le wǒ hěn dà de máng.",
+        "translation": "Amicus magno auxilio me iuvit."
+      }
+    ],
+    "related": [
+      "hsk3-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-006",
+    "no": 6,
+    "standard_no": 135,
+    "level": "3",
+    "group": "词类",
+    "category": "动词",
+    "details": "离合词",
+    "pattern": "动补式离合词：打开、看见、离开、完成",
+    "meaning": "打开, 看见, 离开 et 完成 circum 得 aut 不 scinduntur. Scissio est.",
+    "formation": "Verb + 得/不 + Complement",
+    "notes": [
+      "Haec verbum cum complemento sunt. 得 aut 不 inseritur ut dicatur utrum eventus fieri possit: 打得开, 看不见, 离得开, 完不成. Cum obiecto coniuncta manent: 打开抽屉."
+    ],
+    "examples": [
+      {
+        "zh": "抽屉打得开。",
+        "pinyin": "Chōuti dǎ de kāi.",
+        "translation": "Loculus aperiri potest."
+      },
+      {
+        "zh": "抽屉打不开。",
+        "pinyin": "Chōuti dǎ bù kāi.",
+        "translation": "Loculus non aperietur."
+      }
+    ],
+    "related": [
+      "hsk3-005",
+      "hsk3-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-007",
+    "no": 7,
+    "standard_no": 136,
+    "level": "3",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "疑问代词的非疑问用法 （1）任指用法 ①疑问代词+都……②疑问代词……疑问代词……（2）不定指用法",
+    "meaning": "Verbum interrogandi quemvis significat, aut indefinitum aliquem. Sensus est indefinitus.",
+    "formation": "Question word + 都/也; Question word … Question word",
+    "notes": [
+      "Cum 都 aut 也 verbum interrogandi quemvis, quidvis aut ubivis significat, et sententia interrogatio non est. Geminatum, 想去哪儿去哪儿 quocumque libet significat; sine 都 indefinitum aliquod est."
+    ],
+    "examples": [
+      {
+        "zh": "我什么都愿意试。",
+        "pinyin": "Wǒ shénme dōu yuànyì shì.",
+        "translation": "Quidvis experiri volo."
+      },
+      {
+        "zh": "包里好像少了点儿什么。",
+        "pinyin": "Bāo lǐ hǎoxiàng shǎo le diǎnr shénme.",
+        "translation": "Aliquid in sacculo deesse videtur."
+      }
+    ],
+    "related": [
+      "hsk1-046",
+      "hsk3-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-008",
+    "no": 8,
+    "standard_no": 137,
+    "level": "3",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "各、各位、各种、每、任何",
+    "meaning": "各 et 每 quisque est, 任何 quivis, 各位 et 各种.",
+    "formation": "每/各 + Measure + Noun; 任何 + Noun; 各位/各种 + Noun",
+    "notes": [
+      "每 et 各 mensuram capiunt. 任何 quivis est et fere cum 都 iungitur. 各位 omnes praesentes appellat, et 各种 omne genus est."
+    ],
+    "examples": [
+      {
+        "zh": "每张票都可以用。",
+        "pinyin": "Měi zhāng piào dōu kěyǐ yòng.",
+        "translation": "Omnis tessera adhiberi potest."
+      },
+      {
+        "zh": "任何人都不能进去。",
+        "pinyin": "Rènhé rén dōu bù néng jìn qù.",
+        "translation": "Nemini intrare licet."
+      }
+    ],
+    "related": [
+      "hsk3-007",
+      "hsk3-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-009",
+    "no": 9,
+    "standard_no": 138,
+    "level": "3",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "把、行、架、群、束、双、台、张、支、只、种",
+    "meaning": "Mensura nominis est ordinum, coetuum, parium, schedae et generum.",
+    "formation": "Number + 把/行/架/群/束/双/台/张/支/只/种 + Noun",
+    "notes": [
+      "把 sellae aut pugillo servit, 双 pari, 张 schedae planae, 支 rei longae et tenui, 只 uni animali; 支 et 只 ambo zhī leguntur. 行, háng lectum, ordo est, 群 coetus, 束 fasciculus, 架 et 台 machinae, 种 genus."
+    ],
+    "examples": [
+      {
+        "zh": "他买了一束花。",
+        "pinyin": "Tā mǎi le yí shù huā.",
+        "translation": "Fasciculum florum emit."
+      }
+    ],
+    "related": [
+      "hsk1-008",
+      "hsk2-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-010",
+    "no": 10,
+    "standard_no": 139,
+    "level": "3",
+    "group": "词类",
+    "category": "量词",
+    "details": "动量词",
+    "pattern": "顿、口、眼",
+    "meaning": "Mensura verbalis est: 顿 una cena, 口 unus haustus, 眼 unus obtutus.",
+    "formation": "Verb + Number + 顿/口/眼",
+    "notes": [
+      "Hae actionem numerant. 顿 una cena aut unus impetus est, 口 unus morsus aut haustus, 眼 unus aspectus. Obiectum pronominale ante mensuram stat."
+    ],
+    "examples": [
+      {
+        "zh": "他看了我一眼。",
+        "pinyin": "Tā kàn le wǒ yì yǎn.",
+        "translation": "Me oculis tetigit."
+      }
+    ],
+    "related": [
+      "hsk2-011",
+      "hsk3-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-011",
+    "no": 11,
+    "standard_no": 140,
+    "level": "3",
+    "group": "词类",
+    "category": "量词",
+    "details": "量词重叠",
+    "pattern": "量词重叠：AA",
+    "meaning": "Mensura geminata quemque significat. Distributio est.",
+    "formation": "Measure + Measure",
+    "notes": [
+      "个个, 张张, 次次 quemque significant, nullo numero anteposito. 都 saepe sequitur."
+    ],
+    "examples": [
+      {
+        "zh": "苹果个个都很甜。",
+        "pinyin": "Píngguǒ gègè dōu hěn tián.",
+        "translation": "Omne malum dulce est."
+      }
+    ],
+    "related": [
+      "hsk3-008",
+      "hsk3-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-012",
+    "no": 12,
+    "standard_no": 141,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "比较、更加、还3、相当",
+    "meaning": "比较 satis est, 更加 et 还3 etiam magis, 相当 admodum. Gradus est.",
+    "formation": "比较/相当 + Adjective; 更加/还3 + Adjective",
+    "notes": [
+      "还3 etiam magis significat, sensus qui cum 比 adhibetur. Non est 还1 etiam, neque 还2 adhuc.",
+      "比较 et 相当 unam rem graduant, sine altera. 更加 paulo fortius etiam magis est quam 还."
+    ],
+    "examples": [
+      {
+        "zh": "这件衣服比较贵。",
+        "pinyin": "Zhè jiàn yīfu bǐjiào guì.",
+        "translation": "Haec vestis satis cara est."
+      },
+      {
+        "zh": "今天比昨天还热。",
+        "pinyin": "Jīntiān bǐ zuótiān hái rè.",
+        "translation": "Hodie etiam calidius est quam heri."
+      }
+    ],
+    "related": [
+      "hsk1-013",
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-013",
+    "no": 13,
+    "standard_no": 142,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "光、仅、仅仅、就3、至少",
+    "meaning": "光, 仅, 仅仅 et 就3 tantum est; 至少 saltem. Limitatio est.",
+    "formation": "光/仅/仅仅/就3/至少 + Number/Noun/Verb",
+    "notes": [
+      "就3 tantum significat, idem officium ac 只. Non est 就1 tum, neque 就2 tam mature aut prorsus.",
+      "光, 仅 et 仅仅 quoque tantum significant. 至少 limitem inferiorem ponit."
+    ],
+    "examples": [
+      {
+        "zh": "房间里就有两把椅子。",
+        "pinyin": "Fángjiān lǐ jiù yǒu liǎng bǎ yǐzi.",
+        "translation": "Duae tantum sellae in cubiculo sunt."
+      },
+      {
+        "zh": "这个工作至少要三个人。",
+        "pinyin": "Zhège gōngzuò zhìshǎo yào sān gè rén.",
+        "translation": "Hoc opus saltem tribus hominibus indiget."
+      }
+    ],
+    "related": [
+      "hsk2-017",
+      "hsk2-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-014",
+    "no": 14,
+    "standard_no": 143,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "本来、才2、曾经、从来、赶紧、赶快、立刻、连忙、始终、已、早已",
+    "meaning": "才2 modo est, 从来 cum negatione, 曾经 olim, item statim et iam. Tempus est.",
+    "formation": "本来/才2/曾经/从来/赶紧/赶快/立刻/连忙/始终/已/早已 + Verb",
+    "notes": [
+      "才2 actionem modo factam esse dicit. 从来 ullo tempore significat et cum 不 aut 没 iungitur.",
+      "本来 principio est, 曾经 aliquando, 始终 per totum. 赶紧, 赶快, 立刻 et 连忙 statim significant; 已 et 早已 iam significant."
+    ],
+    "examples": [
+      {
+        "zh": "电影才开始。",
+        "pinyin": "Diànyǐng cái kāishǐ.",
+        "translation": "Pellicula modo coepit."
+      },
+      {
+        "zh": "我从来没坐过轮船。",
+        "pinyin": "Wǒ cónglái méi zuò guo lúnchuán.",
+        "translation": "Numquam in navi fui."
+      }
+    ],
+    "related": [
+      "hsk2-015",
+      "hsk2-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-015",
+    "no": 15,
+    "standard_no": 144,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "通常、往往、总、总是",
+    "meaning": "通常 et 往往 fere est; 总 et 总是 semper. Consuetudo est.",
+    "formation": "通常/往往/总/总是 + Verb",
+    "notes": [
+      "通常 consuetudo simplex est. 往往 forma est quae redit, saepe sub condicione. 总 et 总是 nullam exceptionem relinquunt."
+    ],
+    "examples": [
+      {
+        "zh": "他通常在食堂吃饭。",
+        "pinyin": "Tā tōngcháng zài shítáng chī fàn.",
+        "translation": "Fere in popina edit."
+      },
+      {
+        "zh": "周末他总是睡到中午。",
+        "pinyin": "Zhōumò tā zǒngshì shuì dào zhōngwǔ.",
+        "translation": "Diebus festis semper usque ad meridiem dormit."
+      }
+    ],
+    "related": [
+      "hsk1-012",
+      "hsk2-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-016",
+    "no": 16,
+    "standard_no": 145,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "再2",
+    "meaning": "再2 tum est, gradus proximus post 先. Ordo est.",
+    "formation": "先 + Verb, 再2 + Verb",
+    "notes": [
+      "再2 gradum posteriorem ordinat. 再1 iterum significat, qui alius sensus est."
+    ],
+    "examples": [
+      {
+        "zh": "你先洗手，再吃饭。",
+        "pinyin": "Nǐ xiān xǐ shǒu, zài chī fàn.",
+        "translation": "Primum manus lava, tum edo."
+      }
+    ],
+    "related": [
+      "hsk2-062",
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-017",
+    "no": 17,
+    "standard_no": 146,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "互相、尽量、亲自、相互",
+    "meaning": "互相 et 相互 inter se est, 尽量 quantum potest, 亲自 ipse. Modus est.",
+    "formation": "互相/相互/尽量/亲自 + Verb",
+    "notes": [
+      "互相 et 相互 plus uno homine indigent. 亲自 te ipsum agere significat. 尽量 ad finem quem potes est."
+    ],
+    "examples": [
+      {
+        "zh": "两个人互相看了看。",
+        "pinyin": "Liǎng gè rén hùxiāng kàn le kàn.",
+        "translation": "Duo inter se spectaverunt."
+      },
+      {
+        "zh": "报告我亲自交。",
+        "pinyin": "Bàogào wǒ qīnzì jiāo.",
+        "translation": "Relationem ipse tradam."
+      }
+    ],
+    "related": [
+      "hsk2-018"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-018",
+    "no": 18,
+    "standard_no": 147,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "大概、恐怕",
+    "meaning": "大概 et 恐怕 coniectura est, probabiliter.",
+    "formation": "大概/恐怕 + Clause",
+    "notes": [
+      "大概 aestimatio simplex est, et ante numerum sedere potest. 恐怕 minus certum est et eventum quem mavis vitare exspectat."
+    ],
+    "examples": [
+      {
+        "zh": "钥匙大概在车上。",
+        "pinyin": "Yàoshi dàgài zài chē shàng.",
+        "translation": "Claves probabiliter in raeda sunt."
+      },
+      {
+        "zh": "恐怕今天买不到票。",
+        "pinyin": "Kǒngpà jīntiān mǎi bú dào piào.",
+        "translation": "Vereor ne hodie tesseras capere non possimus."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-019",
+    "no": 19,
+    "standard_no": 148,
+    "level": "3",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "白、并1、当然、到底、反正、根本、果然、简直、绝对、难道、其实、千万、确实、只好、终于",
+    "meaning": "Adverbia sententiae sunt: 并1 urgens, 白 frustra, 终于 tandem. Forma est.",
+    "formation": "白/并1/当然/到底/反正/根本/果然/简直/绝对/难道/其实/千万/确实/只好/终于 + Verb/Adjective",
+    "notes": [
+      "并1 in negatione tantum stat et eam premit: 并不, 并没. 白 actionem nihil attulisse dicit.",
+      "到底 verum responsum urget, 难道 rhetoricum est, 只好 nullam aliam electionem esse significat, et 终于 tandem factum esse dicit."
+    ],
+    "examples": [
+      {
+        "zh": "他并不认识我。",
+        "pinyin": "Tā bìng bú rènshi wǒ.",
+        "translation": "Me prorsus non novit."
+      },
+      {
+        "zh": "我白等了你一晚上。",
+        "pinyin": "Wǒ bái děng le nǐ yì wǎnshang.",
+        "translation": "Totum vesperum te frustra exspectavi."
+      }
+    ],
+    "related": [
+      "hsk2-020",
+      "hsk4-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-020",
+    "no": 20,
+    "standard_no": 149,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "由1",
+    "meaning": "由1 ab est, punctum unde via aut spatium incipit.",
+    "formation": "由1 + Place/Time + Verb",
+    "notes": [
+      "由1 initium notat, ut 从. Locus aut tempus statim post 由 venit."
+    ],
+    "examples": [
+      {
+        "zh": "这条河由西向东流。",
+        "pinyin": "Zhè tiáo hé yóu xī xiàng dōng liú.",
+        "translation": "Hic fluvius ab occasu ad orientem fluit."
+      }
+    ],
+    "related": [
+      "hsk1-015",
+      "hsk3-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-021",
+    "no": 21,
+    "standard_no": 150,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "自从",
+    "meaning": "自从 ex tempore praeterito usque est.",
+    "formation": "自从 + Time/Clause",
+    "notes": [
+      "自从 a nunc ad initium praeteritum respicit. Clausula principalis status diuturnus est, saepe cum 就 aut 也."
+    ],
+    "examples": [
+      {
+        "zh": "自从换了工作，他周末也忙。",
+        "pinyin": "Zìcóng huàn le gōngzuò, tā zhōumò yě máng.",
+        "translation": "Ex quo munus mutavit, diebus festis quoque occupatus est."
+      }
+    ],
+    "related": [
+      "hsk3-020",
+      "hsk2-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-022",
+    "no": 22,
+    "standard_no": 151,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "朝",
+    "meaning": "朝 versus directionem aut finem est.",
+    "formation": "朝 + Place/Person + Verb",
+    "notes": [
+      "朝 prope 往 et 向1 est. Directio aut homo 朝 sequitur, et verbum movendi aut spectandi postea venit."
+    ],
+    "examples": [
+      {
+        "zh": "孩子们朝学校跑去。",
+        "pinyin": "Háizimen cháo xuéxiào pǎo qù.",
+        "translation": "Pueri versus scholam cucurrerunt."
+      }
+    ],
+    "related": [
+      "hsk2-022",
+      "hsk2-023"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-023",
+    "no": 23,
+    "standard_no": 152,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "为2",
+    "meaning": "为2 homo est in quem affectus tendit.",
+    "formation": "为2 + Person + Verb",
+    "notes": [
+      "为2 nominat de quo affectus est: 为他担心, 为你高兴. 为1 et 为了 finem dant, non finem affectus."
+    ],
+    "examples": [
+      {
+        "zh": "朋友生病了，我为他担心。",
+        "pinyin": "Péngyou shēngbìng le, wǒ wèi tā dānxīn.",
+        "translation": "Amicus aeger est, et pro eo sollicitus sum."
+      }
+    ],
+    "related": [
+      "hsk2-028",
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-024",
+    "no": 24,
+    "standard_no": 153,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "向2",
+    "meaning": "向2 actio in hominem directa est.",
+    "formation": "向2 + Person + Verb",
+    "notes": [
+      "向2 verbum in aliquem dirigit. 向1 id secundum directionem dirigit."
+    ],
+    "examples": [
+      {
+        "zh": "他向客人点了点头。",
+        "pinyin": "Tā xiàng kèren diǎn le diǎn tóu.",
+        "translation": "Hospiti annuit."
+      }
+    ],
+    "related": [
+      "hsk2-023",
+      "hsk3-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-025",
+    "no": 25,
+    "standard_no": 154,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "由于1、因为",
+    "meaning": "由于1 et 因为 propter ante nomen est.",
+    "formation": "由于1/因为 + Noun",
+    "notes": [
+      "Hic 因为 et 由于1 praepositiones sunt ante nomen quod causa est. 由于2, coniunctio, totam clausulam iungit."
+    ],
+    "examples": [
+      {
+        "zh": "因为大雾，飞机晚了。",
+        "pinyin": "Yīnwèi dà wù, fēijī wǎn le.",
+        "translation": "Aeroplanum propter densam nebulam serum fuit."
+      }
+    ],
+    "related": [
+      "hsk3-030",
+      "hsk2-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-026",
+    "no": 26,
+    "standard_no": 155,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "为了",
+    "meaning": "为了 alicuius causa est, finis.",
+    "formation": "为了 + Noun/Verb",
+    "notes": [
+      "为了 finem dat, et reliqua sententia quid ad eum finem fiat dicit. Finis est, non homo de quo affectus est."
+    ],
+    "examples": [
+      {
+        "zh": "他为了家人留在这座城市。",
+        "pinyin": "Tā wèile jiārén liú zài zhè zuò chéngshì.",
+        "translation": "In hac urbe propter familiam mansit."
+      }
+    ],
+    "related": [
+      "hsk2-028",
+      "hsk3-072"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-027",
+    "no": 27,
+    "standard_no": 156,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出施事、受事",
+    "pattern": "把、被、叫、让",
+    "meaning": "把 obiectum ante movet; 被, 叫 et 让 auctorem nominant. Dispositio est.",
+    "formation": "把 + Noun + Verb; 被/叫/让 + Person + Verb",
+    "notes": [
+      "把 obiecto noto servit quod verbum tum collocat, dat aut mutat. 被, 叫 et 让 quis fecerit introducunt, et 叫 et 让 par loquendi sunt. Verbum complemento aut 了 post se indiget."
+    ],
+    "examples": [
+      {
+        "zh": "请把窗户关上。",
+        "pinyin": "Qǐng bǎ chuānghu guān shàng.",
+        "translation": "Claude fenestram, quaeso."
+      },
+      {
+        "zh": "蛋糕让弟弟吃完了。",
+        "pinyin": "Dàngāo ràng dìdi chī wán le.",
+        "translation": "Libum a fratre minore consumptum est."
+      }
+    ],
+    "related": [
+      "hsk3-054",
+      "hsk3-055"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-028",
+    "no": 28,
+    "standard_no": 157,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "表示排除",
+    "pattern": "除了",
+    "meaning": "除了 praeter aut excepto est.",
+    "formation": "除了 + Noun/Verb",
+    "notes": [
+      "除了 unum membrum seponit. 还 aut 也 id ceteris addit, et 都 id excludit. Plenum schema punctum posterius est."
+    ],
+    "examples": [
+      {
+        "zh": "除了老板，谁都到了。",
+        "pinyin": "Chúle lǎobǎn, shuí dōu dào le.",
+        "translation": "Omnes advenerunt, excepto domino."
+      }
+    ],
+    "related": [
+      "hsk3-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-029",
+    "no": 29,
+    "standard_no": 158,
+    "level": "3",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "按、按照",
+    "meaning": "按 et 按照 secundum est.",
+    "formation": "按/按照 + Noun + Verb",
+    "notes": [
+      "Utrumque actionem regulam, numerum aut consilium sequi significat. 按照 forma plenior est; 按 brevior."
+    ],
+    "examples": [
+      {
+        "zh": "请按照号码排队。",
+        "pinyin": "Qǐng ànzhào hàomǎ pái duì.",
+        "translation": "Ordinem secundum numerum serva, quaeso."
+      }
+    ],
+    "related": [
+      "hsk4-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-030",
+    "no": 30,
+    "standard_no": 159,
+    "level": "3",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "并且、不光、不仅、另外、要是、因此、由于2、只有",
+    "meaning": "Coniunctiones sunt: 并且, 不光, 不仅, 另外, 要是, 因此, 由于2, 只有. Forma est.",
+    "formation": "要是/只有/由于2/不仅/不光 + Clause; Clause + 并且/另外/因此",
+    "notes": [
+      "由于2 clausulam causae iungit, cum 由于1 ante nomen stet. 要是 si loquendi est, 只有 tantum si est et cum 才 iungitur, et 不光 et 不仅 non modo sunt."
+    ],
+    "examples": [
+      {
+        "zh": "要是票太贵，我就不买了。",
+        "pinyin": "Yàoshi piào tài guì, wǒ jiù bù mǎi le.",
+        "translation": "Si tessera nimis cara est, non emam."
+      },
+      {
+        "zh": "由于路不熟，因此我们走得很慢。",
+        "pinyin": "Yóuyú lù bù shú, yīncǐ wǒmen zǒu de hěn màn.",
+        "translation": "Viam nesciebamus, itaque lentissime ambulavimus."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk3-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-031",
+    "no": 31,
+    "standard_no": 160,
+    "level": "3",
+    "group": "词类",
+    "category": "拟声词",
+    "details": "",
+    "pattern": "哈哈",
+    "meaning": "哈哈 sonus risus est, ut verbum adhibitus.",
+    "formation": "哈哈 (+ 地 + Verb)",
+    "notes": [
+      "哈哈 strepitus ridendi est. Solum stare potest, aut 笑 cum 地 modificare."
+    ],
+    "examples": [
+      {
+        "zh": "弟弟听完哈哈地笑了。",
+        "pinyin": "Dìdi tīng wán hāhā de xiào le.",
+        "translation": "Hoc audito, frater minor in risum erupit."
+      }
+    ],
+    "related": [
+      "hsk1-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-032",
+    "no": 32,
+    "standard_no": 161,
+    "level": "3",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "其他结构类型2：（1）介宾短语（2）方位短语（3）兼语短语（4）同位短语",
+    "meaning": "Phrases praepositionis, loci, cardinis et appositionis sunt. Genera sunt quattuor. Forma est.",
+    "formation": "Preposition + Noun; Noun + Place; Verb + Person + Verb; Noun + Noun",
+    "notes": [
+      "在学校 phrasis praepositionis est et 桌子上 phrasis loci.",
+      "In phrase cardinis nomen medium primum verbum accipit et alterum agit. Appositio duo nomina iuxta de eodem homine aut re sunt."
+    ],
+    "examples": [
+      {
+        "zh": "我请他帮忙。",
+        "pinyin": "Wǒ qǐng tā bāngmáng.",
+        "translation": "Eum ut me adiuvaret rogavi."
+      },
+      {
+        "zh": "我同学小王也来了。",
+        "pinyin": "Wǒ tóngxué Xiǎo Wáng yě lái le.",
+        "translation": "Condiscipulus Xiao Wang quoque venit."
+      }
+    ],
+    "related": [
+      "hsk2-038",
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-033",
+    "no": 33,
+    "standard_no": 162,
+    "level": "3",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "",
+    "pattern": "数量重叠：数词+量词+数词+量词",
+    "meaning": "Par numeri et mensurae geminatum est: grex post gregem, unus post unum.",
+    "formation": "Number + Measure + Number + Measure",
+    "notes": [
+      "一个一个 et 一群一群 quomodo res disponantur dicunt. Numerus fere 一 est. 地 sequitur cum par verbum modificat."
+    ],
+    "examples": [
+      {
+        "zh": "请大家一个一个地进来。",
+        "pinyin": "Qǐng dàjiā yí gè yí gè de jìn lái.",
+        "translation": "Intrate singuli, quaeso."
+      }
+    ],
+    "related": [
+      "hsk3-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-034",
+    "no": 34,
+    "standard_no": 163,
+    "level": "3",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "不A不B",
+    "meaning": "不A不B est: utraque pars paris negatur.",
+    "formation": "不 + Adjective/Verb + 不 + Adjective/Verb",
+    "notes": [
+      "A et B contraria aut socia sunt. 不冷不热 neutrum est. Multa horum verba quattuor litterarum fixa sunt."
+    ],
+    "examples": [
+      {
+        "zh": "房间不冷不热。",
+        "pinyin": "Fángjiān bù lěng bú rè.",
+        "translation": "Cubiculum neque frigidum neque calidum est."
+      }
+    ],
+    "related": [
+      "hsk4-023"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-035",
+    "no": 35,
+    "standard_no": 164,
+    "level": "3",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "看起来",
+    "meaning": "看起来 tamquam est, ex specie hactenus.",
+    "formation": "看起来 + Clause; Noun + 看起来 + Adjective",
+    "notes": [
+      "看起来 speciem dat, non rem exploratam. Sententiam aperire potest aut subiectum sequi."
+    ],
+    "examples": [
+      {
+        "zh": "天看起来要下雪。",
+        "pinyin": "Tiān kàn qǐlái yào xià xuě.",
+        "translation": "Nivem futuram esse videtur."
+      }
+    ],
+    "related": [
+      "hsk3-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-036",
+    "no": 36,
+    "standard_no": 165,
+    "level": "3",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "看上去",
+    "meaning": "看上去 ex aspectu est.",
+    "formation": "看上去 + Clause; Noun + 看上去 + Adjective",
+    "notes": [
+      "看上去 ex eo quod in conspectu est iudicat. Paulo magis visuale est quam 看起来, quod latiore specie niti potest."
+    ],
+    "examples": [
+      {
+        "zh": "这双鞋看上去很结实。",
+        "pinyin": "Zhè shuāng xié kàn shàng qù hěn jiēshi.",
+        "translation": "Hoc par calceorum firmum videtur."
+      }
+    ],
+    "related": [
+      "hsk3-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-037",
+    "no": 37,
+    "standard_no": 166,
+    "level": "3",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "有的是",
+    "meaning": "有的是 copia ampla est, plus quam satis.",
+    "formation": "Noun + 有的是; 有的是 + Noun",
+    "notes": [
+      "有的是 magnam copiam significat. Non significat quosdam ex eis esse. Nomen ante id aut post id venire potest."
+    ],
+    "examples": [
+      {
+        "zh": "办公室里茶有的是。",
+        "pinyin": "Bàngōngshì lǐ chá yǒu de shì.",
+        "translation": "Theae copia ampla in officio est."
+      }
+    ],
+    "related": [
+      "hsk1-037"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-038",
+    "no": 38,
+    "standard_no": 167,
+    "level": "3",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "除了……（以外），……还/也/都……",
+    "meaning": "除了……还/也 addit; 除了……都 excludit. Duo usus sunt. Forma est.",
+    "formation": "除了 + Noun/Verb (+ 以外), Clause + 还/也/都",
+    "notes": [
+      "还 aut 也 primum membrum una cum ceteris significat. 都 omnia praeter illud membrum significat. 以外 omitti potest."
+    ],
+    "examples": [
+      {
+        "zh": "除了茶叶以外，他还卖杯子。",
+        "pinyin": "Chúle cháyè yǐwài, tā hái mài bēizi.",
+        "translation": "Praeter folia theae etiam pocula vendit."
+      },
+      {
+        "zh": "除了周一，图书馆每天都开门。",
+        "pinyin": "Chúle zhōuyī, túshūguǎn měi tiān dōu kāi mén.",
+        "translation": "Bibliotheca cotidie patet, excepto die Lunae."
+      }
+    ],
+    "related": [
+      "hsk3-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-039",
+    "no": 39,
+    "standard_no": 168,
+    "level": "3",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "从……起",
+    "meaning": "从……起 ab tempore aut a puncto incipiens est.",
+    "formation": "从 + Time/Place + 起",
+    "notes": [
+      "起 initium claudit. Phrasis dicit quando aut unde novum spatium incipiat."
+    ],
+    "examples": [
+      {
+        "zh": "从下周起，课在三楼。",
+        "pinyin": "Cóng xiàzhōu qǐ, kè zài sān lóu.",
+        "translation": "Ab hebdomade proxima schola in contignatione tertia est."
+      }
+    ],
+    "related": [
+      "hsk1-015",
+      "hsk3-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-040",
+    "no": 40,
+    "standard_no": 169,
+    "level": "3",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "对……来说",
+    "meaning": "对……来说 quod ad aliquem attinet est.",
+    "formation": "对 + Person/Noun + 来说 + Clause",
+    "notes": [
+      "Phrasis cuius sententia commentum sit ponit. 对 solum finem notat; 来说 ex hoc conspectu addit."
+    ],
+    "examples": [
+      {
+        "zh": "对老人来说，五楼太高了。",
+        "pinyin": "Duì lǎorén lái shuō, wǔ lóu tài gāo le.",
+        "translation": "Seni contignatio quinta nimis alta est."
+      }
+    ],
+    "related": [
+      "hsk2-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-041",
+    "no": 41,
+    "standard_no": 170,
+    "level": "3",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "一……也/都+不/没……",
+    "meaning": "一……也/都 plus 不/没 ne unum quidem est.",
+    "formation": "一 + Measure (+ Noun) + 也/都 + 不/没 + Verb",
+    "notes": [
+      "一 minimam unitatem eligit, et 也 aut 都 cum negatione omnem negat. 不 consuetudini aut recusationi servit; 没 ei quod non factum est."
+    ],
+    "examples": [
+      {
+        "zh": "冰箱里一个苹果也没有。",
+        "pinyin": "Bīngxiāng lǐ yí gè píngguǒ yě méiyǒu.",
+        "translation": "Ne unum quidem malum in armario frigidario est."
+      }
+    ],
+    "related": [
+      "hsk3-075",
+      "hsk4-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-042",
+    "no": 42,
+    "standard_no": 171,
+    "level": "3",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "越……越……",
+    "meaning": "越……越…… quo magis unum, eo magis alterum est.",
+    "formation": "越 + Verb/Adjective, 越 + Verb/Adjective",
+    "notes": [
+      "Altera pars mutatur ut prima mutatur. 越来越 eadem sententia est cum prima pars tantum tempus praeteriens est."
+    ],
+    "examples": [
+      {
+        "zh": "他越走越慢。",
+        "pinyin": "Tā yuè zǒu yuè màn.",
+        "translation": "Quo longius ambulat, eo lentius procedit."
+      }
+    ],
+    "related": [
+      "hsk2-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-043",
+    "no": 43,
+    "standard_no": 172,
+    "level": "3",
+    "group": "句子成分",
+    "category": "主语",
+    "details": "",
+    "pattern": "动词或动词性短语、形容词或形容词性短语作主语",
+    "meaning": "Phrasis verbalis aut adiectivalis subiectum est.",
+    "formation": "Verb/Adjective + Predicate",
+    "notes": [
+      "Actio aut qualitas res est de qua agitur. Lingua Sinica nullum extra id aut ad ante eam ponit."
+    ],
+    "examples": [
+      {
+        "zh": "帮助别人很快乐。",
+        "pinyin": "Bāngzhù biérén hěn kuàilè.",
+        "translation": "Alios adiuvare gaudium est."
+      },
+      {
+        "zh": "太贵不好。",
+        "pinyin": "Tài guì bù hǎo.",
+        "translation": "Nimis carum inutile est."
+      }
+    ],
+    "related": [
+      "hsk1-024",
+      "hsk4-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-044",
+    "no": 44,
+    "standard_no": 173,
+    "level": "3",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "动词或动词性短语、形容词或形容词性短语和主谓短语作宾语",
+    "meaning": "Verbum, adiectivum aut clausula obiectum est.",
+    "formation": "Verb + Verb/Adjective/Clause",
+    "notes": [
+      "开始 phrasin verbalem capit, 喜欢 adiectivum capere potest, et 知道, 希望 et 觉得 clausulam capiunt. Intra clausulam ordo usitatus manet."
+    ],
+    "examples": [
+      {
+        "zh": "他喜欢安静。",
+        "pinyin": "Tā xǐhuan ānjìng.",
+        "translation": "Quietem amat."
+      },
+      {
+        "zh": "我知道明天放假。",
+        "pinyin": "Wǒ zhīdào míngtiān fàngjià.",
+        "translation": "Scio cras ferias esse."
+      }
+    ],
+    "related": [
+      "hsk1-026",
+      "hsk3-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-045",
+    "no": 45,
+    "standard_no": 174,
+    "level": "3",
+    "group": "句子成分",
+    "category": "定语",
+    "details": "",
+    "pattern": "动词或动词性短语、主谓短语作定语",
+    "meaning": "Phrasis verbalis aut clausula ante 的 nomen modificat. Modificatio est.",
+    "formation": "Verb/Clause + 的 + Noun",
+    "notes": [
+      "Modificans longum 的 capit. Clausula ante 的 nomen describit, ut calcei quos emi. Verbum nudum eodem modo valet: 买的鞋."
+    ],
+    "examples": [
+      {
+        "zh": "我昨天买的鞋小了。",
+        "pinyin": "Wǒ zuótiān mǎi de xié xiǎo le.",
+        "translation": "Calcei quos heri emi nimis parvi sunt."
+      }
+    ],
+    "related": [
+      "hsk1-027",
+      "hsk3-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-046",
+    "no": 46,
+    "standard_no": 175,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "结果补语",
+    "pattern": "结果补语2：动词+到/住/走",
+    "meaning": "Complementa eventus 到, 住 et 走 sunt. Forma est.",
+    "formation": "Verb + 到/住/走",
+    "notes": [
+      "到 actionem ad punctum pervenire significat. 住 eam teneri aut fixam manere significat, ut in 记住 et 抓住. 走 abhinc, hinc ablatum, significat."
+    ],
+    "examples": [
+      {
+        "zh": "信终于寄到了。",
+        "pinyin": "Xìn zhōngyú jì dào le.",
+        "translation": "Epistula tandem eo pervenit."
+      },
+      {
+        "zh": "他把空瓶子拿走了。",
+        "pinyin": "Tā bǎ kōng píngzi ná zǒu le.",
+        "translation": "Lagoenam vacuam abstulit."
+      }
+    ],
+    "related": [
+      "hsk2-049",
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-047",
+    "no": 47,
+    "standard_no": 176,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语2 复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/ 起来/上来/上去/下来/下去",
+    "meaning": "Complementa directionis composita sunt, ad loquentem aut ab eo. Forma est.",
+    "formation": "Verb + 出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去",
+    "notes": [
+      "来 in composito ad loquentem est; 去 ab eo. Prima pars via est: foras, trans, retro, intro, sursum aut deorsum."
+    ],
+    "examples": [
+      {
+        "zh": "孩子从外面跑进来。",
+        "pinyin": "Háizi cóng wàimiàn pǎo jìn lái.",
+        "translation": "Puer foris intro cucurrit."
+      },
+      {
+        "zh": "请把车开出去。",
+        "pinyin": "Qǐng bǎ chē kāi chū qù.",
+        "translation": "Raedam foras age, quaeso."
+      }
+    ],
+    "related": [
+      "hsk2-050",
+      "hsk3-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-048",
+    "no": 48,
+    "standard_no": 177,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "可能补语",
+    "pattern": "可能补语1：动词+得/不+动词/形容词；动词+得/不+了",
+    "meaning": "Complementum potentiae est, utrum eventus attingi possit.",
+    "formation": "Verb + 得/不 + Verb/Adjective; Verb + 得/不 + 了",
+    "notes": [
+      "得 eventum fieri posse dicit; 不 eum non posse. 了 in 不了 et 得了 liǎo legitur et posse sustinere significat. Noli 很 post hoc complementum ponere."
+    ],
+    "examples": [
+      {
+        "zh": "这个箱子他拿得动。",
+        "pinyin": "Zhège xiāngzi tā ná de dòng.",
+        "translation": "Hanc cistam tollere potest."
+      },
+      {
+        "zh": "今天的会我参加不了。",
+        "pinyin": "Jīntiān de huì wǒ cānjiā bù liǎo.",
+        "translation": "Conventui hodierno adesse non possum."
+      }
+    ],
+    "related": [
+      "hsk3-006",
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-049",
+    "no": 49,
+    "standard_no": 178,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语1：形容词/心理动词+得很/极了/死了",
+    "meaning": "Complementa gradus 得很, 极了 et 死了 in extremo sunt. Forma est.",
+    "formation": "Adjective/Verb + 得很/极了/死了",
+    "notes": [
+      "得很 得 retinet; 极了 et 死了 non. 死了 colloquiale et forte est, ut in 忙死了. Haec intensiva affirmativa sunt, itaque nudum 不 ante non additur."
+    ],
+    "examples": [
+      {
+        "zh": "厨房热得很。",
+        "pinyin": "Chúfáng rè de hěn.",
+        "translation": "Culina misere calida est."
+      },
+      {
+        "zh": "他满意极了。",
+        "pinyin": "Tā mǎnyì jí le.",
+        "translation": "Maxime gaudet."
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-050",
+    "no": 50,
+    "standard_no": 179,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语 3（动词+动量补语）：宾语和动量补语共现",
+    "meaning": "Mensura verbalis et obiectum ambo post verbum sunt. Ordo est.",
+    "formation": "Verb + Number + Measure + Noun; Verb + Noun + Number + Measure",
+    "notes": [
+      "Nomen nudum fere mensuram sequitur: 看了一次京剧. Pronomen ante eam stat: 问过他两次."
+    ],
+    "examples": [
+      {
+        "zh": "我看了一次京剧。",
+        "pinyin": "Wǒ kàn le yí cì jīngjù.",
+        "translation": "Operam Pecinensem semel vidi."
+      },
+      {
+        "zh": "我问过他两次。",
+        "pinyin": "Wǒ wèn guo tā liǎng cì.",
+        "translation": "Bis eum rogavi."
+      }
+    ],
+    "related": [
+      "hsk2-052",
+      "hsk3-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-051",
+    "no": 51,
+    "standard_no": 180,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语4（动词+时量补语）：表示动作持续的时间",
+    "meaning": "Complementum durationis est, quam diu actio pergat.",
+    "formation": "Verb + Time (+ Noun); Verb + Noun + Verb + Time",
+    "notes": [
+      "Phrasis temporis dicit quam diu ipsa actio duret. Obiectum generale tempus sequi potest. Si obiectum iam verbo haeret, verbum ante tempus iterum dic."
+    ],
+    "examples": [
+      {
+        "zh": "他看了三个小时报纸。",
+        "pinyin": "Tā kàn le sān gè xiǎoshí bàozhǐ.",
+        "translation": "Chartam tres horas legit."
+      },
+      {
+        "zh": "她听音乐听了一个下午。",
+        "pinyin": "Tā tīng yīnyuè tīng le yí gè xiàwǔ.",
+        "translation": "Musicae totum postmeridiem auscultavit."
+      }
+    ],
+    "related": [
+      "hsk3-052",
+      "hsk3-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-052",
+    "no": 52,
+    "standard_no": 181,
+    "level": "3",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语5（动词+时量补语）：表示动作结束后到某个时间点的间隔时间",
+    "meaning": "Complementum durationis est, quantum ab actione finita.",
+    "formation": "Verb (+ Noun) + Time + 了; Time + 没 + Verb",
+    "notes": [
+      "Cum verbo quod momento finitur, tempus intervallum post eventum est, non longitudo eventus. Cum 没, est quam diu res fieri desierit."
+    ],
+    "examples": [
+      {
+        "zh": "他离开北京三年了。",
+        "pinyin": "Tā líkāi Běijīng sān nián le.",
+        "translation": "Tres anni sunt ex quo Pechino abiit."
+      },
+      {
+        "zh": "这封信我五天没回了。",
+        "pinyin": "Zhè fēng xìn wǒ wǔ tiān méi huí le.",
+        "translation": "Quinque dies huic epistulae non respondi."
+      }
+    ],
+    "related": [
+      "hsk3-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-053",
+    "no": 53,
+    "standard_no": 182,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句4：主谓谓语句",
+    "meaning": "Sententia est cuius praedicatum ipsum subiectum cum praedicato est.",
+    "formation": "Noun + Noun + Verb/Adjective",
+    "notes": [
+      "Primum nomen thema est. Alterum nomen commentum de eo incipit, saepe partem, magnitudinem aut proprietatem."
+    ],
+    "examples": [
+      {
+        "zh": "这双鞋号码不对。",
+        "pinyin": "Zhè shuāng xié hàomǎ bú duì.",
+        "translation": "Hoc par calceorum mensuram falsam habet."
+      }
+    ],
+    "related": [
+      "hsk1-029",
+      "hsk2-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-054",
+    "no": 54,
+    "standard_no": 183,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句1：表处置 （1）主语+把+宾语+动词+在/到+处所（2）主语+把+宾语1 +动词（+给）+宾语2（3）主语+把+宾语+动词+结果补语/趋向补语/状态补语",
+    "meaning": "把 dispositionis est: obiectum collocatur, datur aut mutatur.",
+    "formation": "Noun + 把 + Noun + Verb + 在/到 + Place; + Verb (+ 给) + Person; + Verb + Complement",
+    "notes": [
+      "Nomen post 把 notum est, et verbum nudum stare non potest. Locus 在 aut 到 utitur, accipiens 给 capere potest, et complementum eventus, directionis aut status verbum claudere potest."
+    ],
+    "examples": [
+      {
+        "zh": "她把花插在瓶子里。",
+        "pinyin": "Tā bǎ huā chā zài píngzi lǐ.",
+        "translation": "Flores in lagoenam posuit."
+      },
+      {
+        "zh": "我把房间收拾好了。",
+        "pinyin": "Wǒ bǎ fángjiān shōushi hǎo le.",
+        "translation": "Cubiculum composui."
+      }
+    ],
+    "related": [
+      "hsk3-027",
+      "hsk4-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-055",
+    "no": 55,
+    "standard_no": 184,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句1：主语+被/叫/让+宾语+动词+其他成分",
+    "meaning": "Passivum est cum 被, 叫 aut 让 auctorem nominante.",
+    "formation": "Noun + 被/叫/让 + Person + Verb + Complement",
+    "notes": [
+      "Accipiens subiectum est. 被 verbum neutrum est; 叫 et 让 loquendi sunt. Aliquid verbum sequitur. Hic 叫 et 让 subiectum affectum esse significant, aliter ac 叫 et 让 cum aliquem agere iubent."
+    ],
+    "examples": [
+      {
+        "zh": "我的帽子被风吹走了。",
+        "pinyin": "Wǒ de màozi bèi fēng chuī zǒu le.",
+        "translation": "Pileus meus vento ablatus est."
+      }
+    ],
+    "related": [
+      "hsk3-027",
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-056",
+    "no": 56,
+    "standard_no": 185,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句2： （1）前一动作是后一动作的方式（2）后一动作是前一动作的目的",
+    "meaning": "Verba serialia sunt: primum modus est, aut alterum finis.",
+    "formation": "Person + Verb + Verb",
+    "notes": [
+      "Modus: primum verbum quomodo alterum agas est, ut in 骑车去. Finis: alterum verbum cur primum agas est, ut in 去楼下取. Nullum 和 inter verba est."
+    ],
+    "examples": [
+      {
+        "zh": "他骑车去医院。",
+        "pinyin": "Tā qí chē qù yīyuàn.",
+        "translation": "Birota ad valetudinarium vadit."
+      },
+      {
+        "zh": "我去楼下取快递。",
+        "pinyin": "Wǒ qù lóu xià qǔ kuàidì.",
+        "translation": "Deorsum eo ut fasciculum accipiam."
+      }
+    ],
+    "related": [
+      "hsk2-057",
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-057",
+    "no": 57,
+    "standard_no": 186,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "兼语句",
+    "pattern": "兼语句1 表使令：主语+叫/派/请/让……+宾语1 +动词+宾语2",
+    "meaning": "Sententia cardinis est: iubere, mittere, invitare aut sinere aliquem agere.",
+    "formation": "Person + 叫/派/请/让 + Person + Verb",
+    "notes": [
+      "Homo post 叫, 派, 请 aut 让 illud verbum accipit et proximum agit. 让 et 叫 hic iubere aut sinere significant."
+    ],
+    "examples": [
+      {
+        "zh": "经理派我去车站。",
+        "pinyin": "Jīnglǐ pài wǒ qù chēzhàn.",
+        "translation": "Procurator me ad stationem mittit."
+      },
+      {
+        "zh": "爸爸让我早点儿回家。",
+        "pinyin": "Bàba ràng wǒ zǎo diǎnr huí jiā.",
+        "translation": "Pater me paulo prius domum redire iussit."
+      }
+    ],
+    "related": [
+      "hsk3-056",
+      "hsk3-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-058",
+    "no": 58,
+    "standard_no": 187,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句4： （1）A比B +动词+得+形容词 （2）A不比B +形容词 （3）A +动词+得+比+ B +形容词 （4）A比B +多/少/早/晚+动词+数量短语",
+    "meaning": "Comparatio modi actionis est, 不比, et intervallum quantitatis.",
+    "formation": "A + 比 + B + Verb + 得 + Adjective; A + Verb + 得 + 比 + B + Adjective; A + 不比 + B + Adjective; A + 比 + B + 多/少/早/晚 + Verb + Number",
+    "notes": [
+      "比 ante verbum aut post 得 stare potest. 不比 non magis quam significat, alia sententia ac 没有.",
+      "多, 少, 早 aut 晚 ante verbum intervallum dicit: 比我早到十分钟."
+    ],
+    "examples": [
+      {
+        "zh": "妹妹写得比我干净。",
+        "pinyin": "Mèimei xiě de bǐ wǒ gānjìng.",
+        "translation": "Soror minor nitidius scribit quam ego."
+      },
+      {
+        "zh": "这件衣服不比那件便宜。",
+        "pinyin": "Zhè jiàn yīfu bù bǐ nà jiàn piányi.",
+        "translation": "Hoc non vilius est quam illud."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-059",
+    "no": 59,
+    "standard_no": 188,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "重动句",
+    "pattern": "主语+动词+宾语+动词+补语",
+    "meaning": "Verbum bis dicitur, semel pro obiecto et semel pro complemento. Iteratio est.",
+    "formation": "Noun + Verb + Noun + Verb + Complement",
+    "notes": [
+      "Complementum non pendet a verbo quod iam obiectum habet. Primum verbum obiectum tenet; alterum 得 aut aliud complementum."
+    ],
+    "examples": [
+      {
+        "zh": "爷爷走路走得很慢。",
+        "pinyin": "Yéye zǒu lù zǒu de hěn màn.",
+        "translation": "Avus lentissime ambulat."
+      }
+    ],
+    "related": [
+      "hsk3-051",
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-060",
+    "no": 60,
+    "standard_no": 189,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "（也）……，也……",
+    "meaning": "也……也…… ambae clausulae verae sunt. Forma est.",
+    "formation": "(也) + Clause, 也 + Clause",
+    "notes": [
+      "也 duo puncta congruentia de uno subiecto iungit, aut eandem rem de duobus subiectis. Index factorum est, non series temporis."
+    ],
+    "examples": [
+      {
+        "zh": "这件外套也好看，也便宜。",
+        "pinyin": "Zhè jiàn wàitào yě hǎokàn, yě piányi.",
+        "translation": "Haec paenula et pulchra et vilis est."
+      }
+    ],
+    "related": [
+      "hsk1-039",
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-061",
+    "no": 61,
+    "standard_no": 190,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "一会儿……，一会儿……",
+    "meaning": "一会儿……一会儿…… modo unum, modo alterum est.",
+    "formation": "一会儿 + Clause, 一会儿 + Clause",
+    "notes": [
+      "Duae condiciones vices agunt. Subiectum fere idem est."
+    ],
+    "examples": [
+      {
+        "zh": "灯一会儿亮，一会儿灭。",
+        "pinyin": "Dēng yíhuìr liàng, yíhuìr miè.",
+        "translation": "Lux accenditur, tum exstinguitur."
+      }
+    ],
+    "related": [
+      "hsk3-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-062",
+    "no": 62,
+    "standard_no": 191,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "一方面……，另一方面……",
+    "meaning": "一方面……另一方面…… ex una parte, ex altera est.",
+    "formation": "一方面 + Clause, 另一方面 + Clause",
+    "notes": [
+      "Utraque pars vera est et una ponderatur. Series actionum non sunt."
+    ],
+    "examples": [
+      {
+        "zh": "这个手机一方面价格高，另一方面质量很好。",
+        "pinyin": "Zhège shǒujī yì fāngmiàn jiàgé gāo, lìng yì fāngmiàn zhìliàng hěn hǎo.",
+        "translation": "Hoc telephonum carum est, et ex altera parte qualitas optima est."
+      }
+    ],
+    "related": [
+      "hsk3-060",
+      "hsk3-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-063",
+    "no": 63,
+    "standard_no": 192,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "又……，又……",
+    "meaning": "又……又…… duae qualitates aut actiones eodem tempore sunt. Forma est.",
+    "formation": "又 + Adjective/Verb, 又 + Adjective/Verb",
+    "notes": [
+      "又……又…… duo quae simul valent iungit, saepe duo adiectiva. Eadem forma in gradu secundo schema fixum est; hic sententia coordinata est."
+    ],
+    "examples": [
+      {
+        "zh": "这汤又咸又热。",
+        "pinyin": "Zhè tāng yòu xián yòu rè.",
+        "translation": "Hoc ius et salsum et acre est."
+      }
+    ],
+    "related": [
+      "hsk2-046",
+      "hsk3-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-064",
+    "no": 64,
+    "standard_no": 193,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "首先……，然后……",
+    "meaning": "首先……然后…… primum, tum gradus proximus est.",
+    "formation": "首先 + Clause, 然后 + Clause",
+    "notes": [
+      "首先 narrationem ordinatam aperit. 然后 ad gradum sequentem transit. 先……再…… par brevius est."
+    ],
+    "examples": [
+      {
+        "zh": "我们首先买票，然后进站。",
+        "pinyin": "Wǒmen shǒuxiān mǎi piào, ránhòu jìn zhàn.",
+        "translation": "Primum tesseras emimus, tum in stationem intramus."
+      }
+    ],
+    "related": [
+      "hsk3-016",
+      "hsk2-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-065",
+    "no": 65,
+    "standard_no": 194,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，并且……",
+    "meaning": "并且 punctum ulterius clausulae priori addit. Additio est.",
+    "formation": "Clause, 并且 + Clause",
+    "notes": [
+      "并且 duas clausulas iungit, et altera pergit aut ultra gradum procedit. Cum subiectum idem est, saepe ex altera clausula omittitur."
+    ],
+    "examples": [
+      {
+        "zh": "路修好了，并且灯也亮了。",
+        "pinyin": "Lù xiū hǎo le, bìngqiě dēng yě liàng le.",
+        "translation": "Via refecta est, et lumina quoque ardent."
+      }
+    ],
+    "related": [
+      "hsk3-066",
+      "hsk2-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-066",
+    "no": 66,
+    "standard_no": 195,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "不仅/不光……，还/而且……",
+    "meaning": "不仅 aut 不光……还 aut 而且 non modo, sed etiam est.",
+    "formation": "不仅/不光 + Clause, 还/而且 + Clause",
+    "notes": [
+      "Altera pars punctum ulterius est. 不光 magis loquendi est quam 不仅. 还 et 而且 ambo membrum additum ferunt."
+    ],
+    "examples": [
+      {
+        "zh": "他不仅迟到了，而且还没带书。",
+        "pinyin": "Tā bùjǐn chídào le, érqiě hái méi dài shū.",
+        "translation": "Non modo serus fuit; librum quoque non attulerat."
+      }
+    ],
+    "related": [
+      "hsk2-063",
+      "hsk3-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-067",
+    "no": 67,
+    "standard_no": 196,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "不是……，就是……",
+    "meaning": "不是……就是…… alterutrum est, nulla tertia via.",
+    "formation": "不是 + Clause, 就是 + Clause",
+    "notes": [
+      "Loquens condicionem semper alterutram esse dicit. Enuntiatio est, itaque aut est 就是, non 还是."
+    ],
+    "examples": [
+      {
+        "zh": "晚上他不是听音乐，就是给朋友打电话。",
+        "pinyin": "Wǎnshang tā bú shì tīng yīnyuè, jiù shì gěi péngyou dǎ diànhuà.",
+        "translation": "Vesperi aut musicae auscultat aut amicum vocat."
+      }
+    ],
+    "related": [
+      "hsk2-064",
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-068",
+    "no": 68,
+    "standard_no": 197,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……X是X，就是/不过……",
+    "meaning": "X是X, tum 就是 aut 不过: punctum concede, tum vera obiectio. Concessio est.",
+    "formation": "X + 是 + X, 就是/不过 + Clause",
+    "notes": [
+      "X iteratum illam partem admittit. 就是 aut 不过 obiectionem quae plus valet affert."
+    ],
+    "examples": [
+      {
+        "zh": "这个地方安静是安静，就是有点儿远。",
+        "pinyin": "Zhège dìfang ānjìng shì ānjìng, jiùshì yǒudiǎnr yuǎn.",
+        "translation": "Locus quietus est, ita, sed paulum longinquus."
+      }
+    ],
+    "related": [
+      "hsk2-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-069",
+    "no": 69,
+    "standard_no": 198,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "要是……，就……",
+    "meaning": "要是……就…… si, tum est.",
+    "formation": "要是 + Clause, 就 + Clause",
+    "notes": [
+      "要是 socius loquendi 如果 est. 就 in altera clausula eventum illi condicioni alligat."
+    ],
+    "examples": [
+      {
+        "zh": "要是雨停了，我们就出发。",
+        "pinyin": "Yàoshi yǔ tíng le, wǒmen jiù chūfā.",
+        "translation": "Si pluvia desinet, proficiscemur."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-070",
+    "no": 70,
+    "standard_no": 199,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "只有……，才……",
+    "meaning": "只有……才…… unica condicio est sub qua fit.",
+    "formation": "只有 + Clause, 才 + Clause",
+    "notes": [
+      "只有 strictius est quam 只要. 才, non 就, eventum notat qui ab illa una condicione pendet."
+    ],
+    "examples": [
+      {
+        "zh": "只有签字，才能拿走文件。",
+        "pinyin": "Zhǐyǒu qiānzì, cái néng ná zǒu wénjiàn.",
+        "translation": "Documentum capere potes tantum postquam subscripsisti."
+      }
+    ],
+    "related": [
+      "hsk2-067",
+      "hsk3-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-071",
+    "no": 71,
+    "standard_no": 200,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（由于）……，所以/因此……",
+    "meaning": "由于 aut causa nuda, tum 所以 aut 因此. Nexus est.",
+    "formation": "(由于) + Clause, 所以/因此 + Clause",
+    "notes": [
+      "由于 omitti potest; 所以 aut 因此 relationem sola ferre possunt. 因此 paulo magis scriptum est quam 所以."
+    ],
+    "examples": [
+      {
+        "zh": "由于钥匙丢了，所以他进不了门。",
+        "pinyin": "Yóuyú yàoshi diū le, suǒyǐ tā jìn bù liǎo mén.",
+        "translation": "Quia clavis amissa est, intrare non potest."
+      }
+    ],
+    "related": [
+      "hsk2-068",
+      "hsk3-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-072",
+    "no": 72,
+    "standard_no": 201,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "为了……，……",
+    "meaning": "为了…… clausula finis ante actionem est.",
+    "formation": "为了 + Clause, Clause",
+    "notes": [
+      "Clausula 为了 cur clausula principalis fiat dicit. Cum prima venit, finis totam sententiam circumscribit."
+    ],
+    "examples": [
+      {
+        "zh": "为了省钱，我们坐火车。",
+        "pinyin": "Wèile shěng qián, wǒmen zuò huǒchē.",
+        "translation": "Tramine utimur ut pecuniam servemus."
+      }
+    ],
+    "related": [
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-073",
+    "no": 73,
+    "standard_no": 202,
+    "level": "3",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "……了……（就）……",
+    "meaning": "Sententia compressa est: simul atque prima actio facta est, proxima sequitur.",
+    "formation": "Verb + 了 + Noun + (就) + Verb",
+    "notes": [
+      "了 primam actionem factam notat, et 就, quod omitti potest, actionem proximam ei admovet. Totum una sententia est."
+    ],
+    "examples": [
+      {
+        "zh": "他锁了门就下楼。",
+        "pinyin": "Tā suǒ le mén jiù xià lóu.",
+        "translation": "Ostium clausit et recta deorsum iit."
+      }
+    ],
+    "related": [
+      "hsk2-069",
+      "hsk1-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-074",
+    "no": 74,
+    "standard_no": 203,
+    "level": "3",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法2： （1）用“大概、大约、几”表示概数（2）相邻数词连用表示概数（3）用“左右、前后”表示概数",
+    "meaning": "Numeri approximati sunt: 大概, 大约, 几, digiti vicini, 左右, 前后. Forma est.",
+    "formation": "大概/大约 + Number; 几 + Measure; Number + Number + Measure; Number + 左右/前后",
+    "notes": [
+      "几 numerus indefinitus parvus est, et duo digiti vicini ut 两三 idem officium agunt.",
+      "左右 quantitatem sequitur et 前后 tempus. 大约 aut 大概 iam figuram vagam facit."
+    ],
+    "examples": [
+      {
+        "zh": "来了大约二十个人。",
+        "pinyin": "Lái le dàyuē èrshí gè rén.",
+        "translation": "Circiter viginti homines venerunt."
+      },
+      {
+        "zh": "我等了两三天。",
+        "pinyin": "Wǒ děng le liǎng sān tiān.",
+        "translation": "Duos aut tres dies exspectavi."
+      }
+    ],
+    "related": [
+      "hsk2-073",
+      "hsk3-018"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-075",
+    "no": 75,
+    "standard_no": 204,
+    "level": "3",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“一点儿也不……”表示强调",
+    "meaning": "一点儿也不 ne paulum quidem est.",
+    "formation": "一点儿 + 也/都 + 不 + Adjective/Verb",
+    "notes": [
+      "一点儿也不 fortius est quam nudum 不. 都 pro 也 stare potest. Qualitatem aut voluntatem negat."
+    ],
+    "examples": [
+      {
+        "zh": "这儿的菜一点儿也不辣。",
+        "pinyin": "Zhèr de cài yìdiǎnr yě bú là.",
+        "translation": "Cibus hic minime acer est."
+      }
+    ],
+    "related": [
+      "hsk3-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-076",
+    "no": 76,
+    "standard_no": 205,
+    "level": "3",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用反问句表示强调 反问句1：不是……吗？/难道……吗？",
+    "meaning": "Interrogationes rhetoricae sunt cum 不是……吗 et 难道……吗. Forma est.",
+    "formation": "不是 + Clause + 吗; 难道 + Clause + 吗",
+    "notes": [
+      "Loquens informationem non petit. 不是……吗 assensum cum affirmativo exspectat. 难道……吗 reclamat, et vera sententia contraria verbis est."
+    ],
+    "examples": [
+      {
+        "zh": "这不是你的钥匙吗？",
+        "pinyin": "Zhè bú shì nǐ de yàoshi ma?",
+        "translation": "Haec clavis tua est, nonne?"
+      },
+      {
+        "zh": "难道今天放假吗？",
+        "pinyin": "Nándào jīntiān fàngjià ma?",
+        "translation": "Num hodie feriae sunt?"
+      }
+    ],
+    "related": [
+      "hsk3-019",
+      "hsk4-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-077",
+    "no": 77,
+    "standard_no": 206,
+    "level": "3",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“是”表示强调",
+    "meaning": "是 ante verbum urget rem vere ita esse. Affirmatio est.",
+    "formation": "Noun + 是 + Verb/Clause",
+    "notes": [
+      "Hoc 是 non est copula quae duo nomina aequat. Actionem contra falsam coniecturam urget. 是……的 aliud schema emphasis est."
+    ],
+    "examples": [
+      {
+        "zh": "他是同意了，不是没听见。",
+        "pinyin": "Tā shì tóngyì le, bú shì méi tīng jiàn.",
+        "translation": "Assensit quidem; non est quod non audiverit."
+      }
+    ],
+    "related": [
+      "hsk2-060",
+      "hsk2-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-078",
+    "no": 78,
+    "standard_no": 207,
+    "level": "3",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用疑问语调表示疑问",
+    "meaning": "Enuntiatio interrogatione fit solo tono ascendente. Tonus est.",
+    "formation": "Clause + ?",
+    "notes": [
+      "Nullum 吗 est neque verbum interrogandi. Ascensus in fine, et signum interrogationis in scripto, interrogationem ferunt. Usitatum est cum id quod modo audivisti exploras."
+    ],
+    "examples": [
+      {
+        "zh": "你也是第一次来？",
+        "pinyin": "Nǐ yě shì dì yī cì lái?",
+        "translation": "Hoc tibi quoque primum est?"
+      }
+    ],
+    "related": [
+      "hsk1-045",
+      "hsk2-079"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-079",
+    "no": 79,
+    "standard_no": 208,
+    "level": "3",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "都……了",
+    "meaning": "都……了 iam est, saepe cum admiratione aut impulsu agendi.",
+    "formation": "都 + Clause + 了",
+    "notes": [
+      "都……了 condicionem iam ad hoc punctum pervenisse dicit. Saepe queritur aliquem adhuc non agere."
+    ],
+    "examples": [
+      {
+        "zh": "都九点了，商店怎么还不开门？",
+        "pinyin": "Dōu jiǔ diǎn le, shāngdiàn zěnme hái bù kāi mén?",
+        "translation": "Iam hora nona est. Cur taberna nondum patet?"
+      }
+    ],
+    "related": [
+      "hsk2-020",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-080",
+    "no": 80,
+    "standard_no": 209,
+    "level": "3",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X就X（点儿）吧",
+    "meaning": "X就X吧 id ut est accipe. Assensus est.",
+    "formation": "X + 就 + X (+ 点儿) + 吧",
+    "notes": [
+      "Idem verbum utrimque 就 te eo contentum esse significat. 点儿 quantitatem parvam facit: paulum eius satis est."
+    ],
+    "examples": [
+      {
+        "zh": "旧就旧点儿吧，还能用。",
+        "pinyin": "Jiù jiù jiù diǎnr ba, hái néng yòng.",
+        "translation": "Sit paulum vetus; adhuc adhiberi potest."
+      },
+      {
+        "zh": "去就去吧。",
+        "pinyin": "Qù jiù qù ba.",
+        "translation": "Age, i tantum."
+      }
+    ],
+    "related": [
+      "hsk3-081"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk3-081",
+    "no": 81,
+    "standard_no": 210,
+    "level": "3",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X什么（啊）",
+    "meaning": "X什么 repudiatio loquendi ipsius X est.",
+    "formation": "X + 什么 (+ 啊)",
+    "notes": [
+      "什么 verbum quod sequitur reicit, aut hominem iubet X desinere. Informationem non petit. 啊 id magis loquendi facit."
+    ],
+    "examples": [
+      {
+        "zh": "好什么啊，颜色太深了。",
+        "pinyin": "Hǎo shénme a, yánsè tài shēn le.",
+        "translation": "Quid bonum dicis? Color nimis ater est."
+      },
+      {
+        "zh": "看什么，快上车。",
+        "pinyin": "Kàn shénme, kuài shàng chē.",
+        "translation": "Desine spectare et in raedam ascende."
+      }
+    ],
+    "related": [
+      "hsk3-080",
+      "hsk3-007"
+    ],
+    "review": "original"
+  }
+]
