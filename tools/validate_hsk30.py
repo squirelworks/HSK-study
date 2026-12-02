@@ -92,6 +92,7 @@ def main():
             for folder in LANG_FOLDERS:
                 lpath = os.path.join(root, level, "vocabulary", folder, "vocabulary.csv")
                 if not os.path.exists(lpath):
+                    fail(errors, f"{lpath}: missing gloss file")
                     continue
                 lbody = check_rows(load_csv(lpath, errors) or [], GLOSS_HEADER, lpath, errors, key_cols=(0, 1, 2, 3, 5))
                 if lbody is None:

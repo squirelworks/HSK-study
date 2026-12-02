@@ -85,7 +85,70 @@
       "native_name": "English",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "ja",
@@ -94,7 +157,70 @@
       "native_name": "日本語",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "de",
@@ -103,7 +229,70 @@
       "native_name": "Deutsch",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "la",
@@ -112,7 +301,70 @@
       "native_name": "Latina",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "zh-Hans",
@@ -121,7 +373,70 @@
       "native_name": "中文",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "zh-Hant",
@@ -130,7 +445,70 @@
       "native_name": "繁體中文",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "ko",
@@ -139,7 +517,70 @@
       "native_name": "한국어",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "ru",
@@ -148,7 +589,70 @@
       "native_name": "Русский",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "vi",
@@ -157,7 +661,70 @@
       "native_name": "Tiếng Việt",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "el",
@@ -166,7 +733,70 @@
       "native_name": "Ελληνικά",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "hi",
@@ -175,7 +805,70 @@
       "native_name": "हिन्दी",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "ar",
@@ -184,7 +877,70 @@
       "native_name": "العربية",
       "direction": "rtl",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "kk",
@@ -193,7 +949,70 @@
       "native_name": "Қазақша",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     },
     {
       "code": "mn",
@@ -202,7 +1021,70 @@
       "native_name": "Монгол",
       "direction": "ltr",
       "complete": false,
-      "note": "Glosses not written yet. The official headword file is data/<level>/vocabulary/vocabulary.csv."
+      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": false
+          },
+          "L2": {
+            "entries": 81,
+            "complete": false
+          },
+          "L3": {
+            "entries": 81,
+            "complete": false
+          },
+          "L4": {
+            "entries": 76,
+            "complete": false
+          },
+          "L5": {
+            "entries": 71,
+            "complete": false
+          },
+          "L6": {
+            "entries": 67,
+            "complete": false
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": false
+          }
+        }
+      }
     }
   ]
 }

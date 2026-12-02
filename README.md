@@ -2,17 +2,17 @@ Two sets live in this repository. The HSK 3.0 set follows the 2021 standard GF 0
 
 ## HSK 3.0 status
 
-Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, characters, grammar patterns) plus `data/handwriting/`. Levels 7–9 are one band, as in the standard. Glosses in fourteen languages and grammar explainers are not written yet. The ministry PDF does not state an open licence; see `docs/provenance.md`. `python3 tools/validate_hsk30.py` prints the counts.
+Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, characters, grammar patterns) plus `data/handwriting/`. Levels 7–9 are one band, as in the standard. Vocabulary glosses are filled for all 14 languages at every level. Grammar explainers are not in this branch. The republishing decision is in `docs/provenance.md` and `ATTRIBUTION.txt`. `python3 tools/validate_hsk30.py` checks the lists and the gloss coverage.
 
 | Piece | State |
 | --- | --- |
-| Vocabulary and characters, levels 1–6 and the 7–9 band | Headwords, pinyin, and part of speech are in. Glosses are not. |
+| Vocabulary headwords | In for every level, with an OpenCC `s2tw` traditional column. |
+| Vocabulary glosses | All 14 languages, every level, 11,092 rows each. No gaps. One uncertain gloss, 7–9 row 2751 罗, except in Korean. |
 | Syllables | 1,110, one example character each, in level order. |
-| Grammar patterns | 572 points, matching the standard's table. Explainers are not written. |
+| Grammar patterns | 572 points, matching the standard's table. Explainers are not in this branch. |
 | Handwriting character lists (初等, 中等, 高等) | In. |
-| English glosses | Every level is written: 500, 772, 973, 1,000, 1,071, 1,140, and 5,636. One 7–9 gloss, 罗, is marked uncertain. |
-| Other languages | Traditional Chinese and Korean vocabulary glosses are in for every level (11,092 each). Korean has no uncertain glosses. Traditional Chinese still has one, 罗. Japanese vocabulary glosses are in for every level (11,092; one uncertain, 罗). Kazakh, German, and Vietnamese vocabulary glosses are in for every level (11,092 each; one uncertain each, 罗). Simplified Chinese explanations are in for every level (11,092; one uncertain, 罗). Latin and Hindi vocabulary glosses are in for every level (11,092 each; one uncertain each, 罗). Russian and Arabic vocabulary glosses are in for every level (11,092 each; one uncertain each, 罗). Mongolian and Greek vocabulary glosses are in for every level (11,092 each; one uncertain each, 罗). None is marked complete. |
-| PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |
+| Completeness | `vocabulary_complete` is true for every language. `complete` stays false until grammar explainers are present. |
+| PDF builder and release tooling | `tools/generate_pdfs.py` and `tools/make_release.py`. PDFs are not committed and no release is published. CI runs the gloss-coverage validator. |
 
 There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
 

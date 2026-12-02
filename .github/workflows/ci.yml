@@ -1,7 +1,7 @@
 name: Check
 
-# Validates the recovered lists only. JLPT-study's workflow also builds PDFs
-# and checks translations; this repository does not have those yet.
+# Validates the Tanos lists and the HSK 3.0 lists, including gloss coverage
+# for all 14 languages. PDFs are not built here.
 on:
   pull_request:
   push:
@@ -19,5 +19,5 @@ jobs:
           python-version: "3.12"
       - name: Validate Tanos legacy lists
         run: python tools/validate_csv.py
-      - name: Validate HSK 3.0 master lists
+      - name: Validate HSK 3.0 lists and gloss coverage
         run: python tools/validate_hsk30.py
