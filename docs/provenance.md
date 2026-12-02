@@ -15,7 +15,8 @@ The HSK 3.0 lists are a separate set from the Tanos lists in `data/hsk1/`–`dat
 - Standards page: <http://www.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/202111/t20211118_580755.html>
 - PDF (same file on both pages): <http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf>
 - File checked on 2 December 2026: 51,104,405 bytes, MD5 `d98cbc7f2de28776e441a2eba8a1406b`, 260 pages, PDF 1.6, creation date 26 March 2021. The PDF has no text layer (glyphs are outlines). A diagonal notice on the pages reads 仅供查阅.
-- The ministry site states 版权所有：中华人民共和国教育部. The PDF and the download pages do not state a Creative Commons licence, and they do not say the lists may be republished. The reuse terms for the standard itself are unclear. This repository does not commit the PDF. Our own notes, numbering glue, and later glosses are CC BY 4.0. That licence is not a claim about the standard.
+- The ministry site states 版权所有：中华人民共和国教育部. The PDF is watermarked 仅供查阅. Neither the PDF nor the download pages state a Creative Commons licence.
+- Decision, 3 December 2026: the owner decided to republish the official headword lists on the basis of the MIT-licensed machine-readable copies named below, with the ministry copyright notice and the source credited. The PDF itself is not committed. Our glosses, notes, and tooling are CC BY 4.0. That licence is not a claim about the standard or about the ministry text.
 
 The standard's own table 《语言量化指标总表》 (pages 1–2 of the PDF) gives new/cumulative counts:
 
@@ -37,7 +38,7 @@ The PDF cannot be copied out as text. The row order comes from [elkmovie/hsk30](
 
 Pinyin (tone marks) and the part-of-speech code come from [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30.csv`, which aligns with the OCR order. That file says the pinyin and part of speech were taken from the official query system on chinesetest.cn, via [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System/), also MIT. Tone sandhi for 不 and 一 is not marked in the `Pinyin` column. 1,359 vocabulary rows have an empty part of speech in that source. Those cells were left empty. They were not filled in from a dictionary.
 
-The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. English glosses in `data/L1/vocabulary/english/` through `data/L4/vocabulary/english/`, `data/L6/vocabulary/english/`, and `data/L7-9/vocabulary/english/` are short glosses written for this project. They are not taken from a dictionary. One 7–9 gloss, row 2751 罗, is marked `[?]` because a net and the verb "gather" both fit the bare headword. Level 5 and the other languages do not have glosses yet.
+The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. English glosses for every level, in `data/<level>/vocabulary/english/`, are short glosses written for this project. They are not taken from a dictionary. One 7–9 gloss, row 2751 罗, is marked `[?]` because a net and the verb "gather" both fit the bare headword. The other languages do not have glosses yet.
 
 Grammar patterns follow [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System) `HSK 3.0-Yufa 2025 final.csv` (MIT, copyright 2021 Shawky). That file has 572 points, and the level cuts match the table: level 2 is points 49–129 (81 points), and the last point is 572. When 语法内容 is empty, `pattern` is 细目 or 类别. [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30-grammar.csv` has 573 points. The extra point splits one emphasis note into its own row, and two wordings differ (level-2 能愿动词 includes （3）会 in the 572-point file; 存现句1 includes a 处所+是 clause there). The files here follow the 572-point outline.
 
@@ -54,7 +55,7 @@ Syllables are `音节 2022.csv` from the same repository: 1,110 rows, tone marks
 
 ### What is not in the files yet
 
-Glosses in the fourteen languages, traditional-Chinese conversion of the headwords, and grammar explainers (meaning, notes, examples). `review` on each grammar item is `official-pattern-only`.
+Glosses in the languages other than English, a traditional-character column, and grammar explainers (meaning, notes, examples). `review` on each grammar item is `official-pattern-only`. English vocabulary glosses are present for every level.
 
 ## Tanos lists
 

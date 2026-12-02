@@ -9,6 +9,13 @@ The English glosses are reproduced as published by Tanos; the source of those gl
 Our own additions (the entry numbers, this attribution, the inventory and provenance notes, and the validator) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ .
 Credit Jonathan Waller for the source lists and this project for our additions. We changed the Tanos material by converting the published tables to CSV and adding an entry number `no`. The hanzi, pinyin and English are as published. docs/provenance.md records the captures.
 
+HSK 3.0 headword lists (vocabulary, characters, syllables, handwriting characters, and grammar patterns) follow 《国际中文教育中文水平等级标准》 (GF 0025—2021), issued by 中华人民共和国教育部 and 国家语言文字工作委员会. The ministry site states 版权所有：中华人民共和国教育部. The PDF is watermarked 仅供查阅 and is not in this repository. On 3 December 2026 the owner decided to republish these headword lists on the basis of the MIT-licensed machine-readable copies, with that ministry notice and the source credited:
+
+- Row order and characters: https://github.com/elkmovie/hsk30 , Copyright (c) 2021 Pleco Inc., MIT.
+- Pinyin, part of speech, syllables, and the 572 grammar points: https://github.com/ivankra/hsk30 and https://github.com/shawkynasr/HSK-official-Query-System , Copyright (c) 2023 Ivan Krasilnikov, Copyright (c) 2021 Shawky, Copyright (c) 2021 Pleco Inc., MIT.
+
+The MIT notices apply to those transcriptions. They are not a licence printed by the ministry. CC-CEDICT text was not copied. English glosses in this repository were written for this project.
+
 The code in tools/ has no licence of its own in this repository. It stays under the licence statement this repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.
 
 The full text of CC BY 4.0 is at https://creativecommons.org/licenses/by/4.0/legalcode
