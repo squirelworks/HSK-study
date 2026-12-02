@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "hsk7-9-001",
+    "no": 1,
+    "standard_no": 425,
+    "level": "7-9",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "需",
+    "meaning": "격식의 능원동사 需: '해야 한다' 또는 '필요하다'.",
+    "formation": "需 + Verb",
+    "notes": [
+      "需는 동사 앞에서 需要의 문어형이다. 요구를 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "申请材料需于周五前提交。",
+        "pinyin": "Shēnqǐng cáiliào xū yú zhōuwǔ qián tíjiāo.",
+        "translation": "신청 서류는 금요일 전에 내야 한다."
+      },
+      {
+        "zh": "乘客需出示证件。",
+        "pinyin": "Chéngkè xū chūshì zhèngjiàn.",
+        "translation": "승객은 서류를 보여 주어야 한다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-002",
+    "no": 2,
+    "standard_no": 426,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "何",
+    "meaning": "문어 何: '무엇', '어느', 또는 '왜'.",
+    "formation": "何 + Noun; 为何",
+    "notes": [
+      "何는 격식 있는 글과 굳은 말에 남는다. 何人은 '누구', 何时는 '언제', 为何는 '왜'이다."
+    ],
+    "examples": [
+      {
+        "zh": "此事有何依据？",
+        "pinyin": "Cǐ shì yǒu hé yījù?",
+        "translation": "이것의 근거는 무엇이냐?"
+      },
+      {
+        "zh": "为何迟迟不答复？",
+        "pinyin": "Wèihé chíchí bù dáfù?",
+        "translation": "왜 아직도 답이 없느냐?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-003",
+    "no": 3,
+    "standard_no": 427,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "该、另、兹",
+    "meaning": "격식 지시어: 该는 '해당', 另은 '다른', 兹는 '이에'.",
+    "formation": "该 + Noun; 另 + Verb/Noun; 兹 + Verb",
+    "notes": [
+      "该는 이미 말한 사람이나 사물을 다시 가리킨다. 另은 다른 항목을 표시한다. 另有附件. 兹는 고전의 '이에'이며 지금은 주로 고지에 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "该校的实验室已于上周关闭。",
+        "pinyin": "Gāi xiào de shíyànshì yǐ yú shàngzhōu guānbì.",
+        "translation": "그 학교 실험실은 지난주에 폐쇄되었다."
+      },
+      {
+        "zh": "兹将修订稿送上，请审阅。",
+        "pinyin": "Zī jiāng xiūdìng gǎo sòng shàng, qǐng shěnyuè.",
+        "translation": "수정안을 이에 올려 보낸다. 검토해 주기 바란다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-004",
+    "no": 4,
+    "standard_no": 428,
+    "level": "7-9",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "（1）栋、粒、枚、则、盏（2）复合量词：人次",
+    "meaning": "건물, 알갱이, 작은 물건, 짧은 글, 등, 인원을 세는 양사.",
+    "formation": "Number + 栋/粒/枚/则/盏 + Noun; Number + 人次",
+    "notes": [
+      "栋은 건물, 粒은 알약처럼 작고 둥근 것, 枚는 동전이나 메달, 则은 짧은 글, 盏은 등을 센다. 人次는 연인원이라, 한 사람이 두 번 오면 둘이다."
+    ],
+    "examples": [
+      {
+        "zh": "院里新盖了两栋楼。",
+        "pinyin": "Yuànli xīn gài le liǎng dòng lóu.",
+        "translation": "마당에 새 건물 두 채가 들어섰다."
+      },
+      {
+        "zh": "这次展览的参观人次超过了三万。",
+        "pinyin": "Zhè cì zhǎnlǎn de cānguān réncì chāoguò le sān wàn.",
+        "translation": "이 전시의 관람 연인원은 3만을 넘었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-005",
+    "no": 5,
+    "standard_no": 429,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "亦",
+    "meaning": "격식의 亦: '또한' 또는 '마찬가지로'.",
+    "formation": "Subject + 亦 + Verb/Adjective",
+    "notes": [
+      "亦는 也의 문어 짝이며 문어 중국어에 속한다. 동사 앞에 온다."
+    ],
+    "examples": [
+      {
+        "zh": "此法简便，亦有效。",
+        "pinyin": "Cǐ fǎ jiǎnbiàn, yì yǒuxiào.",
+        "translation": "이 방법은 간단하고, 효과도 있다."
+      },
+      {
+        "zh": "他亦未能出席。",
+        "pinyin": "Tā yì wèi néng chūxí.",
+        "translation": "그 역시 참석하지 못했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-006",
+    "no": 6,
+    "standard_no": 430,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "顺着",
+    "meaning": "顺着: 길이나 선을 '따라'.",
+    "formation": "顺着 + Path + Verb",
+    "notes": [
+      "顺着는 무언가가 따르는 경로를 표시한다. 길, 강, 금의 줄을 따라감을 뜻한다."
+    ],
+    "examples": [
+      {
+        "zh": "顺着这条河走，就能看见桥。",
+        "pinyin": "Shùnzhe zhè tiáo hé zǒu, jiù néng kànjian qiáo.",
+        "translation": "이 강을 따라 걸으면 다리가 보인다."
+      },
+      {
+        "zh": "雨水顺着墙缝往下淌。",
+        "pinyin": "Yǔshuǐ shùnzhe qiángfèng wǎng xià tǎng.",
+        "translation": "빗물이 벽의 금을 따라 흘러내렸다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-007",
+    "no": 7,
+    "standard_no": 431,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "及",
+    "meaning": "격식의 及: 명사를 잇는 '및'.",
+    "formation": "Noun + 及 + Noun",
+    "notes": [
+      "及는 글에서 명사를 잇는다. 及其는 '및 그' 또는 '및 그들의'이다."
+    ],
+    "examples": [
+      {
+        "zh": "请带上护照及复印件。",
+        "pinyin": "Qǐng dài shàng hùzhào jí fùyìnjiàn.",
+        "translation": "여권과 사본을 가져와 주세요."
+      },
+      {
+        "zh": "校长及其助手到了现场。",
+        "pinyin": "Xiàozhǎng jí qí zhùshǒu dào le xiànchǎng.",
+        "translation": "교장과 그의 조수가 현장에 도착했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-008",
+    "no": 8,
+    "standard_no": 432,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "继而、要不是",
+    "meaning": "继而는 '이어서', 要不是는 '아니었더라면'.",
+    "formation": "Clause, + 继而 + Clause; 要不是 + Clause, + （就）Clause",
+    "notes": [
+      "继而는 이야기를 다음 사건으로 넘긴다. 要不是는 반사실의 원인을 준다. 그것이 없었더라면 결과가 달랐을 것이다."
+    ],
+    "examples": [
+      {
+        "zh": "大风停了，继而下起了雨。",
+        "pinyin": "Dàfēng tíng le, jì'ér xià qǐ le yǔ.",
+        "translation": "바람이 그치고, 이어서 비가 오기 시작했다."
+      },
+      {
+        "zh": "要不是你提醒，我就忘了。",
+        "pinyin": "Yàobúshì nǐ tíxǐng, wǒ jiù wàng le.",
+        "translation": "네가 일깨워 주지 않았더라면 나는 잊어버렸을 것이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-009",
+    "no": 9,
+    "standard_no": 433,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "之",
+    "meaning": "문어 之: 문어의 的, '~의'.",
+    "formation": "Modifier + 之 + Noun; Subject + 之 + Adjective",
+    "notes": [
+      "명사 둘 사이의 之는 문어의 的이다. 주어와 형용사 사이, 难度之大처럼 쓰면 평가를 구로 바꾼다."
+    ],
+    "examples": [
+      {
+        "zh": "此乃百年之计。",
+        "pinyin": "Cǐ nǎi bǎi nián zhī jì.",
+        "translation": "이것은 백 년을 내다본 계획이다."
+      },
+      {
+        "zh": "工程难度之大，超出了预期。",
+        "pinyin": "Gōngchéng nándù zhī dà, chāochū le yùqī.",
+        "translation": "그 사업의 어려움은 예상했던 것을 넘었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-010",
+    "no": 10,
+    "standard_no": 434,
+    "level": "7-9",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "数词+量词+抽象事物",
+    "meaning": "수와 양사가 추상적인 것도 셀 수 있다.",
+    "formation": "Number + Measure + Abstract noun",
+    "notes": [
+      "희망, 의무, 말의 한 차례는 한 번일 때 양사를 취한다. 线은 가느다란 희망, 份는 의무, 番은 말의 한 차례에 맞는다."
+    ],
+    "examples": [
+      {
+        "zh": "他还有一线希望。",
+        "pinyin": "Tā hái yǒu yí xiàn xīwàng.",
+        "translation": "그에게는 아직 한 가닥 희망이 있다."
+      },
+      {
+        "zh": "这番话让大家都安静下来了。",
+        "pinyin": "Zhè fān huà ràng dàjiā dōu ānjìng xiàlái le.",
+        "translation": "그 말 한 번에 모두가 조용해졌다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-011",
+    "no": 11,
+    "standard_no": 435,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "爱A不A",
+    "meaning": "爱A不A: A를 하든 말든 네 마음대로.",
+    "formation": "爱 + A + 不 + A",
+    "notes": [
+      "A는 동사나 형용사이다. 화자는 어느 쪽이든 상관하지 않거나, 마음이 내킬 때만 일어남을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "你爱吃不吃，别浪费粮食。",
+        "pinyin": "Nǐ ài chī bù chī, bié làngfèi liángshi.",
+        "translation": "먹든 말든 네 마음대로지만, 음식은 버리지 마."
+      },
+      {
+        "zh": "这电梯爱停不停，真让人着急。",
+        "pinyin": "Zhè diàntī ài tíng bù tíng, zhēn ràng rén zháojí.",
+        "translation": "이 엘리베이터는 제멋대로 서고 가서 미칠 노릇이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-012",
+    "no": 12,
+    "standard_no": 436,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "半A半B",
+    "meaning": "半A半B: 반은 A 상태, 반은 B 상태.",
+    "formation": "半 + A + 半 + B",
+    "notes": [
+      "A와 B는 대비되는 짝이다. 두 성질이 섞여 있음을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "听到这个消息，他半信半疑。",
+        "pinyin": "Tīngdào zhège xiāoxi, tā bàn xìn bàn yí.",
+        "translation": "그 소식을 듣고 그는 반은 믿고 반은 의심했다."
+      },
+      {
+        "zh": "那件外套半新半旧，仍然很好穿。",
+        "pinyin": "Nà jiàn wàitào bàn xīn bàn jiù, réngrán hěn hǎo chuān.",
+        "translation": "그 외투는 반쯤 새것이고 반쯤 낡은 것이지만 아직 입기 좋다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-013",
+    "no": 13,
+    "standard_no": 437,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "东A西B",
+    "meaning": "东A西B: 여기저기 A하고 B한다.",
+    "formation": "东 + A + 西 + B",
+    "notes": [
+      "东과 西는 실제 동서를 가리키지 않는다. 동작을 펼치며, 서두름이나 어수선함이 따르는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "他在门口东张西望，像是在等人。",
+        "pinyin": "Tā zài ménkǒu dōng zhāng xī wàng, xiàng shì zài děng rén.",
+        "translation": "그는 문간에서 이리저리 살피며 누군가를 기다리는 듯했다."
+      },
+      {
+        "zh": "这些材料是东拼西凑来的。",
+        "pinyin": "Zhèxiē cáiliào shì dōng pīn xī còu lái de.",
+        "translation": "이 자료는 여기저기서 긁어모은 것이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-014",
+    "no": 14,
+    "standard_no": 438,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "非A非B",
+    "meaning": "非A非B: A도 B도 아니다.",
+    "formation": "非 + A + 非 + B",
+    "notes": [
+      "A와 B는 짝이다. 이 말은 둘 다 부정하며, 어느 범주에도 안 맞는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "我们非亲非故，他却帮了大忙。",
+        "pinyin": "Wǒmen fēi qīn fēi gù, tā què bāng le dà máng.",
+        "translation": "우리는 친척도 옛 친구도 아닌데 그가 많이 도와주었다."
+      },
+      {
+        "zh": "这种说法非真非假，很难判断。",
+        "pinyin": "Zhè zhǒng shuōfǎ fēi zhēn fēi jiǎ, hěn nán pànduàn.",
+        "translation": "이 이야기는 분명한 참도 분명한 거짓도 아니라 판단하기 어렵다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-015",
+    "no": 15,
+    "standard_no": 439,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "忽A忽B",
+    "meaning": "忽A忽B: 지금은 A, 지금은 B, 갑자기 바뀐다.",
+    "formation": "忽 + A + 忽 + B",
+    "notes": [
+      "A와 B는 반대되는 상태이다. 한쪽에서 다른 쪽으로 빠르게 흔들림을 강조한다."
+    ],
+    "examples": [
+      {
+        "zh": "春天的天气忽冷忽热。",
+        "pinyin": "Chūntiān de tiānqì hū lěng hū rè.",
+        "translation": "봄 날씨는 추웠다 더웠다 한다."
+      },
+      {
+        "zh": "远处的灯光忽明忽暗。",
+        "pinyin": "Yuǎnchù de dēngguāng hū míng hū àn.",
+        "translation": "멀리 불이 밝았다 어두웠다 깜박였다."
+      }
+    ],
+    "related": [
+      "hsk7-9-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-016",
+    "no": 16,
+    "standard_no": 440,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "连A带B",
+    "meaning": "连A带B: A와 B를 함께, 둘 다 포함.",
+    "formation": "连 + A + 带 + B",
+    "notes": [
+      "A와 B는 하나로 합쳐 세는 두 가지일 수도, 동시에 하는 두 동작일 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "连本带利，他一共还了一万块。",
+        "pinyin": "Lián běn dài lì, tā yígòng huán le yí wàn kuài.",
+        "translation": "원금과 이자를 합쳐 그는 만 위안을 갚았다."
+      },
+      {
+        "zh": "孩子连说带笑地跑了进来。",
+        "pinyin": "Háizi lián shuō dài xiào de pǎo le jìnlái.",
+        "translation": "아이가 웃고 떠들며 뛰어 들어왔다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-017",
+    "no": 17,
+    "standard_no": 441,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "时A时B",
+    "meaning": "时A时B: 때로는 A, 때로는 B.",
+    "formation": "时 + A + 时 + B",
+    "notes": [
+      "A와 B가 시간에 따라 번갈아 온다. 변화는 忽A忽B보다 느리고 더 퍼져 있다."
+    ],
+    "examples": [
+      {
+        "zh": "他的进度时快时慢。",
+        "pinyin": "Tā de jìndù shí kuài shí màn.",
+        "translation": "그의 진도는 빠를 때도 있고 느릴 때도 있다."
+      },
+      {
+        "zh": "雨时大时小，一直下到傍晚。",
+        "pinyin": "Yǔ shí dà shí xiǎo, yìzhí xià dào bàngwǎn.",
+        "translation": "비는 세찼다 약해졌다 하며 저녁까지 내렸다."
+      }
+    ],
+    "related": [
+      "hsk7-9-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-018",
+    "no": 18,
+    "standard_no": 442,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "自A自B",
+    "meaning": "自A自B: A와 B를 스스로, 자기에게 한다.",
+    "formation": "自 + A + 自 + B",
+    "notes": [
+      "두 동사가 스스로 하는 한 벌을 이룬다. 혼잣말을 하거나 일이 자기 길로 가게 둠이 흔하다. 조합 가운데 굳은 말이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "他一个人自言自语，谁也没听。",
+        "pinyin": "Tā yí gè rén zì yán zì yǔ, shéi yě méi tīng.",
+        "translation": "그는 혼자 혼잣말을 했고, 듣는 사람은 없었다."
+      },
+      {
+        "zh": "这件事只能自生自灭了。",
+        "pinyin": "Zhè jiàn shì zhǐ néng zì shēng zì miè le.",
+        "translation": "이 일은 저절로 사그라질 수밖에 없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-019",
+    "no": 19,
+    "standard_no": 443,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "巴不得",
+    "meaning": "巴不得: 몹시 바라다. 할 수 있기만 하면.",
+    "formation": "Subject + 巴不得 + Clause",
+    "notes": [
+      "巴不得는 주어가 뒤의 상황을 몹시 원함을 말한다. 그 상황은 얻기 어려울 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "他巴不得马上出发。",
+        "pinyin": "Tā bābudé mǎshàng chūfā.",
+        "translation": "그는 당장 출발하고 싶어 안달이 나 있다."
+      },
+      {
+        "zh": "我巴不得这场雨早点停。",
+        "pinyin": "Wǒ bābudé zhè chǎng yǔ zǎodiǎn tíng.",
+        "translation": "이 비가 좀 더 일찍 그쳤으면 좋겠다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-020",
+    "no": 20,
+    "standard_no": 444,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "别提了",
+    "meaning": "别提了: 말도 마라. 그만큼 나빴다.",
+    "formation": "别提了",
+    "notes": [
+      "일이 너무 짜증나거나 부끄러워 말할 수 없을 때 한다. 일이 어떻게 됐느냐는 질문에 답하는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "昨天的面试别提了，我一句话都没说上来。",
+        "pinyin": "Zuótiān de miànshì bié tí le, wǒ yí jù huà dōu méi shuō shànglái.",
+        "translation": "어제 면접은 묻지 마. 한 마디도 못 했다."
+      },
+      {
+        "zh": "别提了，钥匙又锁在屋里了。",
+        "pinyin": "Bié tí le, yàoshi yòu suǒ zài wūli le.",
+        "translation": "말도 마. 열쇠가 또 안에 잠겼다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-021",
+    "no": 21,
+    "standard_no": 445,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "除此之外",
+    "meaning": "除此之外: 이것 외에, 그 밖에는.",
+    "formation": "除此之外, + （还/也）Clause",
+    "notes": [
+      "此는 방금 말한 것을 가리킨다. 뒤는 추가이거나, 没有와 함께면 더 이상 없음이다."
+    ],
+    "examples": [
+      {
+        "zh": "他会说法语，除此之外，还会一点德语。",
+        "pinyin": "Tā huì shuō Fǎyǔ, chú cǐ zhī wài, hái huì yìdiǎn Déyǔ.",
+        "translation": "그는 프랑스어를 하고, 그 밖에는 독일어를 조금 한다."
+      },
+      {
+        "zh": "除此之外，我没有别的要求。",
+        "pinyin": "Chú cǐ zhī wài, wǒ méiyǒu bié de yāoqiú.",
+        "translation": "그 밖에는 더 바라는 것이 없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-022",
+    "no": 22,
+    "standard_no": 446,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "归根到底",
+    "meaning": "归根到底: 결국, 밑바닥은.",
+    "formation": "归根到底, + Clause",
+    "notes": [
+      "논의를 뿌리 원인이나 가장 중요한 점으로 묶는다. 归根结底가 가까운 변이이다."
+    ],
+    "examples": [
+      {
+        "zh": "归根到底，还是准备不足。",
+        "pinyin": "Guīgēndàodǐ, háishi zhǔnbèi bùzú.",
+        "translation": "결국 준비가 아직 부족했다."
+      },
+      {
+        "zh": "争论了半天，归根到底是钱的问题。",
+        "pinyin": "Zhēnglùn le bàntiān, guīgēndàodǐ shì qián de wèntí.",
+        "translation": "그들은 오래 다퉜지만, 밑바닥은 돈 문제였다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-023",
+    "no": 23,
+    "standard_no": 447,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "可不是",
+    "meaning": "可不是: 바로 그거다.",
+    "formation": "可不是（吗）",
+    "notes": [
+      "방금 한 말에 강하게 동의한다. 可不是吗가 더 온전한 구어이고, 그 吗는 진짜 질문을 하지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "可不是吗，这条路真难走。",
+        "pinyin": "Kě bú shì ma, zhè tiáo lù zhēn nán zǒu.",
+        "translation": "맞다, 이 길은 정말 힘들다."
+      },
+      {
+        "zh": "他从来没迟到过，可不是。",
+        "pinyin": "Tā cónglái méi chídào guo, kě bú shì.",
+        "translation": "그는 한 번도 늦은 적이 없다. 그건 확실하다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-024",
+    "no": 24,
+    "standard_no": 448,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "没说的",
+    "meaning": "没说的: 흠잡을 데 없다. 말할 나위 없다.",
+    "formation": "没说的",
+    "notes": [
+      "흠잡을 수 없을 만큼 칭찬하거나, 부탁을 망설임 없이 받아들일 수 있다. 어조는 구어이고 단호하다."
+    ],
+    "examples": [
+      {
+        "zh": "她的手艺没说的，谁吃谁夸。",
+        "pinyin": "Tā de shǒuyì méi shuō de, shéi chī shéi kuā.",
+        "translation": "그녀의 솜씨는 흠잡을 데 없어, 맛본 사람마다 칭찬한다."
+      },
+      {
+        "zh": "这点忙没说的，交给我吧。",
+        "pinyin": "Zhè diǎn máng méi shuō de, jiāo gěi wǒ ba.",
+        "translation": "이 정도 도움은 아무것도 아니다. 내게 맡겨라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-025",
+    "no": 25,
+    "standard_no": 449,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "无论如何",
+    "meaning": "无论如何: 무엇이 되든, 아무튼.",
+    "formation": "无论如何 + 都/也 + Clause",
+    "notes": [
+      "모든 조건을 닫는다. 동사 앞의 都나 也가 결과가 모든 경우에 성립함을 표시한다."
+    ],
+    "examples": [
+      {
+        "zh": "无论如何，报告都得今天交。",
+        "pinyin": "Wúlùn rúhé, bàogào dōu děi jīntiān jiāo.",
+        "translation": "무엇이 되든 보고서는 오늘 내야 한다."
+      },
+      {
+        "zh": "你无论如何也要给他打个电话。",
+        "pinyin": "Nǐ wúlùn rúhé yě yào gěi tā dǎ ge diànhuà.",
+        "translation": "무슨 일이 있어도 그에게 전화해야 한다."
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-026",
+    "no": 26,
+    "standard_no": 450,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "由此可见",
+    "meaning": "由此可见: 이로써 알 수 있다.",
+    "formation": "Clause, + 由此可见 + Conclusion",
+    "notes": [
+      "증거 뒤에 와 거기서 끌어낸 결론을 연다. 어조는 글이거나 격식 있는 말이다."
+    ],
+    "examples": [
+      {
+        "zh": "三次试验都失败了，由此可见方案还有问题。",
+        "pinyin": "Sān cì shìyàn dōu shībài le, yóu cǐ kějiàn fāng'àn hái yǒu wèntí.",
+        "translation": "세 번 다 실패했으니, 계획에 아직 문제가 있음이 분명하다."
+      },
+      {
+        "zh": "报名人数翻了一倍，由此可见兴趣很大。",
+        "pinyin": "Bàomíng rénshù fān le yí bèi, yóu cǐ kějiàn xìngqù hěn dà.",
+        "translation": "등록이 두 배가 된 것을 보면 관심이 크다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-027",
+    "no": 27,
+    "standard_no": 451,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知……好",
+    "meaning": "不知……好: 어떻게 하는 것이 최선인지 모른다.",
+    "formation": "不知 + Question phrase + 好",
+    "notes": [
+      "의문 구는 如何是, 怎么办, 说什么 같은 것이다. 패턴 전체가 주어가 어쩔 줄 모름을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "消息来得太突然，他不知如何是好。",
+        "pinyin": "Xiāoxi lái de tài tūrán, tā bù zhī rúhé shì hǎo.",
+        "translation": "소식이 너무 갑작스러워 그는 어찌할 바를 몰랐다."
+      },
+      {
+        "zh": "我不知说什么好，只好笑了笑。",
+        "pinyin": "Wǒ bù zhī shuō shénme hǎo, zhǐhǎo xiào le xiào.",
+        "translation": "무슨 말을 해야 할지 몰라 나는 웃기만 했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-028",
+    "no": 28,
+    "standard_no": 452,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "所谓……就是……",
+    "meaning": "所谓……就是……: 이른바 X는 Y이다.",
+    "formation": "所谓 + Term + 就是 + Definition",
+    "notes": [
+      "이 패턴은 용어를 정의하거나 다시 말한다. 홀로 쓰면 所谓는 비꼬아 '이른바'가 될 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "所谓脱产学习，就是暂时离开工作去学习。",
+        "pinyin": "Suǒwèi tuōchǎn xuéxí, jiùshì zànshí líkāi gōngzuò qù xuéxí.",
+        "translation": "이른바 전업 공부는 공부하려고 한동안 일을 놓는 것이다."
+      },
+      {
+        "zh": "所谓门槛，就是入行最起码的条件。",
+        "pinyin": "Suǒwèi ménkǎn, jiùshì rùháng zuì qǐmǎ de tiáojiàn.",
+        "translation": "이른바 문턱은 그 분야에 들어가기 위한 최소 조건이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-029",
+    "no": 29,
+    "standard_no": 453,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "无非/不过/只不过/只是……而已/罢了",
+    "meaning": "단지 그것뿐, 그 이상 아니다.",
+    "formation": "无非/不过/只不过/只是 + Clause + 而已/罢了",
+    "notes": [
+      "여기서 无非, 不过, 只不过, 只是는 '단지'이고, 而已나 罢了가 말을 닫는다. 이 패턴에서 不过는 '오직'이다."
+    ],
+    "examples": [
+      {
+        "zh": "他无非想讨个说法而已。",
+        "pinyin": "Tā wúfēi xiǎng tǎo ge shuōfǎ éryǐ.",
+        "translation": "그는 설명 하나만 원했을 뿐, 그 이상 아니다."
+      },
+      {
+        "zh": "这不过是一次小测验罢了。",
+        "pinyin": "Zhè búguò shì yí cì xiǎo cèyàn bàle.",
+        "translation": "이것은 짧은 쪽지시험일 뿐이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-030",
+    "no": 30,
+    "standard_no": 454,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "以……为……",
+    "meaning": "以……为……: 한 가지를 다른 것으로 삼는다.",
+    "formation": "以 + A + 为 + B",
+    "notes": [
+      "A는 집어 드는 것이고, B는 그것에 주는 역할이나 기준이다. 为는 wéi로 읽으며 '으로서'이다."
+    ],
+    "examples": [
+      {
+        "zh": "这家医院以病人为中心。",
+        "pinyin": "Zhè jiā yīyuàn yǐ bìngrén wéi zhōngxīn.",
+        "translation": "이 병원은 환자를 중심에 둔다."
+      },
+      {
+        "zh": "讨论以事实为依据。",
+        "pinyin": "Tǎolùn yǐ shìshí wéi yījù.",
+        "translation": "논의는 사실을 근거로 삼는다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-031",
+    "no": 31,
+    "standard_no": 455,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "因……而……",
+    "meaning": "因……而……: 한 가지 때문에 다른 것이 따른다.",
+    "formation": "因 + Cause + 而 + Result",
+    "notes": [
+      "원인은 대개 짧은 구이다. 而가 그 원인을 문어 스타일로 결과에 묶는다."
+    ],
+    "examples": [
+      {
+        "zh": "航班因大雾而延误。",
+        "pinyin": "Hángbān yīn dàwù ér yánwù.",
+        "translation": "짙은 안개 때문에 항공편이 지연되었다."
+      },
+      {
+        "zh": "他因一句玩笑而丢了合同。",
+        "pinyin": "Tā yīn yí jù wánxiào ér diū le hétong.",
+        "translation": "그는 농담 하나 때문에 계약을 잃었다."
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-032",
+    "no": 32,
+    "standard_no": 456,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "宾语的语义类型3： （1）方式宾语（2）工具宾语（3）材料宾语（4）目的宾语",
+    "meaning": "방식, 도구, 재료, 목적을 말하는 목적어.",
+    "formation": "Verb + Manner/Tool/Material/Purpose",
+    "notes": [
+      "목적어는 동사를 어떻게, 무엇으로, 무엇으로 만들어, 무슨 목적으로 하는지를 말한다. 唱美声은 방식, 写毛笔은 도구, 包铁皮는 재료, 跑经费는 목적이다."
+    ],
+    "examples": [
+      {
+        "zh": "她唱美声，同屋唱民歌。",
+        "pinyin": "Tā chàng měishēng, tóngwū chàng mínggē.",
+        "translation": "그녀는 벨칸토로 노래하고, 룸메이트는 민요를 부른다."
+      },
+      {
+        "zh": "这个月她一直在跑经费。",
+        "pinyin": "Zhège yuè tā yìzhí zài pǎo jīngfèi.",
+        "translation": "이번 달 그녀는 내내 자금을 쫓아다녔다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-033",
+    "no": 33,
+    "standard_no": 457,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语3：（1）形容词/动词+得+不行（2）形容词/动词+得+要命/要死",
+    "meaning": "得不行과 得要命, 要死: 극단의 정도.",
+    "formation": "Adjective/Verb + 得 + 不行/要命/要死",
+    "notes": [
+      "셋 다 구어에서 '견딜 수 없이' 또는 '극히'이다. 要死가 가장 강하고 거칠며, 동사는 대개 감정의 동사이다."
+    ],
+    "examples": [
+      {
+        "zh": "今天热得不行，树荫下也满头是汗。",
+        "pinyin": "Jīntiān rè de bùxíng, shùyīn xià yě mǎntóu shì hàn.",
+        "translation": "오늘은 더위를 못 견디겠다. 그늘에서도 땀범벅이다."
+      },
+      {
+        "zh": "他急得要命，钥匙怎么也找不到。",
+        "pinyin": "Tā jí de yàomìng, yàoshi zěnme yě zhǎo bu dào.",
+        "translation": "그는 안달이 나 죽을 지경이었고, 열쇠는 어디에도 없었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-034",
+    "no": 34,
+    "standard_no": 458,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语3：“个”引导的补语",
+    "meaning": "个가 동사 뒤에 생생한 결과나 이어지는 상태를 이끈다.",
+    "formation": "Verb + 个 + Complement",
+    "notes": [
+      "이 个는 명사를 세지 않는다. 明白이나 痛快 같은 결과, 또는 不停 같은 끊이지 않는 상태로 들어간다."
+    ],
+    "examples": [
+      {
+        "zh": "这件事我一定要问个明白。",
+        "pinyin": "Zhè jiàn shì wǒ yídìng yào wèn ge míngbai.",
+        "translation": "나는 이 일의 바닥까지 파헤치기로 했다."
+      },
+      {
+        "zh": "雨下个不停，比赛只好改期。",
+        "pinyin": "Yǔ xià ge bù tíng, bǐsài zhǐhǎo gǎiqī.",
+        "translation": "비가 계속 내려 경기는 미뤄야 했다."
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-035",
+    "no": 35,
+    "standard_no": 459,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句5：表致使 （主语+）把+宾语（施事）+动词+了",
+    "meaning": "사동의 把: 목적어가 동사를 하게 된다.",
+    "formation": "(Subject +) 把 + Agent + Verb + 了",
+    "notes": [
+      "把 뒤의 명사가 동사의 행위자이다. 무언가가 그 동작을 일으켰고, 바라지 않은 결과에 대한 탓의 어조가 따르는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "他一松手，把风筝飞了。",
+        "pinyin": "Tā yì sōng shǒu, bǎ fēngzheng fēi le.",
+        "translation": "그가 손을 놓자 연이 날아갔다."
+      },
+      {
+        "zh": "笼子没关好，把鸽子飞了。",
+        "pinyin": "Lóngzi méi guān hǎo, bǎ gēzi fēi le.",
+        "translation": "새장을 제대로 닫지 않아 비둘기가 달아났다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-036",
+    "no": 36,
+    "standard_no": 460,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句5：（1）被……所……（2）为……所……",
+    "meaning": "격식 피동 被……所……와 为……所…….",
+    "formation": "被/为 + Agent + 所 + Verb",
+    "notes": [
+      "所는 동사 앞에 오며, 동사는 대개 두 음절이다. 为는 wéi로 읽고, 为……所……가 둘 중 더 문어적이다."
+    ],
+    "examples": [
+      {
+        "zh": "该说法已被新的证据所推翻。",
+        "pinyin": "Gāi shuōfǎ yǐ bèi xīn de zhèngjù suǒ tuīfān.",
+        "translation": "그 주장은 새 증거로 이미 뒤집혔다."
+      },
+      {
+        "zh": "此城三面为群山所包围。",
+        "pinyin": "Cǐ chéng sān miàn wéi qúnshān suǒ bāowéi.",
+        "translation": "그 도시는 삼면이 산으로 둘러싸여 있다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-037",
+    "no": 37,
+    "standard_no": 461,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句6：（1）比起……（来） （2）A +形容词+于+ B （3）A +比+名词+还+名词",
+    "meaning": "세 가지 비교: 比起, 형용사 더하기 于, 比 명사 还 명사.",
+    "formation": "比起 + B + （来）; A + Adjective + 于 + B; A + 比 + Noun + 还 + Noun",
+    "notes": [
+      "比起는 기준을 말한다. 형용사 더하기 于는 '보다 더'이고, 比……还 뒤에 명사를 반복하면 누군가가 그 명사 고유의 성질에서 그것을 능가함을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "比起市区来，海边安静多了。",
+        "pinyin": "Bǐ qǐ shìqū lái, hǎibiān ānjìng duō le.",
+        "translation": "도심에 비하면 바닷가는 훨씬 조용하다."
+      },
+      {
+        "zh": "实际费用高于预算。",
+        "pinyin": "Shíjì fèiyòng gāo yú yùsuàn.",
+        "translation": "실제 비용은 예산보다 높다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-038",
+    "no": 38,
+    "standard_no": 462,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "一面……，一面……",
+    "meaning": "一面……一面……: 두 가지를 동시에 한다.",
+    "formation": "一面 + Verb phrase, + 一面 + Verb phrase",
+    "notes": [
+      "두 동작이 함께 진행된다. 一面은 一边보다 조금 더 격식 있고, 양쪽이 주어를 공유한다."
+    ],
+    "examples": [
+      {
+        "zh": "她一面看图纸，一面做记录。",
+        "pinyin": "Tā yí miàn kàn túzhǐ, yí miàn zuò jìlù.",
+        "translation": "그녀는 도면을 보면서 동시에 기록을 했다."
+      },
+      {
+        "zh": "队伍一面前进，一面清点人数。",
+        "pinyin": "Duìwu yí miàn qiánjìn, yí miàn qīngdiǎn rénshù.",
+        "translation": "대열은 인원을 세며 전진했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-039",
+    "no": 39,
+    "standard_no": 463,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "……，此后……",
+    "meaning": "此后: 그 뒤, 그때부터.",
+    "formation": "Clause, + 此后 + Clause",
+    "notes": [
+      "此后는 방금 말한 시간을 돌아보고 그 뒤를 연다. 어조는 문어이다."
+    ],
+    "examples": [
+      {
+        "zh": "桥在三月修好，此后两岸往来方便多了。",
+        "pinyin": "Qiáo zài sān yuè xiū hǎo, cǐhòu liǎng'àn wǎnglái fāngbiàn duō le.",
+        "translation": "다리는 3월에 완공되었고, 그 뒤 양쪽 사이의 왕래가 훨씬 쉬워졌다."
+      },
+      {
+        "zh": "他那年离开家乡，此后再没回去过。",
+        "pinyin": "Tā nà nián líkāi jiāxiāng, cǐhòu zài méi huíqù guo.",
+        "translation": "그는 그해 고향을 떠나 그 뒤로 다시 돌아가지 않았다."
+      }
+    ],
+    "related": [
+      "hsk7-9-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-040",
+    "no": 40,
+    "standard_no": 464,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "起初……，……才……",
+    "meaning": "起初……才……: 처음에는 이것, 나중에서야 저것.",
+    "formation": "起初 + Clause, + （Condition） + 才 + Clause",
+    "notes": [
+      "起初는 앞선 상황을 세운다. 才는 나중 사건이 늦었거나, 무언가가 바뀌고 나서야 왔음을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "起初谁也不信，看见实物才认了。",
+        "pinyin": "Qǐchū shéi yě bú xìn, kànjian shíwù cái rèn le.",
+        "translation": "처음에는 아무도 믿지 않았고, 실물을 보고 나서야 받아들였다."
+      },
+      {
+        "zh": "起初路很顺，进了山才难走。",
+        "pinyin": "Qǐchū lù hěn shùn, jìn le shān cái nán zǒu.",
+        "translation": "처음에는 길이 쉬웠고, 산에 들어가고 나서야 힘들어졌다."
+      }
+    ],
+    "related": [
+      "hsk7-9-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-041",
+    "no": 41,
+    "standard_no": 465,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "别说……，连……也/都……；连……也/都……，别说……；别说……， 即使……也……；即使……也……，别说……",
+    "meaning": "别说: 하물며, 한 경우를 다른 경우 너머에 둔다.",
+    "formation": "别说 + A, + 连 + B + 也/都; or reversed; 别说 may pair with 即使……也",
+    "notes": [
+      "连 쪽이 더 놀라운 경우이고, 어느 쪽이든 앞에 올 수 있다. 即使……也가 连 쪽을 대신할 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "别说外人，连邻居也不知道这件事。",
+        "pinyin": "Bié shuō wàirén, lián línjū yě bù zhīdao zhè jiàn shì.",
+        "translation": "외부인은 말할 것도 없고, 이웃조차 이 일을 모른다."
+      },
+      {
+        "zh": "连平路都走不稳，别说爬山了。",
+        "pinyin": "Lián píng lù dōu zǒu bu wěn, bié shuō pá shān le.",
+        "translation": "그는 평지에서도 휘청거리니, 산을 오르는 것은 더 말할 나위 없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-042",
+    "no": 42,
+    "standard_no": 466,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，况且……",
+    "meaning": "况且: 게다가, 이유를 하나 더.",
+    "formation": "Clause, + 况且 + Clause",
+    "notes": [
+      "况且는 이미 준 이유 위에 이유를 더한다. 何况과 가깝다."
+    ],
+    "examples": [
+      {
+        "zh": "路太远，况且天又黑了，明天再去吧。",
+        "pinyin": "Lù tài yuǎn, kuàngqiě tiān yòu hēi le, míngtiān zài qù ba.",
+        "translation": "길이 너무 멀고, 게다가 어두워졌으니 내일 가자."
+      },
+      {
+        "zh": "他身体不好，况且手头也紧，这趟就别让他出了。",
+        "pinyin": "Tā shēntǐ bù hǎo, kuàngqiě shǒutóu yě jǐn, zhè tàng jiù bié ràng tā chū le.",
+        "translation": "그는 건강도 나쁘고 돈도 부족하니, 이 길에 보내지 마."
+      }
+    ],
+    "related": [
+      "hsk7-9-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-043",
+    "no": 43,
+    "standard_no": 467,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "连……，更不用说……",
+    "meaning": "连……更不用说……: X조차, Y는 말할 것도 없다.",
+    "formation": "连 + A + 都/也 + Verb, + 更不用说 + B",
+    "notes": [
+      "A는 이미 극단의 경우이다. A가 성립하면 B는 더 말할 나위가 없다. 절이 긍정이든 부정이든 같다."
+    ],
+    "examples": [
+      {
+        "zh": "连大字都不认识，更不用说写报告了。",
+        "pinyin": "Lián dà zì dōu bú rènshi, gèng búyòng shuō xiě bàogào le.",
+        "translation": "그는 큰 글자도 모르는데, 보고서를 쓰는 것은 말할 것도 없다."
+      },
+      {
+        "zh": "专家都拿不准，更不用说我们了。",
+        "pinyin": "Zhuānjiā dōu ná bu zhǔn, gèng búyòng shuō wǒmen le.",
+        "translation": "전문가도 확신하지 못하니, 우리는 더 말할 나위 없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-044",
+    "no": 44,
+    "standard_no": 468,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，乃至……",
+    "meaning": "乃至: 나아가, 그것까지 포함하여.",
+    "formation": "Item/Clause + 乃至 + Further item/Clause",
+    "notes": [
+      "乃至는 범위를 한 걸음 더, 더 높은 정도나 더 넓은 경우까지 민다. 문어 중국어에 속한다."
+    ],
+    "examples": [
+      {
+        "zh": "这个习惯影响了工作，乃至整个人的状态。",
+        "pinyin": "Zhège xíguàn yǐngxiǎng le gōngzuò, nǎizhì zhěng gè rén de zhuàngtài.",
+        "translation": "이 습관은 그의 일에, 나아가 그의 전체 상태에까지 영향을 주었다."
+      },
+      {
+        "zh": "全市乃至全省都在讨论这份规定。",
+        "pinyin": "Quán shì nǎizhì quán shěng dōu zài tǎolùn zhè fèn guīdìng.",
+        "translation": "시 전체가, 나아가 성 전체가 이 규정을 이야기하고 있다."
+      }
+    ],
+    "related": [
+      "hsk7-9-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-045",
+    "no": 45,
+    "standard_no": 469,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，且……",
+    "meaning": "且: 그리고 또한, 글에서의 '게다가'.",
+    "formation": "Clause, + 且 + Clause",
+    "notes": [
+      "且는 문어에서 한 점을 더한다. 주어를 반복하지 않으면 양쪽이 주어를 공유한다."
+    ],
+    "examples": [
+      {
+        "zh": "此人文笔简洁，且论点清楚。",
+        "pinyin": "Cǐ rén wénbǐ jiǎnjié, qiě lùndiǎn qīngchu.",
+        "translation": "이 사람의 글은 간결하고, 논지도 분명하다."
+      },
+      {
+        "zh": "他精通业务，且愿意带新人。",
+        "pinyin": "Tā jīngtōng yèwù, qiě yuànyì dài xīnrén.",
+        "translation": "그는 일을 훤히 알고, 신참을 지도할 마음도 있다."
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-046",
+    "no": 46,
+    "standard_no": 470,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，甚至于……",
+    "meaning": "甚至于: 심지어, 그 지경에 이르러.",
+    "formation": "Clause, + 甚至于 + Extreme clause",
+    "notes": [
+      "甚至于는 방금 말한 것을 넘는 극단을 이끈다. 힘은 甚至와 같고, 于가 형태를 조금 더 온전하게 한다."
+    ],
+    "examples": [
+      {
+        "zh": "他忙得没时间吃饭，甚至于连觉也没睡。",
+        "pinyin": "Tā máng de méi shíjiān chīfàn, shènzhìyú lián jiào yě méi shuì.",
+        "translation": "그는 밥 먹을 시간도 없을 만큼 바빴고, 잠조차 자지 않았다."
+      },
+      {
+        "zh": "噪音很大，甚至于隔壁的谈话都能听见。",
+        "pinyin": "Zàoyīn hěn dà, shènzhìyú gébì de tánhuà dōu néng tīngjian.",
+        "translation": "소음이 너무 커서 옆방 이야기까지 들렸다."
+      }
+    ],
+    "related": [
+      "hsk7-9-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-047",
+    "no": 47,
+    "standard_no": 471,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或……，或……",
+    "meaning": "或……或……: 또는, 혹은 누구는 … 누구는 ….",
+    "formation": "或 + A, + 或 + B",
+    "notes": [
+      "글에서 이 짝은 두 대안을 내거나, 무리를 A를 하는 쪽과 B를 하는 쪽으로 가른다. 말에서는 或者를 더 자주 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "代表们或坐或站，会场里很挤。",
+        "pinyin": "Dàibiǎomen huò zuò huò zhàn, huìchǎng lǐ hěn jǐ.",
+        "translation": "대표들은 앉은 사람도 있고 선 사람도 있어 홀이 가득 찼다."
+      },
+      {
+        "zh": "或改期，或换地点，两项里必须选一项。",
+        "pinyin": "Huò gǎiqī, huò huàn dìdiǎn, liǎng xiàng lǐ bìxū xuǎn yí xiàng.",
+        "translation": "날짜를 바꾸거나 장소를 바꾸거나, 둘 중 하나는 골라야 한다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-048",
+    "no": 48,
+    "standard_no": 472,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "宁可/宁愿……，也……",
+    "meaning": "宁可나 宁愿……也……: 그 대가를 치르더라도 차라리.",
+    "formation": "宁可/宁愿 + Choice, + 也 + （不）Verb",
+    "notes": [
+      "첫 절이 받아들인 선택이다. 也不는 다른 선택을 거부하고, 也要는 대가를 치르고도 그래도 함을 말한다. 宁愿이 宁可보다 조금 더 강하다."
+    ],
+    "examples": [
+      {
+        "zh": "我宁可走回去，也不愿在这儿干等。",
+        "pinyin": "Wǒ nìngkě zǒu huíqù, yě bú yuàn zài zhèr gān děng.",
+        "translation": "나는 여기서 할 일 없이 기다리느니 걸어 돌아가겠다."
+      },
+      {
+        "zh": "她宁愿少睡一会儿，也要把稿子改完。",
+        "pinyin": "Tā nìngyuàn shǎo shuì yíhuìr, yě yào bǎ gǎozi gǎi wán.",
+        "translation": "그녀는 잠을 좀 덜 자더라도 초고 수정을 끝내겠다."
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-049",
+    "no": 49,
+    "standard_no": 473,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，不如……",
+    "meaning": "与其……不如……: A하느니 B가 낫다.",
+    "formation": "与其 + Rejected option, + 不如 + Preferred option",
+    "notes": [
+      "与其는 옆으로 두는 선택을 말한다. 不如가 더 나은 선택을 말하며, 그 선택이 둘째 절이다."
+    ],
+    "examples": [
+      {
+        "zh": "与其在家猜，不如亲自去问。",
+        "pinyin": "Yǔqí zài jiā cāi, bùrú qīnzì qù wèn.",
+        "translation": "집에서 짐작하느니 직접 가서 묻는 편이 낫다."
+      },
+      {
+        "zh": "与其买很多便宜工具，不如买一件靠得住的。",
+        "pinyin": "Yǔqí mǎi hěn duō piányi gōngjù, bùrú mǎi yí jiàn kào de zhù de.",
+        "translation": "싼 도구를 많이 사느니 믿을 만한 것 하나를 사는 편이 낫다."
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-050",
+    "no": 50,
+    "standard_no": 474,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，宁可/宁愿……",
+    "meaning": "与其……宁可나 宁愿……: A하느니 B를 고른다.",
+    "formation": "与其 + Rejected option, + 宁可/宁愿 + Chosen option",
+    "notes": [
+      "与其가 여전히 먼저 온다. 둘째 절은 단호한 선호이며, 不如의 조언보다 더 단호하다."
+    ],
+    "examples": [
+      {
+        "zh": "与其勉强签字，宁可把会议推迟。",
+        "pinyin": "Yǔqí miǎnqiǎng qiānzì, nìngkě bǎ huìyì tuīchí.",
+        "translation": "마지못해 서명하느니 그들은 회의를 미루겠다."
+      },
+      {
+        "zh": "与其看他受委屈，她宁愿自己多干一些。",
+        "pinyin": "Yǔqí kàn tā shòu wěiqu, tā nìngyuàn zìjǐ duō gàn yìxiē.",
+        "translation": "그가 당하는 것을 보느니 그녀는 자기가 더 하겠다."
+      }
+    ],
+    "related": [
+      "hsk7-9-048",
+      "hsk7-9-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-051",
+    "no": 51,
+    "standard_no": 475,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，而……（则）……",
+    "meaning": "而（则）: 반면, 글에서의 대조.",
+    "formation": "Clause, + 而 + Subject + （则） + Clause",
+    "notes": [
+      "而는 대조되는 두 절을 잇는다. 则이 있으면 둘째 주어가 다른 쪽임을 표시한다."
+    ],
+    "examples": [
+      {
+        "zh": "邮件他当天就回，而报告则拖到周五。",
+        "pinyin": "Yóujiàn tā dàngtiān jiù huí, ér bàogào zé tuō dào zhōuwǔ.",
+        "translation": "그는 우편은 당일에 답하지만, 보고서는 금요일까지 미룬다."
+      },
+      {
+        "zh": "别人都同意，而他坚持要再查一次。",
+        "pinyin": "Biérén dōu tóngyì, ér tā jiānchí yào zài chá yí cì.",
+        "translation": "다른 사람은 모두 동의했는데, 그는 한 번 더 확인하자고 우겼다."
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-052",
+    "no": 52,
+    "standard_no": 476,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，……倒/反倒……",
+    "meaning": "倒, 反倒: 오히려, 반대로.",
+    "formation": "Clause, + Subject + 倒/反倒 + Verb phrase",
+    "notes": [
+      "倒와 反倒는 기대한 것과 반대되는 결과를 표시한다. 反倒가 둘 중 더 강하다."
+    ],
+    "examples": [
+      {
+        "zh": "他没有生气，反倒先向我道歉。",
+        "pinyin": "Tā méiyǒu shēngqì, fǎndào xiān xiàng wǒ dàoqiàn.",
+        "translation": "그는 화내지 않고, 오히려 먼저 내게 사과했다."
+      },
+      {
+        "zh": "劝了半天，他倒更坚持了。",
+        "pinyin": "Quàn le bàntiān, tā dào gèng jiānchí le.",
+        "translation": "오래 설득했더니 그는 오히려 더 고집을 부렸다."
+      }
+    ],
+    "related": [
+      "hsk7-9-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-053",
+    "no": 53,
+    "standard_no": 477,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/若……，……",
+    "meaning": "倘若, 若: 격식 있는 '만약'.",
+    "formation": "倘若/若 + Condition, + Result",
+    "notes": [
+      "둘 다 가정을 이끈다. 若가 더 짧은 문어형이고, 결과에는 就가 없는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "倘若时间允许，我们再参观一处旧址。",
+        "pinyin": "Tǎngruò shíjiān yǔnxǔ, wǒmen zài cānguān yí chù jiùzhǐ.",
+        "translation": "시간이 되면 유적지를 한 곳 더 보겠다."
+      },
+      {
+        "zh": "若有异议，请于三日内提出。",
+        "pinyin": "Ruò yǒu yìyì, qǐng yú sān rì nèi tíchū.",
+        "translation": "이의가 있으면 사흘 안에 제기해 주기 바란다."
+      }
+    ],
+    "related": [
+      "hsk7-9-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-054",
+    "no": 54,
+    "standard_no": 478,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/假设/假使/若……，就/那（么）……",
+    "meaning": "만약의 말이 就나 那么와 짝을 이룬다.",
+    "formation": "倘若/假设/假使/若 + Condition, + 就/那（么） + Result",
+    "notes": [
+      "就나 那么가 결과를 가정에 묶는다. 假设와 假使는 '가정하면'이고, 假使가 둘 중 더 문어적이다."
+    ],
+    "examples": [
+      {
+        "zh": "假使明天停水，那就改到后天施工。",
+        "pinyin": "Jiǎshǐ míngtiān tíng shuǐ, nà jiù gǎi dào hòutiān shīgōng.",
+        "translation": "내일 물이 끊기면 일을 모레로 옮겨라."
+      },
+      {
+        "zh": "若人数不够，就取消这场说明会。",
+        "pinyin": "Ruò rénshù bú gòu, jiù qǔxiāo zhè chǎng shuōmínghuì.",
+        "translation": "사람이 부족하면 이 설명회는 취소한다."
+      }
+    ],
+    "related": [
+      "hsk7-9-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-055",
+    "no": 55,
+    "standard_no": 479,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "幸亏……，要不然/不然/要不/否则……",
+    "meaning": "幸亏……要不然……: 다행히, 아니었으면.",
+    "formation": "幸亏 + Fortunate fact, + 要不然/不然/要不/否则 + Avoided result",
+    "notes": [
+      "幸亏는 운 좋은 점을 표시한다. 둘째 접속사는 그것이 없었더라면 무엇이 잘못되었을지를 말한다. 否则가 넷 중 가장 격식 있고, 要不는 구어이다."
+    ],
+    "examples": [
+      {
+        "zh": "幸亏带了地图，要不然早就走错巷子了。",
+        "pinyin": "Xìngkuī dài le dìtú, yàobùrán zǎo jiù zǒu cuò xiàngzi le.",
+        "translation": "다행히 지도가 있었다. 없었더라면 우리는 진작 길을 잘못 들었을 것이다."
+      },
+      {
+        "zh": "幸亏备份还在，否则这份记录就找不回来了。",
+        "pinyin": "Xìngkuī bèifèn hái zài, fǒuzé zhè fèn jìlù jiù zhǎo bu huílái le.",
+        "translation": "다행히 백업이 아직 있다. 없었더라면 이 기록은 복구할 수 없었을 것이다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-056",
+    "no": 56,
+    "standard_no": 480,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "别管……，都……",
+    "meaning": "别管……都……: 무엇이든 상관없고, 그래도.",
+    "formation": "别管 + Question phrase/Condition, + 都 + Result",
+    "notes": [
+      "别管는 모든 대안을 옆으로 둔다. 都는 결과가 바뀌지 않음을 말한다. 어조는 구어이고 단호하다."
+    ],
+    "examples": [
+      {
+        "zh": "别管是谁介绍的，都要按规矩办。",
+        "pinyin": "Bié guǎn shì shéi jièshào de, dōu yào àn guījǔ bàn.",
+        "translation": "누가 소개했든 규칙은 지켜야 한다."
+      },
+      {
+        "zh": "别管多晚，到了都给我打个电话。",
+        "pinyin": "Bié guǎn duō wǎn, dào le dōu gěi wǒ dǎ ge diànhuà.",
+        "translation": "아무리 늦어도 도착하면 전화해."
+      }
+    ],
+    "related": [
+      "hsk7-9-057",
+      "hsk7-9-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-057",
+    "no": 57,
+    "standard_no": 481,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "任……，也……",
+    "meaning": "任……也……: 아무리, 극단을 다 주어도.",
+    "formation": "任 + Clause with a question word, + 也 + Result",
+    "notes": [
+      "任은 첫 절에 모든 극단을 허용하고도 효과를 부정한다. 怎么나 多么 같은 의문사가 흔하고, 어조는 不管보다 더 단호하다."
+    ],
+    "examples": [
+      {
+        "zh": "任你怎么解释，他也听不进去。",
+        "pinyin": "Rèn nǐ zěnme jiěshì, tā yě tīng bu jìnqù.",
+        "translation": "아무리 설명해도 그는 알아듣지 않는다."
+      },
+      {
+        "zh": "任困难多大，计划也不能停。",
+        "pinyin": "Rèn kùnnan duō dà, jìhuà yě bù néng tíng.",
+        "translation": "어려움이 아무리 커도 계획은 멈출 수 없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-058",
+    "no": 58,
+    "standard_no": 482,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（因）……，故……",
+    "meaning": "故: 그러므로, 격식 있는 글에서.",
+    "formation": "（因 + Cause,）+ 故 + Result",
+    "notes": [
+      "故는 방금 준 원인에서 결론을 연다. 因은 빼는 일이 많다. 이 짝은 고지와 격식 있는 산문에 속한다."
+    ],
+    "examples": [
+      {
+        "zh": "材料未齐，故本日不受理。",
+        "pinyin": "Cáiliào wèi qí, gù běnrì bú shòulǐ.",
+        "translation": "서류가 갖춰지지 않았다. 그러므로 오늘은 아무것도 받지 않는다."
+      },
+      {
+        "zh": "因路面积水，故班车改道行驶。",
+        "pinyin": "Yīn lùmiàn jīshuǐ, gù bānchē gǎidào xíngshǐ.",
+        "translation": "길에 물이 고여 셔틀은 다른 길로 간다."
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-059",
+    "no": 59,
+    "standard_no": 483,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "鉴于……，……",
+    "meaning": "鉴于: ~을 고려하여, ~인 만큼.",
+    "formation": "鉴于 + Fact, + Decision/Result",
+    "notes": [
+      "鉴于는 사실을 결정의 근거로 든다. 격식 있고, 결과는 취하는 조치인 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "鉴于连日大风，渡轮暂停。",
+        "pinyin": "Jiànyú liánrì dàfēng, dùlún zàntíng.",
+        "translation": "연일 강풍을 고려하여 페리 운항을 중단한다."
+      },
+      {
+        "zh": "鉴于他初次担任此职，会上安排了助手。",
+        "pinyin": "Jiànyú tā chūcì dānrèn cǐ zhí, huì shàng ānpái le zhùshǒu.",
+        "translation": "그가 이 자리에 처음 오는 만큼, 회의에 조수를 배정했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-060",
+    "no": 60,
+    "standard_no": 484,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（由于）……，以致……",
+    "meaning": "以致: 그 결과, 대개 나쁜 결과.",
+    "formation": "（由于） + Cause, + 以致 + Result",
+    "notes": [
+      "以致는 불행하거나 의도하지 않은 것으로 보는 결과를 이끈다. 由于가 원인을 말할 수도, 원인이 그냥 앞에 설 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "由于双方各不相让，以致谈判中断。",
+        "pinyin": "Yóuyú shuāngfāng gè bù xiāng ràng, yǐzhì tánpàn zhōngduàn.",
+        "translation": "어느 쪽도 양보하지 않아 회담이 끊어졌다."
+      },
+      {
+        "zh": "他连续熬夜，以致白天无法集中精神。",
+        "pinyin": "Tā liánxù áoyè, yǐzhì báitiān wúfǎ jízhōng jīngshén.",
+        "translation": "그는 밤마다 새워 낮에는 집중할 수 없었다."
+      }
+    ],
+    "related": [
+      "hsk7-9-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-061",
+    "no": 61,
+    "standard_no": 485,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，以至于……",
+    "meaning": "以至于: 그 지경에 이르러.",
+    "formation": "Clause, + 以至于 + Extreme result",
+    "notes": [
+      "以至于는 정도를 강조한다. 일이 너무 나가 그 결과가 생겼다. 以致는 더 평범한 '그 결과'이다."
+    ],
+    "examples": [
+      {
+        "zh": "双方争执得很厉害，以至于主持人无法收场。",
+        "pinyin": "Shuāngfāng zhēngzhí de hěn lìhai, yǐzhìyú zhǔchírén wúfǎ shōuchǎng.",
+        "translation": "양쪽이 너무 세게 다퉈 의장이 회의를 끝낼 수 없었다."
+      },
+      {
+        "zh": "他把日期记错了，以至于白跑了一趟。",
+        "pinyin": "Tā bǎ rìqī jì cuò le, yǐzhìyú bái pǎo le yí tàng.",
+        "translation": "그는 날짜를 잘못 기억해 헛걸음을 할 지경이었다."
+      }
+    ],
+    "related": [
+      "hsk7-9-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-062",
+    "no": 62,
+    "standard_no": 486,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "之所以……，是因为/是由于……",
+    "meaning": "之所以……是因为……: 그 이유는 …이기 때문이다.",
+    "formation": "之所以 + Result, + 是因为/是由于 + Cause",
+    "notes": [
+      "결과를 먼저 말하고 원인을 나중에 말한다. 是由于가 是因为의 더 격식 있는 짝이다."
+    ],
+    "examples": [
+      {
+        "zh": "这条路之所以封了，是因为桥面正在加固。",
+        "pinyin": "Zhè tiáo lù zhīsuǒyǐ fēng le, shì yīnwèi qiáomiàn zhèngzài jiāgù.",
+        "translation": "이 길이 막힌 것은 교량 상판을 보강하기 때문이다."
+      },
+      {
+        "zh": "他之所以改行，是由于原来的专业招不到人。",
+        "pinyin": "Tā zhīsuǒyǐ gǎiháng, shì yóuyú yuánlái de zhuānyè zhāo bu dào rén.",
+        "translation": "그가 분야를 바꾼 것은 옛 전공이 사람을 뽑지 못했기 때문이다."
+      }
+    ],
+    "related": [
+      "hsk7-9-058",
+      "hsk7-9-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-063",
+    "no": 63,
+    "standard_no": 487,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "固然……，也……",
+    "meaning": "固然……也……: A는 인정하고, B도 그렇다.",
+    "formation": "固然 + Clause, + 也 + Clause",
+    "notes": [
+      "固然은 첫 점을 인정한다. 也가 그래도 성립하는 다른 점을 더해, 두 진실이 나란히 선다."
+    ],
+    "examples": [
+      {
+        "zh": "经验固然重要，方法也对。",
+        "pinyin": "Jīngyàn gùrán zhòngyào, fāngfǎ yě duì.",
+        "translation": "경험도 물론 중요하고, 방법도 중요하다."
+      },
+      {
+        "zh": "价格固然低，质量也得过得去。",
+        "pinyin": "Jiàgé gùrán dī, zhìliàng yě děi guò de qù.",
+        "translation": "값은 물론 싸고, 품질도 받아들일 만해야 한다."
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-064",
+    "no": 64,
+    "standard_no": 488,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "……固然……，但是/可是/不过……",
+    "meaning": "固然……但是……: 인정한다. 그래도.",
+    "formation": "Subject + 固然 + Clause, + 但是/可是/不过 + Clause",
+    "notes": [
+      "固然은 한 점을 양보하고, 但是, 可是, 不过가 그것에 맞선다. 무게는 둘째 절에 있고, 不过가 가장 순한 전환이다."
+    ],
+    "examples": [
+      {
+        "zh": "方案固然周密，但是费用超出了限度。",
+        "pinyin": "Fāng'àn gùrán zhōumì, dànshì fèiyòng chāochū le xiàndù.",
+        "translation": "계획은 물론 꼼꼼하지만, 비용은 한도를 넘었다."
+      },
+      {
+        "zh": "他能力固然强，不过脾气太急。",
+        "pinyin": "Tā nénglì gùrán qiáng, búguò píqi tài jí.",
+        "translation": "그의 능력은 분명하지만, 성질이 너무 급하다."
+      }
+    ],
+    "related": [
+      "hsk7-9-063",
+      "hsk7-9-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-065",
+    "no": 65,
+    "standard_no": 489,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "即便……，也……",
+    "meaning": "即便……也……: 설령, 그렇게 주어도.",
+    "formation": "即便 + Condition, + 也 + Result",
+    "notes": [
+      "即便은 사실이든 가정이든 극단의 조건을 인정한다. 也는 결과가 바뀌지 않음을 말한다. 어조는 即使보다 조금 더 문어적이다."
+    ],
+    "examples": [
+      {
+        "zh": "即便今晚加班，也赶不上明天的船期。",
+        "pinyin": "Jíbiàn jīnwǎn jiābān, yě gǎn bu shàng míngtiān de chuánqī.",
+        "translation": "오늘 밤 늦게까지 일해도 내일 출항에는 댈 수 없다."
+      },
+      {
+        "zh": "即便数据齐全，也不能立刻下结论。",
+        "pinyin": "Jíbiàn shùjù qíquán, yě bù néng lìkè xià jiélùn.",
+        "translation": "자료가 갖춰져도 당장 결론을 내릴 수는 없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-066",
+    "no": 66,
+    "standard_no": 490,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "虽说……，但是/可是/不过……",
+    "meaning": "虽说……但是……: 비록, 구어의 어조.",
+    "formation": "虽说 + Concession, + 但是/可是/不过 + Turn",
+    "notes": [
+      "虽说은 구어 쪽의 '비록'이다. 둘째 접속사가 대조를 분명히 하고, 不过가 그것을 누그러뜨린다."
+    ],
+    "examples": [
+      {
+        "zh": "虽说路远，可是每天都有直达车。",
+        "pinyin": "Suīshuō lù yuǎn, kěshì měi tiān dōu yǒu zhídá chē.",
+        "translation": "길은 멀지만 직행 버스가 매일 있다."
+      },
+      {
+        "zh": "虽说他答应了，不过还没有签字。",
+        "pinyin": "Suīshuō tā dāying le, búguò hái méiyǒu qiānzì.",
+        "translation": "그는 동의했지만 아직 서명하지 않았다."
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-067",
+    "no": 67,
+    "standard_no": 491,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "纵然……，也……",
+    "meaning": "纵然……也……: 설령, 가정하더라도.",
+    "formation": "纵然 + Extreme condition, + 也 + Unchanged result",
+    "notes": [
+      "纵然은 문어이고 강하다. 조건을 극단에서, 아직 사실이 아닌 경우까지 인정하고, 也가 결과를 그대로 둔다."
+    ],
+    "examples": [
+      {
+        "zh": "纵然再添一倍人手，也完不成这个期限。",
+        "pinyin": "Zòngrán zài tiān yí bèi rénshǒu, yě wán bu chéng zhège qīxiàn.",
+        "translation": "인력을 다시 두 배로 해도 이 마감은 맞출 수 없다."
+      },
+      {
+        "zh": "纵然有人反对，程序也得走完。",
+        "pinyin": "Zòngrán yǒu rén fǎnduì, chéngxù yě děi zǒu wán.",
+        "translation": "누가 반대해도 절차는 밟아야 한다."
+      }
+    ],
+    "related": [
+      "hsk7-9-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-068",
+    "no": 68,
+    "standard_no": 492,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以……",
+    "meaning": "以: 하도록, 글에서의 '하기 위해'.",
+    "formation": "Clause, + 以 + Purpose",
+    "notes": [
+      "이 以는 앞 동작의 목적을 이끈다. 목적은 동사구이고, 어조는 격식 있다."
+    ],
+    "examples": [
+      {
+        "zh": "会期提前，以避开假期。",
+        "pinyin": "Huìqī tíqián, yǐ bìkāi jiàqī.",
+        "translation": "휴일을 피하려고 회의 날짜를 앞당겼다."
+      },
+      {
+        "zh": "细节另附说明，以供各位核对。",
+        "pinyin": "Xìjié lìng fù shuōmíng, yǐ gōng gèwèi héduì.",
+        "translation": "모두가 확인할 수 있도록 세부는 따로 첨부한다."
+      }
+    ],
+    "related": [
+      "hsk7-9-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-069",
+    "no": 69,
+    "standard_no": 493,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以免/免得……",
+    "meaning": "以免, 免得: ~하지 않도록.",
+    "formation": "Clause, + 以免/免得 + Unwanted result",
+    "notes": [
+      "둘 다 화자가 막고 싶은 것을 이끈다. 以免이 더 문어적이고, 免得는 구어이다. 그 앞의 절이 대비이다."
+    ],
+    "examples": [
+      {
+        "zh": "出发前再确认一次地址，以免走错。",
+        "pinyin": "Chūfā qián zài quèrèn yí cì dìzhǐ, yǐmiǎn zǒu cuò.",
+        "translation": "길을 잘못 들지 않도록 출발 전에 주소를 한 번 더 확인해라."
+      },
+      {
+        "zh": "把窗户关上，免得雨打进来。",
+        "pinyin": "Bǎ chuānghu guān shàng, miǎnde yǔ dǎ jìnlái.",
+        "translation": "비가 들이치지 않게 창문을 닫아라."
+      }
+    ],
+    "related": [
+      "hsk7-9-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-070",
+    "no": 70,
+    "standard_no": 494,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "解说复句",
+    "pattern": "……，也就是说……",
+    "meaning": "也就是说: 즉, 달리 말하면.",
+    "formation": "Statement, + 也就是说 + Restatement",
+    "notes": [
+      "둘째 절이 첫째를 더 쉬운 말로 다시 말하거나, 그것이 어디에 이르는지를 말한다. 새 사실을 더하지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "合同月底到期，也就是说只剩两周了。",
+        "pinyin": "Hétong yuèdǐ dàoqī, yě jiùshì shuō zhǐ shèng liǎng zhōu le.",
+        "translation": "계약은 월말에 끝나니, 즉 2주밖에 남지 않았다."
+      },
+      {
+        "zh": "他没有表决权，也就是说结果跟他的意见无关。",
+        "pinyin": "Tā méiyǒu biǎojué quán, yě jiùshì shuō jiéguǒ gēn tā de yìjiàn wúguān.",
+        "translation": "그에게는 표가 없다. 즉 결과는 그의 의견과 상관없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-071",
+    "no": 71,
+    "standard_no": 495,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "（要+）动词+就+动词+个+补语",
+    "meaning": "할 거면 그 정도까지 하라.",
+    "formation": "（要 +）Verb + 就 + Verb + 个 + Complement",
+    "notes": [
+      "동사를 두 번 말한다. 就가 결정을 전면적인 결과에 묶고, 个가 그 결과를 이끈다. 어조는 단호하다."
+    ],
+    "examples": [
+      {
+        "zh": "要玩就玩个痛快，别总看表。",
+        "pinyin": "Yào wán jiù wán ge tòngkuai, bié zǒng kàn biǎo.",
+        "translation": "놀 거면 제대로 놀아라. 시계 그만 봐."
+      },
+      {
+        "zh": "问就问个清楚，含含糊糊没用。",
+        "pinyin": "Wèn jiù wèn ge qīngchu, hánhanhūhu méi yòng.",
+        "translation": "물을 거면 분명히 알아라. 흐리게 해서는 소용없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-072",
+      "hsk7-9-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-072",
+    "no": 72,
+    "standard_no": 496,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "动词（+宾语1）+就+动词（+宾语1），别……",
+    "meaning": "할 거면 하라. 망설이거나 되돌리지 마라.",
+    "formation": "Verb （+ Object） + 就 + Verb （+ same Object）, + 别 + Verb",
+    "notes": [
+      "반복되는 동사가 내려진 결정이다. 别이 받아들이지 않을 것, 대개 미룸이나 어중간함을 이끈다. 목적어가 있으면 그것도 반복한다."
+    ],
+    "examples": [
+      {
+        "zh": "去就去，别临时改主意。",
+        "pinyin": "Qù jiù qù, bié línshí gǎi zhǔyi.",
+        "translation": "갈 거면 가라. 막판에 마음을 바꾸지 마."
+      },
+      {
+        "zh": "吃饭就吃饭，别看手机。",
+        "pinyin": "Chī fàn jiù chī fàn, bié kàn shǒujī.",
+        "translation": "먹을 거면 먹어라. 전화기를 보지 마."
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-073",
+    "no": 73,
+    "standard_no": 497,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "多重复句",
+    "pattern": "三重或三重以上的复句",
+    "meaning": "세 층 이상의 복문.",
+    "formation": "Clause + Connector + Clause + Connector + Clause （+ further clauses）",
+    "notes": [
+      "각 접속사가 양보, 조건, 결과 같은 관계 하나를 표시한다. 관계는 안에 겹칠 수도, 사슬처럼 이어질 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "虽然经费少了，但是如果压缩开支，就不但能办成，而且不必推迟。",
+        "pinyin": "Suīrán jīngfèi shǎo le, dànshì rúguǒ yāsuō kāizhī, jiù búdàn néng bàn chéng, érqiě búbì tuīchí.",
+        "translation": "자금은 부족하지만, 지출을 줄이면 끝낼 수 있을 뿐 아니라 미룰 필요도 없다."
+      },
+      {
+        "zh": "既然合同已经签了，那么除非对方违约，否则就算我们后悔，也不能单方面停止。",
+        "pinyin": "Jìrán hétong yǐjīng qiān le, nàme chúfēi duìfāng wéiyuē, fǒuzé jiùsuàn wǒmen hòuhuǐ, yě bù néng dānfāngmiàn tíngzhǐ.",
+        "translation": "계약은 이미 서명되었으니, 상대가 깨지 않는 한 우리가 후회해도 혼자 멈출 수는 없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-074",
+    "no": 74,
+    "standard_no": 498,
+    "level": "7-9",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用反问句表示强调 反问句3：何必/何苦……呢？",
+    "meaning": "何必나 何苦……呢: 무엇 하러. 그럴 필요 없다.",
+    "formation": "何必/何苦 + Verb phrase + 呢",
+    "notes": [
+      "질문은 수사이며 한 점을 민다. 그 동작은 필요 없다. 何必는 필요 없음을, 何苦는 그 고생을 할 가치가 없음을 더한다."
+    ],
+    "examples": [
+      {
+        "zh": "事情已经定了，何必再争呢？",
+        "pinyin": "Shìqing yǐjīng dìng le, hébì zài zhēng ne?",
+        "translation": "일은 이미 정해졌는데, 더 다퉈 무엇 하니?"
+      },
+      {
+        "zh": "为这点小误会何苦生气呢？",
+        "pinyin": "Wèi zhè diǎn xiǎo wùhuì hékǔ shēngqì ne?",
+        "translation": "그 작은 오해에 무엇 하러 상심하니?"
+      }
+    ],
+    "related": [
+      "hsk7-9-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-075",
+    "no": 75,
+    "standard_no": 499,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "（不过/但/可是）话又说回来，……",
+    "meaning": "话又说回来: '그런데 다시 말하면', 다른 쪽으로 돌아선다.",
+    "formation": "（不过/但/可是）话又说回来，Clause",
+    "notes": [
+      "불평이나 양보 뒤에 균형을 잡는 점을 가져온다. 앞에 不过, 但, 可是가 올 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "不过话又说回来，价钱也不算高。",
+        "pinyin": "Búguò huà yòu shuō huílái, jiàqián yě bú suàn gāo.",
+        "translation": "그런데 다시 말하면, 값이 높지는 않다."
+      }
+    ],
+    "related": [
+      "hsk7-9-082"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-076",
+    "no": 76,
+    "standard_no": 500,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X（也）不是，不X也不是",
+    "meaning": "X를 하자니 그렇고, 안 하자니 또 그렇다.",
+    "formation": "X（也）不是，不X也不是",
+    "notes": [
+      "X는 동사이다. 화자는 막혀 있다. 어느 선택이든 실수처럼 보인다."
+    ],
+    "examples": [
+      {
+        "zh": "请客也不是，不请也不是。",
+        "pinyin": "Qǐngkè yě bú shì, bù qǐng yě bú shì.",
+        "translation": "초대하자니 그렇고, 안 하자니 또 그렇다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-077",
+    "no": 77,
+    "standard_no": 501,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也好/也罢，Y也好/也罢",
+    "meaning": "X든 Y든 결과는 같다.",
+    "formation": "X也好/也罢，Y也好/也罢，Clause",
+    "notes": [
+      "늘어놓은 항목이 뒤를 바꾸지 않는다. 也好는 더 가볍고, 也罢는 체념에 더 가깝다."
+    ],
+    "examples": [
+      {
+        "zh": "茶也好，咖啡也好，他都喝。",
+        "pinyin": "Chá yě hǎo, kāfēi yě hǎo, tā dōu hē.",
+        "translation": "차든 커피든 그는 어느 쪽이든 마신다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-078",
+    "no": 78,
+    "standard_no": 502,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X了又Y，Y了又X",
+    "meaning": "X와 Y가 자꾸 자리를 바꾼다.",
+    "formation": "X了又Y，Y了又X",
+    "notes": [
+      "X와 Y는 동사이다. 짝이 자리를 잡지 않고 왔다 갔다 한다."
+    ],
+    "examples": [
+      {
+        "zh": "他把画挂了又摘，摘了又挂。",
+        "pinyin": "Tā bǎ huà guà le yòu zhāi, zhāi le yòu guà.",
+        "translation": "그는 그림을 걸었다가 내렸다가 다시 걸었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-079",
+    "no": 79,
+    "standard_no": 503,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也X不……，Y也Y不……",
+    "meaning": "X를 해 봐도 안 되고, Y를 해 봐도 안 된다.",
+    "formation": "X也X不……，Y也Y不……",
+    "notes": [
+      "각 동사를 반복하고, 不이 닿지 못하는 결과를 이끈다."
+    ],
+    "examples": [
+      {
+        "zh": "这封信改也改不完，扔也扔不掉。",
+        "pinyin": "Zhè fēng xìn gǎi yě gǎi bù wán, rēng yě rēng bú diào.",
+        "translation": "편지는 써도 끝이 안 나고, 버리지도 못한다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-080",
+    "no": 80,
+    "standard_no": 504,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "别提（有）多X了",
+    "meaning": "别提多X了: 얼마나 X한지 말로 다 못 한다.",
+    "formation": "别提（有）多 + Adjective + 了",
+    "notes": [
+      "정도가 묘사를 넘는다. 홀로 쓰는 别提了는 별개 항목이며 화제를 옆으로 민다."
+    ],
+    "examples": [
+      {
+        "zh": "今天的队列别提有多长了。",
+        "pinyin": "Jīntiān de duìliè bié tí yǒu duō cháng le.",
+        "translation": "오늘 줄이 얼마나 길었는지 묻지도 마."
+      }
+    ],
+    "related": [
+      "hsk7-9-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-081",
+    "no": 81,
+    "standard_no": 505,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知X的",
+    "meaning": "不知X的: 원인을 알 수 없고, 결과가 따른다.",
+    "formation": "不知 + Question phrase + 的",
+    "notes": [
+      "X는 怎么나 吃了什么 같은 의문사 구이다. 화자는 원인을 대지 못한다."
+    ],
+    "examples": [
+      {
+        "zh": "不知怎么的，他说着说着就哭了。",
+        "pinyin": "Bù zhī zěnme de, tā shuō zhe shuō zhe jiù kū le.",
+        "translation": "어찌 된 영문인지, 그는 이야기하다 울기 시작했다."
+      },
+      {
+        "zh": "不知吃了什么的，肚子一直不舒服。",
+        "pinyin": "Bù zhī chī le shénme de, dùzi yìzhí bù shūfu.",
+        "translation": "뭘 먹었는지 모르겠는데, 그 뒤로 속이 안 좋다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-082",
+    "no": 82,
+    "standard_no": 506,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "话（说）是这么说，不过/可/可是……",
+    "meaning": "话是这么说: 말은 옳지만, 여기 반론이 있다.",
+    "formation": "话（说）是这么说，不过/可/可是……",
+    "notes": [
+      "앞쪽이 한 말을 인정한다. 不过, 可, 可是가 왜 그것으로 일이 끝나지 않는지로 돌아선다."
+    ],
+    "examples": [
+      {
+        "zh": "话是这么说，可是三天里做不完。",
+        "pinyin": "Huà shì zhème shuō, kěshì sān tiān lǐ zuò bù wán.",
+        "translation": "말은 쉽지만, 사흘 안에는 끝낼 수 없다."
+      }
+    ],
+    "related": [
+      "hsk7-9-075"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-083",
+    "no": 83,
+    "standard_no": 507,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看/瞧你那（X）样",
+    "meaning": "看你那样, 瞧你那样: '꼴 좀 봐', 놀리거나 나무란다.",
+    "formation": "看/瞧你那（X）样",
+    "notes": [
+      "누군가의 모습이나 행동을 가리킨다. X가 그 모습을 말할 수 있다. 高兴样처럼."
+    ],
+    "examples": [
+      {
+        "zh": "瞧你那样，外套都穿反了。",
+        "pinyin": "Qiáo nǐ nà yàng, wàitào dōu chuān fǎn le.",
+        "translation": "꼴 좀 봐. 외투를 뒤집어 입었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-084",
+    "no": 84,
+    "standard_no": 508,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看在X的面子上",
+    "meaning": "看在X的面子上: X의 체면을 보아 한다.",
+    "formation": "看在 + Person/Tie + 的面子上",
+    "notes": [
+      "호의는 그 사람이나 그 관계에 기대며, 부탁이 타당해서가 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "看在邻居的面子上，我把车往里挪了挪。",
+        "pinyin": "Kàn zài línjū de miànzi shàng, wǒ bǎ chē wǎng lǐ nuó le nuó.",
+        "translation": "이웃 체면을 보아 차를 조금 안으로 옮겼다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-085",
+    "no": 85,
+    "standard_no": 509,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "哪有X这么Y的/有X这样Y的吗",
+    "meaning": "누가 X를 그렇게 Y하게 하느냐. 항의.",
+    "formation": "哪有X这么Y的; 有X这样Y的吗",
+    "notes": [
+      "둘 다 수사의문이다. 그 행동을 부당하거나 지나치다고 물리친다."
+    ],
+    "examples": [
+      {
+        "zh": "哪有报告这么交的？",
+        "pinyin": "Nǎ yǒu bàogào zhème jiāo de?",
+        "translation": "보고서를 이렇게 내는 사람이 어디 있니?"
+      },
+      {
+        "zh": "有你这样借书的吗？",
+        "pinyin": "Yǒu nǐ zhèyàng jiè shū de ma?",
+        "translation": "책을 그렇게 빌리니?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-086",
+    "no": 86,
+    "standard_no": 510,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "什么X的Y的",
+    "meaning": "什么X的Y的: X, Y 따위를 옆으로 민다.",
+    "formation": "什么 + X + 的 + Y + 的",
+    "notes": [
+      "X와 Y는 화자가 끝까지 늘어놓지 않을 부류의 예이다."
+    ],
+    "examples": [
+      {
+        "zh": "什么家具的电器的，先别搬。",
+        "pinyin": "Shénme jiājù de diànqì de, xiān bié bān.",
+        "translation": "가구, 가전 같은 것은 일단 놔 둬."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-087",
+    "no": 87,
+    "standard_no": 511,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "说到/想到哪儿去了",
+    "meaning": "想到哪儿去了, 说到哪儿去了: 이야기가 엉뚱한 데로 갔다.",
+    "formation": "想到/说到哪儿去了",
+    "notes": [
+      "想到哪儿去了는 짐작이 너무 멀리 갔음을, 说到哪儿去了는 이야기가 요점을 벗어났음을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "我说的是明天的会，你想到哪儿去了？",
+        "pinyin": "Wǒ shuō de shì míngtiān de huì, nǐ xiǎng dào nǎr qù le?",
+        "translation": "나는 내일 회의 이야기를 했다. 생각은 어디로 갔니?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-088",
+    "no": 88,
+    "standard_no": 512,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "无所谓X不X",
+    "meaning": "无所谓X不X: X든 아니든 상관없다.",
+    "formation": "无所谓 + Verb + 不 + Verb",
+    "notes": [
+      "X不X가 거부되는 선택이다. 无所谓 자체가 이미 그 차이가 셈에 들지 않음을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "我无所谓坐不坐火车。",
+        "pinyin": "Wǒ wúsuǒwèi zuò bu zuò huǒchē.",
+        "translation": "기차로 가든 말든 나는 상관없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-089",
+    "no": 89,
+    "standard_no": 513,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要X有/没X，要Y有/没Y",
+    "meaning": "要X有X: 달라는 것이 다 있다. 要X没X: 어느 것도 없다.",
+    "formation": "要X有/没X，要Y有/没Y",
+    "notes": [
+      "有는 그곳이 충분히 갖춰졌음을 말한다. 没은 하나하나 찾아도 없음을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "这间厨房要刀有刀，要锅有锅。",
+        "pinyin": "Zhè jiān chúfáng yào dāo yǒu dāo, yào guō yǒu guō.",
+        "translation": "이 부엌은 칼이 필요하면 칼이 있고, 냄비가 필요하면 냄비가 있다."
+      },
+      {
+        "zh": "这间公寓要窗没窗，要暖气没暖气。",
+        "pinyin": "Zhè jiān gōngyù yào chuāng méi chuāng, yào nuǎnqì méi nuǎnqì.",
+        "translation": "창문을 찾으면 없고, 난방을 찾으면 또 없다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-090",
+    "no": 90,
+    "standard_no": 514,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "带关联词语",
+    "pattern": "带关联词语",
+    "meaning": "접속어로 이어진 문장군.",
+    "formation": "Sentence. 因此/但是/而且/另外, sentence.",
+    "notes": [
+      "각 부분은 자기 문장이다. 因此나 但是 같은 접속어가 다음 문장을 연다."
+    ],
+    "examples": [
+      {
+        "zh": "他把钥匙锁进抽屉了。因此，晚上谁都没进去。",
+        "pinyin": "Tā bǎ yàoshi suǒ jìn chōuti le. Yīncǐ, wǎnshang shuí dōu méi jìn qù.",
+        "translation": "그는 열쇠를 서랍에 잠갔다. 그래서 그날 저녁 아무도 들어가지 못했다."
+      }
+    ],
+    "related": [
+      "hsk7-9-091"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-091",
+    "no": 91,
+    "standard_no": 515,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "不带关联词语",
+    "pattern": "不带关联词语",
+    "meaning": "접속어 없는 문장군.",
+    "formation": "Sentence. Sentence.",
+    "notes": [
+      "因此나 但是를 쓰지 않는다. 순서, 원인, 대조는 뜻과 순서에서 읽는다."
+    ],
+    "examples": [
+      {
+        "zh": "炉子灭了。屋子里很快就冷了。",
+        "pinyin": "Lúzi miè le. Wūzi lǐ hěn kuài jiù lěng le.",
+        "translation": "난로가 꺼졌다. 방은 곧 차가워졌다."
+      }
+    ],
+    "related": [
+      "hsk7-9-090"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-092",
+    "no": 92,
+    "standard_no": 516,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "联合关系：并列句群、承接句群、递进句群、选择句群、解说句群、总括句群",
+    "meaning": "병렬 문장군: 문장의 등급이 같다.",
+    "formation": "并列、承接、递进、选择、解说 or 总括: Sentence. Sentence.",
+    "notes": [
+      "병렬은 문장을 나란히 둔다. 같은 부류에는 순서, 한 걸음 더, 선택, 설명, 마무리 요약도 들어간다."
+    ],
+    "examples": [
+      {
+        "zh": "前面是图书馆。左边是邮局。",
+        "pinyin": "Qiánmiàn shì túshūguǎn. Zuǒbian shì yóujú.",
+        "translation": "앞은 도서관이다. 왼쪽은 우체국이다."
+      }
+    ],
+    "related": [
+      "hsk7-9-093"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-093",
+    "no": 93,
+    "standard_no": 517,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "偏正关系：条件句群、因果句群、目的句群、转折句群、假设句群、让步句群",
+    "meaning": "종속 문장군: 한 문장이 다른 문장에 의존한다.",
+    "formation": "条件、因果、目的、转折、假设 or 让步: Sentence. Sentence.",
+    "notes": [
+      "연결은 조건, 원인, 목적, 대조, 가정, 양보일 수 있고, 마침표를 넘는다."
+    ],
+    "examples": [
+      {
+        "zh": "雨下得很大。外场的比赛还是按时开始了。",
+        "pinyin": "Yǔ xià de hěn dà. Wàichǎng de bǐsài háishi ànshí kāishǐ le.",
+        "translation": "비가 많이 왔다. 야외 경기는 그래도 제시간에 시작했다."
+      }
+    ],
+    "related": [
+      "hsk7-9-092"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-094",
+    "no": 94,
+    "standard_no": 518,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "极为",
+    "meaning": "极为: '극히', 격식 있는 글에서.",
+    "formation": "极为 + Adjective/Verb",
+    "notes": [
+      "강한 문어의 정도이며, 형용사나 不满, 重视 같은 동사 앞에 온다."
+    ],
+    "examples": [
+      {
+        "zh": "他对这次的结果极为不满。",
+        "pinyin": "Tā duì zhè cì de jiéguǒ jíwéi bùmǎn.",
+        "translation": "그는 이 결과에 극히 불만이다."
+      }
+    ],
+    "related": [
+      "hsk7-9-097"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-095",
+    "no": 95,
+    "standard_no": 519,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尽",
+    "meaning": "尽: '최대한', 尽快, 尽早처럼.",
+    "formation": "尽 + Adjective",
+    "notes": [
+      "이 尽은 jǐn으로 읽으며 짧은 형용사를 한계까지 민다. 尽快, 尽早처럼 쓴다. 범위의 尽은 jìn으로 읽으며 尽是의 '온통'이다."
+    ],
+    "examples": [
+      {
+        "zh": "请尽快把草稿交上来。",
+        "pinyin": "Qǐng jǐnkuài bǎ cǎogǎo jiāo shànglái.",
+        "translation": "초고는 되도록 빨리 올려 주세요."
+      },
+      {
+        "zh": "有消息就尽早打电话。",
+        "pinyin": "Yǒu xiāoxi jiù jǐnzǎo dǎ diànhuà.",
+        "translation": "소식이 있으면 되도록 일찍 전화해 주세요."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-096",
+    "no": 96,
+    "standard_no": 520,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "蛮",
+    "meaning": "蛮: 구어의 '꽤', 기분 좋은 어조가 따르는 일이 많다.",
+    "formation": "蛮 + Adjective",
+    "notes": [
+      "가벼운 정도이며 挺과 가깝고, 형용사 앞에 온다. 말에 흔하다."
+    ],
+    "examples": [
+      {
+        "zh": "这家小馆子的面蛮好吃。",
+        "pinyin": "Zhè jiā xiǎo guǎnzi de miàn mán hǎochī.",
+        "translation": "이 작은 집 국수는 꽤 괜찮다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-097",
+    "no": 97,
+    "standard_no": 521,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "颇",
+    "meaning": "颇: 문어의 '꽤, 다소', '극히'에는 못 미친다.",
+    "formation": "颇 + Adjective; 颇有 + Noun; 颇为 + Adjective",
+    "notes": [
+      "절제된 문어의 정도이다. 颇有는 '꽤 있다'이다."
+    ],
+    "examples": [
+      {
+        "zh": "他对冰灯颇有兴趣。",
+        "pinyin": "Tā duì bīngdēng pō yǒu xìngqù.",
+        "translation": "그는 얼음 등롱에 꽤 관심이 있다."
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-098",
+    "no": 98,
+    "standard_no": 522,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "稍稍",
+    "meaning": "稍稍: '조금, 약간'.",
+    "formation": "稍稍 + Verb",
+    "notes": [
+      "작은 조정, 짧은 쉼, 가벼운 변화이다. 양은 크지 않게 남는다."
+    ],
+    "examples": [
+      {
+        "zh": "把汤里的盐稍稍减点儿。",
+        "pinyin": "Bǎ tāng lǐ de yán shāoshāo jiǎn diǎnr.",
+        "translation": "국에 소금을 조금 줄여라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-099",
+    "no": 99,
+    "standard_no": 523,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尤为",
+    "meaning": "尤为: '특히', 무리에서 두드러진 하나.",
+    "formation": "尤为 + Adjective",
+    "notes": [
+      "격식 있다. 다른 것보다 위에 서는 항목을 집으며, 重要나 突出 앞인 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "几个方案里，这一个尤为稳妥。",
+        "pinyin": "Jǐ gè fāng'àn lǐ, zhè yí gè yóuwéi wěntuǒ.",
+        "translation": "몇 계획 가운데 이것이 특히 타당하다."
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-100",
+    "no": 100,
+    "standard_no": 524,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "越发",
+    "meaning": "越发: '더욱', 변화 뒤의 한 단계 더.",
+    "formation": "越发 + Adjective/Verb",
+    "notes": [
+      "정도가 이미 있던 것보다 올라간다. 절을 了가 닫는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "天一冷，他就越发不想出门。",
+        "pinyin": "Tiān yì lěng, tā jiù yuèfā bù xiǎng chū mén.",
+        "translation": "날씨가 추워지기만 하면 그는 밖으로 나가기가 더 싫어진다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-101",
+    "no": 101,
+    "standard_no": 525,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，何况……",
+    "meaning": "何况: '하물며', 또는 '더욱 그러하다'.",
+    "formation": "Clause，何况 + Clause",
+    "notes": [
+      "둘째 부분은 더 강한 경우이거나, 첫째 위에 쌓인 또 하나의 이유이다."
+    ],
+    "examples": [
+      {
+        "zh": "这箱子两个人都抬不动，何况你一个人。",
+        "pinyin": "Zhè xiāngzi liǎng gè rén dōu tái bú dòng, hékuàng nǐ yí gè rén.",
+        "translation": "두 사람이 들어도 이 상자는 안 되는데, 너 혼자서는 더 말할 나위 없다."
+      },
+      {
+        "zh": "路已经难走了，何况天又黑了。",
+        "pinyin": "Lù yǐjīng nán zǒu le, hékuàng tiān yòu hēi le.",
+        "translation": "길이 이미 힘든데, 게다가 지금은 어둡다."
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-102",
+    "no": 102,
+    "standard_no": 526,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，进而……",
+    "meaning": "进而: 이 단계에서 다음 단계로 나아간다.",
+    "formation": "Clause，进而 + Further step",
+    "notes": [
+      "문어이다. 첫 단계가 끝난 뒤 둘째 동작이 그 너머로 나아간다."
+    ],
+    "examples": [
+      {
+        "zh": "先核对数字，进而再写结论。",
+        "pinyin": "Xiān héduì shùzì, jìn'ér zài xiě jiélùn.",
+        "translation": "숫자를 먼저 확인하고, 이어서 결론을 써라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-103",
+    "no": 103,
+    "standard_no": 527,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "凡",
+    "meaning": "凡: 말한 종류의 '모든' 경우.",
+    "formation": "凡 + Noun phrase + 都/均 + Verb",
+    "notes": [
+      "凡은 한 부류 전체를 둘러싼다. 동사에는 都나 均이 따르는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "凡参加的人都要带工作证。",
+        "pinyin": "Fán cānjiā de rén dōu yào dài gōngzuòzhèng.",
+        "translation": "참가하는 사람은 모두 직원증을 가져와야 한다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-104",
+    "no": 104,
+    "standard_no": 528,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "皆",
+    "meaning": "皆: 문어의 '모두'.",
+    "formation": "皆 + Verb/Adjective",
+    "notes": [
+      "문어의 都이다. 동사 앞에 온다. 皆可, 皆知처럼 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "游客皆可走园内的小路。",
+        "pinyin": "Yóukè jiē kě zǒu yuán nèi de xiǎolù.",
+        "translation": "방문객은 모두 정원 안의 길을 쓸 수 있다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-105",
+    "no": 105,
+    "standard_no": 529,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "统统",
+    "meaning": "统统: '하나도 빠짐없이', 전부.",
+    "formation": "统统 + Verb",
+    "notes": [
+      "무리에서 아무것도 빠지지 않는다. 맨 都보다 더 강하고 더 구어적이다."
+    ],
+    "examples": [
+      {
+        "zh": "过期的样品统统退回仓库。",
+        "pinyin": "Guòqī de yàngpǐn tǒngtǒng tuìhuí cāngkù.",
+        "translation": "유통기한이 지난 시료는 모두 창고로 돌아간다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-106",
+    "no": 106,
+    "standard_no": 530,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "唯独",
+    "meaning": "唯独: '오직 이것만', 단 하나의 예외.",
+    "formation": "唯独 + Noun + Verb",
+    "notes": [
+      "무리의 나머지는 한쪽으로 간다. 唯独이 그러지 않는 하나를 붙잡아 둔다."
+    ],
+    "examples": [
+      {
+        "zh": "别人都交了表，唯独他还在改。",
+        "pinyin": "Biéren dōu jiāo le biǎo, wéidú tā hái zài gǎi.",
+        "translation": "다른 사람은 모두 양식을 냈다. 그만 아직 고치고 있다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-107",
+    "no": 107,
+    "standard_no": 531,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "不由得",
+    "meaning": "不由得: '저절로', 스스로 고르지 않은 반응.",
+    "formation": "不由得 + Verb",
+    "notes": [
+      "감정이나 행위가 저절로 시작된다. 동사로서 같은 말은 '허락하지 않다'가 될 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "看到来信的地址，他不由得停了笔。",
+        "pinyin": "Kàn dào láixìn de dìzhǐ, tā bùyóude tíng le bǐ.",
+        "translation": "편지의 주소를 보고 그는 붓을 멈출 수 없었다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-108",
+    "no": 108,
+    "standard_no": 532,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "一连",
+    "meaning": "一连: '내리', 끊기지 않는 같은 구간.",
+    "formation": "一连 + Verb + Quantity",
+    "notes": [
+      "횟수나 날수는 동사 뒤에 온다. 그 이어짐은 끊기지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "他一连加了三天班。",
+        "pinyin": "Tā yìlián jiā le sān tiān bān.",
+        "translation": "그는 사흘 내리 야근했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-109",
+    "no": 109,
+    "standard_no": 533,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "顺便",
+    "meaning": "顺便: '겸사겸사', 같은 볼일 김에.",
+    "formation": "顺便 + Verb",
+    "notes": [
+      "첫째가 이미 그곳으로 데려다 놓았기 때문에 둘째를 한다."
+    ],
+    "examples": [
+      {
+        "zh": "你下楼的时候，顺便把灯关了。",
+        "pinyin": "Nǐ xià lóu de shíhou, shùnbiàn bǎ dēng guān le.",
+        "translation": "아래층에 갈 때 겸사겸사 불을 꺼라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-110",
+    "no": 110,
+    "standard_no": 534,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "未",
+    "meaning": "未: 문어의 '아니다' 또는 '아직 아니다'.",
+    "formation": "未/尚未 + Verb",
+    "notes": [
+      "동사 앞의 격식 있는 부정이다. 尚未는 일이 아직 일어나지 않았음을 강조한다."
+    ],
+    "examples": [
+      {
+        "zh": "故障原因尚未查明。",
+        "pinyin": "Gùzhàng yuányīn shàngwèi chámíng.",
+        "translation": "고장의 원인은 아직 찾지 못했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-111",
+    "no": 111,
+    "standard_no": 535,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "勿",
+    "meaning": "勿: 문어의 '하지 마라', 금지.",
+    "formation": "（请）勿 + Verb",
+    "notes": [
+      "표지와 고지의 말이다. 그 행위를 단호히 금한다."
+    ],
+    "examples": [
+      {
+        "zh": "场内请勿拍摄。",
+        "pinyin": "Chǎng nèi qǐng wù pāishè.",
+        "translation": "홀 안에서는 촬영하지 마라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-112",
+    "no": 112,
+    "standard_no": 536,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "频频",
+    "meaning": "频频: '자꾸', 짧은 사이에.",
+    "formation": "频频 + Verb",
+    "notes": [
+      "같은 몸짓이나 동작이 빠르게 되풀이된다."
+    ],
+    "examples": [
+      {
+        "zh": "他频频招手，像是在等什么人。",
+        "pinyin": "Tā pínpín zhāoshǒu, xiàng shì zài děng shénme rén.",
+        "translation": "그는 자꾸 손을 흔들며 누군가를 기다리는 듯했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-113",
+    "no": 113,
+    "standard_no": 537,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "再度",
+    "meaning": "再度: '다시 한 번', 격식 있는 글에서.",
+    "formation": "再度 + Verb",
+    "notes": [
+      "같은 사건의 또 한 번이다. 合作, 举行, 当选 앞에 흔하다."
+    ],
+    "examples": [
+      {
+        "zh": "两家厂商再度合作开发这款软件。",
+        "pinyin": "Liǎng jiā chǎngshāng zàidù hézuò kāifā zhè kuǎn ruǎnjiàn.",
+        "translation": "두 회사가 이 소프트웨어를 다시 함께 개발하고 있다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-114",
+    "no": 114,
+    "standard_no": 538,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "与此同时",
+    "meaning": "与此同时: '이와 동시에', 첫째와 나란한 둘째 사건.",
+    "formation": "与此同时，Sentence",
+    "notes": [
+      "대개 다음 문장을 열고, 그 사건을 방금 말한 일의 시간에 묶는다."
+    ],
+    "examples": [
+      {
+        "zh": "新桥通车了。与此同时，旧桥停止通行。",
+        "pinyin": "Xīn qiáo tōngchē le. Yǔ cǐ tóngshí, jiù qiáo tíngzhǐ tōngxíng.",
+        "translation": "새 다리가 열렸다. 이와 동시에 옛 다리는 통행이 금지된다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-115",
+    "no": 115,
+    "standard_no": 539,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "这样一来",
+    "meaning": "这样一来: '이렇게 하면', 방금 말한 것의 결과.",
+    "formation": "这样一来，Result",
+    "notes": [
+      "앞 문장의 귀결을 끌어낸다."
+    ],
+    "examples": [
+      {
+        "zh": "把会议改到二楼。这样一来，椅子就够了。",
+        "pinyin": "Bǎ huìyì gǎi dào èr lóu. Zhèyàng yì lái, yǐzi jiù gòu le.",
+        "translation": "회의를 2층으로 옮겨라. 그러면 의자가 충분하다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-116",
+    "no": 116,
+    "standard_no": 540,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "综上所述",
+    "meaning": "综上所述: '이상을 종합하면'.",
+    "formation": "综上所述，Conclusion",
+    "notes": [
+      "격식 있는 마무리이다. 이미 한 점을 모아 무엇이 따르는지를 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "综上所述，先修屋顶，再换窗。",
+        "pinyin": "Zōng shàng suǒ shù, xiān xiū wūdǐng, zài huàn chuāng.",
+        "translation": "위의 점을 종합하면, 지붕을 먼저 고치고 그다음 창문을 갈아라."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-117",
+    "no": 117,
+    "standard_no": 541,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "总的来说/总而言之",
+    "meaning": "总的来说는 '전체적으로', 总而言之는 '요컨대'.",
+    "formation": "总的来说/总而言之，Conclusion",
+    "notes": [
+      "总的来说은 대체적인 그림을 준다. 总而言之는 모든 것을 한 결론으로 압축한다."
+    ],
+    "examples": [
+      {
+        "zh": "总的来说，新时间表比旧的好记。",
+        "pinyin": "Zǒng de lái shuō, xīn shíjiānbiǎo bǐ jiù de hǎojì.",
+        "translation": "전체적으로 새 시간표가 옛것보다 외우기 쉽다."
+      },
+      {
+        "zh": "总而言之，这笔账得延后。",
+        "pinyin": "Zǒng ér yán zhī, zhè bǐ zhàng děi yánhòu.",
+        "translation": "요컨대 이 안건은 미뤄야 한다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-118",
+    "no": 118,
+    "standard_no": 542,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必定",
+    "meaning": "必定: '반드시, 틀림없이'.",
+    "formation": "必定 + Verb",
+    "notes": [
+      "단호한 예측이나 단호한 추론이다. 화자가 결과를 정해진 것으로 친다."
+    ],
+    "examples": [
+      {
+        "zh": "按这个速度，我们必定赶不上末班车。",
+        "pinyin": "Àn zhège sùdù, wǒmen bìdìng gǎn bú shàng mòbānchē.",
+        "translation": "이 속도면 우리는 막차를 반드시 놓친다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-119",
+    "no": 119,
+    "standard_no": 543,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "不妨",
+    "meaning": "不妨: '하는 편이 낫다', 해 보아도 해로울 것 없다.",
+    "formation": "不妨 + Verb",
+    "notes": [
+      "부드러운 제안이다. 해도 손해 없으니 해 보는 편이 낫다."
+    ],
+    "examples": [
+      {
+        "zh": "你不妨先把这页读完。",
+        "pinyin": "Nǐ bùfáng xiān bǎ zhè yè dú wán.",
+        "translation": "이 쪽은 먼저 한번 읽어 보는 편이 낫다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-120",
+    "no": 120,
+    "standard_no": 544,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "何必",
+    "meaning": "何必: '무엇 하러', 그럴 필요 없다.",
+    "formation": "何必 + Verb（+ 呢）",
+    "notes": [
+      "수사의문이다. 그 행위는 필요 없고, 呢가 닫는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "事情已经过去了，何必再提呢？",
+        "pinyin": "Shìqing yǐjīng guòqù le, hébì zài tí ne?",
+        "translation": "일은 이미 끝났다. 무엇 하러 다시 꺼내니?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-121",
+    "no": 121,
+    "standard_no": 545,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "莫非",
+    "meaning": "莫非: '설마', 놀란 짐작.",
+    "formation": "莫非 + Clause",
+    "notes": [
+      "대개 질문이다. 화자는 바라지 않는 짐작이 참일지도 모른다고 반쯤 예상한다."
+    ],
+    "examples": [
+      {
+        "zh": "莫非把钥匙锁在里面了？",
+        "pinyin": "Mòfēi bǎ yàoshi suǒ zài lǐmiàn le?",
+        "translation": "설마 열쇠가 안에 잠긴 것은 아니겠지?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-122",
+    "no": 122,
+    "standard_no": 546,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "按说",
+    "meaning": "按说: '이치대로라면', 보통 규칙이 줄 것.",
+    "formation": "按说 + Clause",
+    "notes": [
+      "그 절이 예상되는 경우이다. 뒤 절이 실제로 일어난 일을 주는 경우가 많다."
+    ],
+    "examples": [
+      {
+        "zh": "按说五点就该收工了，可是车间的灯还亮着。",
+        "pinyin": "Ànshuō wǔ diǎn jiù gāi shōugōng le, kěshì chējiān de dēng hái liàngzhe.",
+        "translation": "이치대로라면 일은 다섯 시에 끝났어야 하는데, 작업장 불은 아직 켜져 있다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-123",
+    "no": 123,
+    "standard_no": 547,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "即",
+    "meaning": "即: 문어의 '즉시', 또는 即将에서의 '곧'.",
+    "formation": "即刻/即日 + Verb; 即将 + Verb",
+    "notes": [
+      "即刻과 即日은 지체 없음을 말한다. 即将은 사건이 일어나기 직전임을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "漏洞即刻修补。",
+        "pinyin": "Lòudòng jíkè xiūbǔ.",
+        "translation": "누수는 즉시 막아야 한다."
+      },
+      {
+        "zh": "船即将离开码头。",
+        "pinyin": "Chuán jíjiāng líkāi mǎtóu.",
+        "translation": "배는 곧 부두를 떠난다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-124",
+    "no": 124,
+    "standard_no": 548,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "历来",
+    "meaning": "历来: '줄곧', 과거를 지나 지금까지.",
+    "formation": "历来 + Verb",
+    "notes": [
+      "장소, 무리, 기관의 변함없는 관행이다. 격식 있다."
+    ],
+    "examples": [
+      {
+        "zh": "这家店历来只收现金。",
+        "pinyin": "Zhè jiā diàn lìlái zhǐ shōu xiànjīn.",
+        "translation": "이 가게는 줄곧 현금만 받는다."
+      }
+    ],
+    "related": [
+      "hsk7-9-126"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-125",
+    "no": 125,
+    "standard_no": 549,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "尚",
+    "meaning": "尚: 문어의 '아직'.",
+    "formation": "尚 + Verb",
+    "notes": [
+      "격식 있는 还이다. 동사 앞에 온다. 尚待, 尚无처럼 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "部分细节尚待核实。",
+        "pinyin": "Bùfen xìjié shàng dài héshí.",
+        "translation": "일부 세부는 아직 확인을 기다린다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-126",
+    "no": 126,
+    "standard_no": 550,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "向来",
+    "meaning": "向来: '언제나', 변함없는 습관이나 사실.",
+    "formation": "向来 + Verb",
+    "notes": [
+      "줄곧 그래 온 것을 덮는다. 긍정에서도, 向来不에서도."
+    ],
+    "examples": [
+      {
+        "zh": "他向来把钥匙挂在门后。",
+        "pinyin": "Tā xiànglái bǎ yàoshi guà zài mén hòu.",
+        "translation": "그는 언제나 열쇠를 문 뒤에 걸어 둔다."
+      }
+    ],
+    "related": [
+      "hsk7-9-124"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-127",
+    "no": 127,
+    "standard_no": 551,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "当着",
+    "meaning": "当着: '앞에서', 누군가와 마주하여.",
+    "formation": "当着 + Person + 的面 + Verb",
+    "notes": [
+      "그 행위는 그 사람이 보거나 들을 수 있는 곳에서 한다. 当着……的面이 흔한 꼴이다."
+    ],
+    "examples": [
+      {
+        "zh": "别当着孩子的面吵架。",
+        "pinyin": "Bié dāngzhe háizi de miàn chǎojià.",
+        "translation": "아이 앞에서 다투지 마."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-128",
+    "no": 128,
+    "standard_no": 552,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "就5",
+    "meaning": "개사로서의 就: '에 관하여', 화제에 대하여.",
+    "formation": "就 + Topic; 就……而言/来说; 就……所知",
+    "notes": [
+      "이 뜻은 논의 중인 일을 말한다. 就我所知는 '내가 알기로는'이다."
+    ],
+    "examples": [
+      {
+        "zh": "就退货的事，请找售后处。",
+        "pinyin": "Jiù tuìhuò de shì, qǐng zhǎo shòuhòu chù.",
+        "translation": "반품에 관해서는 안내 데스크를 보라."
+      },
+      {
+        "zh": "就我所知，场地改在西楼了。",
+        "pinyin": "Jiù wǒ suǒ zhī, chǎngdì gǎi zài xīlóu le.",
+        "translation": "내가 알기로는 장소가 서관으로 옮겼다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-129",
+    "no": 129,
+    "standard_no": 553,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "趁",
+    "meaning": "趁: 유리한 순간이 아직 있는 '동안에'.",
+    "formation": "趁 + Situation + Verb",
+    "notes": [
+      "그 조건이 지나가기 전에 행위를 한다."
+    ],
+    "examples": [
+      {
+        "zh": "趁馆里人少，我们把字练完吧。",
+        "pinyin": "Chèn guǎn lǐ rén shǎo, wǒmen bǎ zì liàn wán ba.",
+        "translation": "홀이 아직 조용한 동안에 글쓰기 연습을 마치자."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-130",
+    "no": 130,
+    "standard_no": 554,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "基于",
+    "meaning": "基于: '에 근거하여', 이 근거가 주어진 만큼.",
+    "formation": "基于 + Noun/Clause",
+    "notes": [
+      "격식 있다. 결정이 기대는 증거나 이유를 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "基于现有的数据，我们暂不改价。",
+        "pinyin": "Jīyú xiànyǒu de shùjù, wǒmen zàn bù gǎi jià.",
+        "translation": "가진 자료에 근거하면, 당장은 값을 바꾸지 않는다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-131",
+    "no": 131,
+    "standard_no": 555,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依",
+    "meaning": "依: 규칙, 견해, 기준 '에 따라'.",
+    "formation": "依 + Noun",
+    "notes": [
+      "依我看은 '내 보기에는'이다. 依法와 依此类推는 규칙을 따른다."
+    ],
+    "examples": [
+      {
+        "zh": "依现在的票价，走路比打车值。",
+        "pinyin": "Yī xiànzài de piàojià, zǒulù bǐ dǎchē zhí.",
+        "translation": "오늘 요금으로는 택시보다 걷는 편이 낫다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-132",
+    "no": 132,
+    "standard_no": 556,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "白白",
+    "meaning": "白白: '헛되이', 남는 것이 없이.",
+    "formation": "白白 + Verb",
+    "notes": [
+      "시간, 길, 노력이 결과를 가져오지 못한다."
+    ],
+    "examples": [
+      {
+        "zh": "车提前开了，我们白白跑了一趟。",
+        "pinyin": "Chē tíqián kāi le, wǒmen báibái pǎo le yí tàng.",
+        "translation": "버스는 이미 떠났고, 우리는 헛걸음했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-133",
+    "no": 133,
+    "standard_no": 557,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "反倒",
+    "meaning": "反倒: '오히려', 기대한 것과 반대로.",
+    "formation": "反倒 + Verb",
+    "notes": [
+      "결과가 앞부분이 시사하던 것과 다른 방향으로 간다."
+    ],
+    "examples": [
+      {
+        "zh": "道歉以后，他反倒生气了。",
+        "pinyin": "Dàoqiàn yǐhòu, tā fǎndào shēngqì le.",
+        "translation": "사과를 받고 그는 오히려 화를 냈다."
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-134",
+    "no": 134,
+    "standard_no": 558,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "分明",
+    "meaning": "分明: '분명히, 틀림없이'.",
+    "formation": "分明 + Verb/是",
+    "notes": [
+      "사실이 분명하고, 화자가 부인을 받아친다."
+    ],
+    "examples": [
+      {
+        "zh": "这笔字分明是你写的，怎么说不是？",
+        "pinyin": "Zhè bǐ zì fēnmíng shì nǐ xiě de, zěnme shuō bú shì?",
+        "translation": "이 글씨는 분명히 네 것이다. 어떻게 아니라고 하니?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-135",
+    "no": 135,
+    "standard_no": 559,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "怪不得",
+    "meaning": "怪不得: '어쩐지', 이유를 알고 나니.",
+    "formation": "Reason，怪不得 + Result",
+    "notes": [
+      "원인이 분명해지면 앞의 사실이 더 이상 이상하지 않다. 구어이다."
+    ],
+    "examples": [
+      {
+        "zh": "电梯停了，怪不得楼道都堵着。",
+        "pinyin": "Diàntī tíng le, guàibude lóudào dōu dǔzhe.",
+        "translation": "엘리베이터가 멈췄다. 어쩐지 계단이 붐빈다."
+      }
+    ],
+    "related": [
+      "hsk7-9-138"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-136",
+    "no": 136,
+    "standard_no": 560,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "好在",
+    "meaning": "好在: '다행인 점은', 일을 가능하게 하는 요소.",
+    "formation": "好在 + Clause",
+    "notes": [
+      "그렇지 않으면 어색한 상황 안에 이미 있는 보완의 이점을 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "离公寓很远，好在地铁直达。",
+        "pinyin": "Lí gōngyù hěn yuǎn, hǎozài dìtiě zhídá.",
+        "translation": "아파트에서는 멀지만, 지하철이 바로 간다."
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-145"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-137",
+    "no": 137,
+    "standard_no": 561,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "乃",
+    "meaning": "乃: 문어의 '이다', 또는 '그제야, 그러자'.",
+    "formation": "乃 + Noun; 乃 + Verb",
+    "notes": [
+      "명사 앞에서는 문어 是처럼 같게 한다. 동사 앞에서는 이야기를 넘긴다. '그제야'."
+    ],
+    "examples": [
+      {
+        "zh": "此乃去年的原始记录。",
+        "pinyin": "Cǐ nǎi qùnián de yuánshǐ jìlù.",
+        "translation": "이것이 작년의 원기록이다."
+      },
+      {
+        "zh": "他沉默了很久，乃把缘故说出。",
+        "pinyin": "Tā chénmò le hěn jiǔ, nǎi bǎ yuángù shuō chū.",
+        "translation": "그는 한참 말이 없다가 그제야 이유를 말했다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-138",
+    "no": 138,
+    "standard_no": 562,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "难怪",
+    "meaning": "难怪: '어쩐지', 결과가 이해된다.",
+    "formation": "Reason，难怪 + Result",
+    "notes": [
+      "怪不得와 가깝다. 원인을 알고 나면 결과는 예상할 만한 것이다."
+    ],
+    "examples": [
+      {
+        "zh": "原来今晚没有早班，难怪车站空荡荡的。",
+        "pinyin": "Yuánlái jīnwǎn méiyǒu zǎobān, nánguài chēzhàn kōngdàngdàng de.",
+        "translation": "오늘 밤 첫차는 없다. 어쩐지 역이 한산하다."
+      }
+    ],
+    "related": [
+      "hsk7-9-135"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-139",
+    "no": 139,
+    "standard_no": 563,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "偏偏",
+    "meaning": "偏偏: '하필', 바람이나 흐름에 거슬러.",
+    "formation": "偏偏 + Verb",
+    "notes": [
+      "사람의 반대로 가는 선택일 수도, 바라지 않는 경우를 집는 어색한 우연일 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "到处都在降价，这家偏偏涨价。",
+        "pinyin": "Dàochù dōu zài jiàngjià, zhè jiā piānpiān zhǎngjià.",
+        "translation": "물가는 어디서나 내리는데, 이 가게만 하필 올린다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-140",
+    "no": 140,
+    "standard_no": 564,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "索性",
+    "meaning": "索性: '아예', 끝까지 가는 편이 낫다.",
+    "formation": "索性 + Verb",
+    "notes": [
+      "어중간해서는 소용없으니 전부를 한다."
+    ],
+    "examples": [
+      {
+        "zh": "剩下的菜已经凉了，我们索性到外面吃。",
+        "pinyin": "Shèng xià de cài yǐjīng liáng le, wǒmen suǒxìng dào wàimiàn chī.",
+        "translation": "남은 음식은 이미 식었으니 아예 나가서 먹자."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-141",
+    "no": 141,
+    "standard_no": 565,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "万万",
+    "meaning": "万万: '절대로', 부정을 잠근다.",
+    "formation": "万万 + 不/没 + Verb",
+    "notes": [
+      "万万不能은 '절대로 해서는 안 된다'이다. 万万没想到는 '꿈에도 생각 못 했다'이다."
+    ],
+    "examples": [
+      {
+        "zh": "这种错万万不能再犯。",
+        "pinyin": "Zhè zhǒng cuò wànwàn bùnéng zài fàn.",
+        "translation": "이런 실수는 다시는 절대로 해서는 안 된다."
+      },
+      {
+        "zh": "我万万没想到门锁坏在这一天。",
+        "pinyin": "Wǒ wànwàn méi xiǎng dào ménsuǒ huài zài zhè yì tiān.",
+        "translation": "하필 이날 자물쇠가 고장 날 줄은 꿈에도 몰랐다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-142",
+    "no": 142,
+    "standard_no": 566,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "未免",
+    "meaning": "未免: '아무래도 좀', 지나침에 대한 순한 판단.",
+    "formation": "未免 + （太/有点儿）+ Adjective/Verb",
+    "notes": [
+      "무언가가 너무 나갔다는 비판을 누그러뜨린다. 뒤에 太가 오는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "这么晚还打电话，未免太打扰了。",
+        "pinyin": "Zhème wǎn hái dǎ diànhuà, wèimiǎn tài dǎrǎo le.",
+        "translation": "이렇게 늦게 전화하는 것은 아무래도 좀 너무하다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-143",
+    "no": 143,
+    "standard_no": 567,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "无非",
+    "meaning": "无非: '다름 아니라', 일을 깎아 내린다.",
+    "formation": "无非（是）+ Clause",
+    "notes": [
+      "전체가 이것에 이르고 그 이상은 아니다. 而已가 같은 생각을 닫는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "他这样做，无非是想早点儿下班。",
+        "pinyin": "Tā zhèyàng zuò, wúfēi shì xiǎng zǎo diǎnr xiàbān.",
+        "translation": "그가 이렇게 하는 것은 일을 조금 일찍 마치려는 것뿐이다."
+      }
+    ],
+    "related": [
+      "hsk7-9-147",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-144",
+    "no": 144,
+    "standard_no": 568,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸好",
+    "meaning": "幸好: '다행히', 문제를 막아 주는 좋은 전환.",
+    "formation": "幸好 + Clause",
+    "notes": [
+      "운 좋은 세부는 대개 작고 즉각적이다."
+    ],
+    "examples": [
+      {
+        "zh": "幸好口袋里还有一张地铁卡。",
+        "pinyin": "Xìnghǎo kǒudài lǐ hái yǒu yì zhāng dìtiěkǎ.",
+        "translation": "다행히 주머니에 지하철 카드가 아직 있었다."
+      }
+    ],
+    "related": [
+      "hsk7-9-145",
+      "hsk7-9-136"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-145",
+    "no": 145,
+    "standard_no": 569,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸亏",
+    "meaning": "幸亏: '다행히', 더 나쁜 결과가 바로 뒤에 있다.",
+    "formation": "幸亏 + Clause，不然/否则……",
+    "notes": [
+      "운 좋은 사실이 먼저 온다. 不然, 否则, 要不然가 피한 것을 말하는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "幸亏有人把着门，不然风把纸全刮走了。",
+        "pinyin": "Xìngkuī yǒu rén bǎzhe mén, bùrán fēng bǎ zhǐ quán guā zǒu le.",
+        "translation": "다행히 누군가 문을 잡고 있었다. 아니었으면 바람이 종이를 모두 날렸을 것이다."
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-055"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-146",
+    "no": 146,
+    "standard_no": 570,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "终究",
+    "meaning": "终究: '결국, 아무래도', 남는 사실.",
+    "formation": "终究 + Verb/是",
+    "notes": [
+      "终究은 그래도 거기 있는 진실이다. 终于는 기다리던 순간이 마침내 옴이다."
+    ],
+    "examples": [
+      {
+        "zh": "他终究还是个新手，别把全部交给他。",
+        "pinyin": "Tā zhōngjiū hái shì ge xīnshǒu, bié bǎ quánbù jiāo gěi tā.",
+        "translation": "그는 아무래도 아직 신참이다. 일 전체를 맡기지 마."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-147",
+    "no": 147,
+    "standard_no": 571,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "而已",
+    "meaning": "而已: 문장 끝의 '그것뿐'.",
+    "formation": "（只是/不过/无非）Clause + 而已",
+    "notes": [
+      "주장을 줄이며, 只是, 不过, 无非가 앞서는 일이 많다. 두 음절 모두 성조를 유지한다."
+    ],
+    "examples": [
+      {
+        "zh": "这不过是一个草稿而已。",
+        "pinyin": "Zhè búguò shì yí gè cǎogǎo éryǐ.",
+        "translation": "이것은 초안일 뿐, 그 이상 아니다."
+      }
+    ],
+    "related": [
+      "hsk7-9-143",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-148",
+    "no": 148,
+    "standard_no": 572,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "矣",
+    "meaning": "矣: 고전 문장 끝. 한 지점에 이름. 문어 了와 같다.",
+    "formation": "Clause + 矣",
+    "notes": [
+      "변화가 완료되었거나 판단이 이르렀다. 矣는 yǐ이며 온전한 음절이지, 가벼운 조사가 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "稿子改了三遍，可以交矣。",
+        "pinyin": "Gǎozi gǎi le sān biàn, kěyǐ jiāo yǐ.",
+        "translation": "초고는 세 번 고쳤다. 이제 내도 된다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  }
+]
