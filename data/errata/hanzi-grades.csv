@@ -1,0 +1,8 @@
+grade,heading_count,characters_recovered,note
+2,166,175,Heading says 166. The list page (2011 and 2021 captures) and the writing pad both contain 175 characters. All 175 are kept.
+3,267,266,Heading says 267. The list page and the writing pad both contain 266 characters. No character was added.
+4,351,350,"Heading says 351. The list page contains 350 characters. The writing-pad capture has the same 350 plus a newline token between 姐 and 末, which is a line wrap in the script, not a character. The newline was not added."
+5,421,420,Heading says 421. The list page and the writing pad both contain 420 characters. No character was added.
+6,548,547,Heading says 548. The list page and the writing pad both contain 547 characters. No character was added.
+7,616,615,Heading says 616. The list page and the writing pad both contain 615 characters. No character was added.
+8,956,955,Heading says 956. The list page and the writing pad both contain 955 characters. No character was added.

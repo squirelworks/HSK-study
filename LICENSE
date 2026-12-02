@@ -1,0 +1,12 @@
+Licence and attribution
+
+Source lists: Jonathan Waller, https://www.tanos.co.uk/hsk/ . The author states the licence on "Use my data!" (http://www.tanos.co.uk/jlpt/sharing/, latest archive capture https://web.archive.org/web/20260809155544/https://www.tanos.co.uk/jlpt/sharing/ ). The page says: Everything on this site (that I'm not selling), is licenced under Creative Commons "BY". The author states only "BY", without a version number. The page footer says Updated: October 12, 2011. The same paragraph is in the capture of 2011-10-14.
+
+The English glosses are reproduced as published by Tanos; the source of those glosses is not stated by the author.
+
+Our own additions (the entry numbers, the CSV layout, the errata, the inventory, this text) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ .
+Credit Jonathan Waller for the source lists and this project for our additions. README.md lists what was changed.
+
+The code in tools/ has no licence of its own in this repository. It stays under the licence statement this repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.
+
+The full text of CC BY 4.0 is at https://creativecommons.org/licenses/by/4.0/legalcode

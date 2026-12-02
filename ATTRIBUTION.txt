@@ -1,0 +1,45 @@
+Source lists: Jonathan Waller, https://www.tanos.co.uk/hsk/
+
+Licence, in the author's words, from "Use my data!" / "Sharing and copyrights"
+(http://www.tanos.co.uk/jlpt/sharing/, archived:
+https://web.archive.org/web/20260809155544/https://www.tanos.co.uk/jlpt/sharing/
+and https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/ ):
+
+  Everything on this site (that I'm not selling), is licenced under Creative
+  Commons "BY". Basically this means... use anything here however you like
+  (commercial or non-commercial), but credit my site. (A link would be nice.)
+
+The author states only "BY", without a version number. The page footer says
+Updated: October 12, 2011. The page is filed under the JLPT section. Its first
+paragraph says "everything on this site" that he is not selling. The HSK pages
+themselves carry a footer "© Jonathan Waller" and do not repeat the Creative
+Commons sentence. There is no archived /hsk/sharing/ page.
+
+The next paragraph on that page asks people to contact him before using
+something he is selling (he gives Grammar Plus audio as the example). The
+HSK vocabulary-builder audio sets are in that category and are not included
+here. The free vocabulary and hanzi lists are.
+
+The English glosses are reproduced as published by Tanos. The source of those
+glosses is not stated on the archived pages.
+
+The hanzi-by-grade list is the list he published. On the hanzi section page he
+wrote: "While I couldn't find a list of the HSK hanzi separated by level, I
+did find this list separated by grade." The page does not name where he found
+it. The list page's own description is: "List of hanzi. Sorted by grade. This
+is not divided by HSK level."
+
+What this project changed (CC BY asks us to say so):
+
+- saved the published CSV downloads and the hanzi grade page as CSV, one row
+  per entry;
+- added an entry number `no` (the Tanos order within each level, or within
+  each hanzi grade);
+- recorded, in data/errata/, grades whose heading count differs from the
+  characters on the page. The characters and the glosses are as published.
+
+Our own additions (the numbers, the CSV layout, the errata, the inventory)
+are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/ .
+
+Credit Jonathan Waller for the source lists and this project for the additions.
