@@ -10,7 +10,7 @@ Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, cha
 | Syllables | 1,110, one example character each, in level order. |
 | Grammar patterns | 572 points, matching the standard's table. Explainers are not written. |
 | Handwriting character lists (初等, 中等, 高等) | In. |
-| Fourteen language folders | Not started. |
+| English glosses | L1, L3, and L4 are written. L2 and L5–L7–9 are not. The other thirteen languages are not started. |
 | PDF builder and release tooling | Not started. The Tanos validator and the HSK 3.0 validator both run in CI. |
 
 There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
