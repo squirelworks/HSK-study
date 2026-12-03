@@ -46,7 +46,7 @@ def load(path, errors):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     strict = "--strict" in sys.argv
-    root = args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    root = args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "hsk1.0")
     errors = []
     missing = []
     for level in LEVELS:

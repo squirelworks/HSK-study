@@ -1,4 +1,6 @@
-There is no official HSK list in these pages. They are **HSK 1.0**: Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. Glosses in the other thirteen languages, where present, are written for this project (CC BY 4.0).
+This repository holds three HSK editions side by side. This branch is **HSK 1.0**, in `data/hsk1.0/`: Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. Glosses in the other thirteen languages are written for this project (CC BY 4.0).
+
+HSK 2.0 (the 2009/2012 six levels) and HSK 3.0 (GF 0025-2021, levels 1–9) are merged after this set, under `data/hsk2.0/` and `data/hsk3.0/`.
 
 # HSK-study
 

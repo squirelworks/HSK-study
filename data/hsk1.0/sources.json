@@ -128,7 +128,7 @@
       "band": "Basic",
       "script": "simplified",
       "rows": 1034,
-      "data_file": "data/hsk1/vocabulary/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk1/vocabulary/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -230,7 +230,7 @@
       "band": "Basic",
       "script": "traditional",
       "rows": 1034,
-      "data_file": "data/hsk1/vocabulary/traditional/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk1/vocabulary/traditional/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -332,7 +332,7 @@
       "band": "Elementary",
       "script": "simplified",
       "rows": 2021,
-      "data_file": "data/hsk2/vocabulary/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk2/vocabulary/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -434,7 +434,7 @@
       "band": "Elementary",
       "script": "traditional",
       "rows": 2021,
-      "data_file": "data/hsk2/vocabulary/traditional/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk2/vocabulary/traditional/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -536,7 +536,7 @@
       "band": "Intermediate",
       "script": "simplified",
       "rows": 2202,
-      "data_file": "data/hsk3/vocabulary/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk3/vocabulary/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -638,7 +638,7 @@
       "band": "Intermediate",
       "script": "traditional",
       "rows": 2202,
-      "data_file": "data/hsk3/vocabulary/traditional/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk3/vocabulary/traditional/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -740,7 +740,7 @@
       "band": "Advanced",
       "script": "simplified",
       "rows": 3571,
-      "data_file": "data/hsk4/vocabulary/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk4/vocabulary/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -842,7 +842,7 @@
       "band": "Advanced",
       "script": "traditional",
       "rows": 3571,
-      "data_file": "data/hsk4/vocabulary/traditional/vocabulary.csv",
+      "data_file": "data/hsk1.0/hsk4/vocabulary/traditional/vocabulary.csv",
       "columns": [
         "no",
         "hanzi",
@@ -941,7 +941,7 @@
       "id": "hanzi-by-grade",
       "kind": "hanzi-by-grade",
       "rows": 5568,
-      "data_file": "data/hanzi-by-grade/hanzi.csv",
+      "data_file": "data/hsk1.0/hanzi-by-grade/hanzi.csv",
       "columns": [
         "grade",
         "no",

@@ -5,7 +5,7 @@ The recovered Tanos HSK lists. Everything here is a document (CSV or JSON). PDFs
 ## Layout
 
 ```
-data/
+data/hsk1.0/
   hsk1/ hsk2/ hsk3/ hsk4/     one folder per band, as the site numbered them
     vocabulary/
       vocabulary.csv            simplified hanzi, pinyin, English
