@@ -1,36 +1,28 @@
-Two sets live in this repository. **HSK 3.0** follows the 2021 standard GF 0025—2021. The older files are Jonathan Waller's Tanos.co.uk lists for **HSK 1.0** (the pre-2009 syllabus: Basic, Elementary, Intermediate, and Advanced), kept as the tanos-legacy set.
+This repository holds three HSK editions side by side.
 
-## HSK 3.0 status
+**HSK 1.0** is in `data/hsk1.0/`. It is Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. The other thirteen languages are written for this project (CC BY 4.0).
 
-Official headwords are in `data/L1`–`data/L6` and `data/L7-9` (vocabulary, characters, grammar patterns) plus `data/handwriting/`. Levels 7–9 are one band, as in the standard. Vocabulary glosses are filled for all 14 languages at every level. Grammar explainers are not in this branch. The republishing decision is in `docs/provenance.md` and `ATTRIBUTION.txt`. `python3 tools/validate_hsk30.py` checks the lists and the gloss coverage.
+**HSK 2.0** is in `data/hsk2.0/`. It is the 2009/2012 six-level vocabulary (150, 152, 302, 600, 1,300, 2,500 rows in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). On 3 December 2026 the owner decided to republish the headwords from the MIT copy. Glosses in all fourteen languages are written for this project (CC BY 4.0).
 
-| Piece | State |
-| --- | --- |
-| Vocabulary headwords | In for every level, with an OpenCC `s2tw` traditional column. |
-| Vocabulary glosses | All 14 languages, every level, 11,092 rows each. No gaps. One uncertain gloss, 7–9 row 2751 罗, except in Korean. |
-| Syllables | 1,110, one example character each, in level order. |
-| Grammar patterns | 572 points, matching the standard's table. Explainers are not in this branch. |
-| Handwriting character lists (初等, 中等, 高等) | In. |
-| Completeness | `vocabulary_complete` is true for every language. `complete` stays false until grammar explainers are present. |
-| PDF builder and release tooling | `tools/generate_pdfs.py` and `tools/make_release.py`. PDFs are not committed and no release is published. CI runs the gloss-coverage validator. |
+**HSK 3.0** is in `data/hsk3.0/`. It is GF 0025-2021: levels 1–6 and the combined 7–9 band, with vocabulary, characters, syllables, handwriting, and grammar explainers in all fourteen languages. On 3 December 2026 the owner decided to republish the headwords from the MIT transcriptions, with the ministry copyright notice credited. One vocabulary gloss stays uncertain in every language except Korean: 7–9 row 2751, 罗.
 
-There is no official HSK list in the Tanos files. Those pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
+See ATTRIBUTION.txt. PDFs are generated outside the repository and are not committed. There is no release and no tag.
 
 # HSK-study
 
 Study lists for the Chinese proficiency test (HSK), recovered from Jonathan Waller's Tanos.co.uk through the Internet Archive. This is a documents-only sibling of [JLPT-study](https://github.com/squirelworks/JLPT-study). It does not feed any other project.
 
-The archived site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. They are not the six-level HSK and not HSK 3.0 (levels 1–9). Nothing for those later editions was on the site.
+The archived Tanos site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. Those folders are HSK 1.0, now under `data/hsk1.0/`. The six-level HSK 2.0 lists are in `data/hsk2.0/L1` through `data/hsk2.0/L6` and were not on that site.
 
 | Folder | What the site calls it |
 | --- | --- |
-| [`data/hsk1/`](data/hsk1/vocabulary/vocabulary.csv) | Basic (Old. Was HSK 1) |
-| [`data/hsk2/`](data/hsk2/vocabulary/vocabulary.csv) | Elementary (HSK 2) |
-| [`data/hsk3/`](data/hsk3/vocabulary/vocabulary.csv) | Intermediate (HSK 3) |
-| [`data/hsk4/`](data/hsk4/vocabulary/vocabulary.csv) | Advanced (HSK 4) |
-| [`data/hanzi-by-grade/`](data/hanzi-by-grade/hanzi.csv) | A character list by school grade, not by HSK level |
+| [`data/hsk1.0/hsk1/`](data/hsk1.0/hsk1/vocabulary/vocabulary.csv) | Basic (Old. Was HSK 1) |
+| [`data/hsk1.0/hsk2/`](data/hsk1.0/hsk2/vocabulary/vocabulary.csv) | Elementary (HSK 2) |
+| [`data/hsk1.0/hsk3/`](data/hsk1.0/hsk3/vocabulary/vocabulary.csv) | Intermediate (HSK 3) |
+| [`data/hsk1.0/hsk4/`](data/hsk1.0/hsk4/vocabulary/vocabulary.csv) | Advanced (HSK 4) |
+| [`data/hsk1.0/hanzi-by-grade/`](data/hsk1.0/hanzi-by-grade/hanzi.csv) | A character list by school grade, not by HSK level |
 
-Each vocabulary folder has the simplified list and, beside it, the traditional-character list in the same order. `no` is the row's place in that Tanos list, from 1. Row counts are not written in this file. `python3 tools/validate_csv.py` prints them, and [`data/sources.json`](data/sources.json) records them with the capture each file came from.
+Each vocabulary folder has the simplified list and, beside it, the traditional-character list in the same order. `no` is the row's place in that Tanos list, from 1. Row counts are not written in this file. `python3 tools/validate_csv.py` prints them, and [`data/hsk1.0/sources.json`](data/hsk1.0/sources.json) records them with the capture each file came from.
 
 ## What was recovered
 
@@ -70,7 +62,8 @@ The code in `tools/` has no licence of its own. It stays under the CC BY 4.0 sta
 
 | Folder | What it is |
 | --- | --- |
-| [`data/`](data/README.md) | The lists (CSV) and [`sources.json`](data/sources.json). |
+| [`data/hsk1.0/`](data/hsk1.0/README.md) | HSK 1.0 lists and [`sources.json`](data/hsk1.0/sources.json). |
+| [`data/hsk2.0/`](data/hsk2.0/L1/vocabulary/vocabulary.csv) | HSK 2.0 levels 1–6. |
 | [`docs/`](docs/archive-inventory.md) | The archive inventory and the provenance. |
 | [`tools/`](tools/README.md) | The validator. |
 

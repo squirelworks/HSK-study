@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_ROOT = REPO_ROOT / "data"
+DATA_ROOT = REPO_ROOT / "data" / "hsk3.0"
 LEVELS = ["L1", "L2", "L3", "L4", "L5", "L6", "L7-9"]
 SECTIONS = ("vocabulary", "characters", "grammar")
 

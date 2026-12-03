@@ -136,7 +136,7 @@ def check_explainer(item, path, n, errors, script=None):
 
 def main():
     partial = "--partial" in sys.argv
-    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "hsk3.0")
     errors = []
     masters = {}
     known_ids = set()

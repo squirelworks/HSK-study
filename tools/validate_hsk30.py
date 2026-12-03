@@ -66,7 +66,7 @@ def check_rows(rows, header, path, errors, key_cols):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "..", "data"
+        os.path.dirname(os.path.abspath(__file__)), "..", "data", "hsk3.0"
     )
     errors = []
     manifest_path = os.path.join(root, "manifest.json")

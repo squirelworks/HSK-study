@@ -2,7 +2,7 @@
 
 ## HSK 3.0 (GF 0025-2021)
 
-This set is named **HSK 3.0**. It is separate from the Tanos lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/`, which are **HSK 1.0** (the pre-2009 syllabus) and are kept as tanos-legacy. Those files were not changed.
+This set is named **HSK 3.0** and lives in `data/hsk3.0/`. It is separate from the Tanos lists in `data/hsk1.0/`, which are **HSK 1.0** (the pre-2009 syllabus). Those files were not changed. HSK 2.0 is in `data/hsk2.0/`.
 
 ### Official publication
 
@@ -30,7 +30,7 @@ The standard's own table 《语言量化指标总表》 (pages 1–2 of the PDF)
 | 中等 | 6 | 86/908 | 300/1800 | 1140/5456 | 67/424 |
 | 高等 | 7–9 | 202/1110 | 1200/3000 | 5636/11092 | 148/572 |
 
-Levels 7–9 are one band in that table and in the vocabulary and character headings (七—九级). They are stored as `data/L7-9/`, not split into three levels. The standard does not number 7, 8 and 9 separately inside those lists.
+Levels 7–9 are one band in that table and in the vocabulary and character headings (七—九级). They are stored as `data/hsk3.0/L7-9/`, not split into three levels. The standard does not number 7, 8 and 9 separately inside those lists.
 
 ### Machine-readable transcription
 
@@ -38,7 +38,7 @@ The PDF cannot be copied out as text. The row order comes from [elkmovie/hsk30](
 
 Pinyin (tone marks) and the part-of-speech code come from [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30.csv`, which aligns with the OCR order. That file says the pinyin and part of speech were taken from the official query system on chinesetest.cn, via [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System/), also MIT. Tone sandhi for 不 and 一 is not marked in the `Pinyin` column. 1,359 vocabulary rows have an empty part of speech in that source. Those cells were left empty. They were not filled in from a dictionary.
 
-The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. English glosses for every level, in `data/<level>/vocabulary/english/`, are short glosses written for this project. They are not taken from a dictionary. One 7–9 gloss, row 2751 罗, is marked `[?]` because a net and the verb "gather" both fit the bare headword. Traditional Chinese and Korean glosses are in for every level. Japanese glosses are in for every level. The Japanese gloss for 7–9 row 2751 罗 follows the uncertain English gloss. Kazakh, German, Vietnamese, and Simplified Chinese explanations are in for every level. The Kazakh, German, Vietnamese, and Simplified Chinese glosses for 7–9 row 2751 罗 follow the uncertain English gloss. Latin and Hindi glosses are in for every level. Russian glosses are in for every level. Arabic glosses are in for every level. Mongolian glosses are in for every level. Greek glosses are in for every level. The Mongolian and Greek glosses for 7–9 row 2751 罗 follow the uncertain English gloss. The Arabic gloss for 7–9 row 2751 罗 follows the uncertain English gloss. The Russian gloss for 7–9 row 2751 罗 follows the uncertain English gloss. The Latin and Hindi glosses for 7–9 row 2751 罗 follow the uncertain English gloss. No language is marked complete, because the 7–9 band and the grammar explainers are not finished for them. The Traditional Chinese gloss for 7–9 row 2751 罗 follows the uncertain English gloss.
+The `CEDICT` column in `hsk30.csv` was not copied. CC-CEDICT text is not used. English glosses for every level, in `data/<level>/vocabulary/english/`, are short glosses written for this project. They are not taken from a dictionary. One 7–9 gloss, row 2751 罗, is marked `[?]` because a net and the verb "gather" both fit the bare headword. Traditional Chinese and Korean glosses are in for every level. Japanese glosses are in for every level. The Japanese gloss for 7–9 row 2751 罗 follows the uncertain English gloss. Kazakh, German, Vietnamese, and Simplified Chinese explanations are in for every level. The Kazakh, German, Vietnamese, and Simplified Chinese glosses for 7–9 row 2751 罗 follow the uncertain English gloss. Latin and Hindi glosses are in for every level. Russian glosses are in for every level. Arabic glosses are in for every level. Mongolian glosses are in for every level. Greek glosses are in for every level. The Mongolian and Greek glosses for 7–9 row 2751 罗 follow the uncertain English gloss. The Arabic gloss for 7–9 row 2751 罗 follows the uncertain English gloss. The Russian gloss for 7–9 row 2751 罗 follows the uncertain English gloss. The Latin and Hindi glosses for 7–9 row 2751 罗 follow the uncertain English gloss. All fourteen languages have vocabulary glosses and grammar explainers. The Traditional Chinese gloss for 7–9 row 2751 罗 follows the uncertain English gloss.
 
 Grammar patterns follow [shawkynasr/HSK-official-Query-System](https://github.com/shawkynasr/HSK-official-Query-System) `HSK 3.0-Yufa 2025 final.csv` (MIT, copyright 2021 Shawky). That file has 572 points, and the level cuts match the table: level 2 is points 49–129 (81 points), and the last point is 572. When 语法内容 is empty, `pattern` is 细目 or 类别. [ivankra/hsk30](https://github.com/ivankra/hsk30) `hsk30-grammar.csv` has 573 points. The extra point splits one emphasis note into its own row, and two wordings differ (level-2 能愿动词 includes （3）会 in the 572-point file; 存现句1 includes a 处所+是 clause there). The files here follow the 572-point outline.
 
@@ -50,19 +50,21 @@ The `traditional` column is this project's conversion of the simplified headword
 
 ### Flags, not corrections
 
-- `data/L7-9` vocabulary position 1836 is 火药. The OCR file printed the number 1856 on that line, between 1835 火焰 and 1837 伙食, and printed 1856 again later on 肌肤. The word stays where it is. `no` is the position, 1836.
+- `data/hsk3.0/L7-9` vocabulary position 1836 is 火药. The OCR file printed the number 1856 on that line, between 1835 火焰 and 1837 伙食, and printed 1856 again later on 肌肤. The word stays where it is. `no` is the position, 1836.
 - Homograph marks in the PDF use a superscript (称¹, 面²). The hanzi column uses an ASCII digit (称1, 面2), as in the query-system transcription.
 - Some entries are a headword plus an example in parentheses, as printed: 第（第二）, 们（朋友们）. The parentheses are part of the headword, not a gloss.
 - Variant bars are kept: 爸爸|爸.
 
-### What is not in the files yet
+### Glosses and explainers
 
-Glosses in the languages other than English, a traditional-character column, and grammar explainers (meaning, notes, examples). `review` on each grammar item is `official-pattern-only`. English vocabulary glosses are present for every level.
+Vocabulary glosses and grammar explainers are filled for all fourteen languages. The lists are under `data/hsk3.0/`.
 
-## Tanos lists
+## HSK 1.0 (Tanos)
 
+These lists are **HSK 1.0**, in `data/hsk1.0/`. They are Jonathan Waller's Tanos.co.uk vocabulary for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced), read from the Internet Archive. Cells were not rewritten. The only column added on the published files is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
 
-The lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/` are Jonathan Waller's HSK vocabulary and the grade hanzi list from Tanos.co.uk, read from the Internet Archive. They are the tanos-legacy set. Cells were not rewritten. The only column added is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
+The English glosses in `vocabulary/english/` are that published Tanos wording, copied exactly and flagged as Tanos text, including spellings such as "safty". Glosses in the other thirteen languages are written for this project under CC BY 4.0 and are not taken from a dictionary. No HSK 1.0 grammar syllabus was on the archived Tanos pages, and none was imported. See `docs/hsk10-grammar.md`.
+
 
 Raw captures are not in the repository. Each row of a data file comes from the single capture named below. Where the HTML read-view is a different capture from the CSV download, the two were compared cell by cell.
 
@@ -131,3 +133,34 @@ These are recorded so the published text can be read against the page. The rows 
 ## Pages that are not lists
 
 Grammar, listening, reading, speaking, writing and extras are link pages. They were read so the inventory could say what the section contained. They did not contribute rows. The level checker was read from the last capture that has a body (2021-09-23); later captures stop in the HTML head. Its quiz URLs were not parsed.
+
+
+## HSK 2.0 (this branch)
+
+The six-level lists in `data/hsk2.0/L1`–`data/hsk2.0/L6` are the 2009/2012 HSK vocabulary (often called HSK 2.0). The Tanos files above are the HSK 1.0 recovery this branch was cut from. They are unchanged.
+
+### What was used
+
+Headword order is `HSK Official 2012 L1.txt` through `L6.txt` in [glxxyz/hskhsk.com](https://github.com/glxxyz/hskhsk.com) (`data/lists/`). That repository is MIT, Copyright (c) 2020 Alan Davies. The MIT licence is his repository licence. It is not a licence from Hanban or chinesetest.cn.
+
+Pinyin with tone marks, and the traditional column, come from the same repository's `HSK Official With Definitions 2012 L1.txt` through `L6.txt`. The English column of those files was not copied. It reads like a dictionary.
+
+### Counts
+
+The word files have 150, 152, 302, 600, 1,300 and 2,500 lines (5,004). The figure usually quoted is 150 / 150 / 300 / 600 / 1,300 / 2,500 new words, cumulative 150 / 300 / 600 / 1,200 / 2,500 / 5,000.
+
+The difference is in the files, and it was kept:
+
+- Level 2 has 152 lines and 151 distinct headwords. 对 is listed twice (rows 24 and 25). The tab file has one line for 对, so both rows share its traditional form and pinyin.
+- Level 3 has 302 lines and 300 distinct headwords. 花 is listed twice (rows 97 and 98) and 只 is listed twice (rows 284 and 285). Each pair shares the one tab-file line.
+- Levels 1, 4, 5 and 6 match the tab file one for one. Level 1's word file orders 不 before 不客气; the tab file swaps those two. The word-file order is the one stored.
+
+Part of speech is empty. The word file does not give it.
+
+### Decision, 3 December 2026
+
+The file usually cited as the official 2012 list is `https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls`. No open licence was found on that file. [leonsilicon/hsk2.0](https://github.com/leonsilicon/hsk2.0) has no licence file. The owner decided to republish the official HSK 2.0 headword lists on the basis of the MIT-licensed machine-readable copy named above, the same way as for HSK 3.0. Headword order is taken from glxxyz/hskhsk.com. The spreadsheet itself is not committed. The MIT notice is Alan Davies's repository licence, Copyright (c) 2020 Alan Davies. It is not a licence from Hanban or chinesetest.cn.
+
+Our glosses, notes, and tooling are CC BY 4.0. That licence is not a claim about the official list. The glosses are not taken from the English column of the tab file and not from CC-CEDICT.
+
+No separate character list and no grammar syllabus were imported. See `docs/hsk20-grammar.md`.
