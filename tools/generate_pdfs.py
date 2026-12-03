@@ -1,32 +1,40 @@
 #!/usr/bin/env python3
-"""Generate HSK 2.0 vocabulary PDFs. Default output is dist/, which is not committed.
+"""Generate study PDFs for one edition. Default output is dist/, which is not committed.
 
-usage: generate_pdfs.py [--output dist] [--language FOLDER]
+usage: generate_pdfs.py --edition hsk1.0|hsk2.0 [--output dist] [--language FOLDER]
 """
 import argparse
+import importlib
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from hsk20build import DATA_ROOT, REPO_ROOT, build_language, languages
+
+EDITIONS = {
+    "hsk1.0": "hsk10build",
+    "hsk2.0": "hsk20build",
+}
 
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "dist")
+    parser.add_argument("--edition", required=True, choices=sorted(EDITIONS))
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--language")
-    parser.add_argument("--root", type=Path, default=DATA_ROOT)
+    parser.add_argument("--root", type=Path)
     args = parser.parse_args(argv)
-    chosen = languages()
+    build = importlib.import_module(EDITIONS[args.edition])
+    output = (args.output or build.REPO_ROOT / "dist").expanduser().resolve()
+    root = args.root or build.DATA_ROOT
+    chosen = build.languages()
     if args.language:
         chosen = [item for item in chosen if item["folder"] == args.language]
         if not chosen:
             print(f"error: unknown language {args.language}", file=sys.stderr)
             return 2
-    output = args.output.expanduser().resolve()
     for lang in chosen:
-        print(f"== {lang['folder']}", flush=True)
-        written = build_language(args.root, output, lang)
+        print(f"== {args.edition} {lang['folder']}", flush=True)
+        written = build.build_language(root, output, lang)
         print(f"   {len(written)} PDFs")
     return 0
 

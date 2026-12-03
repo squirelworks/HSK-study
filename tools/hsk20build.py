@@ -7,7 +7,7 @@ import html
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_ROOT = REPO_ROOT / "data"
+DATA_ROOT = REPO_ROOT / "data" / "hsk2.0"
 LEVELS = ["L1", "L2", "L3", "L4", "L5", "L6"]
 LEVEL_NAME = {f"L{n}": f"HSK 2.0 level {n}" for n in range(1, 7)}
 LANGS = [

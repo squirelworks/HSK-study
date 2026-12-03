@@ -83,7 +83,7 @@ def check_sequence(body, path, errors, column=0):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "..", "data"
+        os.path.dirname(os.path.abspath(__file__)), "..", "data", "hsk1.0"
     )
     errors = []
     counts = {}
@@ -117,8 +117,8 @@ def main():
                 if (a[0], a[2], a[3]) != (b[0], b[2], b[3]):
                     fail(errors, f"{trad_path}:{n}: no/pinyin/english differ from simplified: {a} vs {b}")
                     break
-        counts[f"data/{level}/vocabulary/vocabulary.csv"] = len(simple_body)
-        counts[f"data/{level}/vocabulary/traditional/vocabulary.csv"] = len(trad_body)
+        counts[f"data/hsk1.0/{level}/vocabulary/vocabulary.csv"] = len(simple_body)
+        counts[f"data/hsk1.0/{level}/vocabulary/traditional/vocabulary.csv"] = len(trad_body)
         print(f"{level} vocabulary simplified rows={len(simple_body)} traditional rows={len(trad_body)}")
 
     body = None
@@ -155,7 +155,7 @@ def main():
             close_group()
             for grade, n in groups:
                 print(f"hanzi-by-grade grade {grade} rows={n}")
-            counts["data/hanzi-by-grade/hanzi.csv"] = len(body)
+            counts["data/hsk1.0/hanzi-by-grade/hanzi.csv"] = len(body)
             print(f"hanzi-by-grade rows={len(body)}")
 
     sources_path = os.path.join(root, "sources.json")
@@ -176,7 +176,7 @@ def main():
                 elif got != item["rows"]:
                     fail(errors, f"{sources_path}: {rel} records {item['rows']} rows, file has {got}")
                 recovered = item.get("recovered_counts")
-                if recovered and rel == "data/hanzi-by-grade/hanzi.csv":
+                if recovered and rel == "data/hsk1.0/hanzi-by-grade/hanzi.csv":
                     file_counts = {}
                     for row in body or []:
                         if len(row) == 3:
