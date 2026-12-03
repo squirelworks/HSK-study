@@ -1,0 +1,2066 @@
+[
+  {
+    "id": "hsk4-001",
+    "no": 1,
+    "standard_no": 211,
+    "level": "4",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "得",
+    "meaning": "Міндет білдіретін 得: «керек».",
+    "formation": "得 + Verb",
+    "notes": [
+      "děi болып оқылатын бұл 得 «керек» дегенді білдіреді. Етістіктен кейінгі толықтырғыш демеулігі — de."
+    ],
+    "examples": [
+      {
+        "zh": "我明天得早起。",
+        "pinyin": "Wǒ míngtiān děi zǎoqǐ.",
+        "translation": "Ертең ерте тұруым керек."
+      }
+    ],
+    "related": [
+      "hsk2-019",
+      "hsk2-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-002",
+    "no": 2,
+    "standard_no": 212,
+    "level": "4",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "人家",
+    "meaning": "人家: басқа адамдар, белгілі адам не ұяң «мен».",
+    "formation": "人家 (+ Verb)",
+    "notes": [
+      "人家 басқа адамдарды не ойда бар бір адамды білдіре алады. Ауызекі тілде сөйлеушінің өзін де білдіре алады."
+    ],
+    "examples": [
+      {
+        "zh": "人家都走了。",
+        "pinyin": "Rénjia dōu zǒu le.",
+        "translation": "Қалғандары кетіп қалды."
+      },
+      {
+        "zh": "你别笑人家。",
+        "pinyin": "Nǐ bié xiào rénjia.",
+        "translation": "Мені мазақ қылма."
+      }
+    ],
+    "related": [
+      "hsk2-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-003",
+    "no": 3,
+    "standard_no": 213,
+    "level": "4",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "打、袋、根、卷、棵、批",
+    "meaning": "Ондық, қап, ұзын нәрсе, орам, өсімдік және топтама өлшемдері.",
+    "formation": "Number + 打/袋/根/卷/棵/批 + Noun",
+    "notes": [
+      "打 — он екі. 根 — ұзын жіңішке нәрсеге, 棵 — өсімдікке, 卷 — орамға, 袋 — қапқа, 批 — топтамаға."
+    ],
+    "examples": [
+      {
+        "zh": "她买了一打铅笔。",
+        "pinyin": "Tā mǎi le yì dá qiānbǐ.",
+        "translation": "Ол он екі қарындаш сатып алды."
+      }
+    ],
+    "related": [
+      "hsk1-008",
+      "hsk3-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-004",
+    "no": 4,
+    "standard_no": 214,
+    "level": "4",
+    "group": "词类",
+    "category": "量词",
+    "details": "借用量词",
+    "pattern": "（1）名量词：碗、脸、手、屋子、桌子 （2）动量词：刀、针",
+    "meaning": "Ыдыс, бет не соққы орнына алынған зат есім өлшемдері.",
+    "formation": "Number + 碗/脸/手/屋子/桌子 + Noun; Verb + Number + 刀/针",
+    "notes": [
+      "碗, 手, 脸, 屋子 және 桌子 сол нәрсеге сыятынды не үстіне сыятынды өлшейді. 刀 мен 针 пышақ не ине соққысын санайды."
+    ],
+    "examples": [
+      {
+        "zh": "他喝了一碗汤。",
+        "pinyin": "Tā hē le yì wǎn tāng.",
+        "translation": "Ол бір тостаған сорпа ішті."
+      },
+      {
+        "zh": "医生扎了两针。",
+        "pinyin": "Yīshēng zhā le liǎng zhēn.",
+        "translation": "Дәрігер екі рет ине салды."
+      }
+    ],
+    "related": [
+      "hsk4-003",
+      "hsk2-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-005",
+    "no": 5,
+    "standard_no": 215,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "格外、极、极其",
+    "meaning": "Дәреже үстеулері: әсіресе және өте.",
+    "formation": "格外 + Adjective/Verb; 极/极其 + Adjective",
+    "notes": [
+      "格外 — «әсіресе», етістіктің алдында да тұра алады. 极 мен 极其 сын есімнің алдында «өте» дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "今天格外冷。",
+        "pinyin": "Jīntiān géwài lěng.",
+        "translation": "Бүгін әсіресе суық."
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk3-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-006",
+    "no": 6,
+    "standard_no": 216,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "共",
+    "meaning": "共: «барлығы» не «түгел».",
+    "formation": "共 + Number + Measure",
+    "notes": [
+      "共 мөлшердің алдында тұрады. Бұрынғы 一共 соны айтады."
+    ],
+    "examples": [
+      {
+        "zh": "我们共有十个人。",
+        "pinyin": "Wǒmen gòng yǒu shí gè rén.",
+        "translation": "Біз барлығы он адамбыз."
+      }
+    ],
+    "related": [
+      "hsk2-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-007",
+    "no": 7,
+    "standard_no": 217,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "按时、即将、急忙、渐渐、尽快",
+    "meaning": "Уақыт үстеулері: уақытында, жақында, асығыс, біртіндеп, барынша тез.",
+    "formation": "按时/即将/急忙/渐渐/尽快 + Verb",
+    "notes": [
+      "按时 — кесте бойынша, 即将 — болайын деп тұр, 急忙 — асығыс. 渐渐 — баяу өзгеріс, 尽快 — қолыңнан келгенше тез."
+    ],
+    "examples": [
+      {
+        "zh": "火车即将到站。",
+        "pinyin": "Huǒchē jíjiāng dào zhàn.",
+        "translation": "Пойыз жетіп қалды."
+      }
+    ],
+    "related": [
+      "hsk1-011",
+      "hsk3-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-008",
+    "no": 8,
+    "standard_no": 218,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "一再、再三",
+    "meaning": "一再 және 再三: қайта-қайта.",
+    "formation": "一再/再三 + Verb",
+    "notes": [
+      "Екеуі де істің қайталанатынын білдіреді. 再三 көбіне қайталанған өтініш не бір нәрсені бірнеше рет ойлау."
+    ],
+    "examples": [
+      {
+        "zh": "他一再道歉。",
+        "pinyin": "Tā yízài dàoqiàn.",
+        "translation": "Ол қайта-қайта кешірім сұрады."
+      }
+    ],
+    "related": [
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-009",
+    "no": 9,
+    "standard_no": 219,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "却",
+    "meaning": "却: «бірақ», етістіктің алдында.",
+    "formation": "Clause, Subject + 却 + Verb",
+    "notes": [
+      "却 — үстеу, сондықтан екінші сөйлемнің бастауышынан кейін тұрады. 但是 сол сөйлемді аша алады; 却 аша алмайды."
+    ],
+    "examples": [
+      {
+        "zh": "我想去，他却不去。",
+        "pinyin": "Wǒ xiǎng qù, tā què bú qù.",
+        "translation": "Мен барғым келеді, ал ол барғысы келмейді."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk4-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-010",
+    "no": 10,
+    "standard_no": 220,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "未必",
+    "meaning": "未必: «міндетті емес».",
+    "formation": "未必 + Verb/Adjective",
+    "notes": [
+      "未必 істі ашық қалдырады. «Болмайды» дегенді білдірмейді."
+    ],
+    "examples": [
+      {
+        "zh": "贵的未必好。",
+        "pinyin": "Guì de wèibì hǎo.",
+        "translation": "Қымбаты міндетті түрде жақсы емес."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-011",
+    "no": 11,
+    "standard_no": 221,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "几乎、似乎",
+    "meaning": "几乎 — «дерлік»; 似乎 — «сияқты».",
+    "formation": "几乎/似乎 + Verb/Adjective",
+    "notes": [
+      "几乎 іс не мөлшер сол нүктеге жетіп қалғанын айтады. 似乎 әсер береді, шындық ретінде айтылмайды."
+    ],
+    "examples": [
+      {
+        "zh": "他几乎迟到了。",
+        "pinyin": "Tā jīhū chídào le.",
+        "translation": "Ол дерлік кешікті."
+      }
+    ],
+    "related": [
+      "hsk2-019",
+      "hsk3-018"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-012",
+    "no": 12,
+    "standard_no": 222,
+    "level": "4",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "的确、反而、还4、竟然、究竟",
+    "meaning": "Әуен үстеулері: шынымен, керісінше, әжептәуір не күтпеген, таң қаларлық, ақыры.",
+    "formation": "的确/反而/还/竟然/究竟 + Verb/Adjective",
+    "notes": [
+      "Мұндағы 还 — hái, «әжептәуір» не «күткеніңе қарсы», «да» не «әлі» емес. 的确 растайды, 反而 нәтижені кері айналдырады, 竟然 таңданыс білдіреді, 究竟 не шынымен солай деп сұрайды."
+    ],
+    "examples": [
+      {
+        "zh": "这件还不错。",
+        "pinyin": "Zhè jiàn hái búcuò.",
+        "translation": "Мынау әжептәуір жақсы."
+      },
+      {
+        "zh": "你还真来了。",
+        "pinyin": "Nǐ hái zhēn lái le.",
+        "translation": "Сен шынымен келдің."
+      }
+    ],
+    "related": [
+      "hsk1-013",
+      "hsk2-015",
+      "hsk3-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-013",
+    "no": 13,
+    "standard_no": 223,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "自",
+    "meaning": "自: ресмилеу стильде уақыт не орынның «бастап»-ы.",
+    "formation": "自 + Time/Place + Verb",
+    "notes": [
+      "自 从 сияқты бастапқы нүктені белгілейді. Көбіне 起 не 以来-мен жұптасады."
+    ],
+    "examples": [
+      {
+        "zh": "自上周起，他每天跑步。",
+        "pinyin": "Zì shàng zhōu qǐ, tā měi tiān pǎobù.",
+        "translation": "Өткен аптадан бері ол күн сайын жүгіреді."
+      }
+    ],
+    "related": [
+      "hsk1-015",
+      "hsk3-021"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-014",
+    "no": 14,
+    "standard_no": 224,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "对于",
+    "meaning": "对于: бір нәрсе «туралы» не «жөнінде».",
+    "formation": "对于 + Noun/Clause",
+    "notes": [
+      "对于 пікір не туралы екенін енгізеді, бірінші не бастауыштан кейін. 对 — қысқа ауызекі түрі."
+    ],
+    "examples": [
+      {
+        "zh": "对于这个问题，我没有意见。",
+        "pinyin": "Duìyú zhège wèntí, wǒ méiyǒu yìjian.",
+        "translation": "Бұл мәселе жөнінде менің пікірім жоқ."
+      }
+    ],
+    "related": [
+      "hsk2-025",
+      "hsk4-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-015",
+    "no": 15,
+    "standard_no": 225,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "关于",
+    "meaning": "关于: тақырып «туралы».",
+    "formation": "关于 + Noun/Clause",
+    "notes": [
+      "关于 әңгіме, кітап не сұрақтың тақырыбын атайды. 对于 сол нәрсеге пікір айтады; 关于 тақырыпты қояды."
+    ],
+    "examples": [
+      {
+        "zh": "关于旅行，我们明天再谈。",
+        "pinyin": "Guānyú lǚxíng, wǒmen míngtiān zài tán.",
+        "translation": "Сапар жөнінде ертең тағы сөйлесеміз."
+      }
+    ],
+    "related": [
+      "hsk4-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-016",
+    "no": 16,
+    "standard_no": 226,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "替",
+    "meaning": "替: біреу «үшін» не оның орнына.",
+    "formation": "替 + Person + Verb",
+    "notes": [
+      "替 істі кім үшін істейтініңді белгілейді. 给 алушыны енгізе алады; 替 сол адамның атынан істеуді басады."
+    ],
+    "examples": [
+      {
+        "zh": "我替你问一下。",
+        "pinyin": "Wǒ tì nǐ wèn yí xià.",
+        "translation": "Сен үшін сұрайын."
+      }
+    ],
+    "related": [
+      "hsk2-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-017",
+    "no": 17,
+    "standard_no": 227,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "根据",
+    "meaning": "根据: «бойынша» не «негізінде».",
+    "formation": "根据 + Noun + Clause",
+    "notes": [
+      "根据 неге сүйенетініңді енгізеді: ереже, есеп не біреудің сөзі."
+    ],
+    "examples": [
+      {
+        "zh": "根据天气预报，明天会下雨。",
+        "pinyin": "Gēnjù tiānqì yùbào, míngtiān huì xià yǔ.",
+        "translation": "Болжам бойынша ертең жаңбыр жауады."
+      }
+    ],
+    "related": [
+      "hsk3-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-018",
+    "no": 18,
+    "standard_no": 228,
+    "level": "4",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "作为",
+    "meaning": "作为: рөл не қасиетті атайтын «ретінде».",
+    "formation": "作为 + Noun, Clause",
+    "notes": [
+      "作为 біреудің қандай рөлде істейтінін не бір нәрсенің қалай қарастырылатынын айтады. Пікір сол рөлден кейін келеді."
+    ],
+    "examples": [
+      {
+        "zh": "作为老师，我得负责。",
+        "pinyin": "Zuòwéi lǎoshī, wǒ děi fùzé.",
+        "translation": "Мұғалім ретінде жауапкершілікті алуым керек."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-019",
+    "no": 19,
+    "standard_no": 229,
+    "level": "4",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "并2、以及",
+    "meaning": "并 етістіктерді жалғайды; 以及 тағы бір зат есім қосады.",
+    "formation": "Verb + 并 + Verb; Noun + 以及 + Noun",
+    "notes": [
+      "Мұндағы 并 — екі етістіктің арасындағы «және», 并不-дағы үстеу 并-дан бөлек. 以及 тізімдегі соңғы зат есімді көбіне қосады."
+    ],
+    "examples": [
+      {
+        "zh": "大家讨论并通过了计划。",
+        "pinyin": "Dàjiā tǎolùn bìng tōngguò le jìhuà.",
+        "translation": "Бәрі жоспарды талқылап, қабылдады."
+      },
+      {
+        "zh": "书、本子以及笔都在桌上。",
+        "pinyin": "Shū, běnzi yǐjí bǐ dōu zài zhuō shàng.",
+        "translation": "Кітап, дәптер және қаламның бәрі үстелде."
+      }
+    ],
+    "related": [
+      "hsk3-019",
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-020",
+    "no": 20,
+    "standard_no": 230,
+    "level": "4",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "此外、而1、而是、既然、可见、甚至、假如、总之",
+    "meaning": "Сөйлемді жалғайтын жалғаулықтар: бұдан бөлек, ал, бері, тіпті, егер, қысқасы.",
+    "formation": "既然/假如 + Clause; Clause, 而/而是/甚至/可见/此外/总之 + Clause",
+    "notes": [
+      "而 сөйлемдерді жалғайды, көбіне қарсы қою үшін. 而是 бірінші бөлікті түзетеді; 既然, 假如, 甚至, 可见, 此外 және 总之 «бері», «егер», «тіпті», қорытынды, қосымша ой және түйінді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "他很忙，而我不忙。",
+        "pinyin": "Tā hěn máng, ér wǒ bù máng.",
+        "translation": "Ол бос емес, ал мен боспын."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk4-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-021",
+    "no": 21,
+    "standard_no": 231,
+    "level": "4",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "似的",
+    "meaning": "似的: «сияқты» не «тәрізді».",
+    "formation": "(像 +) Noun/Clause + 似的",
+    "notes": [
+      "似的 бір нәрсе неге ұқсайтынының артынан тұрады. 像 не 好像 сол тіркестің алдында көбіне келеді."
+    ],
+    "examples": [
+      {
+        "zh": "他高兴得像孩子似的。",
+        "pinyin": "Tā gāoxìng de xiàng háizi shìde.",
+        "translation": "Ол баладай қуанды."
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-022",
+    "no": 22,
+    "standard_no": 232,
+    "level": "4",
+    "group": "词类",
+    "category": "叹词",
+    "details": "",
+    "pattern": "啊2",
+    "meaning": "Жалғыз тұрған одағай ретіндегі 啊.",
+    "formation": "啊, + Clause",
+    "notes": [
+      "Бұл 啊 сезімге қарай әуені өзгеретін реакция ретінде жалғыз тұрады. Сөйлем демеулігі 啊 — басқа тармақ."
+    ],
+    "examples": [
+      {
+        "zh": "啊，原来是你！",
+        "pinyin": "À, yuánlái shì nǐ!",
+        "translation": "Ә, сен екенсің ғой!"
+      }
+    ],
+    "related": [
+      "hsk2-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-023",
+    "no": 23,
+    "standard_no": 233,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "大A大B",
+    "meaning": "大A大B: күшті дәреженің төрт таңбалы үлгісі.",
+    "formation": "大 + A + 大 + B",
+    "notes": [
+      "A мен B — бір буын, көбіне етістік жұбы. Үлгі істі қатты, ашық не шектен тыс етіп суреттейді."
+    ],
+    "examples": [
+      {
+        "zh": "孩子们在大吵大闹。",
+        "pinyin": "Háizimen zài dà chǎo dà nào.",
+        "translation": "Балалар қатты шулап жатыр."
+      }
+    ],
+    "related": [
+      "hsk4-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-024",
+    "no": 24,
+    "standard_no": 234,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "一A一B",
+    "meaning": "一A一B: екі сәйкес іс не бірінен соң бірі.",
+    "formation": "一 + A + 一 + B",
+    "notes": [
+      "A мен B — бір буын. Үлгі екеуін де істеуді не кезектесуді білдіре алады, бірі сұрап, бірі жауап бергендегідей."
+    ],
+    "examples": [
+      {
+        "zh": "他们一问一答，说了很久。",
+        "pinyin": "Tāmen yí wèn yì dá, shuō le hěn jiǔ.",
+        "translation": "Олар сұрақ-жауап айтысып, ұзақ сөйлесті."
+      }
+    ],
+    "related": [
+      "hsk4-023"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-025",
+    "no": 25,
+    "standard_no": 235,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "看来",
+    "meaning": "看来: «сияқты» не «қарағанда».",
+    "formation": "看来, + Clause",
+    "notes": [
+      "看来 көргеніңнен шыққан пайым береді. Адам алдында тұрса, 在某人看来 — «сол адамның көзқарасы бойынша»."
+    ],
+    "examples": [
+      {
+        "zh": "看来今天去不了。",
+        "pinyin": "Kànlái jīntiān qù bù liǎo.",
+        "translation": "Бүгін бара алмайтын сияқтымыз."
+      }
+    ],
+    "related": [
+      "hsk3-035",
+      "hsk5-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-026",
+    "no": 26,
+    "standard_no": 236,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "来得及/来不及",
+    "meaning": "来得及 — «үлгересің»; 来不及 — «үлгермейсің».",
+    "formation": "来得及/来不及 + Verb",
+    "notes": [
+      "得 мен 不 сөздің ішінде тұрады. Болымсыз түрі — 来不及."
+    ],
+    "examples": [
+      {
+        "zh": "现在走还来得及。",
+        "pinyin": "Xiànzài zǒu hái láidejí.",
+        "translation": "Қазір шықсақ, әлі үлгереміз."
+      },
+      {
+        "zh": "我来不及吃饭了。",
+        "pinyin": "Wǒ láibùjí chī fàn le.",
+        "translation": "Тамақ ішуге үлгермеймін."
+      }
+    ],
+    "related": [
+      "hsk3-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-027",
+    "no": 27,
+    "standard_no": 237,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "说不定",
+    "meaning": "说不定: «мүмкін» не «солай болуы мүмкін».",
+    "formation": "说不定 + Clause",
+    "notes": [
+      "说不定 бір нәрсенің рас болуы мүмкін деген болжам. Ол жай «білмеймін»-нен берігірек."
+    ],
+    "examples": [
+      {
+        "zh": "说不定他已经到了。",
+        "pinyin": "Shuōbúdìng tā yǐjīng dào le.",
+        "translation": "Ол әлдеқашан келіп те қалуы мүмкін."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-028",
+    "no": 28,
+    "standard_no": 238,
+    "level": "4",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "一般来说",
+    "meaning": "一般来说: «жалпы алғанда».",
+    "formation": "一般来说, + Clause",
+    "notes": [
+      "一般来说 әдеттегі ережені ашады. Келесі сөйлемде нақты ерекшелік тұруы мүмкін."
+    ],
+    "examples": [
+      {
+        "zh": "一般来说，书店九点开门。",
+        "pinyin": "Yìbān lái shuō, shūdiàn jiǔ diǎn kāimén.",
+        "translation": "Жалпы, кітап дүкені тоғызда ашылады."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-029",
+    "no": 29,
+    "standard_no": 239,
+    "level": "4",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "一+量词+比+一+量词",
+    "meaning": "Бірінен соң бірі, әрқайсысы алдыңғысынан асып.",
+    "formation": "一 + Measure + 比 + 一 + Measure + Adjective",
+    "notes": [
+      "Бір өлшем қайталанады. Тіркес уақыт не жағдай өткен сайын дәреженің өсетінін білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "天气一天比一天热。",
+        "pinyin": "Tiānqì yì tiān bǐ yì tiān rè.",
+        "translation": "Ауа райы күн санап ыси түсуде."
+      }
+    ],
+    "related": [
+      "hsk1-018",
+      "hsk2-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-030",
+    "no": 30,
+    "standard_no": 240,
+    "level": "4",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "（自）……以来",
+    "meaning": "以来: өткен нүктеден «бері», қазірге дейін.",
+    "formation": "(自 +) Time + 以来",
+    "notes": [
+      "Бастапқы нүкте өткенде, аралық қазірге жетеді. 自 түсірілуі мүмкін."
+    ],
+    "examples": [
+      {
+        "zh": "开学以来，他很忙。",
+        "pinyin": "Kāixué yǐlái, tā hěn máng.",
+        "translation": "Оқу басталғалы ол бос емес."
+      }
+    ],
+    "related": [
+      "hsk4-013",
+      "hsk3-021"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-031",
+    "no": 31,
+    "standard_no": 241,
+    "level": "4",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "由……组成",
+    "meaning": "由……组成: «құралады».",
+    "formation": "Noun + 由 + Noun + 组成",
+    "notes": [
+      "由 бөліктерді енгізеді. Тұтас 由-дың алдында бастауыш болады."
+    ],
+    "examples": [
+      {
+        "zh": "这个小组由五个人组成。",
+        "pinyin": "Zhège xiǎozǔ yóu wǔ gè rén zǔchéng.",
+        "translation": "Бұл топ бес адамнан құралған."
+      }
+    ],
+    "related": [
+      "hsk3-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-032",
+    "no": 32,
+    "standard_no": 242,
+    "level": "4",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "在……方面",
+    "meaning": "在……方面: «саласында» не «жөнінде».",
+    "formation": "在 + Noun + 方面",
+    "notes": [
+      "方面 саланы не істің бір жағын атайды. Тіркес көбіне сөйлемнің тақырыбы."
+    ],
+    "examples": [
+      {
+        "zh": "在语法方面，她进步很快。",
+        "pinyin": "Zài yǔfǎ fāngmiàn, tā jìnbù hěn kuài.",
+        "translation": "Тіл ережесі жағынан ол тез ілгеріледі."
+      }
+    ],
+    "related": [
+      "hsk4-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-033",
+    "no": 33,
+    "standard_no": 243,
+    "level": "4",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "在……上/下/中",
+    "meaning": "在……上/下/中: дерексіз жағдайда «ішінде» не «астында».",
+    "formation": "在 + Noun + 上/下/中",
+    "notes": [
+      "Мұнда 上, 下 және 中 — нақты орын емес, дерексіз. 在帮助下 — «көмегімен»; 在生活中 — «күнделікті өмірде»."
+    ],
+    "examples": [
+      {
+        "zh": "在朋友的帮助下，我找到了工作。",
+        "pinyin": "Zài péngyou de bāngzhù xià, wǒ zhǎodào le gōngzuò.",
+        "translation": "Досымның көмегімен жұмыс таптым."
+      },
+      {
+        "zh": "他在学习上很努力。",
+        "pinyin": "Tā zài xuéxí shàng hěn nǔlì.",
+        "translation": "Ол оқуына қатты кіріседі."
+      }
+    ],
+    "related": [
+      "hsk1-001",
+      "hsk4-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-034",
+    "no": 34,
+    "standard_no": 244,
+    "level": "4",
+    "group": "句子成分",
+    "category": "主语",
+    "details": "",
+    "pattern": "主谓短语作主语",
+    "meaning": "Бастауыш орнындағы бастауыш-баяндауыш тіркесі.",
+    "formation": "Clause + Predicate",
+    "notes": [
+      "Тұтас шағын сөйлем — сөйлем не туралы екені. Бұл баяндауышы бастауыш-баяндауыш болатын сөйлемнен өзгеше, онда сол сөйлем пікір болады."
+    ],
+    "examples": [
+      {
+        "zh": "他来帮忙是好事。",
+        "pinyin": "Tā lái bāngmáng shì hǎoshì.",
+        "translation": "Оның көмекке келуі — жақсы нәрсе."
+      }
+    ],
+    "related": [
+      "hsk3-043",
+      "hsk3-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-035",
+    "no": 35,
+    "standard_no": 245,
+    "level": "4",
+    "group": "句子成分",
+    "category": "主语",
+    "details": "",
+    "pattern": "受事主语",
+    "meaning": "Бастауыш — іс түсетін нәрсе, 被 жоқ.",
+    "formation": "Noun + Verb + Complement",
+    "notes": [
+      "Бастауыш істі қабылдайды, 被 түсіріледі. Етістікте әдетте толықтырғыш не 了 болады."
+    ],
+    "examples": [
+      {
+        "zh": "房间收拾好了。",
+        "pinyin": "Fángjiān shōushi hǎo le.",
+        "translation": "Бөлме жиналған."
+      }
+    ],
+    "related": [
+      "hsk4-039",
+      "hsk5-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-036",
+    "no": 36,
+    "standard_no": 246,
+    "level": "4",
+    "group": "句子成分",
+    "category": "定语",
+    "details": "",
+    "pattern": "多项定语",
+    "meaning": "Бір зат есімнің алдында бірнеше анықтауыш.",
+    "formation": "Noun + 的 + 这/那 + Number + Measure + Adjective + Noun",
+    "notes": [
+      "Әдеттегі рет: кімдікі, қайсы, қанша, содан сипаттау сөзі. 的 әр бөліктен кейін қайталанбайды."
+    ],
+    "examples": [
+      {
+        "zh": "我的那两本新书在这儿。",
+        "pinyin": "Wǒ de nà liǎng běn xīn shū zài zhèr.",
+        "translation": "Менің мына екі жаңа кітабым осында."
+      }
+    ],
+    "related": [
+      "hsk1-027",
+      "hsk3-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-037",
+    "no": 37,
+    "standard_no": 247,
+    "level": "4",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语3 表示结果意义（引申用法）：动词+上/出/起/下",
+    "meaning": "Қозғалыс емес, нәтиже үшін қолданылатын бағыт толықтырғыштары.",
+    "formation": "Verb + 上/出/起/下",
+    "notes": [
+      "上 — бір нәрсеге қол жеткізу, 出 — нәтиженің көрінуі. 起 — еске түсіру не жинау, 下 — жазып алу не алып тастау."
+    ],
+    "examples": [
+      {
+        "zh": "他想出了一个办法。",
+        "pinyin": "Tā xiǎng chū le yí gè bànfǎ.",
+        "translation": "Ол бір тәсіл тапты."
+      }
+    ],
+    "related": [
+      "hsk2-050",
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-038",
+    "no": 38,
+    "standard_no": 248,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句2：表处置（1） 主语+把+宾语+动词（+一/了）+动词（2）主语+把+宾语（+给）+动词+了/着（3）主语+把+宾语+动词+动量补语/时量补语",
+    "meaning": "Қайталанған етістік, 了 не 着, не уақыт не іс өлшемі бар 把 сөйлемдері.",
+    "formation": "Subject + 把 + Noun + Verb + 一/了 + Verb; Subject + 把 + Noun + (给 +) Verb + 了/着; Subject + 把 + Noun + Verb + Number + Measure",
+    "notes": [
+      "把 ұсталатын нәрсені етістіктің алдына шығарады. Етістікке әлі қайталау, 了 не 着, не өлшем керек; етістіктің алдындағы 给 күш қосады."
+    ],
+    "examples": [
+      {
+        "zh": "请把桌子擦一擦。",
+        "pinyin": "Qǐng bǎ zhuōzi cā yì cā.",
+        "translation": "Үстелді сүртіп қойыңызшы."
+      },
+      {
+        "zh": "他把课文读了两遍。",
+        "pinyin": "Tā bǎ kèwén dú le liǎng biàn.",
+        "translation": "Ол мәтінді екі рет оқыды."
+      }
+    ],
+    "related": [
+      "hsk3-054",
+      "hsk5-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-039",
+    "no": 39,
+    "standard_no": 249,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句2：主语+被+动词+其他成分",
+    "meaning": "Істеушісі түсірілген 被 сөйлемі.",
+    "formation": "Subject + 被 + Verb + other",
+    "notes": [
+      "Істеуші белгісіз не маңызсыз болса, 被 мен етістіктің арасында ештеңе тұрмайды. Етістікке әлі толықтырғыш не 了 керек."
+    ],
+    "examples": [
+      {
+        "zh": "门外的伞被拿走了。",
+        "pinyin": "Mén wài de sǎn bèi ná zǒu le.",
+        "translation": "Есік сыртындағы қолшатыр алынып кетті."
+      }
+    ],
+    "related": [
+      "hsk3-055",
+      "hsk4-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-040",
+    "no": 40,
+    "standard_no": 250,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "存现句",
+    "pattern": "存现句2： （1）表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物（2）表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物",
+    "meaning": "Бір нәрсенің пайда болуы не жоғалуы туралы орын сөйлемі.",
+    "formation": "Place + Verb + Complement + 了 + Number + Measure + Noun",
+    "notes": [
+      "Орын бірінші келеді, адам не зат етістіктен кейінгі жаңа мәлімет. Пайда болуда көбіне бағыт толықтырғышы; жоғалуда 走 сияқты нәтиже."
+    ],
+    "examples": [
+      {
+        "zh": "前面走来了一个人。",
+        "pinyin": "Qiánmiàn zǒu lái le yí gè rén.",
+        "translation": "Алда біреу келіп қалды."
+      },
+      {
+        "zh": "笼子里飞走了两只鸟。",
+        "pinyin": "Lóngzi lǐ fēi zǒu le liǎng zhī niǎo.",
+        "translation": "Тордан екі құс ұшып шықты."
+      }
+    ],
+    "related": [
+      "hsk2-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-041",
+    "no": 41,
+    "standard_no": 251,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "兼语句",
+    "pattern": "兼语句2 （1）表爱憎义：主语+表扬/批评+宾语1+动词+宾语2（2）表称谓或认定义：主语+叫/称（呼）/说/收/选+宾语1 +做/为/当/是+宾语2",
+    "meaning": "Мақтау не сөгу және біреуді бірдеңе деп атау туралы буынды сөйлемдер.",
+    "formation": "Subject + 表扬/批评 + Person + Verb; Subject + 叫/选 + Person + 做/当/是 + Noun",
+    "notes": [
+      "Бірінші етістіктен кейінгі адам — оның толықтауышы және кейінгінің бастауышы. Мақтау мен сөгу етістік тіркесін алады; атау 做, 当, 为 не 是 алады."
+    ],
+    "examples": [
+      {
+        "zh": "老师表扬他帮助同学。",
+        "pinyin": "Lǎoshī biǎoyáng tā bāngzhù tóngxué.",
+        "translation": "Мұғалім оны сыныптастарына көмектескені үшін мақтады."
+      },
+      {
+        "zh": "大家选她当班长。",
+        "pinyin": "Dàjiā xuǎn tā dāng bānzhǎng.",
+        "translation": "Бәрі оны сынып жетекшісі етіп таңдады."
+      }
+    ],
+    "related": [
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-042",
+    "no": 42,
+    "standard_no": 252,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是……的”句",
+    "pattern": "“是……的”句2：强调说话人的看法或态度",
+    "meaning": "Сөйлеушінің көзқарасы не ұстанымы үшін 是……的.",
+    "formation": "Subject + 是 + Verb/Adjective + 的",
+    "notes": [
+      "Бұл 是……的 пайымды басады. Бұрынғы үлгі бір нәрсенің қашан, қайда, қалай не кім арқылы болғанын басады."
+    ],
+    "examples": [
+      {
+        "zh": "我是同意的。",
+        "pinyin": "Wǒ shì tóngyì de.",
+        "translation": "Мен шынымен келісемін."
+      }
+    ],
+    "related": [
+      "hsk2-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-043",
+    "no": 43,
+    "standard_no": 253,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "不是……，而是……",
+    "meaning": "Біріншісі емес, екіншісі.",
+    "formation": "不是 + Clause, 而是 + Clause",
+    "notes": [
+      "Бірінші бөлік жоққа шығарылады, екіншісі оның орнын басады. 而是 сол түзетуді енгізеді."
+    ],
+    "examples": [
+      {
+        "zh": "这不是咖啡，而是牛奶。",
+        "pinyin": "Zhè bú shì kāfēi, ér shì niúnǎi.",
+        "translation": "Бұл кофе емес, сүт."
+      }
+    ],
+    "related": [
+      "hsk4-020",
+      "hsk3-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-044",
+    "no": 44,
+    "standard_no": 254,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "既……，又/也……",
+    "meaning": "Бірі де, екіншісі де.",
+    "formation": "既 + Verb/Adjective, 又/也 + Verb/Adjective",
+    "notes": [
+      "既……又…… бір бастауыштың екі қасиетін не екі ісін қосады. 又……又…… — ауызекірек жұп."
+    ],
+    "examples": [
+      {
+        "zh": "这件衣服既便宜又好看。",
+        "pinyin": "Zhè jiàn yīfu jì piányi yòu hǎokàn.",
+        "translation": "Мына киім әрі арзан, әрі жақсы."
+      }
+    ],
+    "related": [
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-045",
+    "no": 45,
+    "standard_no": 255,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "首先……，其次……",
+    "meaning": "Алдымен бір ой, содан келесісі.",
+    "formation": "首先 + Clause, 其次 + Clause",
+    "notes": [
+      "首先 мен 其次 себеп не қадамды тізімде реттейді. 然后 — уақыт бойынша бірінен соң бірі іс."
+    ],
+    "examples": [
+      {
+        "zh": "首先要买票，其次要订酒店。",
+        "pinyin": "Shǒuxiān yào mǎi piào, qícì yào dìng jiǔdiàn.",
+        "translation": "Алдымен билет ал, содан қонақүйге тапсырыс бер."
+      }
+    ],
+    "related": [
+      "hsk3-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-046",
+    "no": 46,
+    "standard_no": 256,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "……，于是……",
+    "meaning": "于是: «содан», бірінші сөйлемнен шығатын нәрсе.",
+    "formation": "Clause, 于是 + Clause",
+    "notes": [
+      "于是 бірінші сөйлем алып келетін келесі қадамды белгілейді. Бұл рет те, нәтиже де."
+    ],
+    "examples": [
+      {
+        "zh": "雨停了，于是我们出门了。",
+        "pinyin": "Yǔ tíng le, yúshì wǒmen chūmén le.",
+        "translation": "Жаңбыр басылды, содан сыртқа шықтық."
+      }
+    ],
+    "related": [
+      "hsk2-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-047",
+    "no": 47,
+    "standard_no": 257,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，甚至……",
+    "meaning": "甚至: дәрежені көтеретін «тіпті».",
+    "formation": "Clause, 甚至 + Clause",
+    "notes": [
+      "甚至 күштірек не күтпеген жағдайды енгізеді. Ол жалғыз зат есім не етістіктің алдында да тұра алады."
+    ],
+    "examples": [
+      {
+        "zh": "他很忙，甚至周末也在工作。",
+        "pinyin": "Tā hěn máng, shènzhì zhōumò yě zài gōngzuò.",
+        "translation": "Ол өте бос емес, тіпті демалыс күні де жұмыс істейді."
+      }
+    ],
+    "related": [
+      "hsk4-020",
+      "hsk3-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-048",
+    "no": 48,
+    "standard_no": 258,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或者……，或者……",
+    "meaning": "Хабардағы бірі не бірі.",
+    "formation": "或者 + Clause, 或者 + Clause",
+    "notes": [
+      "或者……或者…… хабарда балама ұсынады. Біреуден таңдауды сұрайтын сұрақ 还是 қолданады."
+    ],
+    "examples": [
+      {
+        "zh": "我们或者坐火车，或者坐飞机。",
+        "pinyin": "Wǒmen huòzhě zuò huǒchē, huòzhě zuò fēijī.",
+        "translation": "Не пойызбен, не ұшақпен барамыз."
+      }
+    ],
+    "related": [
+      "hsk2-029",
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-049",
+    "no": 49,
+    "standard_no": 259,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，然而……",
+    "meaning": "然而: жазбаша қарсылық, «дегенмен».",
+    "formation": "Clause, 然而 + Clause",
+    "notes": [
+      "然而 但是-ға жақын және жазуда жиірек. Екінші сөйлем біріншіге қарсы бұрылады."
+    ],
+    "examples": [
+      {
+        "zh": "他很努力，然而成绩不好。",
+        "pinyin": "Tā hěn nǔlì, rán'ér chéngjì bù hǎo.",
+        "translation": "Ол қатты еңбектенеді; дегенмен нәтижесі нашар."
+      }
+    ],
+    "related": [
+      "hsk2-065",
+      "hsk4-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-050",
+    "no": 50,
+    "standard_no": 260,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "……，否则……",
+    "meaning": "否则: «әйтпесе».",
+    "formation": "Clause, 否则 + Clause",
+    "notes": [
+      "否则 бірінші сөйлем орындалмаса не болатынын енгізеді. Көбіне кеңес не шарттан кейін тұрады."
+    ],
+    "examples": [
+      {
+        "zh": "快出发吧，否则要迟到了。",
+        "pinyin": "Kuài chūfā ba, fǒuzé yào chídào le.",
+        "translation": "Қазір шық, әйтпесе кешігеміз."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk5-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-051",
+    "no": 51,
+    "standard_no": 261,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "假如……，（就）……",
+    "meaning": "假如: болжам, «егер».",
+    "formation": "假如 + Clause, (就) + Clause",
+    "notes": [
+      "假如 如果-ге жақын. Екінші сөйлемдегі 就 нәтижені белгілейді, оны түсіруге болады."
+    ],
+    "examples": [
+      {
+        "zh": "假如明天下雨，我们就不去了。",
+        "pinyin": "Jiǎrú míngtiān xià yǔ, wǒmen jiù bú qù le.",
+        "translation": "Ертең жаңбыр жауса, бармаймыз."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-052",
+    "no": 52,
+    "standard_no": 262,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "万一……，（就）……",
+    "meaning": "万一: «егер абайсызда», алыс не қалаусыз мүмкіндік.",
+    "formation": "万一 + Clause, (就) + Clause",
+    "notes": [
+      "万一 — екіталай, әдетте қалаусыз нәрсеге «егер». Екінші сөйлем сонда не істеу керегін айтады."
+    ],
+    "examples": [
+      {
+        "zh": "万一我迟到，你就先开始。",
+        "pinyin": "Wànyī wǒ chídào, nǐ jiù xiān kāishǐ.",
+        "translation": "Кешігіп қалсам, менсіз бастаңдар."
+      }
+    ],
+    "related": [
+      "hsk4-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-053",
+    "no": 53,
+    "standard_no": 263,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "不管……，都/也……",
+    "meaning": "Не болса да, нәтиже сол күйі қалады.",
+    "formation": "不管 + Question word/Choice, 都/也 + Clause",
+    "notes": [
+      "不管-дан кейін сұрау сөзі не A не B таңдауы тұрады. Басты сөйлемде 都 не 也 келеді."
+    ],
+    "examples": [
+      {
+        "zh": "不管多忙，他都会运动。",
+        "pinyin": "Bùguǎn duō máng, tā dōu huì yùndòng.",
+        "translation": "Қанша бос емес болса да, ол бәрібір жаттығады."
+      }
+    ],
+    "related": [
+      "hsk4-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-054",
+    "no": 54,
+    "standard_no": 264,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "无论……，都/也……",
+    "meaning": "无论: 不管-мен бір жақтаудағы «не болса да».",
+    "formation": "无论 + Question word/Choice, 都/也 + Clause",
+    "notes": [
+      "无论 不管-дан сәл жазуға жақын. Басты сөйлем әлі 都 не 也 алады."
+    ],
+    "examples": [
+      {
+        "zh": "无论你去不去，我都去。",
+        "pinyin": "Wúlùn nǐ qù bu qù, wǒ dōu qù.",
+        "translation": "Сен барсаң да, бармасаң да, мен барамын."
+      }
+    ],
+    "related": [
+      "hsk4-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-055",
+    "no": 55,
+    "standard_no": 265,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "既然……，就……",
+    "meaning": "Әлдеқашан солай болған соң, мынау шығады.",
+    "formation": "既然 + Clause, 就 + Clause",
+    "notes": [
+      "既然 әлдеқашан рас нәрсені алады. 就 содан шығаратын қорытындыңды енгізеді."
+    ],
+    "examples": [
+      {
+        "zh": "既然你同意，我们就开始吧。",
+        "pinyin": "Jìrán nǐ tóngyì, wǒmen jiù kāishǐ ba.",
+        "translation": "Келіскен соң, бастайық."
+      }
+    ],
+    "related": [
+      "hsk4-020",
+      "hsk2-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-056",
+    "no": 56,
+    "standard_no": 266,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，可见……",
+    "meaning": "可见: «бұдан көрінеді».",
+    "formation": "Clause, 可见 + Clause",
+    "notes": [
+      "可见 алдыңғы сөйлемнен қорытынды шығарады. Бұл пайым, жаңа оқиға емес."
+    ],
+    "examples": [
+      {
+        "zh": "他没来，可见他很忙。",
+        "pinyin": "Tā méi lái, kějiàn tā hěn máng.",
+        "translation": "Ол келмеді, демек бос емес."
+      }
+    ],
+    "related": [
+      "hsk4-055"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-057",
+    "no": 57,
+    "standard_no": 267,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "哪怕……，也/还……",
+    "meaning": "Тіпті солай болса да, нәтиже өзгермейді.",
+    "formation": "哪怕 + Clause, 也/还 + Clause",
+    "notes": [
+      "哪怕 шеткі жағдайды, болмаған жағдайды да, мойындайды. 也 не 还 екінші істі бәрібір істейтініңді айтады."
+    ],
+    "examples": [
+      {
+        "zh": "哪怕下雨，我们也去。",
+        "pinyin": "Nǎpà xià yǔ, wǒmen yě qù.",
+        "translation": "Жаңбыр жауса да, бәрібір барамыз."
+      }
+    ],
+    "related": [
+      "hsk5-051",
+      "hsk4-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-058",
+    "no": 58,
+    "standard_no": 268,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，好……",
+    "meaning": "Екінші сөйлемдегі 好: біреу бірдеңе істей алатындай.",
+    "formation": "Clause, 好 + Verb",
+    "notes": [
+      "Мұндағы 好 — мақсат, «сондай етіп». Бұл үлгіде ол «жақсы» сын есімі емес."
+    ],
+    "examples": [
+      {
+        "zh": "你留个电话，我好联系你。",
+        "pinyin": "Nǐ liú gè diànhuà, wǒ hǎo liánxì nǐ.",
+        "translation": "Телефон нөмірін қалдыр, хабарласа алайын."
+      }
+    ],
+    "related": [
+      "hsk3-072"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-059",
+    "no": 59,
+    "standard_no": 269,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "无标记",
+    "meaning": "Жалғаулықсыз сығылған сөйлем.",
+    "formation": "Subject + Verb + Subject + Verb",
+    "notes": [
+      "Екі сөйлем 如果, 因为 және сондай сөзсіз бір қысқа сөйлемге сығылады. Байланыс, көбіне шарт, етістіктерден түсініледі."
+    ],
+    "examples": [
+      {
+        "zh": "你不去我去。",
+        "pinyin": "Nǐ bú qù wǒ qù.",
+        "translation": "Сен бармасаң, мен барамын."
+      }
+    ],
+    "related": [
+      "hsk4-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-060",
+    "no": 60,
+    "standard_no": 270,
+    "level": "4",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "不……也……",
+    "meaning": "Болмаса да, бәрібір: сығылған келісім.",
+    "formation": "不 + Verb, 也 + Verb",
+    "notes": [
+      "不……也…… келісімді бір сөйлемге сығады. Екінші іс біріншісіз де болады."
+    ],
+    "examples": [
+      {
+        "zh": "你不去我也去。",
+        "pinyin": "Nǐ bú qù wǒ yě qù.",
+        "translation": "Сен бармасаң да, мен бәрібір барамын."
+      }
+    ],
+    "related": [
+      "hsk4-059",
+      "hsk4-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-061",
+    "no": 61,
+    "standard_no": 271,
+    "level": "4",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法3：数词+来+量词",
+    "meaning": "Дөңгелек саннан кейінгі 来: сол мөлшер «шамасында».",
+    "formation": "Number + 来 + Measure (+ Noun)",
+    "notes": [
+      "来 十 не 百 сияқты дөңгелек саннан кейін, өлшемнің алдында тұрады. «Шамамен» дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "屋子里有二十来个人。",
+        "pinyin": "Wūzi lǐ yǒu èrshí lái gè rén.",
+        "translation": "Бөлмеде жиырма шақты адам бар."
+      }
+    ],
+    "related": [
+      "hsk2-073",
+      "hsk3-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-062",
+    "no": 62,
+    "standard_no": 272,
+    "level": "4",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "小数、分数、百分数、倍数的表示法；",
+    "meaning": "Ондық бөлшек, жай бөлшек, пайыз және есе.",
+    "formation": "Number + 点 + Number; Number + 分之 + Number; 百分之 + Number; Noun + 是 + Noun + 的 + Number + 倍",
+    "notes": [
+      "Жай бөлшекте бөлім бірінші келеді: 三分之一 — үштен бір. 是……的两倍 — «екі есе»."
+    ],
+    "examples": [
+      {
+        "zh": "这个班三分之一是女生。",
+        "pinyin": "Zhège bān sān fēn zhī yī shì nǚshēng.",
+        "translation": "Бұл сыныптың үштен бірі — қыздар."
+      },
+      {
+        "zh": "今年的产量是去年的两倍。",
+        "pinyin": "Jīnnián de chǎnliàng shì qùnián de liǎng bèi.",
+        "translation": "Биылғы өнім былтырғының екі есесі."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-063",
+    "no": 63,
+    "standard_no": 273,
+    "level": "4",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用反问句表示强调 反问句2：由疑问代词构成的反问句",
+    "meaning": "Сұрау сөзі сұрау үшін емес, табандау не жоққа шығару үшін.",
+    "formation": "谁/什么/哪儿/怎么 + Verb",
+    "notes": [
+      "Сөйлемнің сұрақ пішіні бар, жауап күтпейді. 谁不…… бәрі істейді дегенді білдіреді; 怎么能…… ойды қабылдамайды."
+    ],
+    "examples": [
+      {
+        "zh": "谁不知道这件事？",
+        "pinyin": "Shuí bù zhīdao zhè jiàn shì?",
+        "translation": "Мұны кім білмейді?"
+      }
+    ],
+    "related": [
+      "hsk3-076",
+      "hsk3-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-064",
+    "no": 64,
+    "standard_no": 274,
+    "level": "4",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用双重否定表示强调",
+    "meaning": "Күшті болымды жасайтын екі болымсыз.",
+    "formation": "不 + Verb + 不 + Verb",
+    "notes": [
+      "Екінші болымсыз біріншісін жояды, нәтиже жай болымдыдан күштірек. 不得不 — сол ойдың бір түйіні."
+    ],
+    "examples": [
+      {
+        "zh": "他不会不来。",
+        "pinyin": "Tā bú huì bù lái.",
+        "translation": "Ол міндетті түрде келеді."
+      }
+    ],
+    "related": [
+      "hsk1-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-065",
+    "no": 65,
+    "standard_no": 275,
+    "level": "4",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“一+量词（+名词）+也（都）/也没（不）……”表示强调",
+    "meaning": "«Біреуі де жоқ» үшін 一, өлшем және 也 не 都.",
+    "formation": "一 + Measure (+ Noun) + 也/都 + 不/没 + Verb",
+    "notes": [
+      "Сөйлем толық болымсыз. 没 өткен істі жоққа шығарады; 不 әдетті не қабілетті жоққа шығарады."
+    ],
+    "examples": [
+      {
+        "zh": "我一个字也不会写。",
+        "pinyin": "Wǒ yí gè zì yě bú huì xiě.",
+        "translation": "Бір таңба да жаза алмаймын."
+      },
+      {
+        "zh": "他一次都没来。",
+        "pinyin": "Tā yí cì dōu méi lái.",
+        "translation": "Ол бір рет те келмеді."
+      }
+    ],
+    "related": [
+      "hsk3-041",
+      "hsk4-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-066",
+    "no": 66,
+    "standard_no": 276,
+    "level": "4",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“连……也/都……”表示强调",
+    "meaning": "连……也/都……: шеткі жағдайдың «тіпті»-сі.",
+    "formation": "连 + Noun/Verb + 也/都 + Verb",
+    "notes": [
+      "连 ең ықтимал емес мүшені белгілейді. Болымсыз етістікпен «тіпті … да емес»; болымды етістікпен «тіпті мынау да»."
+    ],
+    "examples": [
+      {
+        "zh": "他连早饭都没吃。",
+        "pinyin": "Tā lián zǎofàn dōu méi chī.",
+        "translation": "Ол тіпті таңғы ас та ішпеген."
+      }
+    ],
+    "related": [
+      "hsk4-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-067",
+    "no": 67,
+    "standard_no": 277,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不X白不X",
+    "meaning": "不X白不X: мүмкіндік бар, сонда істегенің жөн.",
+    "formation": "不 + Verb + 白 + 不 + Verb",
+    "notes": [
+      "Етістік қайталанады. Істемей қалдыру мүмкіндікті зая етеді, сондықтан үлгі істе дейді."
+    ],
+    "examples": [
+      {
+        "zh": "不吃白不吃。",
+        "pinyin": "Bù chī bái bù chī.",
+        "translation": "Жегенің жөн."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-068",
+    "no": 68,
+    "standard_no": 278,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "动词+一X是一X",
+    "meaning": "Әр бірлік есептеледі, не бір бірліктен ал.",
+    "formation": "Verb + 一 + Measure + 是 + 一 + Measure",
+    "notes": [
+      "Өлшем қайталанады. Үлгі әр үзіктің нақты екенін не бір қадамды, содан келесісін шешетініңді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "我们走一步是一步。",
+        "pinyin": "Wǒmen zǒu yí bù shì yí bù.",
+        "translation": "Бір қадамнан аламыз."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-069",
+    "no": 69,
+    "standard_no": 279,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "（没）有什么（好）X的",
+    "meaning": "Істеуге тұрарлық ештеңе жоқ; әуре болма.",
+    "formation": "(没)有什么(好) + Verb + 的",
+    "notes": [
+      "Үлгі бір нәрсені сыпырып тастайды. 没什么好担心的 алаңдаудың қажеті жоқ дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "没什么好担心的。",
+        "pinyin": "Méi shénme hǎo dānxīn de.",
+        "translation": "Алаңдайтын ештеңе жоқ."
+      }
+    ],
+    "related": [
+      "hsk3-081",
+      "hsk4-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-070",
+    "no": 70,
+    "standard_no": 280,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X是X，Y是Y",
+    "meaning": "X — X, Y — Y: екеуін бөлек ұста.",
+    "formation": "X + 是 + X, Y + 是 + Y",
+    "notes": [
+      "X мен Y араласпауы тиіс екі нәрсе. Әрқайсысы өз қалпында қалады."
+    ],
+    "examples": [
+      {
+        "zh": "工作是工作，休息是休息。",
+        "pinyin": "Gōngzuò shì gōngzuò, xiūxi shì xiūxi.",
+        "translation": "Жұмыс — жұмыс, демалыс — демалыс."
+      }
+    ],
+    "related": [
+      "hsk3-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-071",
+    "no": 71,
+    "standard_no": 281,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也得X，不X也得X",
+    "meaning": "Істесең де, істемесең де, керек.",
+    "formation": "Verb + 也得 + Verb, 不 + Verb + 也得 + Verb",
+    "notes": [
+      "Мұндағы 得 — děi, «керек». Екі жарты шығар жол жоқ дейді."
+    ],
+    "examples": [
+      {
+        "zh": "去也得去，不去也得去。",
+        "pinyin": "Qù yě děi qù, bú qù yě děi qù.",
+        "translation": "Қаласаң да, қаламасаң да, баруың керек."
+      }
+    ],
+    "related": [
+      "hsk4-001",
+      "hsk4-076"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-072",
+    "no": 72,
+    "standard_no": 282,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X就是了",
+    "meaning": "X就是了: соны істе, не соның бәрі сол.",
+    "formation": "Verb/Clause + 就是了",
+    "notes": [
+      "Кеңестен кейін 就是了 «соны істе» дегенді білдіреді. Түсіндірмеден кейін «бәрі сол» дегенді білдіреді."
+    ],
+    "examples": [
+      {
+        "zh": "你去就是了。",
+        "pinyin": "Nǐ qù jiù shì le.",
+        "translation": "Бар, болғаны."
+      },
+      {
+        "zh": "我忘了就是了。",
+        "pinyin": "Wǒ wàng le jiù shì le.",
+        "translation": "Ұмытып кеттім, болғаны сол."
+      }
+    ],
+    "related": [
+      "hsk6-023"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-073",
+    "no": 73,
+    "standard_no": 283,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "还X呢",
+    "meaning": "还X呢: кекесін «соны X дейсің бе».",
+    "formation": "还 + Noun/Adjective + 呢",
+    "notes": [
+      "还X呢 талапты келеке етеді. Сөйлеуші X-тің керісін айтады."
+    ],
+    "examples": [
+      {
+        "zh": "还朋友呢，电话也不回。",
+        "pinyin": "Hái péngyou ne, diànhuà yě bù huí.",
+        "translation": "Дос дейсің бе, қайта телефон соқпайды."
+      }
+    ],
+    "related": [
+      "hsk4-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-074",
+    "no": 74,
+    "standard_no": 284,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "你X你的吧",
+    "meaning": "你X你的吧: сен өз ісіңді істей бер.",
+    "formation": "你 + Verb + 你的 + 吧",
+    "notes": [
+      "Үлгі екінші адамға жалғастыр дейді. Сөйлеуші қосылмайды не қарсы болмайды."
+    ],
+    "examples": [
+      {
+        "zh": "你忙你的吧。",
+        "pinyin": "Nǐ máng nǐ de ba.",
+        "translation": "Өз ісіңді істей бер."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-075",
+    "no": 75,
+    "standard_no": 285,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "让/叫你X你就X",
+    "meaning": "Істе десе, істей сал.",
+    "formation": "让/叫 + 你 + Verb, 你 + 就 + Verb",
+    "notes": [
+      "Бір етістік қайталанады. Үлгі нұсқауға еріп, қарсыласуды қой дейді."
+    ],
+    "examples": [
+      {
+        "zh": "让你走你就走。",
+        "pinyin": "Ràng nǐ zǒu nǐ jiù zǒu.",
+        "translation": "Бар десе, бара бер."
+      }
+    ],
+    "related": [
+      "hsk4-072"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk4-076",
+    "no": 76,
+    "standard_no": 286,
+    "level": "4",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "说什么/怎么（着）也得X",
+    "meaning": "Не болса да, істеуің керек.",
+    "formation": "说什么/怎么着 + 也得 + Verb",
+    "notes": [
+      "也得-те děi тұрады. 怎么着 zěnmezhāo болып оқылады, мұндағы 着 — zhe демеулігі емес."
+    ],
+    "examples": [
+      {
+        "zh": "说什么也得去一趟。",
+        "pinyin": "Shuō shénme yě děi qù yí tàng.",
+        "translation": "Не болса да, бұл сапарға шығуым керек."
+      }
+    ],
+    "related": [
+      "hsk4-071",
+      "hsk4-001"
+    ],
+    "review": "original"
+  }
+]

@@ -1,0 +1,2299 @@
+[
+  {
+    "id": "hsk2-001",
+    "no": 1,
+    "standard_no": 49,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "（1）可能；（2）可以；（3）会",
+    "meaning": "가능과 허락: 可能, 可以, 그리고 개연성의 会.",
+    "formation": "可能/可以/会 + Verb",
+    "notes": [
+      "可能은 '그럴지도 모른다'이다. 可以는 허락이다. 이 会는 일어날 법함을 말하며, 배워서 익힌 기술이 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "明天可能会下雨。",
+        "pinyin": "Míngtiān kěnéng huì xià yǔ.",
+        "translation": "내일 비가 올지도 모른다."
+      },
+      {
+        "zh": "可以进来吗？",
+        "pinyin": "Kěyǐ jìn lái ma?",
+        "translation": "들어가도 될까요?"
+      }
+    ],
+    "related": [
+      "hsk1-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-002",
+    "no": 2,
+    "standard_no": 50,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "该、应该",
+    "meaning": "应该와 该: '해야 한다'.",
+    "formation": "该/应该 + Verb",
+    "notes": [
+      "应该가 온전한 말이고, 该는 짧은 구어이다. 둘 다 조언이나 의무를 나타낸다."
+    ],
+    "examples": [
+      {
+        "zh": "你应该休息。",
+        "pinyin": "Nǐ yīnggāi xiūxi.",
+        "translation": "너는 쉬어야 한다."
+      }
+    ],
+    "related": [
+      "hsk2-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-003",
+    "no": 3,
+    "standard_no": 51,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "愿意",
+    "meaning": "愿意: 기꺼이 하다.",
+    "formation": "愿意 + Verb",
+    "notes": [
+      "愿意는 의지이지 능력이 아니다. 不愿意는 거절이다."
+    ],
+    "examples": [
+      {
+        "zh": "我愿意帮你。",
+        "pinyin": "Wǒ yuànyì bāng nǐ.",
+        "translation": "나는 너를 기꺼이 돕겠다."
+      }
+    ],
+    "related": [
+      "hsk1-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-004",
+    "no": 4,
+    "standard_no": 52,
+    "level": "2",
+    "group": "词类",
+    "category": "动词",
+    "details": "动词重叠",
+    "pattern": "动词重叠：AA、A一A、A了A、ABAB",
+    "meaning": "동사 중첩: 잠깐 해 보기, 또는 짧게 이미 한 행위.",
+    "formation": "AA; A一A; A了A; ABAB",
+    "notes": [
+      "AA와 A一A는 동작을 부드럽게 한다. A了A는 그 짧은 행위가 끝났음을 말한다. 두 음절 동사는 ABAB로 겹치고 AABB로는 겹치지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "你看看。",
+        "pinyin": "Nǐ kànkan.",
+        "translation": "한번 봐."
+      },
+      {
+        "zh": "我想想。",
+        "pinyin": "Wǒ xiǎngxiang.",
+        "translation": "잠깐 생각 좀 할게."
+      }
+    ],
+    "related": [
+      "hsk2-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-005",
+    "no": 5,
+    "standard_no": 53,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "多久、为什么、怎么样、怎样",
+    "meaning": "얼마나 오래, 왜, 어떻게를 묻는 의문사.",
+    "formation": "多久 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "多久는 시간의 길이를 묻는다. 怎么样과 怎样은 방식이나 의견을 묻는다."
+    ],
+    "examples": [
+      {
+        "zh": "你学了多久？",
+        "pinyin": "Nǐ xué le duō jiǔ?",
+        "translation": "공부한 지 얼마나 됐니?"
+      },
+      {
+        "zh": "为什么不去？",
+        "pinyin": "Wèishénme bú qù?",
+        "translation": "왜 안 가니?"
+      }
+    ],
+    "related": [
+      "hsk1-004",
+      "hsk2-076"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-006",
+    "no": 6,
+    "standard_no": 54,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "别人、大家、它、它们、咱、咱们、自己",
+    "meaning": "다른 사람, 모두, 그것, 청자를 포함한 '우리', 자기 자신을 가리키는 대명사.",
+    "formation": "别人 / 大家 / 它 / 它们 / 咱 / 咱们 / 自己",
+    "notes": [
+      "咱们은 듣는 사람을 포함한다. 它는 동물이나 사물이다. 自己는 주어를 다시 가리킨다."
+    ],
+    "examples": [
+      {
+        "zh": "咱们走吧。",
+        "pinyin": "Zánmen zǒu ba.",
+        "translation": "우리 가자."
+      },
+      {
+        "zh": "你自己看。",
+        "pinyin": "Nǐ zìjǐ kàn.",
+        "translation": "직접 봐."
+      }
+    ],
+    "related": [
+      "hsk1-005"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-007",
+    "no": 7,
+    "standard_no": 55,
+    "level": "2",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "那么、那样、这么、这样",
+    "meaning": "这么와 这样은 '이렇게', 那么와 那样은 '저렇게'.",
+    "formation": "这么/那么 + Adjective/Verb; 这样/那样",
+    "notes": [
+      "这么와 那么는 형용사나 동사 앞에 온다. 这样과 那样은 '이 방식', '저 방식'으로 홀로 설 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "这么大。",
+        "pinyin": "Zhème dà.",
+        "translation": "이렇게 크다."
+      },
+      {
+        "zh": "不要那样说。",
+        "pinyin": "Bú yào nàyàng shuō.",
+        "translation": "그렇게 말하지 마."
+      }
+    ],
+    "related": [
+      "hsk1-006"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-008",
+    "no": 8,
+    "standard_no": 56,
+    "level": "2",
+    "group": "词类",
+    "category": "形容词",
+    "details": "形容词重叠",
+    "pattern": "AA、AABB",
+    "meaning": "형용사를 겹치면 더 생생하게 들린다.",
+    "formation": "AA; AABB",
+    "notes": [
+      "한 음절 형용사는 AA로 겹친다. 두 음절 형용사는 AABB로 겹치고 ABAB로는 겹치지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "他慢慢地走。",
+        "pinyin": "Tā mànmàn de zǒu.",
+        "translation": "그는 천천히 걷는다."
+      },
+      {
+        "zh": "孩子们高高兴兴的。",
+        "pinyin": "Háizimen gāogāoxìngxìng de.",
+        "translation": "아이들은 신이 나 있다."
+      }
+    ],
+    "related": [
+      "hsk2-004"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-009",
+    "no": 9,
+    "standard_no": 57,
+    "level": "2",
+    "group": "词类",
+    "category": "数词",
+    "details": "",
+    "pattern": "千、万、亿",
+    "meaning": "큰 수: 천, 만, 억.",
+    "formation": "Number + 千/万/亿",
+    "notes": [
+      "万은 1만이다. 亿은 1억이다. 两万는 两을 쓰며 2만을 뜻한다."
+    ],
+    "examples": [
+      {
+        "zh": "三千人。",
+        "pinyin": "Sān qiān rén.",
+        "translation": "3천 명."
+      },
+      {
+        "zh": "学校有一万个学生。",
+        "pinyin": "Xuéxiào yǒu yí wàn gè xuéshēng.",
+        "translation": "그 학교에는 학생이 1만 명 있다."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-010",
+    "no": 10,
+    "standard_no": 58,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "层、封、件、条、位",
+    "meaning": "층, 편지, 건, 긴 것, 사람을 세는 양사.",
+    "formation": "Number + 层/封/件/条/位 + Noun",
+    "notes": [
+      "位는 사람을 높여 세는 양사이다. 条는 가늘고 긴 것에 쓴다. 封은 편지에, 层은 층이나 겹에 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "两位老师。",
+        "pinyin": "Liǎng wèi lǎoshī.",
+        "translation": "선생님 두 분."
+      },
+      {
+        "zh": "一封信。",
+        "pinyin": "Yì fēng xìn.",
+        "translation": "편지 한 통."
+      }
+    ],
+    "related": [
+      "hsk1-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-011",
+    "no": 11,
+    "standard_no": 59,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "动量词",
+    "pattern": "遍、次、场、回、下",
+    "meaning": "동작양사: 동작이 몇 번 일어나는지.",
+    "formation": "Verb + Number + 遍/次/场/回/下",
+    "notes": [
+      "遍은 한 차례 끝까지이다. 下는 가벼운 '한 번'이다. 次는 일반적이다. 场은 한 번의 공연이나 한바탕이다."
+    ],
+    "examples": [
+      {
+        "zh": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "translation": "한 번 더 말해 주세요."
+      },
+      {
+        "zh": "我去了一次。",
+        "pinyin": "Wǒ qù le yí cì.",
+        "translation": "한 번 갔다."
+      }
+    ],
+    "related": [
+      "hsk2-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-012",
+    "no": 12,
+    "standard_no": 60,
+    "level": "2",
+    "group": "词类",
+    "category": "量词",
+    "details": "时量词",
+    "pattern": "分钟、年、天、周",
+    "meaning": "시간 양사: 분, 해, 날, 주.",
+    "formation": "Number + 分钟/年/天/周",
+    "notes": [
+      "단위는 수 바로 뒤에 온다. 半이 수의 자리에 들어갈 수 있다. 半天처럼 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "三天。",
+        "pinyin": "Sān tiān.",
+        "translation": "사흘."
+      },
+      {
+        "zh": "请等五分钟。",
+        "pinyin": "Qǐng děng wǔ fēnzhōng.",
+        "translation": "5분만 기다려 주세요."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-013",
+    "no": 13,
+    "standard_no": 61,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "多、多么、好、更、十分、特别、挺、有（一）点儿",
+    "meaning": "'조금'에서 '지극히'까지, 그리고 '더욱'의 정도어.",
+    "formation": "多/多么/好/更/十分/特别/挺 + Adjective; 有（一）点儿 + Adjective",
+    "notes": [
+      "有点儿는 대개 반갑지 않은 것을 가리킨다. 更은 '더욱'이다. 多么와 好는 감탄이다."
+    ],
+    "examples": [
+      {
+        "zh": "今天有点儿冷。",
+        "pinyin": "Jīntiān yǒudiǎnr lěng.",
+        "translation": "오늘은 좀 춥다."
+      },
+      {
+        "zh": "他比我更高。",
+        "pinyin": "Tā bǐ wǒ gèng gāo.",
+        "translation": "그는 나보다 키가 더 크다."
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-014",
+    "no": 14,
+    "standard_no": 62,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "全、一共、只",
+    "meaning": "全은 '전부', 一共은 '합계', 只는 '오직'.",
+    "formation": "全 + Verb; 一共 + Number; 只 + Verb",
+    "notes": [
+      "只는 동사가 미치는 범위를 제한한다. 一共은 수를 합친다. 全은 무리 전체를 아우른다."
+    ],
+    "examples": [
+      {
+        "zh": "一共十个人。",
+        "pinyin": "Yígòng shí gè rén.",
+        "translation": "모두 열 명."
+      },
+      {
+        "zh": "我只喝水。",
+        "pinyin": "Wǒ zhǐ hē shuǐ.",
+        "translation": "나는 물만 마신다."
+      }
+    ],
+    "related": [
+      "hsk1-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-015",
+    "no": 15,
+    "standard_no": 63,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "刚、刚刚、还2、忽然、一直、已经",
+    "meaning": "시간 부사: 방금, 아직, 갑자기, 줄곧, 이미.",
+    "formation": "刚/刚刚/还/忽然/一直/已经 + Verb",
+    "notes": [
+      "刚刚은 조금 전이다. 여기서 还는 '또한'이 아니라 '아직'이다. 已经은 了와 짝을 이룬다."
+    ],
+    "examples": [
+      {
+        "zh": "他刚走。",
+        "pinyin": "Tā gāng zǒu.",
+        "translation": "그는 방금 떠났다."
+      },
+      {
+        "zh": "我已经吃了。",
+        "pinyin": "Wǒ yǐjīng chī le.",
+        "translation": "나는 이미 밥을 먹었다."
+      }
+    ],
+    "related": [
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-016",
+    "no": 16,
+    "standard_no": 64,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "重新、经常、老、老是、又",
+    "meaning": "又는 이미 일어난 반복, 老와 经常는 '자주' 또는 '늘'.",
+    "formation": "重新/经常/老/老是/又 + Verb",
+    "notes": [
+      "又는 과거의 반복이다. 再는 나중의 반복이다. 重新은 처음부터 다시 함이다."
+    ],
+    "examples": [
+      {
+        "zh": "他又来了。",
+        "pinyin": "Tā yòu lái le.",
+        "translation": "그가 또 왔다."
+      },
+      {
+        "zh": "我经常走路。",
+        "pinyin": "Wǒ jīngcháng zǒu lù.",
+        "translation": "나는 자주 걷는다."
+      }
+    ],
+    "related": [
+      "hsk1-012"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-017",
+    "no": 17,
+    "standard_no": 65,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "就1",
+    "meaning": "就는 절을 잇는다. '그러자' 또는 '하자마자'.",
+    "formation": "Clause, 就 + Verb",
+    "notes": [
+      "就는 다음 행위가 바로 이어짐을 말한다. 둘째 절의 동사 앞에 온다."
+    ],
+    "examples": [
+      {
+        "zh": "我回家就吃饭。",
+        "pinyin": "Wǒ huí jiā jiù chī fàn.",
+        "translation": "집에 오자마자 밥을 먹는다."
+      }
+    ],
+    "related": [
+      "hsk2-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-018",
+    "no": 18,
+    "standard_no": 66,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "故意",
+    "meaning": "故意: 일부러.",
+    "formation": "故意 + Verb",
+    "notes": [
+      "故意는 그 행위가 의도였음을 말한다. 실수가 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "他故意不问我。",
+        "pinyin": "Tā gùyì bú wèn wǒ.",
+        "translation": "그는 일부러 내게 묻지 않았다."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-019",
+    "no": 19,
+    "standard_no": 67,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必须、差不多、好像、也许",
+    "meaning": "必须는 '반드시', 差不多는 '거의', 好像은 '듯하다', 也许는 '어쩌면'.",
+    "formation": "必须/差不多/好像/也许 + Verb or Adjective",
+    "notes": [
+      "必须는 강한 의무이다. 也许는 짐작이다. 好像은 그렇게 보임이다. 差不多는 '대략'이다."
+    ],
+    "examples": [
+      {
+        "zh": "你必须来。",
+        "pinyin": "Nǐ bìxū lái.",
+        "translation": "너는 꼭 와야 한다."
+      },
+      {
+        "zh": "他好像病了。",
+        "pinyin": "Tā hǎoxiàng bìng le.",
+        "translation": "그는 아픈 것 같다."
+      }
+    ],
+    "related": [
+      "hsk2-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-020",
+    "no": 20,
+    "standard_no": 68,
+    "level": "2",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "才1、都2、就2、正好",
+    "meaning": "才는 '그제야', 都는 '이미', 就는 '일찌감치', 正好는 '딱 맞게'.",
+    "formation": "才/都/就/正好 + Verb or Time",
+    "notes": [
+      "才는 늦음을 나타낸다. 就는 이른 시점이나 적은 양을 나타낸다. 여기서 都는 '이미'이며, 흔히 了와 함께 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "他九点才来。",
+        "pinyin": "Tā jiǔ diǎn cái lái.",
+        "translation": "그는 아홉 시가 되어서야 왔다."
+      },
+      {
+        "zh": "现在都十二点了。",
+        "pinyin": "Xiànzài dōu shí'èr diǎn le.",
+        "translation": "벌써 열두 시다."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-021",
+    "no": 21,
+    "standard_no": 69,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "当",
+    "meaning": "当: '때', 시간을 이끈다.",
+    "formation": "当 + Clause + 的时候",
+    "notes": [
+      "当은 본절의 시점을 잡는다. 的时候가 그 시간절을 닫는 경우가 많다."
+    ],
+    "examples": [
+      {
+        "zh": "当我到的时候，他走了。",
+        "pinyin": "Dāng wǒ dào de shíhou, tā zǒu le.",
+        "translation": "내가 도착했을 때 그는 이미 떠나 있었다."
+      }
+    ],
+    "related": [
+      "hsk2-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-022",
+    "no": 22,
+    "standard_no": 70,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "往",
+    "meaning": "往: 방향을 향해.",
+    "formation": "往 + Direction + Verb",
+    "notes": [
+      "往은 움직임이 향하는 곳을 말한다. 방향어는 前, 后, 东 등이다."
+    ],
+    "examples": [
+      {
+        "zh": "往前走。",
+        "pinyin": "Wǎng qián zǒu.",
+        "translation": "앞으로 곧장 걸어가."
+      }
+    ],
+    "related": [
+      "hsk2-023",
+      "hsk1-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-023",
+    "no": 23,
+    "standard_no": 71,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "向1",
+    "meaning": "向: 방향을 향해.",
+    "formation": "向 + Direction or Place + Verb",
+    "notes": [
+      "向과 往은 둘 다 움직임의 방향을 잡는다. 사람을 향할 때의 向은 나중 항목이다."
+    ],
+    "examples": [
+      {
+        "zh": "向东看。",
+        "pinyin": "Xiàng dōng kàn.",
+        "translation": "동쪽을 봐."
+      }
+    ],
+    "related": [
+      "hsk2-022",
+      "hsk3-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-024",
+    "no": 24,
+    "standard_no": 72,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "从2",
+    "meaning": "从은 지나가는 길을 나타낸다.",
+    "formation": "从 + Place + Verb",
+    "notes": [
+      "이 从은 출발 시각만이 아니라 경로이다. 지나는 동사와 짝을 이루는 경우가 많다."
+    ],
+    "examples": [
+      {
+        "zh": "从桥上过。",
+        "pinyin": "Cóng qiáo shàng guò.",
+        "translation": "다리로 건너가."
+      }
+    ],
+    "related": [
+      "hsk1-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-025",
+    "no": 25,
+    "standard_no": 73,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "对",
+    "meaning": "对: 사람이나 일을 '향해'.",
+    "formation": "对 + Person or Matter + Verb or Adjective",
+    "notes": [
+      "对는 감정이나 말이 누구에게 향하는지를 이끈다. '맞다'는 형용사 对가 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "他对我很好。",
+        "pinyin": "Tā duì wǒ hěn hǎo.",
+        "translation": "그는 나에게 매우 친절하다."
+      }
+    ],
+    "related": [
+      "hsk3-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-026",
+    "no": 26,
+    "standard_no": 74,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "给",
+    "meaning": "给: 받는 사람에게 '에게' 또는 '위해'.",
+    "formation": "给 + Person + Verb; Verb + 给 + Person",
+    "notes": [
+      "给는 물건이나 호의를 누가 받는지를 말한다. 동사 앞에 올 수도, 뒤에 올 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "我给妈妈打电话。",
+        "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+        "translation": "나는 어머니께 전화한다."
+      },
+      {
+        "zh": "送给你。",
+        "pinyin": "Sòng gěi nǐ.",
+        "translation": "이것은 너에게 주는 것이다."
+      }
+    ],
+    "related": [
+      "hsk2-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-027",
+    "no": 27,
+    "standard_no": 75,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "离",
+    "meaning": "离: 장소나 시간과의 거리.",
+    "formation": "A + 离 + B + 远/近",
+    "notes": [
+      "离는 간격을 잰다. 형용사는 대개 远이나 近이다."
+    ],
+    "examples": [
+      {
+        "zh": "学校离我家很近。",
+        "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+        "translation": "학교는 우리 집에서 가깝다."
+      }
+    ],
+    "related": [
+      "hsk1-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-028",
+    "no": 28,
+    "standard_no": 76,
+    "level": "2",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "为1",
+    "meaning": "为: 목적, 이유, 또는 누군가를 위해.",
+    "formation": "为 + Noun or Clause",
+    "notes": [
+      "为는 왜인지, 누구를 위한 것인지를 말한다. 뒤에 나오는 为了는 목적을 더 분명히 한다."
+    ],
+    "examples": [
+      {
+        "zh": "我为你高兴。",
+        "pinyin": "Wǒ wèi nǐ gāoxìng.",
+        "translation": "나는 너를 위해 기쁘다."
+      }
+    ],
+    "related": [
+      "hsk3-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-029",
+    "no": 29,
+    "standard_no": 77,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "或、或者",
+    "meaning": "或과 或者: 진술에서의 '또는'.",
+    "formation": "A + 或/或者 + B",
+    "notes": [
+      "或者는 묻지 않을 때 선택지를 잇는다. 질문에서는 还是를 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "今天或者明天。",
+        "pinyin": "Jīntiān huòzhě míngtiān.",
+        "translation": "오늘 또는 내일."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-030",
+    "no": 30,
+    "standard_no": 78,
+    "level": "2",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "不过、但、但是、而且、那、如果、虽然、只要",
+    "meaning": "절을 잇는 접속: 대조, 첨가, 결과, 조건.",
+    "formation": "虽然……但是……; 如果……; 只要……; ……，不过/而且/那……",
+    "notes": [
+      "虽然은 但是와 짝을 이룬다. 如果는 조건을 세운다. 只要는 '하기만 하면'이다. 不过는 대조를 누그러뜨린다. 那는 '그렇다면'이다."
+    ],
+    "examples": [
+      {
+        "zh": "虽然很忙，但是我很高兴。",
+        "pinyin": "Suīrán hěn máng, dànshì wǒ hěn gāoxìng.",
+        "translation": "나는 바쁘지만 행복하다."
+      },
+      {
+        "zh": "如果你有时间，请来。",
+        "pinyin": "Rúguǒ nǐ yǒu shíjiān, qǐng lái.",
+        "translation": "시간 있으면 와 주세요."
+      }
+    ],
+    "related": [
+      "hsk2-065",
+      "hsk2-066",
+      "hsk2-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-031",
+    "no": 31,
+    "standard_no": 79,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "得",
+    "meaning": "得은 동작의 결과를 말하는 보어를 이끈다.",
+    "formation": "Verb or Adjective + 得 + Complement",
+    "notes": [
+      "得은 동사 뒤에 온다. 명사 조사 的도, 양태 조사 地도 아니다."
+    ],
+    "examples": [
+      {
+        "zh": "他说得很快。",
+        "pinyin": "Tā shuō de hěn kuài.",
+        "translation": "그는 말을 매우 빨리 한다."
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-032",
+    "no": 32,
+    "standard_no": 80,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "动态助词",
+    "pattern": "过",
+    "meaning": "동사 뒤의 过: 적어도 한 번 경험했다.",
+    "formation": "Verb + 过",
+    "notes": [
+      "过는 경험이지 완료가 아니다. 没 더하기 동사 더하기 过로 부정하며, 过는 남는다."
+    ],
+    "examples": [
+      {
+        "zh": "我去过北京。",
+        "pinyin": "Wǒ qù guo Běijīng.",
+        "translation": "나는 베이징에 가 본 적이 있다."
+      }
+    ],
+    "related": [
+      "hsk2-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-033",
+    "no": 33,
+    "standard_no": 81,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "",
+    "pattern": "着",
+    "meaning": "着: 열려 있는 상태나 동작.",
+    "formation": "Verb + 着",
+    "notes": [
+      "着는 동작을 끝내지 않은 채로 둔다. 둘째 동사 앞에서는 방식을 보인다. 동사 더하기 着 더하기 동사."
+    ],
+    "examples": [
+      {
+        "zh": "门开着。",
+        "pinyin": "Mén kāi zhe.",
+        "translation": "문이 열려 있다."
+      },
+      {
+        "zh": "坐着说。",
+        "pinyin": "Zuò zhe shuō.",
+        "translation": "앉아서 말해."
+      }
+    ],
+    "related": [
+      "hsk2-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-034",
+    "no": 34,
+    "standard_no": 82,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "啊1、吧2、的2",
+    "meaning": "啊는 어조를 부드럽게 하고, 吧는 추측이나 수락, 的는 단정이다.",
+    "formation": "Sentence + 啊/吧/的",
+    "notes": [
+      "이 吧는 제안의 吧가 아니다. 꽤 확실하거나 받아들임을 보인다. 문장 끝 的는 사실이 그러함을 힘주어 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "好啊。",
+        "pinyin": "Hǎo a.",
+        "translation": "좋아!"
+      },
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "내가 온 것은 어제이다."
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-035",
+    "no": 35,
+    "standard_no": 83,
+    "level": "2",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "的话、等",
+    "meaning": "的话는 '만약'을 표시하고, 等은 '등'이다.",
+    "formation": "Clause + 的话; Noun + 等",
+    "notes": [
+      "的话는 조건 뒤에 오며 흔히 如果와 짝을 이룬다. 等은 두세 항목 뒤에서 목록을 열어 둔다."
+    ],
+    "examples": [
+      {
+        "zh": "有时间的话，给我打电话。",
+        "pinyin": "Yǒu shíjiān de huà, gěi wǒ dǎ diànhuà.",
+        "translation": "시간 있으면 전화해."
+      },
+      {
+        "zh": "茶、水等。",
+        "pinyin": "Chá, shuǐ děng.",
+        "translation": "차, 물 등."
+      }
+    ],
+    "related": [
+      "hsk2-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-036",
+    "no": 36,
+    "standard_no": 84,
+    "level": "2",
+    "group": "词类",
+    "category": "叹词",
+    "details": "",
+    "pattern": "喂",
+    "meaning": "喂: 전화 인사, 또는 주의를 끄는 부름.",
+    "formation": "喂",
+    "notes": [
+      "喂는 전화를 연다. 눈치채지 못한 사람을 부를 때도 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "喂，你好。",
+        "pinyin": "Wéi, nǐ hǎo.",
+        "translation": "여보세요?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-037",
+    "no": 37,
+    "standard_no": 85,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "基本结构类型：（1）联合短语（2）偏正短语（3）动宾短语（4）动补短语（5）主谓短语",
+    "meaning": "다섯 기본 구: 병렬, 수식-피수식, 동목, 동보, 주술.",
+    "formation": "A和B; Modifier + Head; Verb + Object; Verb + Complement; Subject + Predicate",
+    "notes": [
+      "구는 아직 완전한 문장이 아니다. 같은 모양이 문장의 부분으로 다시 나타난다."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶。",
+        "pinyin": "Hē chá.",
+        "translation": "차를 마시다."
+      },
+      {
+        "zh": "我的朋友。",
+        "pinyin": "Wǒ de péngyou.",
+        "translation": "내 친구."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-038",
+    "no": 38,
+    "standard_no": 86,
+    "level": "2",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "其他结构类型1：（1）“的”字短语（2）连谓短语",
+    "meaning": "的 구는 빠진 명사를 대신하고, 연동구는 동사구를 겹쳐 쌓는다.",
+    "formation": "Modifier + 的; Verb phrase + Verb phrase",
+    "notes": [
+      "喝茶的는 '차를 마시는 사람'이다. 연동구는 한 주어의 두 동작이다."
+    ],
+    "examples": [
+      {
+        "zh": "喝茶的是我。",
+        "pinyin": "Hē chá de shì wǒ.",
+        "translation": "차 마시는 사람은 나다."
+      },
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "그는 문을 열고 들어왔다."
+      }
+    ],
+    "related": [
+      "hsk2-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-039",
+    "no": 39,
+    "standard_no": 87,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "名词性短语",
+    "meaning": "명사구가 명사의 자리를 채운다.",
+    "formation": "Modifier + Noun; Number + Measure + Noun",
+    "notes": [
+      "구 전체가 하나의 명사처럼 행동한다. 주어가 될 수도, 목적어가 될 수도 있다."
+    ],
+    "examples": [
+      {
+        "zh": "我的中国朋友来了。",
+        "pinyin": "Wǒ de Zhōngguó péngyou lái le.",
+        "translation": "내 중국인 친구가 도착했다."
+      }
+    ],
+    "related": [
+      "hsk1-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-040",
+    "no": 40,
+    "standard_no": 88,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "动词性短语",
+    "meaning": "동사구는 동사에 목적어, 보어, 부사어가 붙은 것이다.",
+    "formation": "Adverb + Verb; Verb + Object; Verb + Complement",
+    "notes": [
+      "이 단계의 동사구는 주로 서술어이다. 목적어는 그 안에 남는다."
+    ],
+    "examples": [
+      {
+        "zh": "他在家看书。",
+        "pinyin": "Tā zài jiā kàn shū.",
+        "translation": "그는 집에서 읽고 있다."
+      }
+    ],
+    "related": [
+      "hsk1-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-041",
+    "no": 41,
+    "standard_no": 89,
+    "level": "2",
+    "group": "短语",
+    "category": "功能类型",
+    "details": "",
+    "pattern": "形容词性短语",
+    "meaning": "형용사구는 정도어에 형용사가 붙은 것이다.",
+    "formation": "Degree + Adjective (+ 的 + Noun)",
+    "notes": [
+      "명사 앞에서는 的를 붙인다. 서술어일 때는 的를 붙이지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "很大的书。",
+        "pinyin": "Hěn dà de shū.",
+        "translation": "매우 큰 책."
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-042",
+    "no": 42,
+    "standard_no": 90,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不一会儿",
+    "meaning": "不一会儿: 시간이 얼마 지나기 전에.",
+    "formation": "不一会儿",
+    "notes": [
+      "다음 일은 짧은 기다림 뒤에 온다. 이 말은 고정되어 있다."
+    ],
+    "examples": [
+      {
+        "zh": "不一会儿，他就来了。",
+        "pinyin": "Bù yíhuìr, tā jiù lái le.",
+        "translation": "잠시 뒤 그가 도착했다."
+      }
+    ],
+    "related": [
+      "hsk2-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-043",
+    "no": 43,
+    "standard_no": 91,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "什么的",
+    "meaning": "什么的: 몇 가지 예 뒤에 붙는 '그런 것'.",
+    "formation": "Item + 什么的",
+    "notes": [
+      "什么的는 구어에서 열린 목록을 닫는다. 等보다 가볍다."
+    ],
+    "examples": [
+      {
+        "zh": "我买了茶、水果什么的。",
+        "pinyin": "Wǒ mǎi le chá, shuǐguǒ shénme de.",
+        "translation": "나는 차, 과일 등을 샀다."
+      }
+    ],
+    "related": [
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-044",
+    "no": 44,
+    "standard_no": 92,
+    "level": "2",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "越来越",
+    "meaning": "越来越: 갈수록 더.",
+    "formation": "越来越 + Adjective or Verb",
+    "notes": [
+      "변화가 계속된다. 이 패턴은 比를 쓰지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "天气越来越冷。",
+        "pinyin": "Tiānqì yuè lái yuè lěng.",
+        "translation": "날씨가 점점 추워진다."
+      }
+    ],
+    "related": [
+      "hsk3-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-045",
+    "no": 45,
+    "standard_no": 93,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "还是……吧",
+    "meaning": "还是……吧: 생각해 보니 이 선택이 낫다.",
+    "formation": "还是 + Choice + 吧",
+    "notes": [
+      "화자가 한 가지로 마음을 정한다. 吧가 결정을 부드럽게 한다."
+    ],
+    "examples": [
+      {
+        "zh": "还是坐车吧。",
+        "pinyin": "Háishi zuò chē ba.",
+        "translation": "그냥 버스를 타자."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-046",
+    "no": 46,
+    "standard_no": 94,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "又……又……",
+    "meaning": "又……又……: 둘 다 동시에.",
+    "formation": "又 + Adjective or Verb + 又 + Adjective or Verb",
+    "notes": [
+      "두 부분은 같은 종류의 말이고, 둘 다 동시에 성립한다."
+    ],
+    "examples": [
+      {
+        "zh": "他又高又大。",
+        "pinyin": "Tā yòu gāo yòu dà.",
+        "translation": "그는 키도 크고 몸집도 크다."
+      }
+    ],
+    "related": [
+      "hsk3-063"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-047",
+    "no": 47,
+    "standard_no": 95,
+    "level": "2",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "（在）……以前/以后/前/后",
+    "meaning": "以前과 以后: 시간이나 동작의 앞과 뒤.",
+    "formation": "(在) + Time or Verb + 以前/以后",
+    "notes": [
+      "以前 앞의 동사는 기본형으로 둔다. 在는 있어도 되고 없어도 된다."
+    ],
+    "examples": [
+      {
+        "zh": "吃饭以前洗手。",
+        "pinyin": "Chī fàn yǐqián xǐ shǒu.",
+        "translation": "밥 먹기 전에 손을 씻어라."
+      },
+      {
+        "zh": "三天以后。",
+        "pinyin": "Sān tiān yǐhòu.",
+        "translation": "사흘 뒤."
+      }
+    ],
+    "related": [
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-048",
+    "no": 48,
+    "standard_no": 96,
+    "level": "2",
+    "group": "句子成分",
+    "category": "谓语",
+    "details": "",
+    "pattern": "名词、代词、数词、数量短语、名词性短语作谓语",
+    "meaning": "명사, 수, 명사구가 是 없이 서술어가 될 수 있다.",
+    "formation": "Subject + Noun, pronoun, number or quantity",
+    "notes": [
+      "나이, 날짜, 가격이 흔히 이렇게 된다. 구어에서는 是를 뺀다."
+    ],
+    "examples": [
+      {
+        "zh": "今天星期三。",
+        "pinyin": "Jīntiān xīngqīsān.",
+        "translation": "오늘은 수요일이다."
+      },
+      {
+        "zh": "他二十岁。",
+        "pinyin": "Tā èrshí suì.",
+        "translation": "그는 스무 살이다."
+      }
+    ],
+    "related": [
+      "hsk2-054",
+      "hsk1-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-049",
+    "no": 49,
+    "standard_no": 97,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "结果补语",
+    "pattern": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+    "meaning": "결과보어는 동작이 어떻게 끝났는지를 말한다.",
+    "formation": "Verb + 错/懂/干净/好/会/清楚/完",
+    "notes": [
+      "보어는 동사에 붙는다. 完은 '끝남', 懂은 '이해함'이다. 여기서 会는 '할 줄 알게 됨'이다."
+    ],
+    "examples": [
+      {
+        "zh": "我看完了。",
+        "pinyin": "Wǒ kàn wán le.",
+        "translation": "다 읽었다."
+      },
+      {
+        "zh": "听懂了吗？",
+        "pinyin": "Tīng dǒng le ma?",
+        "translation": "이해했니?"
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-050",
+    "no": 50,
+    "standard_no": 98,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语1 简单趋向补语的趋向意义用法： （1）动词+来/去（2）动词+上/下/进/出/起/过/回/开",
+    "meaning": "단순한 방향보어. 화자 기준이거나 경로를 따른다.",
+    "formation": "Verb + 来/去; Verb + 上/下/进/出/起/过/回/开",
+    "notes": [
+      "来는 화자 쪽으로, 去는 화자에게서 멀어진다. 上, 下, 进, 出 등은 경로를 말한다."
+    ],
+    "examples": [
+      {
+        "zh": "进来。",
+        "pinyin": "Jìn lái.",
+        "translation": "들어와."
+      },
+      {
+        "zh": "走回去。",
+        "pinyin": "Zǒu huí qù.",
+        "translation": "돌아가."
+      }
+    ],
+    "related": [
+      "hsk3-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-051",
+    "no": 51,
+    "standard_no": 99,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语1：动词+得+形容词性词语",
+    "meaning": "得 뒤의 보어는 방식이나 정도를 묘사한다.",
+    "formation": "Verb + 得 + Adjective phrase",
+    "notes": [
+      "형용사에 很이 올 수 있다. 동사와 得 사이에 목적어를 넣지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "他跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "translation": "그는 매우 빨리 달린다."
+      }
+    ],
+    "related": [
+      "hsk2-031",
+      "hsk3-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-052",
+    "no": 52,
+    "standard_no": 100,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语1：动词+动量补语",
+    "meaning": "동사 뒤의 동작양사가 횟수를 센다.",
+    "formation": "Verb + Number + 遍/次/回/下",
+    "notes": [
+      "양사는 동사 뒤에 온다. 대명사 목적어는 그 양사 앞에 올 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "请等一下。",
+        "pinyin": "Qǐng děng yí xià.",
+        "translation": "잠깐만 기다려 주세요."
+      }
+    ],
+    "related": [
+      "hsk2-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-053",
+    "no": 53,
+    "standard_no": 101,
+    "level": "2",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "数量补语",
+    "pattern": "数量补语2：形容词+数量补语",
+    "meaning": "형용사 뒤의 수량은 얼마나 차이 나는지를 말한다.",
+    "formation": "Adjective + Number + Measure",
+    "notes": [
+      "이것은 차이의 크기이다. 흔히 比 뒤에 온다."
+    ],
+    "examples": [
+      {
+        "zh": "他高一点儿。",
+        "pinyin": "Tā gāo yìdiǎnr.",
+        "translation": "그는 키가 조금 더 크다."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-054",
+    "no": 54,
+    "standard_no": 102,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句3：名词谓语句",
+    "meaning": "서술어가 명사구인 문장.",
+    "formation": "Subject + Noun phrase",
+    "notes": [
+      "흔한 경우는 나이, 날짜, 가격, 출생지이다. 是를 넣을 수 있고, 구어에서는 빼는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "现在两点。",
+        "pinyin": "Xiànzài liǎng diǎn.",
+        "translation": "두 시다."
+      }
+    ],
+    "related": [
+      "hsk2-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-055",
+    "no": 55,
+    "standard_no": 103,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句2：（1）表示评价、达到； （2）表示比较（见“比较句 2-（4）”）",
+    "meaning": "有는 수량에 이르거나 평가에 쓴다.",
+    "formation": "有 + Number + Measure",
+    "notes": [
+      "有三米는 치수가 3미터에 이름을 말한다. '만큼 형용사'라는 비교는 별개의 패턴이다."
+    ],
+    "examples": [
+      {
+        "zh": "他有一米八。",
+        "pinyin": "Tā yǒu yì mǐ bā.",
+        "translation": "그는 키가 1미터 80이다."
+      }
+    ],
+    "related": [
+      "hsk1-037",
+      "hsk2-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-056",
+    "no": 56,
+    "standard_no": 104,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "存现句",
+    "pattern": "存现句1：表示存在 （1）处所+是（+数量短语）+名词（见“‘是’字句（3）”） （2）处所+有+数量短语+名词（见“‘有’字句1-（2）”） （3）处所+动词+着（+数量短语）+名词",
+    "meaning": "존재문: 장소가 먼저, 그다음 是, 有, 또는 着가 있는 동사.",
+    "formation": "Place + 是 + Noun; Place + 有 + Noun; Place + Verb + 着 + Noun",
+    "notes": [
+      "是는 그 자리에 무엇이 있는지를 밝힌다. 有는 무언가가 거기 있음을 말한다. 동사 더하기 着는 있는 방식을 보인다."
+    ],
+    "examples": [
+      {
+        "zh": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+        "translation": "책상 위에 책이 있다."
+      },
+      {
+        "zh": "门口站着一个人。",
+        "pinyin": "Ménkǒu zhàn zhe yí gè rén.",
+        "translation": "문 앞에 사람이 서 있다."
+      }
+    ],
+    "related": [
+      "hsk1-036",
+      "hsk1-037",
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-057",
+    "no": 57,
+    "standard_no": 105,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句1：表示前后动作先后发生",
+    "meaning": "연동문: 한 동작 다음 또 한 동작.",
+    "formation": "Subject + Verb phrase + Verb phrase",
+    "notes": [
+      "한 주어가 둘을 순서대로 한다. 동사 사이에 和를 넣지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "他开门走了进来。",
+        "pinyin": "Tā kāi mén zǒu le jìn lái.",
+        "translation": "그는 문을 열고 들어왔다."
+      }
+    ],
+    "related": [
+      "hsk2-038",
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-058",
+    "no": 58,
+    "standard_no": 106,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句2： （1）A比B +形容词+数量补语（2）A比B +更/还+形容词（3）A不如B（+形容词）（4）A有B（+这么/那么）+形容词",
+    "meaning": "더 나아간 비교: 잰 차이, 更이나 还, 不如, 有……这么.",
+    "formation": "A比B + Adjective + Quantity; A比B + 更/还 + Adjective; A不如B; A有B + 这么/那么 + Adjective",
+    "notes": [
+      "수량은 차이의 크기이다. 不如는 '에 못 미침'이다. 有……这么는 '만큼 형용사'이다."
+    ],
+    "examples": [
+      {
+        "zh": "他比我高一点儿。",
+        "pinyin": "Tā bǐ wǒ gāo yìdiǎnr.",
+        "translation": "그는 나보다 키가 조금 더 크다."
+      },
+      {
+        "zh": "我不如他。",
+        "pinyin": "Wǒ bùrú tā.",
+        "translation": "나는 그만 못하다."
+      }
+    ],
+    "related": [
+      "hsk1-038",
+      "hsk2-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-059",
+    "no": 59,
+    "standard_no": 107,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句3：（1）A跟B一样/相同（2）A跟B一样+形容词",
+    "meaning": "A跟B一样: A는 B와 같다.",
+    "formation": "A + 跟 + B + 一样/相同; A + 跟 + B + 一样 + Adjective",
+    "notes": [
+      "一样만 있으면 '같다'이다. 一样에 형용사가 붙으면 그 형용사가 '똑같이'이다."
+    ],
+    "examples": [
+      {
+        "zh": "我跟他一样高。",
+        "pinyin": "Wǒ gēn tā yíyàng gāo.",
+        "translation": "나는 그와 키가 같다."
+      }
+    ],
+    "related": [
+      "hsk2-058",
+      "hsk1-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-060",
+    "no": 60,
+    "standard_no": 108,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是……的”句",
+    "pattern": "“是……的”句1：强调时间、地点、方式、动作者",
+    "meaning": "是……的는 알려진 일이 언제, 어디서, 어떻게, 누구에 의해 일어났는지를 가른다.",
+    "formation": "是 + Time, place, manner or doer + Verb + 的",
+    "notes": [
+      "일은 이미 알려져 있다. 이 패턴은 일어났는지가 아니라 그 세부를 묻는다. 구어에서는 是를 뺄 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "我是昨天来的。",
+        "pinyin": "Wǒ shì zuótiān lái de.",
+        "translation": "나는 어제 왔다."
+      }
+    ],
+    "related": [
+      "hsk2-034",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-061",
+    "no": 61,
+    "standard_no": 109,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "双宾语句",
+    "pattern": "（1）主语+动词+宾语1+宾语2 （2）主语+动词+给+宾语1+宾语2",
+    "meaning": "두 목적어: 사람이 먼저, 물건이 다음.",
+    "formation": "Subject + Verb + Person + Thing; Subject + Verb + 给 + Person + Thing",
+    "notes": [
+      "사람이 먼저 온다. 送 같은 동사에서는 사람 앞에 给를 둘 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "他给我一本书。",
+        "pinyin": "Tā gěi wǒ yì běn shū.",
+        "translation": "그는 내게 책을 한 권 주었다."
+      },
+      {
+        "zh": "老师教我们中文。",
+        "pinyin": "Lǎoshī jiāo wǒmen Zhōngwén.",
+        "translation": "선생님은 우리에게 중국어를 가르친다."
+      }
+    ],
+    "related": [
+      "hsk2-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-062",
+    "no": 62,
+    "standard_no": 110,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：先……，再/然后……",
+    "meaning": "시간 순서의 절. 先……再나 然后가 있을 수도, 없을 수도 있다.",
+    "formation": "先 + Verb, 再/然后 + Verb",
+    "notes": [
+      "先은 앞선 행위이다. 再와 然后는 그다음이다. 접속이 없어도 순서만으로 충분하다."
+    ],
+    "examples": [
+      {
+        "zh": "我先洗手，然后吃饭。",
+        "pinyin": "Wǒ xiān xǐ shǒu, ránhòu chī fàn.",
+        "translation": "나는 먼저 손을 씻고, 그다음 밥을 먹는다."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-063",
+    "no": 63,
+    "standard_no": 111,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：……，更/还……；不但……，而且……",
+    "meaning": "둘째 절이 첫째보다 더 나아간다.",
+    "formation": "不但……，而且……; Clause, 更/还……",
+    "notes": [
+      "而且는 더 강한 점을 더한다. 还나 更이 不但 없이도 그 역할을 할 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "他不但会说中文，而且会写。",
+        "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě.",
+        "translation": "그는 중국어를 말할 뿐 아니라 쓸 수도 있다."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-064",
+    "no": 64,
+    "standard_no": 112,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：（是）……，还是……",
+    "meaning": "두 절 사이의 선택.",
+    "formation": "(是)……，还是……",
+    "notes": [
+      "还是는 질문의 '또는'이다. 진술은 或者를 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "你是喝茶，还是喝水？",
+        "pinyin": "Nǐ shì hē chá, háishi hē shuǐ?",
+        "translation": "차를 마실래, 물을 마실래?"
+      }
+    ],
+    "related": [
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-065",
+    "no": 65,
+    "standard_no": 113,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：虽然……，但是/可是……；……，不过……",
+    "meaning": "대조: 비록, 그러나.",
+    "formation": "虽然……，但是/可是……; ……，不过……",
+    "notes": [
+      "虽然과 但是는 한 문장에 함께 올 수 있다. 不过는 더 순한 '그러나'이다."
+    ],
+    "examples": [
+      {
+        "zh": "虽然下雨，不过我们还去。",
+        "pinyin": "Suīrán xià yǔ, búguò wǒmen hái qù.",
+        "translation": "비가 오지만 우리는 그래도 간다."
+      }
+    ],
+    "related": [
+      "hsk2-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-066",
+    "no": 66,
+    "standard_no": 114,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：如果……，就……；……的话，就……",
+    "meaning": "가정: 만약, 그러면.",
+    "formation": "如果……，就……; ……的话，就……",
+    "notes": [
+      "就가 결과를 이끈다. 的话는 如果 대신, 또는 그 뒤에 올 수 있다."
+    ],
+    "examples": [
+      {
+        "zh": "如果明天下雨，我就不去。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+        "translation": "내일 비가 오면 나는 가지 않겠다."
+      }
+    ],
+    "related": [
+      "hsk2-030",
+      "hsk2-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-067",
+    "no": 67,
+    "standard_no": 115,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "只要……，就……",
+    "meaning": "只要……就: 이것만 되면 저것이 따른다.",
+    "formation": "只要……，就……",
+    "notes": [
+      "只要는 충분한 조건 하나를 준다. 그 한 가지면 된다."
+    ],
+    "examples": [
+      {
+        "zh": "只要你来，我就高兴。",
+        "pinyin": "Zhǐyào nǐ lái, wǒ jiù gāoxìng.",
+        "translation": "네가 오기만 하면 나는 기쁘다."
+      }
+    ],
+    "related": [
+      "hsk2-066",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-068",
+    "no": 68,
+    "standard_no": 116,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（1）不用关联词语（2）用关联词语：因为……，所以……",
+    "meaning": "원인과 결과. 因为……所以가 있을 수도, 없을 수도 있다.",
+    "formation": "因为……，所以……",
+    "notes": [
+      "因为는 원인이고 所以는 결과이다. 구어에서는 둘 중 하나만 남기는 일이 많다."
+    ],
+    "examples": [
+      {
+        "zh": "因为很冷，所以我在家。",
+        "pinyin": "Yīnwèi hěn lěng, suǒyǐ wǒ zài jiā.",
+        "translation": "추워서 나는 집에 있다."
+      }
+    ],
+    "related": [
+      "hsk2-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-069",
+    "no": 69,
+    "standard_no": 117,
+    "level": "2",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "一……就……",
+    "meaning": "一……就……: 첫째가 일어나자마자 둘째가 따른다.",
+    "formation": "一 + Verb, 就 + Verb",
+    "notes": [
+      "문장이 압축되어 있다. 就는 '즉시'를 뜻한다."
+    ],
+    "examples": [
+      {
+        "zh": "他一来就开始。",
+        "pinyin": "Tā yì lái jiù kāishǐ.",
+        "translation": "그는 도착하자마자 시작한다."
+      }
+    ],
+    "related": [
+      "hsk2-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-070",
+    "no": 70,
+    "standard_no": 118,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "持续态",
+    "pattern": "动词+着 （1）表示状态的持续（2）表示动作的持续",
+    "meaning": "着는 이어지는 상태, 또는 아직 진행 중인 동작.",
+    "formation": "Verb + 着",
+    "notes": [
+      "开, 坐, 穿 같은 동사에 着가 붙으면 상태가 된다. 동작 동사에 着가 붙으면 아직 끝나지 않은 활동이다."
+    ],
+    "examples": [
+      {
+        "zh": "他穿着大衣。",
+        "pinyin": "Tā chuān zhe dàyī.",
+        "translation": "그는 외투를 입고 있다."
+      },
+      {
+        "zh": "他们说着话。",
+        "pinyin": "Tāmen shuō zhe huà.",
+        "translation": "그들은 이야기하고 있다."
+      }
+    ],
+    "related": [
+      "hsk2-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-071",
+    "no": 71,
+    "standard_no": 119,
+    "level": "2",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "经历态",
+    "pattern": "用动态助词“过”表示",
+    "meaning": "过는 경험을 나타낸다. 전에 일어난 적이 있다.",
+    "formation": "Verb + 过",
+    "notes": [
+      "요점은 한 번이라도 있었는지이지, 끝난 사건 하나가 아니다. 부정은 没……过이다."
+    ],
+    "examples": [
+      {
+        "zh": "你吃过中国菜吗？",
+        "pinyin": "Nǐ chī guo Zhōngguó cài ma?",
+        "translation": "중국 음식을 먹어 본 적이 있니?"
+      }
+    ],
+    "related": [
+      "hsk2-032"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-072",
+    "no": 72,
+    "standard_no": 120,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "序数表示法",
+    "meaning": "第는 서수를 만든다.",
+    "formation": "第 + Number (+ Measure)",
+    "notes": [
+      "第一은 '첫째'이다. 명사 앞에서는 양사가 따르는 일이 많다. 第一个처럼 쓴다."
+    ],
+    "examples": [
+      {
+        "zh": "他是第一个。",
+        "pinyin": "Tā shì dì yí gè.",
+        "translation": "그가 첫 번째이다."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-073",
+    "no": 73,
+    "standard_no": 121,
+    "level": "2",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "概数表示法1： （1）数词+多+量词（2）数词+量词+多",
+    "meaning": "多는 어림수를 만든다. 양사 앞이나 뒤에 온다.",
+    "formation": "Number + 多 + Measure; Number + Measure + 多",
+    "notes": [
+      "十多个는 '열 명 남짓'이다. 양사 뒤에서는 一个多小时처럼 '한 시간 남짓'이다."
+    ],
+    "examples": [
+      {
+        "zh": "十多个人。",
+        "pinyin": "Shí duō gè rén.",
+        "translation": "열두어 명."
+      },
+      {
+        "zh": "一个多小时。",
+        "pinyin": "Yí gè duō xiǎoshí.",
+        "translation": "한 시간이 넘는다."
+      }
+    ],
+    "related": [
+      "hsk3-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-074",
+    "no": 74,
+    "standard_no": 122,
+    "level": "2",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“就”表示强调 ※“是……的”表示强调 (见【二60】“‘是......的’ 句1”和【四42 】“‘是......的’句2\")",
+    "meaning": "就는 바로 이것만을 가른다.",
+    "formation": "就 + Verb; 就是",
+    "notes": [
+      "就는 이것이지 다른 것이 아님을 힘준다. 是……的로 강조하는 것은 별개의 패턴이다."
+    ],
+    "examples": [
+      {
+        "zh": "我就要这本。",
+        "pinyin": "Wǒ jiù yào zhè běn.",
+        "translation": "나는 바로 이것을 원한다."
+      }
+    ],
+    "related": [
+      "hsk2-060",
+      "hsk4-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-075",
+    "no": 75,
+    "standard_no": 123,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“好吗/可以吗/行吗/怎么样”提问",
+    "meaning": "동의를 구하는 부가 질문: 好吗, 可以吗, 行吗, 怎么样.",
+    "formation": "Suggestion + 好吗/可以吗/行吗/怎么样",
+    "notes": [
+      "부가 부분은 듣는 사람에게 계획을 받아 달라고 묻는다. 怎么样은 어떻게 생각하는지도 묻는다."
+    ],
+    "examples": [
+      {
+        "zh": "我们走吧，好吗？",
+        "pinyin": "Wǒmen zǒu ba, hǎo ma?",
+        "translation": "가자, 괜찮을까?"
+      }
+    ],
+    "related": [
+      "hsk1-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-076",
+    "no": 76,
+    "standard_no": 124,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“什么时候、什么样、为什么、怎么样、怎样”提问",
+    "meaning": "언제, 어떤, 왜, 어떻게를 묻는 의문사.",
+    "formation": "什么时候 / 什么样 / 为什么 / 怎么样 / 怎样",
+    "notes": [
+      "什么样은 모습을 묻는다. 의문사는 답이 올 자리에 그대로 있다."
+    ],
+    "examples": [
+      {
+        "zh": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "translation": "언제 오니?"
+      },
+      {
+        "zh": "什么样的书？",
+        "pinyin": "Shénme yàng de shū?",
+        "translation": "어떤 책이니?"
+      }
+    ],
+    "related": [
+      "hsk2-005",
+      "hsk1-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-077",
+    "no": 77,
+    "standard_no": 125,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+    "meaning": "명사나 대명사 더하기 呢: '그러면 …는?'",
+    "formation": "Pronoun or Noun + 呢",
+    "notes": [
+      "呢는 앞의 질문을 새 화제에 돌린다. 나머지는 말하지 않는다."
+    ],
+    "examples": [
+      {
+        "zh": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "translation": "나는 괜찮아. 너는?"
+      }
+    ],
+    "related": [
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-078",
+    "no": 78,
+    "standard_no": 126,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“是不是”提问",
+    "meaning": "是不是는 확인을 구한다.",
+    "formation": "是不是 + Predicate; Subject + 是不是 + Predicate",
+    "notes": [
+      "是의 긍정-부정 질문이다. 화자는 흔히 동의를 기대한다."
+    ],
+    "examples": [
+      {
+        "zh": "你是不是学生？",
+        "pinyin": "Nǐ shì bu shì xuéshēng?",
+        "translation": "너 학생이지?"
+      }
+    ],
+    "related": [
+      "hsk1-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-079",
+    "no": 79,
+    "standard_no": 127,
+    "level": "2",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“吧”提问",
+    "meaning": "吧는 진술을 확인을 구하는 추측으로 바꾼다.",
+    "formation": "Statement + 吧",
+    "notes": [
+      "이것은 제안이 아니다. 화자는 꽤 확신하며 긍정을 바란다."
+    ],
+    "examples": [
+      {
+        "zh": "你是老师吧？",
+        "pinyin": "Nǐ shì lǎoshī ba?",
+        "translation": "너 교사지?"
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk2-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-080",
+    "no": 80,
+    "standard_no": 128,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "该……了",
+    "meaning": "该……了: 할 때가 되었다.",
+    "formation": "该 + Verb + 了",
+    "notes": [
+      "了는 그 순간이 왔음을 말한다. 여기서 该는 '해야 한다'에 가깝다."
+    ],
+    "examples": [
+      {
+        "zh": "该走了。",
+        "pinyin": "Gāi zǒu le.",
+        "translation": "갈 시간이다."
+      }
+    ],
+    "related": [
+      "hsk2-002",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk2-081",
+    "no": 81,
+    "standard_no": 129,
+    "level": "2",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要/快要/就要……了",
+    "meaning": "要, 快要 또는 就要에 了: 곧 일어난다.",
+    "formation": "要/快要/就要 + Verb + 了",
+    "notes": [
+      "了는 빠질 수 없다. 快要와 就要는 要 혼자보다 더 임박하다."
+    ],
+    "examples": [
+      {
+        "zh": "要下雨了。",
+        "pinyin": "Yào xià yǔ le.",
+        "translation": "곧 비가 올 것이다."
+      },
+      {
+        "zh": "车就要来了。",
+        "pinyin": "Chē jiù yào lái le.",
+        "translation": "버스가 곧 온다."
+      }
+    ],
+    "related": [
+      "hsk1-003",
+      "hsk1-040"
+    ],
+    "review": "original"
+  }
+]

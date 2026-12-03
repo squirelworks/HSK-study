@@ -1,0 +1,1104 @@
+{
+  "edition": "HSK 3.0",
+  "standard": "GF 0025-2021",
+  "levels": [
+    {
+      "id": "L1",
+      "standard_level": "1",
+      "band": "初等",
+      "vocabulary": 500,
+      "characters": 300,
+      "grammar": 48,
+      "syllables": 269
+    },
+    {
+      "id": "L2",
+      "standard_level": "2",
+      "band": "初等",
+      "vocabulary": 772,
+      "characters": 300,
+      "grammar": 81,
+      "syllables": 199
+    },
+    {
+      "id": "L3",
+      "standard_level": "3",
+      "band": "初等",
+      "vocabulary": 973,
+      "characters": 300,
+      "grammar": 81,
+      "syllables": 140
+    },
+    {
+      "id": "L4",
+      "standard_level": "4",
+      "band": "中等",
+      "vocabulary": 1000,
+      "characters": 300,
+      "grammar": 76,
+      "syllables": 116
+    },
+    {
+      "id": "L5",
+      "standard_level": "5",
+      "band": "中等",
+      "vocabulary": 1071,
+      "characters": 300,
+      "grammar": 71,
+      "syllables": 98
+    },
+    {
+      "id": "L6",
+      "standard_level": "6",
+      "band": "中等",
+      "vocabulary": 1140,
+      "characters": 300,
+      "grammar": 67,
+      "syllables": 86
+    },
+    {
+      "id": "L7-9",
+      "standard_level": "7-9",
+      "band": "高等",
+      "vocabulary": 5636,
+      "characters": 1200,
+      "grammar": 148,
+      "syllables": 202
+    }
+  ],
+  "sections": [
+    "vocabulary",
+    "characters",
+    "syllables",
+    "grammar"
+  ],
+  "handwriting": {
+    "初等": 300,
+    "中等": 400,
+    "高等": 500
+  },
+  "languages": [
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "ja",
+      "folder": "japanese",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "de",
+      "folder": "german",
+      "name": "German",
+      "native_name": "Deutsch",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "la",
+      "folder": "latin",
+      "name": "Latin",
+      "native_name": "Latina",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "zh-Hans",
+      "folder": "chinese",
+      "name": "Chinese (Simplified)",
+      "native_name": "中文",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "zh-Hant",
+      "folder": "chinese-traditional",
+      "name": "Traditional Chinese (Taiwan)",
+      "native_name": "繁體中文",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "ko",
+      "folder": "korean",
+      "name": "Korean",
+      "native_name": "한국어",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "ru",
+      "folder": "russian",
+      "name": "Russian",
+      "native_name": "Русский",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "vi",
+      "folder": "vietnamese",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "el",
+      "folder": "greek",
+      "name": "Greek",
+      "native_name": "Ελληνικά",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "hi",
+      "folder": "hindi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "kk",
+      "folder": "kazakh",
+      "name": "Kazakh",
+      "native_name": "Қазақша",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    },
+    {
+      "code": "mn",
+      "folder": "mongolian",
+      "name": "Mongolian",
+      "native_name": "Монгол",
+      "direction": "ltr",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
+      "vocabulary_complete": true,
+      "sections": {
+        "vocabulary": {
+          "L1": {
+            "entries": 500,
+            "complete": true
+          },
+          "L2": {
+            "entries": 772,
+            "complete": true
+          },
+          "L3": {
+            "entries": 973,
+            "complete": true
+          },
+          "L4": {
+            "entries": 1000,
+            "complete": true
+          },
+          "L5": {
+            "entries": 1071,
+            "complete": true
+          },
+          "L6": {
+            "entries": 1140,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 5636,
+            "complete": true
+          }
+        },
+        "grammar": {
+          "L1": {
+            "entries": 48,
+            "complete": true
+          },
+          "L2": {
+            "entries": 81,
+            "complete": true
+          },
+          "L3": {
+            "entries": 81,
+            "complete": true
+          },
+          "L4": {
+            "entries": 76,
+            "complete": true
+          },
+          "L5": {
+            "entries": 71,
+            "complete": true
+          },
+          "L6": {
+            "entries": 67,
+            "complete": true
+          },
+          "L7-9": {
+            "entries": 148,
+            "complete": true
+          }
+        }
+      },
+      "grammar_complete": true
+    }
+  ]
+}

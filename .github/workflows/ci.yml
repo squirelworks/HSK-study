@@ -1,6 +1,6 @@
 name: Check
 
-# Validates every edition present in the tree. PDFs are not built here.
+# Validates every edition. PDFs are not built here.
 on:
   pull_request:
   push:
@@ -22,3 +22,7 @@ jobs:
         run: python tools/validate_hsk10.py --strict
       - name: Validate HSK 2.0 lists and glosses
         run: python tools/validate_hsk20.py --strict
+      - name: Validate HSK 3.0 lists and glosses
+        run: python tools/validate_hsk30.py
+      - name: Validate HSK 3.0 grammar explainers
+        run: python tools/validate_grammar.py

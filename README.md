@@ -1,10 +1,12 @@
-This repository holds the HSK editions side by side.
+This repository holds three HSK editions side by side.
 
 **HSK 1.0** is in `data/hsk1.0/`. It is Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. The other thirteen languages are written for this project (CC BY 4.0).
 
-**HSK 2.0** is in `data/hsk2.0/`. It is the 2009/2012 six-level vocabulary (150, 152, 302, 600, 1,300, 2,500 rows in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). On 3 December 2026 the owner decided to republish the headwords from the MIT copy. Glosses in all fourteen languages are written for this project (CC BY 4.0). See ATTRIBUTION.txt.
+**HSK 2.0** is in `data/hsk2.0/`. It is the 2009/2012 six-level vocabulary (150, 152, 302, 600, 1,300, 2,500 rows in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). On 3 December 2026 the owner decided to republish the headwords from the MIT copy. Glosses in all fourteen languages are written for this project (CC BY 4.0).
 
-**HSK 3.0** (GF 0025-2021, levels 1–9) is merged after this set, under `data/hsk3.0/`.
+**HSK 3.0** is in `data/hsk3.0/`. It is GF 0025-2021: levels 1–6 and the combined 7–9 band, with vocabulary, characters, syllables, handwriting, and grammar explainers in all fourteen languages. On 3 December 2026 the owner decided to republish the headwords from the MIT transcriptions, with the ministry copyright notice credited. One vocabulary gloss stays uncertain in every language except Korean: 7–9 row 2751, 罗.
+
+See ATTRIBUTION.txt. PDFs are generated outside the repository and are not committed. There is no release and no tag.
 
 # HSK-study
 

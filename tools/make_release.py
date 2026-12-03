@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build release files for one edition outside the repository. Does not publish them.
 
-usage: make_release.py --edition hsk1.0|hsk2.0 LANGUAGE|all --output DIR [--edition-tag v1]
+usage: make_release.py --edition hsk1.0|hsk2.0|hsk3.0 LANGUAGE|all --output DIR [--edition-tag v1]
 """
 import argparse
 import hashlib
@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 EDITIONS = {
     "hsk1.0": ("hsk10build", "validate_hsk10", "HSK 1.0"),
     "hsk2.0": ("hsk20build", "validate_hsk20", "HSK 2.0"),
+    "hsk3.0": ("hskbuild", "validate_hsk30", "HSK 3.0"),
 }
 
 
@@ -52,21 +53,20 @@ def main(argv=None) -> int:
         sys.argv = saved
     if valid != 0:
         return 1
-    chosen = build.languages() if args.language == "all" else [
-        item for item in build.languages() if item["folder"] == args.language
-    ]
+    catalog = build.languages(root) if args.edition == "hsk3.0" else build.languages()
+    chosen = catalog if args.language == "all" else [item for item in catalog if item["folder"] == args.language]
     if not chosen:
         print("error: unknown language", file=sys.stderr)
         return 2
     for lang in chosen:
         folder = output / args.edition / lang["folder"]
         folder.mkdir(parents=True, exist_ok=True)
-        build.build_language(root, output / args.edition, lang)
-        names = [build.pdf_name(level, lang["folder"]) for level in build.LEVELS]
+        written = build.build_language(root, output / args.edition, lang)
+        names = [path.name for path in written]
         zip_path = folder / f"HSK-study-{args.edition}-{lang['folder']}.zip"
         with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:
-            for name in names:
-                archive.write(folder / name, name)
+            for path in written:
+                archive.write(path, path.name)
             archive.write(build.REPO_ROOT / "ATTRIBUTION.txt", "ATTRIBUTION.txt")
         sums = [f"{sha256(folder / name)}  {name}" for name in names + [zip_path.name]]
         (folder / "SHA256SUMS.txt").write_text("\n".join(sums) + "\n", encoding="utf-8")

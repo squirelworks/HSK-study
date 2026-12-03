@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate study PDFs for one edition. Default output is dist/, which is not committed.
 
-usage: generate_pdfs.py --edition hsk1.0|hsk2.0 [--output dist] [--language FOLDER]
+usage: generate_pdfs.py --edition hsk1.0|hsk2.0|hsk3.0 [--output dist] [--language FOLDER]
 """
 import argparse
 import importlib
@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 EDITIONS = {
     "hsk1.0": "hsk10build",
     "hsk2.0": "hsk20build",
+    "hsk3.0": "hskbuild",
 }
 
 
@@ -26,9 +27,10 @@ def main(argv=None) -> int:
     build = importlib.import_module(EDITIONS[args.edition])
     output = (args.output or build.REPO_ROOT / "dist").expanduser().resolve()
     root = args.root or build.DATA_ROOT
-    chosen = build.languages()
+    catalog = build.languages(root) if args.edition == "hsk3.0" else build.languages()
+    chosen = catalog
     if args.language:
-        chosen = [item for item in chosen if item["folder"] == args.language]
+        chosen = [item for item in catalog if item["folder"] == args.language]
         if not chosen:
             print(f"error: unknown language {args.language}", file=sys.stderr)
             return 2

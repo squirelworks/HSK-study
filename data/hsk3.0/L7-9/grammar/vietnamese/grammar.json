@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "hsk7-9-001",
+    "no": 1,
+    "standard_no": 425,
+    "level": "7-9",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "需",
+    "meaning": "Trợ động từ trang trọng 需: 'cần' hoặc 'phải'.",
+    "formation": "需 + Verb",
+    "notes": [
+      "需 là dạng viết của 需要 trước động từ. Nó nêu một yêu cầu."
+    ],
+    "examples": [
+      {
+        "zh": "申请材料需于周五前提交。",
+        "pinyin": "Shēnqǐng cáiliào xū yú zhōuwǔ qián tíjiāo.",
+        "translation": "Hồ sơ xin phải nộp trước thứ Sáu."
+      },
+      {
+        "zh": "乘客需出示证件。",
+        "pinyin": "Chéngkè xū chūshì zhèngjiàn.",
+        "translation": "Hành khách cần xuất trình giấy tờ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-002",
+    "no": 2,
+    "standard_no": 426,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "何",
+    "meaning": "何 văn ngôn: 'gì', 'nào', hoặc 'sao'.",
+    "formation": "何 + Noun; 为何",
+    "notes": [
+      "何 còn trong văn viết trang trọng và thành ngữ. 何人 là 'ai', 何时 là 'khi nào', và 为何 là 'vì sao'."
+    ],
+    "examples": [
+      {
+        "zh": "此事有何依据？",
+        "pinyin": "Cǐ shì yǒu hé yījù?",
+        "translation": "Cái này dựa trên cơ sở gì?"
+      },
+      {
+        "zh": "为何迟迟不答复？",
+        "pinyin": "Wèihé chíchí bù dáfù?",
+        "translation": "Sao vẫn chưa có hồi âm?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-003",
+    "no": 3,
+    "standard_no": 427,
+    "level": "7-9",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "该、另、兹",
+    "meaning": "Từ chỉ định trang trọng: 该 'nói trên', 另 'khác', 兹 'nay'.",
+    "formation": "该 + Noun; 另 + Verb/Noun; 兹 + Verb",
+    "notes": [
+      "该 chỉ lại người hoặc vật đã nêu. 另 đánh dấu một mục khác, như trong 另有附件, và 兹 là 'nay' cổ, nay chủ yếu trong thông báo."
+    ],
+    "examples": [
+      {
+        "zh": "该校的实验室已于上周关闭。",
+        "pinyin": "Gāi xiào de shíyànshì yǐ yú shàngzhōu guānbì.",
+        "translation": "Phòng thí nghiệm của trường ấy đóng cửa tuần trước."
+      },
+      {
+        "zh": "兹将修订稿送上，请审阅。",
+        "pinyin": "Zī jiāng xiūdìng gǎo sòng shàng, qǐng shěnyuè.",
+        "translation": "Bản sửa nay được gửi lên; xin xem xét."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-004",
+    "no": 4,
+    "standard_no": 428,
+    "level": "7-9",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "（1）栋、粒、枚、则、盏（2）复合量词：人次",
+    "meaning": "Lượng từ cho nhà, hạt, vật nhỏ, đoạn văn ngắn, đèn, và lượt người.",
+    "formation": "Number + 栋/粒/枚/则/盏 + Noun; Number + 人次",
+    "notes": [
+      "栋 đếm tòa nhà, 粒 vật tròn nhỏ như viên thuốc, 枚 đồng xu hoặc huy chương, 则 đoạn văn ngắn, và 盏 đèn. 人次 đếm lượt người, nên một người đến hai lần là hai."
+    ],
+    "examples": [
+      {
+        "zh": "院里新盖了两栋楼。",
+        "pinyin": "Yuànli xīn gài le liǎng dòng lóu.",
+        "translation": "Trong sân đã mọc thêm hai tòa nhà mới."
+      },
+      {
+        "zh": "这次展览的参观人次超过了三万。",
+        "pinyin": "Zhè cì zhǎnlǎn de cānguān réncì chāoguò le sān wàn.",
+        "translation": "Lượt người tới triển lãm này đã quá ba mươi nghìn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-005",
+    "no": 5,
+    "standard_no": 429,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "亦",
+    "meaning": "亦 trang trọng: 'cũng' hoặc 'cũng vậy'.",
+    "formation": "Subject + 亦 + Verb/Adjective",
+    "notes": [
+      "亦 là cặp văn ngôn của 也 và thuộc tiếng Trung viết. Nó đứng trước động từ."
+    ],
+    "examples": [
+      {
+        "zh": "此法简便，亦有效。",
+        "pinyin": "Cǐ fǎ jiǎnbiàn, yì yǒuxiào.",
+        "translation": "Cách này đơn giản, và cũng có hiệu quả."
+      },
+      {
+        "zh": "他亦未能出席。",
+        "pinyin": "Tā yì wèi néng chūxí.",
+        "translation": "Anh ấy cũng không dự được."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-006",
+    "no": 6,
+    "standard_no": 430,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出方向、路径",
+    "pattern": "顺着",
+    "meaning": "顺着: 'dọc theo' một đường hoặc một tuyến.",
+    "formation": "顺着 + Path + Verb",
+    "notes": [
+      "顺着 đánh dấu tuyến cái gì đó theo. Nghĩa là đi theo đường của một con đường, một con sông, hoặc một vết nứt."
+    ],
+    "examples": [
+      {
+        "zh": "顺着这条河走，就能看见桥。",
+        "pinyin": "Shùnzhe zhè tiáo hé zǒu, jiù néng kànjian qiáo.",
+        "translation": "Đi dọc con sông này thì sẽ thấy cầu."
+      },
+      {
+        "zh": "雨水顺着墙缝往下淌。",
+        "pinyin": "Yǔshuǐ shùnzhe qiángfèng wǎng xià tǎng.",
+        "translation": "Nước mưa chảy xuống theo vết nứt trên tường."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-007",
+    "no": 7,
+    "standard_no": 431,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "及",
+    "meaning": "及 trang trọng: 'và', nối danh từ.",
+    "formation": "Noun + 及 + Noun",
+    "notes": [
+      "及 nối danh từ trong văn viết. 及其 nghĩa là 'và của nó' hoặc 'và của họ'."
+    ],
+    "examples": [
+      {
+        "zh": "请带上护照及复印件。",
+        "pinyin": "Qǐng dài shàng hùzhào jí fùyìnjiàn.",
+        "translation": "Làm ơn mang hộ chiếu và một bản sao."
+      },
+      {
+        "zh": "校长及其助手到了现场。",
+        "pinyin": "Xiàozhǎng jí qí zhùshǒu dào le xiànchǎng.",
+        "translation": "Hiệu trưởng và trợ lý của ông ấy đã tới hiện trường."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-008",
+    "no": 8,
+    "standard_no": 432,
+    "level": "7-9",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "继而、要不是",
+    "meaning": "继而 'rồi thì'; 要不是 'nếu không nhờ'.",
+    "formation": "Clause, + 继而 + Clause; 要不是 + Clause, + （就）Clause",
+    "notes": [
+      "继而 đẩy lời kể sang sự việc tiếp. 要不是 đưa nguyên nhân trái thực tế: không có nó, kết quả đã khác."
+    ],
+    "examples": [
+      {
+        "zh": "大风停了，继而下起了雨。",
+        "pinyin": "Dàfēng tíng le, jì'ér xià qǐ le yǔ.",
+        "translation": "Gió ngừng, rồi thì trời bắt đầu mưa."
+      },
+      {
+        "zh": "要不是你提醒，我就忘了。",
+        "pinyin": "Yàobúshì nǐ tíxǐng, wǒ jiù wàng le.",
+        "translation": "Nếu bạn không nhắc, tôi đã quên."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-009",
+    "no": 9,
+    "standard_no": 433,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "之",
+    "meaning": "之 văn ngôn: 的 trong văn viết, 'của'.",
+    "formation": "Modifier + 之 + Noun; Subject + 之 + Adjective",
+    "notes": [
+      "Giữa hai danh từ, 之 là 的 trong văn viết. Giữa chủ ngữ và tính từ, như trong 难度之大, nó biến lời nhận thành một cụm."
+    ],
+    "examples": [
+      {
+        "zh": "此乃百年之计。",
+        "pinyin": "Cǐ nǎi bǎi nián zhī jì.",
+        "translation": "Đây là kế hoạch trăm năm."
+      },
+      {
+        "zh": "工程难度之大，超出了预期。",
+        "pinyin": "Gōngchéng nándù zhī dà, chāochū le yùqī.",
+        "translation": "Độ khó của dự án vượt quá điều đã dự."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-010",
+    "no": 10,
+    "standard_no": 434,
+    "level": "7-9",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "基本结构类型",
+    "pattern": "数词+量词+抽象事物",
+    "meaning": "Số và lượng từ có thể đếm một thứ trừu tượng.",
+    "formation": "Number + Measure + Abstract noun",
+    "notes": [
+      "Hy vọng, bổn phận, hoặc một quãng nói nhận lượng từ khi là một lần. 线 hợp với hy vọng mỏng, 份 một phần trách nhiệm, và 番 một quãng lời."
+    ],
+    "examples": [
+      {
+        "zh": "他还有一线希望。",
+        "pinyin": "Tā hái yǒu yí xiàn xīwàng.",
+        "translation": "Anh ấy vẫn còn một sợi hy vọng."
+      },
+      {
+        "zh": "这番话让大家都安静下来了。",
+        "pinyin": "Zhè fān huà ràng dàjiā dōu ānjìng xiàlái le.",
+        "translation": "Những lời ấy khiến mọi người im bặt."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-011",
+    "no": 11,
+    "standard_no": 435,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "爱A不A",
+    "meaning": "爱A不A: làm A hay không, tùy ý.",
+    "formation": "爱 + A + 不 + A",
+    "notes": [
+      "A là động từ hoặc tính từ. Người nói không bận tâm nghiêng về bên nào, hoặc nói việc chỉ xảy ra khi nó muốn."
+    ],
+    "examples": [
+      {
+        "zh": "你爱吃不吃，别浪费粮食。",
+        "pinyin": "Nǐ ài chī bù chī, bié làngfèi liángshi.",
+        "translation": "Ăn hay không tùy bạn, nhưng đừng phí đồ ăn."
+      },
+      {
+        "zh": "这电梯爱停不停，真让人着急。",
+        "pinyin": "Zhè diàntī ài tíng bù tíng, zhēn ràng rén zháojí.",
+        "translation": "Thang máy này chạy hay dừng tùy hứng, phát bực."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-012",
+    "no": 12,
+    "standard_no": 436,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "半A半B",
+    "meaning": "半A半B: nửa trạng thái A, nửa trạng thái B.",
+    "formation": "半 + A + 半 + B",
+    "notes": [
+      "A và B là cặp tương phản. Cụm này nói hai tính chất trộn lẫn."
+    ],
+    "examples": [
+      {
+        "zh": "听到这个消息，他半信半疑。",
+        "pinyin": "Tīngdào zhège xiāoxi, tā bàn xìn bàn yí.",
+        "translation": "Nghe tin, anh ấy nửa tin nửa ngờ."
+      },
+      {
+        "zh": "那件外套半新半旧，仍然很好穿。",
+        "pinyin": "Nà jiàn wàitào bàn xīn bàn jiù, réngrán hěn hǎo chuān.",
+        "translation": "Chiếc áo ấy nửa mới nửa cũ, vẫn mặc tốt."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-013",
+    "no": 13,
+    "standard_no": 437,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "东A西B",
+    "meaning": "东A西B: làm A và B khắp nơi.",
+    "formation": "东 + A + 西 + B",
+    "notes": [
+      "东 và 西 không chỉ đông tây thật. Chúng rải hành động ra, thường với cảm giác vội hoặc lộn xộn."
+    ],
+    "examples": [
+      {
+        "zh": "他在门口东张西望，像是在等人。",
+        "pinyin": "Tā zài ménkǒu dōng zhāng xī wàng, xiàng shì zài děng rén.",
+        "translation": "Anh ấy nhìn quanh ở cửa, như đang đợi ai."
+      },
+      {
+        "zh": "这些材料是东拼西凑来的。",
+        "pinyin": "Zhèxiē cáiliào shì dōng pīn xī còu lái de.",
+        "translation": "Những tài liệu này được gom từ chỗ này chỗ kia."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-014",
+    "no": 14,
+    "standard_no": 438,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "非A非B",
+    "meaning": "非A非B: không A cũng không B.",
+    "formation": "非 + A + 非 + B",
+    "notes": [
+      "A và B là một cặp. Cụm này phủ nhận cả hai, và thường cái gì đó không vừa loại nào."
+    ],
+    "examples": [
+      {
+        "zh": "我们非亲非故，他却帮了大忙。",
+        "pinyin": "Wǒmen fēi qīn fēi gù, tā què bāng le dà máng.",
+        "translation": "Chúng tôi không phải họ hàng cũng không phải bạn cũ, vậy mà anh ấy giúp rất nhiều."
+      },
+      {
+        "zh": "这种说法非真非假，很难判断。",
+        "pinyin": "Zhè zhǒng shuōfǎ fēi zhēn fēi jiǎ, hěn nán pànduàn.",
+        "translation": "Lời kể này không rõ thật cũng không rõ giả, khó phán."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-015",
+    "no": 15,
+    "standard_no": 439,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "忽A忽B",
+    "meaning": "忽A忽B: lúc A, lúc B, đổi đột ngột.",
+    "formation": "忽 + A + 忽 + B",
+    "notes": [
+      "A và B là trạng thái đối nhau. Mẫu nhấn sự lật nhanh từ bên này sang bên kia."
+    ],
+    "examples": [
+      {
+        "zh": "春天的天气忽冷忽热。",
+        "pinyin": "Chūntiān de tiānqì hū lěng hū rè.",
+        "translation": "Thời tiết mùa xuân lúc lạnh, lúc nóng."
+      },
+      {
+        "zh": "远处的灯光忽明忽暗。",
+        "pinyin": "Yuǎnchù de dēngguāng hū míng hū àn.",
+        "translation": "Đèn phía xa lúc sáng lúc tối."
+      }
+    ],
+    "related": [
+      "hsk7-9-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-016",
+    "no": 16,
+    "standard_no": 440,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "连A带B",
+    "meaning": "连A带B: A và B cùng nhau, cả hai đều tính.",
+    "formation": "连 + A + 带 + B",
+    "notes": [
+      "A và B có thể là hai thứ tính thành một tổng, hoặc hai hành động làm cùng lúc."
+    ],
+    "examples": [
+      {
+        "zh": "连本带利，他一共还了一万块。",
+        "pinyin": "Lián běn dài lì, tā yígòng huán le yí wàn kuài.",
+        "translation": "Cả gốc lẫn lãi, anh ấy trả một vạn tệ."
+      },
+      {
+        "zh": "孩子连说带笑地跑了进来。",
+        "pinyin": "Háizi lián shuō dài xiào de pǎo le jìnlái.",
+        "translation": "Đứa trẻ chạy vào, vừa nói vừa cười."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-017",
+    "no": 17,
+    "standard_no": 441,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "时A时B",
+    "meaning": "时A时B: đôi khi A, đôi khi B.",
+    "formation": "时 + A + 时 + B",
+    "notes": [
+      "A và B luân phiên theo thời gian. Sự đổi chậm hơn và trải hơn so với 忽A忽B."
+    ],
+    "examples": [
+      {
+        "zh": "他的进度时快时慢。",
+        "pinyin": "Tā de jìndù shí kuài shí màn.",
+        "translation": "Tiến bộ của anh ấy lúc nhanh lúc chậm."
+      },
+      {
+        "zh": "雨时大时小，一直下到傍晚。",
+        "pinyin": "Yǔ shí dà shí xiǎo, yìzhí xià dào bàngwǎn.",
+        "translation": "Mưa lúc to lúc nhỏ, rơi mãi đến tối."
+      }
+    ],
+    "related": [
+      "hsk7-9-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-018",
+    "no": 18,
+    "standard_no": 442,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "自A自B",
+    "meaning": "自A自B: A và B tự mình làm, cho chính mình.",
+    "formation": "自 + A + 自 + B",
+    "notes": [
+      "Hai động từ thành một bộ tự hành động, thường là nói với mình hoặc để việc tự diễn. Nhiều kết hợp là cố định."
+    ],
+    "examples": [
+      {
+        "zh": "他一个人自言自语，谁也没听。",
+        "pinyin": "Tā yí gè rén zì yán zì yǔ, shéi yě méi tīng.",
+        "translation": "Anh ấy một mình nói với mình, không ai nghe."
+      },
+      {
+        "zh": "这件事只能自生自灭了。",
+        "pinyin": "Zhè jiàn shì zhǐ néng zì shēng zì miè le.",
+        "translation": "Việc này chỉ có thể tự diễn rồi tự tắt."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-019",
+    "no": 19,
+    "standard_no": 443,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "巴不得",
+    "meaning": "巴不得: chỉ mong được; ước gì có thể.",
+    "formation": "Subject + 巴不得 + Clause",
+    "notes": [
+      "巴不得 nói chủ ngữ muốn tình huống sau dữ dội. Tình huống ấy có thể khó có."
+    ],
+    "examples": [
+      {
+        "zh": "他巴不得马上出发。",
+        "pinyin": "Tā bābudé mǎshàng chūfā.",
+        "translation": "Anh ấy sốt ruột muốn lên đường ngay."
+      },
+      {
+        "zh": "我巴不得这场雨早点停。",
+        "pinyin": "Wǒ bābudé zhè chǎng yǔ zǎodiǎn tíng.",
+        "translation": "Ước gì cơn mưa này tạnh sớm hơn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-020",
+    "no": 20,
+    "standard_no": 444,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "别提了",
+    "meaning": "别提了: đừng nhắc; tệ đến mức ấy.",
+    "formation": "别提了",
+    "notes": [
+      "Nói khi việc quá bực hoặc quá ngượng để kể. Thường đáp câu hỏi việc diễn ra thế nào."
+    ],
+    "examples": [
+      {
+        "zh": "昨天的面试别提了，我一句话都没说上来。",
+        "pinyin": "Zuótiān de miànshì bié tí le, wǒ yí jù huà dōu méi shuō shànglái.",
+        "translation": "Đừng hỏi buổi phỏng vấn hôm qua; tôi không thốt được một câu."
+      },
+      {
+        "zh": "别提了，钥匙又锁在屋里了。",
+        "pinyin": "Bié tí le, yàoshi yòu suǒ zài wūli le.",
+        "translation": "Đừng nhắc nữa, chìa khóa lại bị khóa ở trong."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-021",
+    "no": 21,
+    "standard_no": 445,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "除此之外",
+    "meaning": "除此之外: ngoài việc này; ngoài ra.",
+    "formation": "除此之外, + （还/也）Clause",
+    "notes": [
+      "此 chỉ điều vừa nói. Phần sau là phần thêm, hoặc, với 没有, lời nói không còn gì nữa."
+    ],
+    "examples": [
+      {
+        "zh": "他会说法语，除此之外，还会一点德语。",
+        "pinyin": "Tā huì shuō Fǎyǔ, chú cǐ zhī wài, hái huì yìdiǎn Déyǔ.",
+        "translation": "Anh ấy nói tiếng Pháp và, ngoài ra, một ít tiếng Đức."
+      },
+      {
+        "zh": "除此之外，我没有别的要求。",
+        "pinyin": "Chú cǐ zhī wài, wǒ méiyǒu bié de yāoqiú.",
+        "translation": "Ngoài việc ấy, tôi không yêu cầu gì thêm."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-022",
+    "no": 22,
+    "standard_no": 446,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "归根到底",
+    "meaning": "归根到底: xét đến cùng; ở gốc.",
+    "formation": "归根到底, + Clause",
+    "notes": [
+      "Nó tóm một cuộc bàn bằng cách nêu nguyên nhân gốc hoặc điểm quan trọng nhất. 归根结底 là biến thể gần."
+    ],
+    "examples": [
+      {
+        "zh": "归根到底，还是准备不足。",
+        "pinyin": "Guīgēndàodǐ, háishi zhǔnbèi bùzú.",
+        "translation": "Xét đến cùng, sự chuẩn bị vẫn chưa đủ."
+      },
+      {
+        "zh": "争论了半天，归根到底是钱的问题。",
+        "pinyin": "Zhēnglùn le bàntiān, guīgēndàodǐ shì qián de wèntí.",
+        "translation": "Họ cãi rất lâu; ở gốc vẫn là chuyện tiền."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-023",
+    "no": 23,
+    "standard_no": 447,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "可不是",
+    "meaning": "可不是: đúng thế; chính là vậy.",
+    "formation": "可不是（吗）",
+    "notes": [
+      "Nó đồng ý mạnh với điều vừa nói. 可不是吗 là dạng nói đầy đủ hơn, và 吗 không hỏi thật."
+    ],
+    "examples": [
+      {
+        "zh": "可不是吗，这条路真难走。",
+        "pinyin": "Kě bú shì ma, zhè tiáo lù zhēn nán zǒu.",
+        "translation": "Đúng thế, con đường này đi thật vất."
+      },
+      {
+        "zh": "他从来没迟到过，可不是。",
+        "pinyin": "Tā cónglái méi chídào guo, kě bú shì.",
+        "translation": "Anh ấy chưa bao giờ muộn, cái đó thì chắc."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-024",
+    "no": 24,
+    "standard_no": 448,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "没说的",
+    "meaning": "没说的: không có gì để chê; không phải bàn.",
+    "formation": "没说的",
+    "notes": [
+      "Có thể khen cái gì đó vượt mức chê, hoặc nhận một lời nhờ không do dự. Giọng thuộc lời nói, và chắc."
+    ],
+    "examples": [
+      {
+        "zh": "她的手艺没说的，谁吃谁夸。",
+        "pinyin": "Tā de shǒuyì méi shuō de, shéi chī shéi kuā.",
+        "translation": "Tay nghề của cô ấy không chê được; ai nếm cũng khen."
+      },
+      {
+        "zh": "这点忙没说的，交给我吧。",
+        "pinyin": "Zhè diǎn máng méi shuō de, jiāo gěi wǒ ba.",
+        "translation": "Chút việc này không phiền; để tôi."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-025",
+    "no": 25,
+    "standard_no": 449,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "无论如何",
+    "meaning": "无论如何: dù thế nào; trong mọi trường hợp.",
+    "formation": "无论如何 + 都/也 + Clause",
+    "notes": [
+      "Nó khép mọi điều kiện. 都 hoặc 也 trước động từ đánh dấu kết quả đứng trong mọi trường hợp."
+    ],
+    "examples": [
+      {
+        "zh": "无论如何，报告都得今天交。",
+        "pinyin": "Wúlùn rúhé, bàogào dōu děi jīntiān jiāo.",
+        "translation": "Dù thế nào, báo cáo cũng phải nộp hôm nay."
+      },
+      {
+        "zh": "你无论如何也要给他打个电话。",
+        "pinyin": "Nǐ wúlùn rúhé yě yào gěi tā dǎ ge diànhuà.",
+        "translation": "Bạn phải gọi cho anh ấy, chuyện gì xảy ra cũng vậy."
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-026",
+    "no": 26,
+    "standard_no": 450,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "由此可见",
+    "meaning": "由此可见: từ đây có thể thấy.",
+    "formation": "Clause, + 由此可见 + Conclusion",
+    "notes": [
+      "Nó theo sau chứng cứ và mở kết luận rút từ chứng cứ ấy. Giọng thuộc văn viết hoặc lời nói trang trọng."
+    ],
+    "examples": [
+      {
+        "zh": "三次试验都失败了，由此可见方案还有问题。",
+        "pinyin": "Sān cì shìyàn dōu shībài le, yóu cǐ kějiàn fāng'àn hái yǒu wèntí.",
+        "translation": "Cả ba lần thử đều thất bại, nên kế hoạch rõ ràng vẫn còn vấn đề."
+      },
+      {
+        "zh": "报名人数翻了一倍，由此可见兴趣很大。",
+        "pinyin": "Bàomíng rénshù fān le yí bèi, yóu cǐ kějiàn xìngqù hěn dà.",
+        "translation": "Số ghi danh tăng gấp đôi, cho thấy sự quan tâm mạnh."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-027",
+    "no": 27,
+    "standard_no": 451,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知……好",
+    "meaning": "不知……好: không biết làm thế nào cho phải.",
+    "formation": "不知 + Question phrase + 好",
+    "notes": [
+      "Cụm hỏi là 如何是, 怎么办, 说什么, và những cụm tương tự. Cả mẫu nói chủ ngữ bí."
+    ],
+    "examples": [
+      {
+        "zh": "消息来得太突然，他不知如何是好。",
+        "pinyin": "Xiāoxi lái de tài tūrán, tā bù zhī rúhé shì hǎo.",
+        "translation": "Tin đến đột ngột đến mức anh ấy không biết làm gì."
+      },
+      {
+        "zh": "我不知说什么好，只好笑了笑。",
+        "pinyin": "Wǒ bù zhī shuō shénme hǎo, zhǐhǎo xiào le xiào.",
+        "translation": "Tôi không biết nói gì, nên chỉ cười."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-028",
+    "no": 28,
+    "standard_no": 452,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "所谓……就是……",
+    "meaning": "所谓……就是……: cái gọi là X chính là Y.",
+    "formation": "所谓 + Term + 就是 + Definition",
+    "notes": [
+      "Mẫu này định nghĩa hoặc nói lại một thuật ngữ. Đứng một mình, 所谓 có thể mỉa và nghĩa là 'cái gọi là'."
+    ],
+    "examples": [
+      {
+        "zh": "所谓脱产学习，就是暂时离开工作去学习。",
+        "pinyin": "Suǒwèi tuōchǎn xuéxí, jiùshì zànshí líkāi gōngzuò qù xuéxí.",
+        "translation": "Cái gọi là học toàn thời gian là nghỉ việc một thời gian để học."
+      },
+      {
+        "zh": "所谓门槛，就是入行最起码的条件。",
+        "pinyin": "Suǒwèi ménkǎn, jiùshì rùháng zuì qǐmǎ de tiáojiàn.",
+        "translation": "Cái gọi là ngưỡng là điều kiện tối thiểu để vào lĩnh vực ấy."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-029",
+    "no": 29,
+    "standard_no": 453,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "无非/不过/只不过/只是……而已/罢了",
+    "meaning": "Chỉ là; không hơn thế.",
+    "formation": "无非/不过/只不过/只是 + Clause + 而已/罢了",
+    "notes": [
+      "无非, 不过, 只不过, và 只是 ở đây nghĩa là 'chỉ là', và 而已 hoặc 罢了 khép lời. Trong mẫu này 不过 nghĩa là 'chỉ'."
+    ],
+    "examples": [
+      {
+        "zh": "他无非想讨个说法而已。",
+        "pinyin": "Tā wúfēi xiǎng tǎo ge shuōfǎ éryǐ.",
+        "translation": "Anh ấy chỉ muốn một lời giải thích, không hơn."
+      },
+      {
+        "zh": "这不过是一次小测验罢了。",
+        "pinyin": "Zhè búguò shì yí cì xiǎo cèyàn bàle.",
+        "translation": "Đây chỉ là một bài kiểm tra ngắn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-030",
+    "no": 30,
+    "standard_no": 454,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "以……为……",
+    "meaning": "以……为……: lấy cái này làm cái kia.",
+    "formation": "以 + A + 为 + B",
+    "notes": [
+      "A là cái được lấy, và B là vai hoặc chuẩn gán cho nó. 为 đọc wéi, 'làm'."
+    ],
+    "examples": [
+      {
+        "zh": "这家医院以病人为中心。",
+        "pinyin": "Zhè jiā yīyuàn yǐ bìngrén wéi zhōngxīn.",
+        "translation": "Bệnh viện này lấy bệnh nhân làm trung tâm."
+      },
+      {
+        "zh": "讨论以事实为依据。",
+        "pinyin": "Tǎolùn yǐ shìshí wéi yījù.",
+        "translation": "Cuộc bàn lấy sự thật làm cơ sở."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-031",
+    "no": 31,
+    "standard_no": 455,
+    "level": "7-9",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "因……而……",
+    "meaning": "因……而……: vì một việc, việc kia theo.",
+    "formation": "因 + Cause + 而 + Result",
+    "notes": [
+      "Nguyên nhân thường là một cụm ngắn. 而 buộc nguyên nhân ấy vào kết quả theo văn viết."
+    ],
+    "examples": [
+      {
+        "zh": "航班因大雾而延误。",
+        "pinyin": "Hángbān yīn dàwù ér yánwù.",
+        "translation": "Chuyến bay chậm vì sương mù dày."
+      },
+      {
+        "zh": "他因一句玩笑而丢了合同。",
+        "pinyin": "Tā yīn yí jù wánxiào ér diū le hétong.",
+        "translation": "Anh ấy mất hợp đồng vì một câu đùa."
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-032",
+    "no": 32,
+    "standard_no": 456,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "宾语的语义类型3： （1）方式宾语（2）工具宾语（3）材料宾语（4）目的宾语",
+    "meaning": "Tân ngữ nêu cách thức, công cụ, chất liệu, hoặc mục đích.",
+    "formation": "Verb + Manner/Tool/Material/Purpose",
+    "notes": [
+      "Tân ngữ nêu làm thế nào, bằng gì, bằng chất gì, hoặc nhằm gì. 唱美声 là cách thức, 写毛笔 công cụ, 包铁皮 chất liệu, và 跑经费 mục đích."
+    ],
+    "examples": [
+      {
+        "zh": "她唱美声，同屋唱民歌。",
+        "pinyin": "Tā chàng měishēng, tóngwū chàng mínggē.",
+        "translation": "Cô ấy hát bel canto; bạn cùng phòng hát dân ca."
+      },
+      {
+        "zh": "这个月她一直在跑经费。",
+        "pinyin": "Zhège yuè tā yìzhí zài pǎo jīngfèi.",
+        "translation": "Tháng này cô ấy chạy xin kinh phí suốt."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-033",
+    "no": 33,
+    "standard_no": 457,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语3：（1）形容词/动词+得+不行（2）形容词/动词+得+要命/要死",
+    "meaning": "得不行 và 得要命/要死: đến mức cực.",
+    "formation": "Adjective/Verb + 得 + 不行/要命/要死",
+    "notes": [
+      "Cả ba nghĩa là 'không chịu nổi' hoặc 'vô cùng' trong lời nói. 要死 mạnh nhất và thô nhất, và động từ thường là cảm xúc."
+    ],
+    "examples": [
+      {
+        "zh": "今天热得不行，树荫下也满头是汗。",
+        "pinyin": "Jīntiān rè de bùxíng, shùyīn xià yě mǎntóu shì hàn.",
+        "translation": "Hôm nay nóng không chịu nổi; ngay trong bóng râm cũng đẫm mồ hôi."
+      },
+      {
+        "zh": "他急得要命，钥匙怎么也找不到。",
+        "pinyin": "Tā jí de yàomìng, yàoshi zěnme yě zhǎo bu dào.",
+        "translation": "Anh ấy sốt ruột đến cùng, chìa khóa tìm đâu cũng không thấy."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-034",
+    "no": 34,
+    "standard_no": 458,
+    "level": "7-9",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语3：“个”引导的补语",
+    "meaning": "个 đưa kết quả sinh động hoặc trạng thái đang tiếp sau động từ.",
+    "formation": "Verb + 个 + Complement",
+    "notes": [
+      "个 này không đếm danh từ. Nó dẫn vào kết quả như 明白 hoặc 痛快, hoặc trạng thái không đứt như 不停."
+    ],
+    "examples": [
+      {
+        "zh": "这件事我一定要问个明白。",
+        "pinyin": "Zhè jiàn shì wǒ yídìng yào wèn ge míngbai.",
+        "translation": "Tôi quyết làm cho ra lẽ chuyện này."
+      },
+      {
+        "zh": "雨下个不停，比赛只好改期。",
+        "pinyin": "Yǔ xià ge bù tíng, bǐsài zhǐhǎo gǎiqī.",
+        "translation": "Mưa cứ rơi, nên trận đấu phải hoãn."
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-035",
+    "no": 35,
+    "standard_no": 459,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句5：表致使 （主语+）把+宾语（施事）+动词+了",
+    "meaning": "把 khiến: tân ngữ bị làm cho thực hiện động từ.",
+    "formation": "(Subject +) 把 + Agent + Verb + 了",
+    "notes": [
+      "Danh từ sau 把 là người làm của động từ. Cái gì đó gây ra hành động ấy, thường với giọng trách kết quả không muốn."
+    ],
+    "examples": [
+      {
+        "zh": "他一松手，把风筝飞了。",
+        "pinyin": "Tā yì sōng shǒu, bǎ fēngzheng fēi le.",
+        "translation": "Anh ấy buông tay, diều bay mất."
+      },
+      {
+        "zh": "笼子没关好，把鸽子飞了。",
+        "pinyin": "Lóngzi méi guān hǎo, bǎ gēzi fēi le.",
+        "translation": "Lồng không đóng kỹ, chim bồ câu bay mất."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-036",
+    "no": 36,
+    "standard_no": 460,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句5：（1）被……所……（2）为……所……",
+    "meaning": "Bị động trang trọng 被……所…… và 为……所…….",
+    "formation": "被/为 + Agent + 所 + Verb",
+    "notes": [
+      "所 đứng trước động từ, động từ thường hai âm tiết. 为 đọc wéi, và 为……所…… văn ngôn hơn trong hai mẫu."
+    ],
+    "examples": [
+      {
+        "zh": "该说法已被新的证据所推翻。",
+        "pinyin": "Gāi shuōfǎ yǐ bèi xīn de zhèngjù suǒ tuīfān.",
+        "translation": "Lời khẳng định ấy đã bị chứng cứ mới lật."
+      },
+      {
+        "zh": "此城三面为群山所包围。",
+        "pinyin": "Cǐ chéng sān miàn wéi qúnshān suǒ bāowéi.",
+        "translation": "Thành phố ba mặt bị núi bao."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-037",
+    "no": 37,
+    "standard_no": 461,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句6：（1）比起……（来） （2）A +形容词+于+ B （3）A +比+名词+还+名词",
+    "meaning": "Ba cách so sánh: 比起, tính từ + 于, và 比 danh từ 还 danh từ.",
+    "formation": "比起 + B + （来）; A + Adjective + 于 + B; A + 比 + Noun + 还 + Noun",
+    "notes": [
+      "比起 nêu chuẩn so. Tính từ + 于 nghĩa là 'hơn... về', và lặp danh từ sau 比……还 nói ai đó vượt chính danh từ ấy về phẩm chất của nó."
+    ],
+    "examples": [
+      {
+        "zh": "比起市区来，海边安静多了。",
+        "pinyin": "Bǐ qǐ shìqū lái, hǎibiān ānjìng duō le.",
+        "translation": "So với trung tâm thành phố, bờ biển yên hơn nhiều."
+      },
+      {
+        "zh": "实际费用高于预算。",
+        "pinyin": "Shíjì fèiyòng gāo yú yùsuàn.",
+        "translation": "Chi phí thực tế cao hơn dự toán."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-038",
+    "no": 38,
+    "standard_no": 462,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "一面……，一面……",
+    "meaning": "一面……一面……: làm hai việc cùng lúc.",
+    "formation": "一面 + Verb phrase, + 一面 + Verb phrase",
+    "notes": [
+      "Hai hành động chạy cùng nhau. 一面 hơi trang trọng hơn 一边, và hai vế chung chủ ngữ."
+    ],
+    "examples": [
+      {
+        "zh": "她一面看图纸，一面做记录。",
+        "pinyin": "Tā yí miàn kàn túzhǐ, yí miàn zuò jìlù.",
+        "translation": "Cô ấy vừa xem bản vẽ vừa ghi chép."
+      },
+      {
+        "zh": "队伍一面前进，一面清点人数。",
+        "pinyin": "Duìwu yí miàn qiánjìn, yí miàn qīngdiǎn rénshù.",
+        "translation": "Đoàn tiến vừa đếm quân số."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-039",
+    "no": 39,
+    "standard_no": 463,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "……，此后……",
+    "meaning": "此后: sau đó; từ đó về sau.",
+    "formation": "Clause, + 此后 + Clause",
+    "notes": [
+      "此后 nhìn lại thời điểm vừa nêu và mở điều theo sau. Giọng thuộc văn viết."
+    ],
+    "examples": [
+      {
+        "zh": "桥在三月修好，此后两岸往来方便多了。",
+        "pinyin": "Qiáo zài sān yuè xiū hǎo, cǐhòu liǎng'àn wǎnglái fāngbiàn duō le.",
+        "translation": "Cầu xong vào tháng Ba, và sau đó đi lại giữa hai bờ dễ hơn nhiều."
+      },
+      {
+        "zh": "他那年离开家乡，此后再没回去过。",
+        "pinyin": "Tā nà nián líkāi jiāxiāng, cǐhòu zài méi huíqù guo.",
+        "translation": "Năm ấy anh ấy rời quê và từ đó không về nữa."
+      }
+    ],
+    "related": [
+      "hsk7-9-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-040",
+    "no": 40,
+    "standard_no": 464,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "承接复句",
+    "pattern": "起初……，……才……",
+    "meaning": "起初……才……: lúc đầu một việc; mãi sau mới một việc khác.",
+    "formation": "起初 + Clause, + （Condition） + 才 + Clause",
+    "notes": [
+      "起初 đặt tình huống trước. 才 nói sự việc sau bị chậm, hoặc chỉ tới khi có gì đó đổi."
+    ],
+    "examples": [
+      {
+        "zh": "起初谁也不信，看见实物才认了。",
+        "pinyin": "Qǐchū shéi yě bú xìn, kànjian shíwù cái rèn le.",
+        "translation": "Lúc đầu không ai tin; mãi thấy tận mắt họ mới nhận."
+      },
+      {
+        "zh": "起初路很顺，进了山才难走。",
+        "pinyin": "Qǐchū lù hěn shùn, jìn le shān cái nán zǒu.",
+        "translation": "Lúc đầu đường dễ; mãi vào núi mới khó."
+      }
+    ],
+    "related": [
+      "hsk7-9-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-041",
+    "no": 41,
+    "standard_no": 465,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "别说……，连……也/都……；连……也/都……，别说……；别说……， 即使……也……；即使……也……，别说……",
+    "meaning": "别说: huống hồ, xếp một trường hợp vượt trường hợp kia.",
+    "formation": "别说 + A, + 连 + B + 也/都; or reversed; 别说 may pair with 即使……也",
+    "notes": [
+      "Vế 连 là trường hợp bất ngờ hơn, và vế nào cũng có thể đứng trước. 即使……也 có thể đứng thay vế 连."
+    ],
+    "examples": [
+      {
+        "zh": "别说外人，连邻居也不知道这件事。",
+        "pinyin": "Bié shuō wàirén, lián línjū yě bù zhīdao zhè jiàn shì.",
+        "translation": "Ngay hàng xóm còn không biết chuyện này, huống hồ người ngoài."
+      },
+      {
+        "zh": "连平路都走不稳，别说爬山了。",
+        "pinyin": "Lián píng lù dōu zǒu bu wěn, bié shuō pá shān le.",
+        "translation": "Đất bằng anh ấy còn không vững, huống hồ leo núi."
+      }
+    ],
+    "related": [
+      "hsk7-9-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-042",
+    "no": 42,
+    "standard_no": 466,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，况且……",
+    "meaning": "况且: hơn nữa; một lý do thêm.",
+    "formation": "Clause, + 况且 + Clause",
+    "notes": [
+      "况且 thêm một lý do lên lý do đã có. Gần với 何况."
+    ],
+    "examples": [
+      {
+        "zh": "路太远，况且天又黑了，明天再去吧。",
+        "pinyin": "Lù tài yuǎn, kuàngqiě tiān yòu hēi le, míngtiān zài qù ba.",
+        "translation": "Đường quá dài, hơn nữa trời đã tối, ngày mai hãy đi."
+      },
+      {
+        "zh": "他身体不好，况且手头也紧，这趟就别让他出了。",
+        "pinyin": "Tā shēntǐ bù hǎo, kuàngqiě shǒutóu yě jǐn, zhè tàng jiù bié ràng tā chū le.",
+        "translation": "Sức khỏe anh ấy kém, hơn nữa lại thiếu tiền, đừng cử anh ấy đi chuyến này."
+      }
+    ],
+    "related": [
+      "hsk7-9-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-043",
+    "no": 43,
+    "standard_no": 467,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "连……，更不用说……",
+    "meaning": "连……更不用说……: ngay cả X, huống hồ Y.",
+    "formation": "连 + A + 都/也 + Verb, + 更不用说 + B",
+    "notes": [
+      "A đã là trường hợp cực. Nếu A đúng, B càng không cần nói, dù mệnh đề khẳng định hay phủ định."
+    ],
+    "examples": [
+      {
+        "zh": "连大字都不认识，更不用说写报告了。",
+        "pinyin": "Lián dà zì dōu bú rènshi, gèng búyòng shuō xiě bàogào le.",
+        "translation": "Anh ấy ngay chữ to cũng không nhận ra, huống hồ viết báo cáo."
+      },
+      {
+        "zh": "专家都拿不准，更不用说我们了。",
+        "pinyin": "Zhuānjiā dōu ná bu zhǔn, gèng búyòng shuō wǒmen le.",
+        "translation": "Ngay chuyên gia cũng không chắc, huống hồ chúng ta."
+      }
+    ],
+    "related": [
+      "hsk7-9-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-044",
+    "no": 44,
+    "standard_no": 468,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，乃至……",
+    "meaning": "乃至: thậm chí; tới cả.",
+    "formation": "Item/Clause + 乃至 + Further item/Clause",
+    "notes": [
+      "乃至 đẩy một phạm vi thêm một bước, tới mức cao hơn hoặc trường hợp rộng hơn. Thuộc tiếng Trung viết."
+    ],
+    "examples": [
+      {
+        "zh": "这个习惯影响了工作，乃至整个人的状态。",
+        "pinyin": "Zhège xíguàn yǐngxiǎng le gōngzuò, nǎizhì zhěng gè rén de zhuàngtài.",
+        "translation": "Thói này đã ảnh hưởng công việc của anh ấy, thậm chí cả tình trạng chung."
+      },
+      {
+        "zh": "全市乃至全省都在讨论这份规定。",
+        "pinyin": "Quán shì nǎizhì quán shěng dōu zài tǎolùn zhè fèn guīdìng.",
+        "translation": "Cả thành phố, thậm chí cả tỉnh, đang bàn quy định này."
+      }
+    ],
+    "related": [
+      "hsk7-9-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-045",
+    "no": 45,
+    "standard_no": 469,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，且……",
+    "meaning": "且: và cũng; hơn nữa, trong văn viết.",
+    "formation": "Clause, + 且 + Clause",
+    "notes": [
+      "且 thêm một điểm trong văn viết. Khi chủ ngữ không lặp, hai vế dùng chung chủ ngữ."
+    ],
+    "examples": [
+      {
+        "zh": "此人文笔简洁，且论点清楚。",
+        "pinyin": "Cǐ rén wénbǐ jiǎnjié, qiě lùndiǎn qīngchu.",
+        "translation": "Người này viết gọn, và lập luận cũng rõ."
+      },
+      {
+        "zh": "他精通业务，且愿意带新人。",
+        "pinyin": "Tā jīngtōng yèwù, qiě yuànyì dài xīnrén.",
+        "translation": "Anh ấy nắm việc rất kỹ, và cũng sẵn sàng hướng dẫn người mới."
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-046",
+    "no": 46,
+    "standard_no": 470,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，甚至于……",
+    "meaning": "甚至于: thậm chí; đến mức ấy.",
+    "formation": "Clause, + 甚至于 + Extreme clause",
+    "notes": [
+      "甚至于 đưa một cực vượt điều vừa nói. Ngang sức với 甚至, và 于 làm dạng đầy hơn một chút."
+    ],
+    "examples": [
+      {
+        "zh": "他忙得没时间吃饭，甚至于连觉也没睡。",
+        "pinyin": "Tā máng de méi shíjiān chīfàn, shènzhìyú lián jiào yě méi shuì.",
+        "translation": "Anh ấy bận đến không có giờ ăn, thậm chí không ngủ."
+      },
+      {
+        "zh": "噪音很大，甚至于隔壁的谈话都能听见。",
+        "pinyin": "Zàoyīn hěn dà, shènzhìyú gébì de tánhuà dōu néng tīngjian.",
+        "translation": "Ồn đến mức ngay cuộc nói bên cạnh cũng nghe thấy."
+      }
+    ],
+    "related": [
+      "hsk7-9-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-047",
+    "no": 47,
+    "standard_no": 471,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或……，或……",
+    "meaning": "或……或……: hoặc... hoặc...; người thì..., người thì...",
+    "formation": "或 + A, + 或 + B",
+    "notes": [
+      "Trong văn viết, cặp này đưa hai phương án, hoặc tách nhóm thành người làm A và người làm B. Lời nói hay dùng 或者 hơn."
+    ],
+    "examples": [
+      {
+        "zh": "代表们或坐或站，会场里很挤。",
+        "pinyin": "Dàibiǎomen huò zuò huò zhàn, huìchǎng lǐ hěn jǐ.",
+        "translation": "Đại biểu người ngồi người đứng, hội trường chật kín."
+      },
+      {
+        "zh": "或改期，或换地点，两项里必须选一项。",
+        "pinyin": "Huò gǎiqī, huò huàn dìdiǎn, liǎng xiàng lǐ bìxū xuǎn yí xiàng.",
+        "translation": "Hoặc đổi ngày, hoặc đổi chỗ; phải chọn một trong hai."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-048",
+    "no": 48,
+    "standard_no": 472,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "宁可/宁愿……，也……",
+    "meaning": "宁可/宁愿……也……: thà, dù phải trả giá ấy.",
+    "formation": "宁可/宁愿 + Choice, + 也 + （不）Verb",
+    "notes": [
+      "Mệnh đề đầu là lựa chọn được nhận. 也不 bác phương án kia, và 也要 nói chủ ngữ vẫn làm một việc dù phải trả giá. 宁愿 mạnh hơn 宁可 một chút."
+    ],
+    "examples": [
+      {
+        "zh": "我宁可走回去，也不愿在这儿干等。",
+        "pinyin": "Wǒ nìngkě zǒu huíqù, yě bú yuàn zài zhèr gān děng.",
+        "translation": "Tôi thà đi bộ về còn hơn ngồi đây chờ không."
+      },
+      {
+        "zh": "她宁愿少睡一会儿，也要把稿子改完。",
+        "pinyin": "Tā nìngyuàn shǎo shuì yíhuìr, yě yào bǎ gǎozi gǎi wán.",
+        "translation": "Cô ấy thà ngủ ít hơn một chút và vẫn sửa xong bản thảo."
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-049",
+    "no": 49,
+    "standard_no": 473,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，不如……",
+    "meaning": "与其……不如……: A không bằng B.",
+    "formation": "与其 + Rejected option, + 不如 + Preferred option",
+    "notes": [
+      "与其 nêu phương án để sang bên. 不如 nêu lựa chọn hơn, và lựa chọn ấy là mệnh đề thứ hai."
+    ],
+    "examples": [
+      {
+        "zh": "与其在家猜，不如亲自去问。",
+        "pinyin": "Yǔqí zài jiā cāi, bùrú qīnzì qù wèn.",
+        "translation": "Đoán ở nhà không bằng đến hỏi tận nơi."
+      },
+      {
+        "zh": "与其买很多便宜工具，不如买一件靠得住的。",
+        "pinyin": "Yǔqí mǎi hěn duō piányi gōngjù, bùrú mǎi yí jiàn kào de zhù de.",
+        "translation": "Mua nhiều đồ rẻ không bằng mua một cái đáng tin."
+      }
+    ],
+    "related": [
+      "hsk7-9-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-050",
+    "no": 50,
+    "standard_no": 474,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "与其……，宁可/宁愿……",
+    "meaning": "与其……宁可/宁愿……: thà chọn B còn hơn A.",
+    "formation": "与其 + Rejected option, + 宁可/宁愿 + Chosen option",
+    "notes": [
+      "与其 vẫn đứng trước. Mệnh đề sau là lựa chọn dứt khoát, chắc hơn lời khuyên trong 不如."
+    ],
+    "examples": [
+      {
+        "zh": "与其勉强签字，宁可把会议推迟。",
+        "pinyin": "Yǔqí miǎnqiǎng qiānzì, nìngkě bǎ huìyì tuīchí.",
+        "translation": "Họ thà hoãn cuộc họp còn hơn ký miễn cưỡng."
+      },
+      {
+        "zh": "与其看他受委屈，她宁愿自己多干一些。",
+        "pinyin": "Yǔqí kàn tā shòu wěiqu, tā nìngyuàn zìjǐ duō gàn yìxiē.",
+        "translation": "Cô ấy thà tự làm thêm còn hơn nhìn anh ấy bị bắt nạt."
+      }
+    ],
+    "related": [
+      "hsk7-9-048",
+      "hsk7-9-049"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-051",
+    "no": 51,
+    "standard_no": 475,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，而……（则）……",
+    "meaning": "而（则）: trong khi; tương phản, trong văn viết.",
+    "formation": "Clause, + 而 + Subject + （则） + Clause",
+    "notes": [
+      "而 nối hai mệnh đề tương phản. 则, khi có mặt, đánh dấu chủ ngữ thứ hai là bên khác đi."
+    ],
+    "examples": [
+      {
+        "zh": "邮件他当天就回，而报告则拖到周五。",
+        "pinyin": "Yóujiàn tā dàngtiān jiù huí, ér bàogào zé tuō dào zhōuwǔ.",
+        "translation": "Anh ấy trả thư trong ngày, còn báo cáo thì để đến thứ Sáu."
+      },
+      {
+        "zh": "别人都同意，而他坚持要再查一次。",
+        "pinyin": "Biérén dōu tóngyì, ér tā jiānchí yào zài chá yí cì.",
+        "translation": "Mọi người khác đồng ý, còn anh ấy cứ đòi kiểm thêm một lần."
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-052",
+    "no": 52,
+    "standard_no": 476,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "……，……倒/反倒……",
+    "meaning": "倒/反倒: ngược lại; hóa ra.",
+    "formation": "Clause, + Subject + 倒/反倒 + Verb phrase",
+    "notes": [
+      "倒 và 反倒 đánh dấu kết quả ngược điều được chờ. 反倒 mạnh hơn trong hai từ."
+    ],
+    "examples": [
+      {
+        "zh": "他没有生气，反倒先向我道歉。",
+        "pinyin": "Tā méiyǒu shēngqì, fǎndào xiān xiàng wǒ dàoqiàn.",
+        "translation": "Anh ấy không giận; ngược lại, xin lỗi tôi trước."
+      },
+      {
+        "zh": "劝了半天，他倒更坚持了。",
+        "pinyin": "Quàn le bàntiān, tā dào gèng jiānchí le.",
+        "translation": "Thuyết phục mãi, anh ấy càng giữ chặt hơn."
+      }
+    ],
+    "related": [
+      "hsk7-9-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-053",
+    "no": 53,
+    "standard_no": 477,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/若……，……",
+    "meaning": "倘若/若: nếu, giọng trang trọng.",
+    "formation": "倘若/若 + Condition, + Result",
+    "notes": [
+      "Cả hai mở một giả thiết. 若 là dạng văn ngôn ngắn hơn, và kết quả thường không có 就."
+    ],
+    "examples": [
+      {
+        "zh": "倘若时间允许，我们再参观一处旧址。",
+        "pinyin": "Tǎngruò shíjiān yǔnxǔ, wǒmen zài cānguān yí chù jiùzhǐ.",
+        "translation": "Nếu còn giờ, chúng tôi sẽ thăm thêm một di tích."
+      },
+      {
+        "zh": "若有异议，请于三日内提出。",
+        "pinyin": "Ruò yǒu yìyì, qǐng yú sān rì nèi tíchū.",
+        "translation": "Nếu có ý kiến khác, xin nêu trong ba ngày."
+      }
+    ],
+    "related": [
+      "hsk7-9-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-054",
+    "no": 54,
+    "standard_no": 478,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "倘若/假设/假使/若……，就/那（么）……",
+    "meaning": "Các từ 'nếu' đi cặp với 就 hoặc 那么.",
+    "formation": "倘若/假设/假使/若 + Condition, + 就/那（么） + Result",
+    "notes": [
+      "就 hoặc 那么 buộc kết quả vào giả thiết. 假设 và 假使 nghĩa là 'giả sử', và 假使 văn ngôn hơn trong hai từ."
+    ],
+    "examples": [
+      {
+        "zh": "假使明天停水，那就改到后天施工。",
+        "pinyin": "Jiǎshǐ míngtiān tíng shuǐ, nà jiù gǎi dào hòutiān shīgōng.",
+        "translation": "Nếu ngày mai cắt nước, thì chuyển việc sang ngày kia."
+      },
+      {
+        "zh": "若人数不够，就取消这场说明会。",
+        "pinyin": "Ruò rénshù bú gòu, jiù qǔxiāo zhè chǎng shuōmínghuì.",
+        "translation": "Nếu không đủ người, hủy buổi thông báo này."
+      }
+    ],
+    "related": [
+      "hsk7-9-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-055",
+    "no": 55,
+    "standard_no": 479,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "幸亏……，要不然/不然/要不/否则……",
+    "meaning": "幸亏……要不然……: may mà...; không thì...",
+    "formation": "幸亏 + Fortunate fact, + 要不然/不然/要不/否则 + Avoided result",
+    "notes": [
+      "幸亏 đánh dấu một sự may. Liên từ thứ hai nêu điều đã hỏng nếu không có sự may ấy. 否则 trang trọng nhất trong bốn từ ấy, và 要不 thuộc lời nói."
+    ],
+    "examples": [
+      {
+        "zh": "幸亏带了地图，要不然早就走错巷子了。",
+        "pinyin": "Xìngkuī dài le dìtú, yàobùrán zǎo jiù zǒu cuò xiàngzi le.",
+        "translation": "May mà chúng tôi có bản đồ; không thì đã rẽ nhầm làn từ lâu."
+      },
+      {
+        "zh": "幸亏备份还在，否则这份记录就找不回来了。",
+        "pinyin": "Xìngkuī bèifèn hái zài, fǒuzé zhè fèn jìlù jiù zhǎo bu huílái le.",
+        "translation": "May mà bản sao lưu vẫn còn; không thì hồ sơ này không khôi phục được."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-056",
+    "no": 56,
+    "standard_no": 480,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "别管……，都……",
+    "meaning": "别管……都……: mặc kệ; dù gì cũng vẫn.",
+    "formation": "别管 + Question phrase/Condition, + 都 + Result",
+    "notes": [
+      "别管 gạt mọi phương án sang bên. 都 nói kết quả không đổi. Giọng thuộc lời nói, và chắc."
+    ],
+    "examples": [
+      {
+        "zh": "别管是谁介绍的，都要按规矩办。",
+        "pinyin": "Bié guǎn shì shéi jièshào de, dōu yào àn guījǔ bàn.",
+        "translation": "Dù ai giới thiệu, vẫn phải làm theo quy tắc."
+      },
+      {
+        "zh": "别管多晚，到了都给我打个电话。",
+        "pinyin": "Bié guǎn duō wǎn, dào le dōu gěi wǒ dǎ ge diànhuà.",
+        "translation": "Muộn thế nào, tới nơi thì gọi cho tôi."
+      }
+    ],
+    "related": [
+      "hsk7-9-057",
+      "hsk7-9-025"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-057",
+    "no": 57,
+    "standard_no": 481,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "任……，也……",
+    "meaning": "任……也……: dù đến đâu; dù mọi cực.",
+    "formation": "任 + Clause with a question word, + 也 + Result",
+    "notes": [
+      "任 cho mệnh đề đầu mọi cực mà vẫn phủ tác dụng của nó. Từ để hỏi như 怎么 hoặc 多么 là thường, và giọng chắc hơn 不管."
+    ],
+    "examples": [
+      {
+        "zh": "任你怎么解释，他也听不进去。",
+        "pinyin": "Rèn nǐ zěnme jiěshì, tā yě tīng bu jìnqù.",
+        "translation": "Bạn giải thích thế nào, anh ấy vẫn không nhận."
+      },
+      {
+        "zh": "任困难多大，计划也不能停。",
+        "pinyin": "Rèn kùnnan duō dà, jìhuà yě bù néng tíng.",
+        "translation": "Khó đến đâu, kế hoạch cũng không dừng được."
+      }
+    ],
+    "related": [
+      "hsk7-9-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-058",
+    "no": 58,
+    "standard_no": 482,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（因）……，故……",
+    "meaning": "故: cho nên, trong văn viết trang trọng.",
+    "formation": "（因 + Cause,）+ 故 + Result",
+    "notes": [
+      "故 mở kết luận từ nguyên nhân vừa nêu. 因 thường được lược. Cặp này thuộc thông báo và văn xuôi trang trọng."
+    ],
+    "examples": [
+      {
+        "zh": "材料未齐，故本日不受理。",
+        "pinyin": "Cáiliào wèi qí, gù běnrì bú shòulǐ.",
+        "translation": "Hồ sơ chưa đủ; cho nên hôm nay không nhận gì."
+      },
+      {
+        "zh": "因路面积水，故班车改道行驶。",
+        "pinyin": "Yīn lùmiàn jīshuǐ, gù bānchē gǎidào xíngshǐ.",
+        "translation": "Vì nước đọng trên đường, xe đưa đi đường khác."
+      }
+    ],
+    "related": [
+      "hsk7-9-062"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-059",
+    "no": 59,
+    "standard_no": 483,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "鉴于……，……",
+    "meaning": "鉴于: xét thấy; căn cứ vào.",
+    "formation": "鉴于 + Fact, + Decision/Result",
+    "notes": [
+      "鉴于 viện một sự thật làm cơ sở cho quyết định. Trang trọng, và kết quả thường là một biện pháp được áp."
+    ],
+    "examples": [
+      {
+        "zh": "鉴于连日大风，渡轮暂停。",
+        "pinyin": "Jiànyú liánrì dàfēng, dùlún zàntíng.",
+        "translation": "Xét gió lớn ngày này qua ngày khác, phà bị đình."
+      },
+      {
+        "zh": "鉴于他初次担任此职，会上安排了助手。",
+        "pinyin": "Jiànyú tā chūcì dānrèn cǐ zhí, huì shàng ānpái le zhùshǒu.",
+        "translation": "Vì anh ấy nhận chức lần đầu, cuộc họp được bố trí một trợ lý."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-060",
+    "no": 60,
+    "standard_no": 484,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "（由于）……，以致……",
+    "meaning": "以致: đến nỗi, thường là kết quả xấu.",
+    "formation": "（由于） + Cause, + 以致 + Result",
+    "notes": [
+      "以致 đưa hệ quả được coi là không hay hoặc không chủ ý. 由于 có thể nêu nguyên nhân, hoặc nguyên nhân chỉ đứng trước."
+    ],
+    "examples": [
+      {
+        "zh": "由于双方各不相让，以致谈判中断。",
+        "pinyin": "Yóuyú shuāngfāng gè bù xiāng ràng, yǐzhì tánpàn zhōngduàn.",
+        "translation": "Vì hai bên không bên nào nhường, cuộc đàm phán đứt."
+      },
+      {
+        "zh": "他连续熬夜，以致白天无法集中精神。",
+        "pinyin": "Tā liánxù áoyè, yǐzhì báitiān wúfǎ jízhōng jīngshén.",
+        "translation": "Anh ấy thức đêm này qua đêm khác, đến nỗi ban ngày không tập trung được."
+      }
+    ],
+    "related": [
+      "hsk7-9-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-061",
+    "no": 61,
+    "standard_no": 485,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，以至于……",
+    "meaning": "以至于: đến mức ấy.",
+    "formation": "Clause, + 以至于 + Extreme result",
+    "notes": [
+      "以至于 nhấn mức độ: việc đi xa đến mức kết quả xảy ra. 以致 là 'đến nỗi' đơn hơn."
+    ],
+    "examples": [
+      {
+        "zh": "双方争执得很厉害，以至于主持人无法收场。",
+        "pinyin": "Shuāngfāng zhēngzhí de hěn lìhai, yǐzhìyú zhǔchírén wúfǎ shōuchǎng.",
+        "translation": "Hai bên cãi dữ đến mức chủ tọa không kết được cuộc họp."
+      },
+      {
+        "zh": "他把日期记错了，以至于白跑了一趟。",
+        "pinyin": "Tā bǎ rìqī jì cuò le, yǐzhìyú bái pǎo le yí tàng.",
+        "translation": "Anh ấy nhớ nhầm ngày, đến mức đi một chuyến uổng."
+      }
+    ],
+    "related": [
+      "hsk7-9-060"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-062",
+    "no": 62,
+    "standard_no": 486,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "之所以……，是因为/是由于……",
+    "meaning": "之所以……是因为……: lý do của việc này là...",
+    "formation": "之所以 + Result, + 是因为/是由于 + Cause",
+    "notes": [
+      "Kết quả được nêu trước và nguyên nhân sau. 是由于 là cặp trang trọng hơn của 是因为."
+    ],
+    "examples": [
+      {
+        "zh": "这条路之所以封了，是因为桥面正在加固。",
+        "pinyin": "Zhè tiáo lù zhīsuǒyǐ fēng le, shì yīnwèi qiáomiàn zhèngzài jiāgù.",
+        "translation": "Sở dĩ con đường này đóng là vì mặt cầu đang được gia cố."
+      },
+      {
+        "zh": "他之所以改行，是由于原来的专业招不到人。",
+        "pinyin": "Tā zhīsuǒyǐ gǎiháng, shì yóuyú yuánlái de zhuānyè zhāo bu dào rén.",
+        "translation": "Sở dĩ anh ấy đổi ngành là vì chuyên ngành cũ không tuyển được ai."
+      }
+    ],
+    "related": [
+      "hsk7-9-058",
+      "hsk7-9-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-063",
+    "no": 63,
+    "standard_no": 487,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "固然……，也……",
+    "meaning": "固然……也……: đã đành A; B cũng vậy.",
+    "formation": "固然 + Clause, + 也 + Clause",
+    "notes": [
+      "固然 nhường điểm đầu. 也 thêm một điểm vẫn đúng, nên hai sự thật ngồi cạnh nhau."
+    ],
+    "examples": [
+      {
+        "zh": "经验固然重要，方法也对。",
+        "pinyin": "Jīngyàn gùrán zhòngyào, fāngfǎ yě duì.",
+        "translation": "Kinh nghiệm hẳn là quan trọng, và phương pháp cũng vậy."
+      },
+      {
+        "zh": "价格固然低，质量也得过得去。",
+        "pinyin": "Jiàgé gùrán dī, zhìliàng yě děi guò de qù.",
+        "translation": "Giá hẳn là thấp, và chất lượng vẫn phải chấp nhận được."
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-064",
+    "no": 64,
+    "standard_no": 488,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "……固然……，但是/可是/不过……",
+    "meaning": "固然……但是……: đã đành; nhưng vẫn.",
+    "formation": "Subject + 固然 + Clause, + 但是/可是/不过 + Clause",
+    "notes": [
+      "固然 nhượng một điểm, và 但是, 可是, hoặc 不过 quay ngược lại. Sức nặng ở mệnh đề sau, và 不过 là khúc quay nhẹ nhất."
+    ],
+    "examples": [
+      {
+        "zh": "方案固然周密，但是费用超出了限度。",
+        "pinyin": "Fāng'àn gùrán zhōumì, dànshì fèiyòng chāochū le xiàndù.",
+        "translation": "Kế hoạch hẳn là kỹ, nhưng chi phí đã vượt giới hạn."
+      },
+      {
+        "zh": "他能力固然强，不过脾气太急。",
+        "pinyin": "Tā nénglì gùrán qiáng, búguò píqi tài jí.",
+        "translation": "Năng lực của anh ấy là thật, tuy tính hơi nóng."
+      }
+    ],
+    "related": [
+      "hsk7-9-063",
+      "hsk7-9-066"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-065",
+    "no": 65,
+    "standard_no": 489,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "即便……，也……",
+    "meaning": "即便……也……: dù cho; dù đã vậy.",
+    "formation": "即便 + Condition, + 也 + Result",
+    "notes": [
+      "即便 nhường một điều kiện cực, có thật hoặc giả định. 也 nói kết quả không đổi. Giọng hơi thuộc văn viết hơn 即使."
+    ],
+    "examples": [
+      {
+        "zh": "即便今晚加班，也赶不上明天的船期。",
+        "pinyin": "Jíbiàn jīnwǎn jiābān, yě gǎn bu shàng míngtiān de chuánqī.",
+        "translation": "Dù tối nay làm khuya, chúng tôi vẫn không kịp chuyến tàu ngày mai."
+      },
+      {
+        "zh": "即便数据齐全，也不能立刻下结论。",
+        "pinyin": "Jíbiàn shùjù qíquán, yě bù néng lìkè xià jiélùn.",
+        "translation": "Dù số liệu đã đủ, vẫn không kết luận ngay được."
+      }
+    ],
+    "related": [
+      "hsk7-9-067"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-066",
+    "no": 66,
+    "standard_no": 490,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "虽说……，但是/可是/不过……",
+    "meaning": "虽说……但是……: tuy, giọng nói.",
+    "formation": "虽说 + Concession, + 但是/可是/不过 + Turn",
+    "notes": [
+      "虽说 là 'tuy' phía lời nói. Liên từ thứ hai làm tương phản thành rõ, và 不过 làm nhẹ."
+    ],
+    "examples": [
+      {
+        "zh": "虽说路远，可是每天都有直达车。",
+        "pinyin": "Suīshuō lù yuǎn, kěshì měi tiān dōu yǒu zhídá chē.",
+        "translation": "Tuy xa, mỗi ngày có xe buýt thẳng."
+      },
+      {
+        "zh": "虽说他答应了，不过还没有签字。",
+        "pinyin": "Suīshuō tā dāying le, búguò hái méiyǒu qiānzì.",
+        "translation": "Tuy anh ấy đồng ý, vẫn chưa ký."
+      }
+    ],
+    "related": [
+      "hsk7-9-064"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-067",
+    "no": 67,
+    "standard_no": 491,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "纵然……，也……",
+    "meaning": "纵然……也……: dù cho; dù giả sử.",
+    "formation": "纵然 + Extreme condition, + 也 + Unchanged result",
+    "notes": [
+      "纵然 văn ngôn và mạnh. Nó nhường một điều kiện ở mức cực, thường chưa có thật, và 也 giữ kết quả không đổi."
+    ],
+    "examples": [
+      {
+        "zh": "纵然再添一倍人手，也完不成这个期限。",
+        "pinyin": "Zòngrán zài tiān yí bèi rénshǒu, yě wán bu chéng zhège qīxiàn.",
+        "translation": "Dù nhân lực tăng gấp đôi nữa, hạn này vẫn không kịp."
+      },
+      {
+        "zh": "纵然有人反对，程序也得走完。",
+        "pinyin": "Zòngrán yǒu rén fǎnduì, chéngxù yě děi zǒu wán.",
+        "translation": "Dù có người phản đối, quy trình vẫn phải đi qua."
+      }
+    ],
+    "related": [
+      "hsk7-9-065"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-068",
+    "no": 68,
+    "standard_no": 492,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以……",
+    "meaning": "以: để mà; nhằm, trong văn viết.",
+    "formation": "Clause, + 以 + Purpose",
+    "notes": [
+      "以 này đưa mục đích của hành động đứng trước. Mục đích là cụm động từ, và giọng trang trọng."
+    ],
+    "examples": [
+      {
+        "zh": "会期提前，以避开假期。",
+        "pinyin": "Huìqī tíqián, yǐ bìkāi jiàqī.",
+        "translation": "Ngày họp được đẩy sớm để tránh kỳ nghỉ."
+      },
+      {
+        "zh": "细节另附说明，以供各位核对。",
+        "pinyin": "Xìjié lìng fù shuōmíng, yǐ gōng gèwèi héduì.",
+        "translation": "Chi tiết được đính riêng để mọi người kiểm."
+      }
+    ],
+    "related": [
+      "hsk7-9-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-069",
+    "no": 69,
+    "standard_no": 493,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以免/免得……",
+    "meaning": "以免/免得: để khỏi; kẻo.",
+    "formation": "Clause, + 以免/免得 + Unwanted result",
+    "notes": [
+      "Cả hai đưa điều người nói muốn ngăn. 以免 thuộc văn viết hơn, và 免得 thuộc lời nói. Mệnh đề trước chúng là biện pháp phòng."
+    ],
+    "examples": [
+      {
+        "zh": "出发前再确认一次地址，以免走错。",
+        "pinyin": "Chūfā qián zài quèrèn yí cì dìzhǐ, yǐmiǎn zǒu cuò.",
+        "translation": "Xác nhận địa chỉ thêm một lần trước khi đi, kẻo đến nhầm chỗ."
+      },
+      {
+        "zh": "把窗户关上，免得雨打进来。",
+        "pinyin": "Bǎ chuānghu guān shàng, miǎnde yǔ dǎ jìnlái.",
+        "translation": "Đóng cửa sổ kẻo mưa tạt vào."
+      }
+    ],
+    "related": [
+      "hsk7-9-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-070",
+    "no": 70,
+    "standard_no": 494,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "解说复句",
+    "pattern": "……，也就是说……",
+    "meaning": "也就是说: nghĩa là; nói cách khác.",
+    "formation": "Statement, + 也就是说 + Restatement",
+    "notes": [
+      "Mệnh đề sau nói lại mệnh đề đầu bằng lời dễ hơn, hoặc nói nó quy về điều gì. Không thêm sự thật mới."
+    ],
+    "examples": [
+      {
+        "zh": "合同月底到期，也就是说只剩两周了。",
+        "pinyin": "Hétong yuèdǐ dàoqī, yě jiùshì shuō zhǐ shèng liǎng zhōu le.",
+        "translation": "Hợp đồng hết hạn cuối tháng, nghĩa là chỉ còn hai tuần."
+      },
+      {
+        "zh": "他没有表决权，也就是说结果跟他的意见无关。",
+        "pinyin": "Tā méiyǒu biǎojué quán, yě jiùshì shuō jiéguǒ gēn tā de yìjiàn wúguān.",
+        "translation": "Anh ấy không có phiếu, tức là kết quả không liên quan đến ý của anh ấy."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-071",
+    "no": 71,
+    "standard_no": 495,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "（要+）动词+就+动词+个+补语",
+    "meaning": "Đã làm thì làm đến mức ấy.",
+    "formation": "（要 +）Verb + 就 + Verb + 个 + Complement",
+    "notes": [
+      "Động từ được nói hai lần. 就 buộc quyết định vào kết quả triệt để, và 个 dẫn kết quả ấy. Giọng dứt khoát."
+    ],
+    "examples": [
+      {
+        "zh": "要玩就玩个痛快，别总看表。",
+        "pinyin": "Yào wán jiù wán ge tòngkuai, bié zǒng kàn biǎo.",
+        "translation": "Đã chơi thì chơi cho đã; đừng nhìn đồng hồ."
+      },
+      {
+        "zh": "问就问个清楚，含含糊糊没用。",
+        "pinyin": "Wèn jiù wèn ge qīngchu, hánhanhūhu méi yòng.",
+        "translation": "Đã hỏi thì hỏi cho rõ; mơ hồ thì vô ích."
+      }
+    ],
+    "related": [
+      "hsk7-9-072",
+      "hsk7-9-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-072",
+    "no": 72,
+    "standard_no": 496,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "动词（+宾语1）+就+动词（+宾语1），别……",
+    "meaning": "Đã làm thì làm; đừng do dự hay quay lại.",
+    "formation": "Verb （+ Object） + 就 + Verb （+ same Object）, + 别 + Verb",
+    "notes": [
+      "Động từ lặp là một quyết định đã lấy. 别 đưa điều sẽ không được nhận, thường là chậm trễ hoặc nửa vời. Nếu có tân ngữ, tân ngữ cũng được lặp."
+    ],
+    "examples": [
+      {
+        "zh": "去就去，别临时改主意。",
+        "pinyin": "Qù jiù qù, bié línshí gǎi zhǔyi.",
+        "translation": "Đi thì đi; đừng đổi ý phút chót."
+      },
+      {
+        "zh": "吃饭就吃饭，别看手机。",
+        "pinyin": "Chī fàn jiù chī fàn, bié kàn shǒujī.",
+        "translation": "Ăn thì ăn; đừng nhìn điện thoại."
+      }
+    ],
+    "related": [
+      "hsk7-9-071"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-073",
+    "no": 73,
+    "standard_no": 497,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "多重复句",
+    "pattern": "三重或三重以上的复句",
+    "meaning": "Câu phức ba tầng trở lên.",
+    "formation": "Clause + Connector + Clause + Connector + Clause （+ further clauses）",
+    "notes": [
+      "Mỗi từ nối đánh dấu một quan hệ, như nhượng bộ, điều kiện, hoặc kết quả. Các quan hệ có thể lồng nhau, hoặc nối thành chuỗi."
+    ],
+    "examples": [
+      {
+        "zh": "虽然经费少了，但是如果压缩开支，就不但能办成，而且不必推迟。",
+        "pinyin": "Suīrán jīngfèi shǎo le, dànshì rúguǒ yāsuō kāizhī, jiù búdàn néng bàn chéng, érqiě búbì tuīchí.",
+        "translation": "Tuy kinh phí thiếu, nếu cắt chi, thì không những làm xuyên suốt được, cũng không cần hoãn."
+      },
+      {
+        "zh": "既然合同已经签了，那么除非对方违约，否则就算我们后悔，也不能单方面停止。",
+        "pinyin": "Jìrán hétong yǐjīng qiān le, nàme chúfēi duìfāng wéiyuē, fǒuzé jiùsuàn wǒmen hòuhuǐ, yě bù néng dānfāngmiàn tíngzhǐ.",
+        "translation": "Vì hợp đồng đã ký, thì trừ khi bên kia phá, dù chúng ta hối cũng không tự dừng được."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-074",
+    "no": 74,
+    "standard_no": 498,
+    "level": "7-9",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用反问句表示强调 反问句3：何必/何苦……呢？",
+    "meaning": "何必/何苦……呢: hà tất; không cần.",
+    "formation": "何必/何苦 + Verb phrase + 呢",
+    "notes": [
+      "Câu hỏi là tu từ và thúc một điểm: hành động không cần thiết. 何必 nói không cần; 何苦 thêm rằng không đáng cái khổ."
+    ],
+    "examples": [
+      {
+        "zh": "事情已经定了，何必再争呢？",
+        "pinyin": "Shìqing yǐjīng dìng le, hébì zài zhēng ne?",
+        "translation": "Việc đã xong, còn cãi làm gì?"
+      },
+      {
+        "zh": "为这点小误会何苦生气呢？",
+        "pinyin": "Wèi zhè diǎn xiǎo wùhuì hékǔ shēngqì ne?",
+        "translation": "Hiểu lầm nhỏ thế, buồn làm gì?"
+      }
+    ],
+    "related": [
+      "hsk7-9-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-075",
+    "no": 75,
+    "standard_no": 499,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "（不过/但/可是）话又说回来，……",
+    "meaning": "话又说回来: 'nhưng nói lại', quay về phía kia.",
+    "formation": "（不过/但/可是）话又说回来，Clause",
+    "notes": [
+      "Sau một lời phàn nàn hoặc một nhượng bộ, nó đưa một điểm cân lại. 不过, 但 hoặc 可是 có thể đứng trước."
+    ],
+    "examples": [
+      {
+        "zh": "不过话又说回来，价钱也不算高。",
+        "pinyin": "Búguò huà yòu shuō huílái, jiàqián yě bú suàn gāo.",
+        "translation": "Nhưng nói lại, giá không cao."
+      }
+    ],
+    "related": [
+      "hsk7-9-082"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-076",
+    "no": 76,
+    "standard_no": 500,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X（也）不是，不X也不是",
+    "meaning": "Làm X cũng thấy sai, không làm X cũng thấy sai.",
+    "formation": "X（也）不是，不X也不是",
+    "notes": [
+      "X là động từ. Người nói bị kẹt: lựa chọn nào cũng như một sai lầm."
+    ],
+    "examples": [
+      {
+        "zh": "请客也不是，不请也不是。",
+        "pinyin": "Qǐngkè yě bú shì, bù qǐng yě bú shì.",
+        "translation": "Mời họ cũng thấy không ổn, không mời cũng thấy không ổn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-077",
+    "no": 77,
+    "standard_no": 501,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也好/也罢，Y也好/也罢",
+    "meaning": "Dù X hay Y, kết quả vẫn như nhau.",
+    "formation": "X也好/也罢，Y也好/也罢，Clause",
+    "notes": [
+      "Các mục được liệt không đổi phần theo sau. 也好 nhẹ hơn; 也罢 nghe như chịu thua."
+    ],
+    "examples": [
+      {
+        "zh": "茶也好，咖啡也好，他都喝。",
+        "pinyin": "Chá yě hǎo, kāfēi yě hǎo, tā dōu hē.",
+        "translation": "Trà hay cà phê, anh ấy uống cái nào cũng được."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-078",
+    "no": 78,
+    "standard_no": 502,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X了又Y，Y了又X",
+    "meaning": "X và Y cứ đổi chỗ, hết lần này đến lần khác.",
+    "formation": "X了又Y，Y了又X",
+    "notes": [
+      "X và Y là động từ. Cặp ấy đi đi lại lại thay vì chốt."
+    ],
+    "examples": [
+      {
+        "zh": "他把画挂了又摘，摘了又挂。",
+        "pinyin": "Tā bǎ huà guà le yòu zhāi, zhāi le yòu guà.",
+        "translation": "Anh ấy treo tranh lên, lấy xuống, rồi treo lên nữa."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-079",
+    "no": 79,
+    "standard_no": 503,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也X不……，Y也Y不……",
+    "meaning": "Thử X thì không được; thử Y cũng không được.",
+    "formation": "X也X不……，Y也Y不……",
+    "notes": [
+      "Mỗi động từ được lặp, và 不 đưa kết quả không đạt."
+    ],
+    "examples": [
+      {
+        "zh": "这封信改也改不完，扔也扔不掉。",
+        "pinyin": "Zhè fēng xìn gǎi yě gǎi bù wán, rēng yě rēng bú diào.",
+        "translation": "Thư viết mãi không xong, mà vứt cũng không đành."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-080",
+    "no": 80,
+    "standard_no": 504,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "别提（有）多X了",
+    "meaning": "别提多X了: X đến mức khó nói hết.",
+    "formation": "别提（有）多 + Adjective + 了",
+    "notes": [
+      "Mức độ vượt lời tả. 别提了 đứng một mình, một mục riêng, gạt một đề sang bên."
+    ],
+    "examples": [
+      {
+        "zh": "今天的队列别提有多长了。",
+        "pinyin": "Jīntiān de duìliè bié tí yǒu duō cháng le.",
+        "translation": "Đừng hỏi hôm nay hàng dài đến mức nào."
+      }
+    ],
+    "related": [
+      "hsk7-9-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-081",
+    "no": 81,
+    "standard_no": 505,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不知X的",
+    "meaning": "不知X的: nguyên nhân không rõ, và một kết quả theo.",
+    "formation": "不知 + Question phrase + 的",
+    "notes": [
+      "X là cụm từ để hỏi, như 怎么 hoặc 吃了什么. Người nói không gọi được tên nguyên nhân."
+    ],
+    "examples": [
+      {
+        "zh": "不知怎么的，他说着说着就哭了。",
+        "pinyin": "Bù zhī zěnme de, tā shuō zhe shuō zhe jiù kū le.",
+        "translation": "Không hiểu sao, anh ấy đang nói thì khóc."
+      },
+      {
+        "zh": "不知吃了什么的，肚子一直不舒服。",
+        "pinyin": "Bù zhī chī le shénme de, dùzi yìzhí bù shūfu.",
+        "translation": "Tôi không biết đã ăn gì, nhưng từ đó dạ dày không ổn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-082",
+    "no": 82,
+    "standard_no": 506,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "话（说）是这么说，不过/可/可是……",
+    "meaning": "话是这么说: lời thì phải, nhưng đây là chỗ phản đối.",
+    "formation": "话（说）是这么说，不过/可/可是……",
+    "notes": [
+      "Vế đầu nhường điều đã nói. 不过, 可 hoặc 可是 quay sang lý do nó không giải quyết được việc."
+    ],
+    "examples": [
+      {
+        "zh": "话是这么说，可是三天里做不完。",
+        "pinyin": "Huà shì zhème shuō, kěshì sān tiān lǐ zuò bù wán.",
+        "translation": "Nói thì dễ, nhưng ba ngày không xong được."
+      }
+    ],
+    "related": [
+      "hsk7-9-075"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-083",
+    "no": 83,
+    "standard_no": 507,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看/瞧你那（X）样",
+    "meaning": "看你那样 / 瞧你那样: 'nhìn bạn kìa', trêu hoặc mắng.",
+    "formation": "看/瞧你那（X）样",
+    "notes": [
+      "Nó chỉ vào vẻ hoặc cách cư xử của ai đó. X có thể nêu vẻ ấy, như 高兴样."
+    ],
+    "examples": [
+      {
+        "zh": "瞧你那样，外套都穿反了。",
+        "pinyin": "Qiáo nǐ nà yàng, wàitào dōu chuān fǎn le.",
+        "translation": "Nhìn bạn kìa. Áo khoác mặc trái."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-084",
+    "no": 84,
+    "standard_no": 508,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看在X的面子上",
+    "meaning": "看在X的面子上: làm vì nể X.",
+    "formation": "看在 + Person/Tie + 的面子上",
+    "notes": [
+      "Ơn ấy dựa trên người ấy hoặc quan hệ ấy, không dựa trên lời nhờ có vững không."
+    ],
+    "examples": [
+      {
+        "zh": "看在邻居的面子上，我把车往里挪了挪。",
+        "pinyin": "Kàn zài línjū de miànzi shàng, wǒ bǎ chē wǎng lǐ nuó le nuó.",
+        "translation": "Vì nể hàng xóm, tôi dịch xe vào một chút."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-085",
+    "no": 85,
+    "standard_no": 509,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "哪有X这么Y的/有X这样Y的吗",
+    "meaning": "Ai lại làm X theo cách Y ấy? Một lời phản đối.",
+    "formation": "哪有X这么Y的; 有X这样Y的吗",
+    "notes": [
+      "Cả hai đều là câu hỏi tu từ. Chúng bác cách cư xử là không đúng hoặc quá mức."
+    ],
+    "examples": [
+      {
+        "zh": "哪有报告这么交的？",
+        "pinyin": "Nǎ yǒu bàogào zhème jiāo de?",
+        "translation": "Ai nộp báo cáo kiểu này?"
+      },
+      {
+        "zh": "有你这样借书的吗？",
+        "pinyin": "Yǒu nǐ zhèyàng jiè shū de ma?",
+        "translation": "Mượn sách thế à?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-086",
+    "no": 86,
+    "standard_no": 510,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "什么X的Y的",
+    "meaning": "什么X的Y的: X, Y và cả đám ấy, bị gạt sang.",
+    "formation": "什么 + X + 的 + Y + 的",
+    "notes": [
+      "X và Y là ví dụ của một loại mà người nói không buồn liệt đủ."
+    ],
+    "examples": [
+      {
+        "zh": "什么家具的电器的，先别搬。",
+        "pinyin": "Shénme jiājù de diànqì de, xiān bié bān.",
+        "translation": "Đồ gỗ, đồ điện và những thứ ấy, để đó đã."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-087",
+    "no": 87,
+    "standard_no": 511,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "说到/想到哪儿去了",
+    "meaning": "想到哪儿去了 / 说到哪儿去了: nghĩ hoặc nói lệch đi.",
+    "formation": "想到/说到哪儿去了",
+    "notes": [
+      "想到哪儿去了 nói phỏng đoán đã chạy quá xa. 说到哪儿去了 nói lời đã rời điểm."
+    ],
+    "examples": [
+      {
+        "zh": "我说的是明天的会，你想到哪儿去了？",
+        "pinyin": "Wǒ shuō de shì míngtiān de huì, nǐ xiǎng dào nǎr qù le?",
+        "translation": "Tôi đang nói về cuộc họp ngày mai. Đầu bạn nghĩ đi đâu rồi?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-088",
+    "no": 88,
+    "standard_no": 512,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "无所谓X不X",
+    "meaning": "无所谓X不X: có X hay không cũng không quan trọng.",
+    "formation": "无所谓 + Verb + 不 + Verb",
+    "notes": [
+      "X不X là lựa chọn bị từ chối. Bản thân 无所谓 đã nghĩa là sự khác biệt không tính."
+    ],
+    "examples": [
+      {
+        "zh": "我无所谓坐不坐火车。",
+        "pinyin": "Wǒ wúsuǒwèi zuò bu zuò huǒchē.",
+        "translation": "Đi tàu hay không, tôi không bận tâm."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-089",
+    "no": 89,
+    "standard_no": 513,
+    "level": "7-9",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "要X有/没X，要Y有/没Y",
+    "meaning": "要X有X: cần gì có nấy. 要X没X: tìm cái nào cũng không có.",
+    "formation": "要X有/没X，要Y有/没Y",
+    "notes": [
+      "有 nói chỗ được cung cấp đủ. 没 nói bạn tìm từng thứ và thứ ấy vắng."
+    ],
+    "examples": [
+      {
+        "zh": "这间厨房要刀有刀，要锅有锅。",
+        "pinyin": "Zhè jiān chúfáng yào dāo yǒu dāo, yào guō yǒu guō.",
+        "translation": "Bếp này cần dao có dao, cần nồi có nồi."
+      },
+      {
+        "zh": "这间公寓要窗没窗，要暖气没暖气。",
+        "pinyin": "Zhè jiān gōngyù yào chuāng méi chuāng, yào nuǎnqì méi nuǎnqì.",
+        "translation": "Hỏi cửa sổ thì không có; hỏi sưởi thì cũng không."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-090",
+    "no": 90,
+    "standard_no": 514,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "带关联词语",
+    "pattern": "带关联词语",
+    "meaning": "Nhóm câu nối bằng từ nối.",
+    "formation": "Sentence. 因此/但是/而且/另外, sentence.",
+    "notes": [
+      "Mỗi phần là một câu riêng. Từ nối như 因此 hoặc 但是 mở câu tiếp."
+    ],
+    "examples": [
+      {
+        "zh": "他把钥匙锁进抽屉了。因此，晚上谁都没进去。",
+        "pinyin": "Tā bǎ yàoshi suǒ jìn chōuti le. Yīncǐ, wǎnshang shuí dōu méi jìn qù.",
+        "translation": "Anh ấy khóa chìa khóa trong ngăn kéo. Thế là tối ấy không ai vào được."
+      }
+    ],
+    "related": [
+      "hsk7-9-091"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-091",
+    "no": 91,
+    "standard_no": 515,
+    "level": "7-9",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "不带关联词语",
+    "pattern": "不带关联词语",
+    "meaning": "Nhóm câu không có từ nối.",
+    "formation": "Sentence. Sentence.",
+    "notes": [
+      "Không dùng 因此 hay 但是. Chuỗi, nguyên nhân hoặc tương phản được đọc từ nghĩa và thứ tự."
+    ],
+    "examples": [
+      {
+        "zh": "炉子灭了。屋子里很快就冷了。",
+        "pinyin": "Lúzi miè le. Wūzi lǐ hěn kuài jiù lěng le.",
+        "translation": "Bếp tắt. Phòng chẳng mấy chốc lạnh."
+      }
+    ],
+    "related": [
+      "hsk7-9-090"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-092",
+    "no": 92,
+    "standard_no": 516,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "联合关系：并列句群、承接句群、递进句群、选择句群、解说句群、总括句群",
+    "meaning": "Nhóm câu đẳng lập: các câu ngang hàng.",
+    "formation": "并列、承接、递进、选择、解说 or 总括: Sentence. Sentence.",
+    "notes": [
+      "并列 đặt các câu cạnh nhau. Cùng lớp ấy còn gồm chuỗi, bước thêm, lựa chọn, giải thích, hoặc tóm tắt khép."
+    ],
+    "examples": [
+      {
+        "zh": "前面是图书馆。左边是邮局。",
+        "pinyin": "Qiánmiàn shì túshūguǎn. Zuǒbian shì yóujú.",
+        "translation": "Phía trước là thư viện. Bên trái là bưu điện."
+      }
+    ],
+    "related": [
+      "hsk7-9-093"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-093",
+    "no": 93,
+    "standard_no": 517,
+    "level": "7-9",
+    "group": "句群",
+    "category": "意义分类",
+    "details": "",
+    "pattern": "偏正关系：条件句群、因果句群、目的句群、转折句群、假设句群、让步句群",
+    "meaning": "Nhóm câu chính phụ: câu này phụ thuộc câu kia.",
+    "formation": "条件、因果、目的、转折、假设 or 让步: Sentence. Sentence.",
+    "notes": [
+      "Mối liên hệ có thể là điều kiện, nguyên nhân, mục đích, tương phản, giả thiết hoặc nhượng bộ, qua một dấu chấm."
+    ],
+    "examples": [
+      {
+        "zh": "雨下得很大。外场的比赛还是按时开始了。",
+        "pinyin": "Yǔ xià de hěn dà. Wàichǎng de bǐsài háishi ànshí kāishǐ le.",
+        "translation": "Mưa to. Trận đấu ngoài trời vẫn bắt đầu đúng giờ."
+      }
+    ],
+    "related": [
+      "hsk7-9-092"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-094",
+    "no": 94,
+    "standard_no": 518,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "极为",
+    "meaning": "极为: 'vô cùng', trong văn viết trang trọng.",
+    "formation": "极为 + Adjective/Verb",
+    "notes": [
+      "Mức độ mạnh trong văn viết, đứng trước tính từ hoặc động từ như 不满 hoặc 重视."
+    ],
+    "examples": [
+      {
+        "zh": "他对这次的结果极为不满。",
+        "pinyin": "Tā duì zhè cì de jiéguǒ jíwéi bùmǎn.",
+        "translation": "Anh ấy vô cùng không hài lòng với kết quả này."
+      }
+    ],
+    "related": [
+      "hsk7-9-097"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-095",
+    "no": 95,
+    "standard_no": 519,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尽",
+    "meaning": "尽: 'đến mức tối đa', như trong 尽快 và 尽早.",
+    "formation": "尽 + Adjective",
+    "notes": [
+      "尽 này đọc jǐn và đẩy tính từ ngắn tới giới hạn, như trong 尽快 và 尽早. 尽 chỉ phạm vi, đọc jìn, là 'toàn là' của 尽是."
+    ],
+    "examples": [
+      {
+        "zh": "请尽快把草稿交上来。",
+        "pinyin": "Qǐng jǐnkuài bǎ cǎogǎo jiāo shànglái.",
+        "translation": "Làm ơn gửi bản thảo lên càng sớm càng tốt."
+      },
+      {
+        "zh": "有消息就尽早打电话。",
+        "pinyin": "Yǒu xiāoxi jiù jǐnzǎo dǎ diànhuà.",
+        "translation": "Có tin thì gọi càng sớm càng tốt."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-096",
+    "no": 96,
+    "standard_no": 520,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "蛮",
+    "meaning": "蛮: 'khá' trong lời nói, thường giọng vừa ý.",
+    "formation": "蛮 + Adjective",
+    "notes": [
+      "Mức độ suồng sã, gần với 挺, đứng trước tính từ. Hay gặp trong lời nói."
+    ],
+    "examples": [
+      {
+        "zh": "这家小馆子的面蛮好吃。",
+        "pinyin": "Zhè jiā xiǎo guǎnzi de miàn mán hǎochī.",
+        "translation": "Mì ở quán nhỏ này khá ngon."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-097",
+    "no": 97,
+    "standard_no": 521,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "颇",
+    "meaning": "颇: 'khá, hơi' trong văn viết, chưa tới 'vô cùng'.",
+    "formation": "颇 + Adjective; 颇有 + Noun; 颇为 + Adjective",
+    "notes": [
+      "Mức độ vừa trong văn viết. 颇有 là 'có khá nhiều'."
+    ],
+    "examples": [
+      {
+        "zh": "他对冰灯颇有兴趣。",
+        "pinyin": "Tā duì bīngdēng pō yǒu xìngqù.",
+        "translation": "Anh ấy khá thích đèn băng."
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-098",
+    "no": 98,
+    "standard_no": 522,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "稍稍",
+    "meaning": "稍稍: 'một chút, hơi'.",
+    "formation": "稍稍 + Verb",
+    "notes": [
+      "Một chỉnh nhỏ, một lúc nghỉ ngắn hoặc một thay đổi nhẹ. Lượng vẫn khiêm."
+    ],
+    "examples": [
+      {
+        "zh": "把汤里的盐稍稍减点儿。",
+        "pinyin": "Bǎ tāng lǐ de yán shāoshāo jiǎn diǎnr.",
+        "translation": "Bớt muối trong canh một chút."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-099",
+    "no": 99,
+    "standard_no": 523,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "尤为",
+    "meaning": "尤为: 'đặc biệt', cái nổi bật trong một tập.",
+    "formation": "尤为 + Adjective",
+    "notes": [
+      "Trang trọng. Nó chọn mục đứng trên các mục khác, thường trước 重要 hoặc 突出."
+    ],
+    "examples": [
+      {
+        "zh": "几个方案里，这一个尤为稳妥。",
+        "pinyin": "Jǐ gè fāng'àn lǐ, zhè yí gè yóuwéi wěntuǒ.",
+        "translation": "Trong vài phương án, phương án này đặc biệt vững."
+      }
+    ],
+    "related": [
+      "hsk7-9-094"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-100",
+    "no": 100,
+    "standard_no": 524,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "越发",
+    "meaning": "越发: 'càng thêm', mức tăng thêm sau một thay đổi.",
+    "formation": "越发 + Adjective/Verb",
+    "notes": [
+      "Mức độ lên từ chỗ nó đã ở. 了 thường khép mệnh đề."
+    ],
+    "examples": [
+      {
+        "zh": "天一冷，他就越发不想出门。",
+        "pinyin": "Tiān yì lěng, tā jiù yuèfā bù xiǎng chū mén.",
+        "translation": "Vừa chuyển lạnh, anh ấy càng không muốn ra ngoài."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-101",
+    "no": 101,
+    "standard_no": 525,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，何况……",
+    "meaning": "何况: 'huống hồ', hoặc 'càng thế'.",
+    "formation": "Clause，何况 + Clause",
+    "notes": [
+      "Phần sau là trường hợp mạnh hơn, hoặc một lý do thêm chất lên phần đầu."
+    ],
+    "examples": [
+      {
+        "zh": "这箱子两个人都抬不动，何况你一个人。",
+        "pinyin": "Zhè xiāngzi liǎng gè rén dōu tái bú dòng, hékuàng nǐ yí gè rén.",
+        "translation": "Hai người còn không nhấc nổi va li này, huống hồ một mình bạn."
+      },
+      {
+        "zh": "路已经难走了，何况天又黑了。",
+        "pinyin": "Lù yǐjīng nán zǒu le, hékuàng tiān yòu hēi le.",
+        "translation": "Đường đã khó đi, hơn nữa bây giờ trời tối."
+      }
+    ],
+    "related": [
+      "hsk7-9-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-102",
+    "no": 102,
+    "standard_no": 526,
+    "level": "7-9",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "递进复句",
+    "pattern": "……，进而……",
+    "meaning": "进而: đi từ bước này sang bước tiếp.",
+    "formation": "Clause，进而 + Further step",
+    "notes": [
+      "Văn viết. Hành động thứ hai tiến quá bước đầu, khi bước đầu đã xong."
+    ],
+    "examples": [
+      {
+        "zh": "先核对数字，进而再写结论。",
+        "pinyin": "Xiān héduì shùzì, jìn'ér zài xiě jiélùn.",
+        "translation": "Kiểm số trước, rồi đi tiếp tới viết kết luận."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-103",
+    "no": 103,
+    "standard_no": 527,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "凡",
+    "meaning": "凡: 'mọi' trường hợp thuộc loại được nêu.",
+    "formation": "凡 + Noun phrase + 都/均 + Verb",
+    "notes": [
+      "凡 khoanh một đường quanh cả một lớp. 都 hoặc 均 thường theo trên động từ."
+    ],
+    "examples": [
+      {
+        "zh": "凡参加的人都要带工作证。",
+        "pinyin": "Fán cānjiā de rén dōu yào dài gōngzuòzhèng.",
+        "translation": "Ai tham gia cũng phải mang thẻ nhân viên."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-104",
+    "no": 104,
+    "standard_no": 528,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "皆",
+    "meaning": "皆: 'đều' văn ngôn.",
+    "formation": "皆 + Verb/Adjective",
+    "notes": [
+      "都 trong văn viết. Nó đứng trước động từ, như trong 皆可 và 皆知."
+    ],
+    "examples": [
+      {
+        "zh": "游客皆可走园内的小路。",
+        "pinyin": "Yóukè jiē kě zǒu yuán nèi de xiǎolù.",
+        "translation": "Khách đều được dùng các lối trong vườn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-105",
+    "no": 105,
+    "standard_no": 529,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "统统",
+    "meaning": "统统: 'tất tật', cả đám.",
+    "formation": "统统 + Verb",
+    "notes": [
+      "Không gì trong nhóm bị bỏ. Mạnh hơn và thuộc lời nói hơn 都 trần."
+    ],
+    "examples": [
+      {
+        "zh": "过期的样品统统退回仓库。",
+        "pinyin": "Guòqī de yàngpǐn tǒngtǒng tuìhuí cāngkù.",
+        "translation": "Mẫu nào hết hạn thì trả hết về kho."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-106",
+    "no": 106,
+    "standard_no": 530,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "唯独",
+    "meaning": "唯独: 'chỉ riêng cái này', ngoại lệ duy nhất.",
+    "formation": "唯独 + Noun + Verb",
+    "notes": [
+      "Phần còn lại của nhóm đi một hướng. 唯独 giữ lại cái không đi theo."
+    ],
+    "examples": [
+      {
+        "zh": "别人都交了表，唯独他还在改。",
+        "pinyin": "Biéren dōu jiāo le biǎo, wéidú tā hái zài gǎi.",
+        "translation": "Mọi người khác đã nộp đơn. Chỉ mình anh ấy vẫn đang sửa."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-107",
+    "no": 107,
+    "standard_no": 531,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "不由得",
+    "meaning": "不由得: 'không nén được', phản ứng không tự chọn.",
+    "formation": "不由得 + Verb",
+    "notes": [
+      "Cảm xúc hoặc hành động tự bắt đầu. Làm động từ, cùng những chữ ấy có thể nghĩa là 'không cho'."
+    ],
+    "examples": [
+      {
+        "zh": "看到来信的地址，他不由得停了笔。",
+        "pinyin": "Kàn dào láixìn de dìzhǐ, tā bùyóude tíng le bǐ.",
+        "translation": "Thấy địa chỉ trên thư, anh ấy không nén được, dừng bút."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-108",
+    "no": 108,
+    "standard_no": 532,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "一连",
+    "meaning": "一连: 'liền', cùng một quãng không đứt.",
+    "formation": "一连 + Verb + Quantity",
+    "notes": [
+      "Số lần hoặc số ngày đứng sau động từ. Chuỗi không đứt."
+    ],
+    "examples": [
+      {
+        "zh": "他一连加了三天班。",
+        "pinyin": "Tā yìlián jiā le sān tiān bān.",
+        "translation": "Anh ấy làm thêm ba ngày liền."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-109",
+    "no": 109,
+    "standard_no": 533,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "顺便",
+    "meaning": "顺便: 'tiện thể', trên cùng một việc.",
+    "formation": "顺便 + Verb",
+    "notes": [
+      "Việc thứ hai được làm vì việc thứ nhất đã đưa bạn tới đó."
+    ],
+    "examples": [
+      {
+        "zh": "你下楼的时候，顺便把灯关了。",
+        "pinyin": "Nǐ xià lóu de shíhou, shùnbiàn bǎ dēng guān le.",
+        "translation": "Xuống lầu thì tiện thể tắt đèn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-110",
+    "no": 110,
+    "standard_no": 534,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "未",
+    "meaning": "未: 'không' hoặc 'chưa' trong văn viết.",
+    "formation": "未/尚未 + Verb",
+    "notes": [
+      "Phủ định trang trọng trước động từ. 尚未 nhấn việc vẫn chưa xảy ra."
+    ],
+    "examples": [
+      {
+        "zh": "故障原因尚未查明。",
+        "pinyin": "Gùzhàng yuányīn shàngwèi chámíng.",
+        "translation": "Nguyên nhân sự cố vẫn chưa tìm ra."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-111",
+    "no": 111,
+    "standard_no": 535,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "勿",
+    "meaning": "勿: 'chớ' trong văn viết, lời cấm.",
+    "formation": "（请）勿 + Verb",
+    "notes": [
+      "Từ của biển báo và thông báo. Nó cấm hành động thẳng."
+    ],
+    "examples": [
+      {
+        "zh": "场内请勿拍摄。",
+        "pinyin": "Chǎng nèi qǐng wù pāishè.",
+        "translation": "Trong hội trường không được quay phim."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-112",
+    "no": 112,
+    "standard_no": 536,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "频频",
+    "meaning": "频频: 'hết lần này đến lần khác', trong khoảng ngắn.",
+    "formation": "频频 + Verb",
+    "notes": [
+      "Cùng một cử chỉ hoặc hành động lặp liên tiếp nhanh."
+    ],
+    "examples": [
+      {
+        "zh": "他频频招手，像是在等什么人。",
+        "pinyin": "Tā pínpín zhāoshǒu, xiàng shì zài děng shénme rén.",
+        "translation": "Anh ấy vẫy mãi, như đang đợi ai."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-113",
+    "no": 113,
+    "standard_no": 537,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "再度",
+    "meaning": "再度: 'một lần nữa', trong văn viết trang trọng.",
+    "formation": "再度 + Verb",
+    "notes": [
+      "Thêm một lần cho cùng sự việc. Hay đứng trước 合作, 举行 hoặc 当选."
+    ],
+    "examples": [
+      {
+        "zh": "两家厂商再度合作开发这款软件。",
+        "pinyin": "Liǎng jiā chǎngshāng zàidù hézuò kāifā zhè kuǎn ruǎnjiàn.",
+        "translation": "Hai hãng lại cùng phát triển phần mềm này."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-114",
+    "no": 114,
+    "standard_no": 538,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "与此同时",
+    "meaning": "与此同时: 'cùng lúc ấy', sự việc thứ hai song song sự việc đầu.",
+    "formation": "与此同时，Sentence",
+    "notes": [
+      "Thường mở câu tiếp và buộc sự việc ấy vào thời điểm của sự việc vừa nêu."
+    ],
+    "examples": [
+      {
+        "zh": "新桥通车了。与此同时，旧桥停止通行。",
+        "pinyin": "Xīn qiáo tōngchē le. Yǔ cǐ tóngshí, jiù qiáo tíngzhǐ tōngxíng.",
+        "translation": "Cầu mới đã mở. Cùng lúc ấy, cầu cũ đóng với xe."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-115",
+    "no": 115,
+    "standard_no": 539,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "这样一来",
+    "meaning": "这样一来: 'thế này', kết quả của điều vừa nói.",
+    "formation": "这样一来，Result",
+    "notes": [
+      "Nó rút hệ quả của câu trước."
+    ],
+    "examples": [
+      {
+        "zh": "把会议改到二楼。这样一来，椅子就够了。",
+        "pinyin": "Bǎ huìyì gǎi dào èr lóu. Zhèyàng yì lái, yǐzi jiù gòu le.",
+        "translation": "Chuyển cuộc họp lên tầng hai. Thế thì ghế sẽ đủ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-116",
+    "no": 116,
+    "standard_no": 540,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "综上所述",
+    "meaning": "综上所述: 'tóm các điểm trên'.",
+    "formation": "综上所述，Conclusion",
+    "notes": [
+      "Lời khép trang trọng. Nó gom các điểm đã nêu và nói điều theo từ chúng."
+    ],
+    "examples": [
+      {
+        "zh": "综上所述，先修屋顶，再换窗。",
+        "pinyin": "Zōng shàng suǒ shù, xiān xiū wūdǐng, zài huàn chuāng.",
+        "translation": "Gộp các điểm trên: sửa mái trước, rồi thay cửa sổ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-117",
+    "no": 117,
+    "standard_no": 541,
+    "level": "7-9",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "总的来说/总而言之",
+    "meaning": "总的来说: 'nhìn chung'. 总而言之: 'tóm lại'.",
+    "formation": "总的来说/总而言之，Conclusion",
+    "notes": [
+      "总的来说 đưa bức tranh chung. 总而言之 nén mọi thứ thành một kết luận."
+    ],
+    "examples": [
+      {
+        "zh": "总的来说，新时间表比旧的好记。",
+        "pinyin": "Zǒng de lái shuō, xīn shíjiānbiǎo bǐ jiù de hǎojì.",
+        "translation": "Nhìn chung, thời khóa biểu mới dễ nhớ hơn cái cũ."
+      },
+      {
+        "zh": "总而言之，这笔账得延后。",
+        "pinyin": "Zǒng ér yán zhī, zhè bǐ zhàng děi yánhòu.",
+        "translation": "Tóm lại, hóa đơn này phải để sau."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-118",
+    "no": 118,
+    "standard_no": 542,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "必定",
+    "meaning": "必定: 'chắc chắn, ắt'.",
+    "formation": "必定 + Verb",
+    "notes": [
+      "Một dự đoán chắc hoặc một suy luận chắc. Người nói coi kết cục là đã chốt."
+    ],
+    "examples": [
+      {
+        "zh": "按这个速度，我们必定赶不上末班车。",
+        "pinyin": "Àn zhège sùdù, wǒmen bìdìng gǎn bú shàng mòbānchē.",
+        "translation": "Với tốc độ này chúng ta ắt lỡ chuyến xe buýt cuối."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-119",
+    "no": 119,
+    "standard_no": 543,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "不妨",
+    "meaning": "不妨: 'cũng nên', thử cũng không hại.",
+    "formation": "不妨 + Verb",
+    "notes": [
+      "Lời gợi nhẹ. Làm cũng không tốn gì, nên cứ thử."
+    ],
+    "examples": [
+      {
+        "zh": "你不妨先把这页读完。",
+        "pinyin": "Nǐ bùfáng xiān bǎ zhè yè dú wán.",
+        "translation": "Bạn cũng nên đọc hết trang này trước."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-120",
+    "no": 120,
+    "standard_no": 544,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "何必",
+    "meaning": "何必: 'hà tất', không cần.",
+    "formation": "何必 + Verb（+ 呢）",
+    "notes": [
+      "Câu hỏi tu từ. Hành động không cần thiết, và 呢 thường khép nó."
+    ],
+    "examples": [
+      {
+        "zh": "事情已经过去了，何必再提呢？",
+        "pinyin": "Shìqing yǐjīng guòqù le, hébì zài tí ne?",
+        "translation": "Việc đã qua rồi. Nhắc lại làm gì?"
+      }
+    ],
+    "related": [
+      "hsk7-9-074"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-121",
+    "no": 121,
+    "standard_no": 545,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "莫非",
+    "meaning": "莫非: 'chẳng lẽ', một phỏng đoán ngạc nhiên.",
+    "formation": "莫非 + Clause",
+    "notes": [
+      "Thường là câu hỏi. Người nói nửa chờ phỏng đoán không muốn ấy là đúng."
+    ],
+    "examples": [
+      {
+        "zh": "莫非把钥匙锁在里面了？",
+        "pinyin": "Mòfēi bǎ yàoshi suǒ zài lǐmiàn le?",
+        "translation": "Chẳng lẽ chìa khóa bị khóa ở trong?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-122",
+    "no": 122,
+    "standard_no": 546,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "情态副词",
+    "pattern": "按说",
+    "meaning": "按说: 'đáng lẽ', điều quy tắc thường sẽ cho.",
+    "formation": "按说 + Clause",
+    "notes": [
+      "Mệnh đề là trường hợp được chờ. Mệnh đề theo sau thường nêu điều thật đã xảy ra."
+    ],
+    "examples": [
+      {
+        "zh": "按说五点就该收工了，可是车间的灯还亮着。",
+        "pinyin": "Ànshuō wǔ diǎn jiù gāi shōugōng le, kěshì chējiān de dēng hái liàngzhe.",
+        "translation": "Đáng lẽ năm giờ đã nghỉ, nhưng đèn xưởng vẫn sáng."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-123",
+    "no": 123,
+    "standard_no": 547,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "即",
+    "meaning": "即: 'ngay' trong văn viết, hoặc 'sắp' trong 即将.",
+    "formation": "即刻/即日 + Verb; 即将 + Verb",
+    "notes": [
+      "即刻 và 即日 nghĩa là không chậm trễ. 即将 nghĩa là sự việc sắp xảy ra."
+    ],
+    "examples": [
+      {
+        "zh": "漏洞即刻修补。",
+        "pinyin": "Lòudòng jíkè xiūbǔ.",
+        "translation": "Chỗ rò phải vá ngay."
+      },
+      {
+        "zh": "船即将离开码头。",
+        "pinyin": "Chuán jíjiāng líkāi mǎtóu.",
+        "translation": "Thuyền sắp rời bến."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-124",
+    "no": 124,
+    "standard_no": 548,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "历来",
+    "meaning": "历来: 'xưa nay', suốt quá khứ đến nay.",
+    "formation": "历来 + Verb",
+    "notes": [
+      "Một lệ đứng của một nơi, một nhóm hoặc một cơ quan. Trang trọng."
+    ],
+    "examples": [
+      {
+        "zh": "这家店历来只收现金。",
+        "pinyin": "Zhè jiā diàn lìlái zhǐ shōu xiànjīn.",
+        "translation": "Cửa hàng này xưa nay chỉ nhận tiền mặt."
+      }
+    ],
+    "related": [
+      "hsk7-9-126"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-125",
+    "no": 125,
+    "standard_no": 549,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "尚",
+    "meaning": "尚: 'vẫn' trong văn viết.",
+    "formation": "尚 + Verb",
+    "notes": [
+      "还 trang trọng. Nó đứng trước động từ, như trong 尚待 và 尚无."
+    ],
+    "examples": [
+      {
+        "zh": "部分细节尚待核实。",
+        "pinyin": "Bùfen xìjié shàng dài héshí.",
+        "translation": "Một số chi tiết vẫn chờ kiểm."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-126",
+    "no": 126,
+    "standard_no": 550,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "向来",
+    "meaning": "向来: 'xưa nay', thói hoặc sự thật đứng lâu.",
+    "formation": "向来 + Verb",
+    "notes": [
+      "Nó bao điều đã vậy suốt, ở khẳng định hoặc ở 向来不."
+    ],
+    "examples": [
+      {
+        "zh": "他向来把钥匙挂在门后。",
+        "pinyin": "Tā xiànglái bǎ yàoshi guà zài mén hòu.",
+        "translation": "Anh ấy xưa nay treo chìa khóa sau cửa."
+      }
+    ],
+    "related": [
+      "hsk7-9-124"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-127",
+    "no": 127,
+    "standard_no": 551,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "当着",
+    "meaning": "当着: 'trước mặt', đối diện với ai đó.",
+    "formation": "当着 + Person + 的面 + Verb",
+    "notes": [
+      "Hành động được làm ở nơi người ấy thấy hoặc nghe được. 当着……的面 là dạng thường."
+    ],
+    "examples": [
+      {
+        "zh": "别当着孩子的面吵架。",
+        "pinyin": "Bié dāngzhe háizi de miàn chǎojià.",
+        "translation": "Đừng cãi trước mặt trẻ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-128",
+    "no": 128,
+    "standard_no": 552,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "就5",
+    "meaning": "就 làm giới từ: 'về, nhân chuyện'.",
+    "formation": "就 + Topic; 就……而言/来说; 就……所知",
+    "notes": [
+      "Nghĩa này nêu việc đang bàn. 就我所知 là 'theo chỗ tôi biết'."
+    ],
+    "examples": [
+      {
+        "zh": "就退货的事，请找售后处。",
+        "pinyin": "Jiù tuìhuò de shì, qǐng zhǎo shòuhòu chù.",
+        "translation": "Về việc trả hàng, xin ra quầy dịch vụ."
+      },
+      {
+        "zh": "就我所知，场地改在西楼了。",
+        "pinyin": "Jiù wǒ suǒ zhī, chǎngdì gǎi zài xīlóu le.",
+        "translation": "Theo chỗ tôi biết, địa điểm đã chuyển sang nhà phía tây."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-129",
+    "no": 129,
+    "standard_no": 553,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "趁",
+    "meaning": "趁: 'tranh thủ' lúc thuận còn đó.",
+    "formation": "趁 + Situation + Verb",
+    "notes": [
+      "Làm việc ấy trước khi điều kiện ấy qua."
+    ],
+    "examples": [
+      {
+        "zh": "趁馆里人少，我们把字练完吧。",
+        "pinyin": "Chèn guǎn lǐ rén shǎo, wǒmen bǎ zì liàn wán ba.",
+        "translation": "Lúc hội trường còn yên, mình viết nốt bài tập."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-130",
+    "no": 130,
+    "standard_no": 554,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "基于",
+    "meaning": "基于: 'dựa trên', căn cứ các cơ sở này.",
+    "formation": "基于 + Noun/Clause",
+    "notes": [
+      "Trang trọng. Nó nêu chứng cứ hoặc lý do một quyết định tựa vào."
+    ],
+    "examples": [
+      {
+        "zh": "基于现有的数据，我们暂不改价。",
+        "pinyin": "Jīyú xiànyǒu de shùjù, wǒmen zàn bù gǎi jià.",
+        "translation": "Dựa trên số liệu đang có, tạm thời chúng tôi không đổi giá."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-131",
+    "no": 131,
+    "standard_no": 555,
+    "level": "7-9",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依",
+    "meaning": "依: 'theo' một quy tắc, một cách nhìn hoặc một chuẩn.",
+    "formation": "依 + Noun",
+    "notes": [
+      "依我看 là 'theo tôi thấy'. 依法 và 依此类推 theo một quy tắc."
+    ],
+    "examples": [
+      {
+        "zh": "依现在的票价，走路比打车值。",
+        "pinyin": "Yī xiànzài de piàojià, zǒulù bǐ dǎchē zhí.",
+        "translation": "Theo giá vé hôm nay, đi bộ lợi hơn đi taxi."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-132",
+    "no": 132,
+    "standard_no": 556,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "白白",
+    "meaning": "白白: 'uổng', không có gì để khoe.",
+    "formation": "白白 + Verb",
+    "notes": [
+      "Thời gian, chuyến đi hoặc công sức không đem kết quả."
+    ],
+    "examples": [
+      {
+        "zh": "车提前开了，我们白白跑了一趟。",
+        "pinyin": "Chē tíqián kāi le, wǒmen báibái pǎo le yí tàng.",
+        "translation": "Xe buýt đã đi, chúng tôi đi một chuyến uổng."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-133",
+    "no": 133,
+    "standard_no": 557,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "反倒",
+    "meaning": "反倒: 'hóa ra', ngược điều người ta chờ.",
+    "formation": "反倒 + Verb",
+    "notes": [
+      "Kết quả chạy hướng khác với điều phần đầu gợi."
+    ],
+    "examples": [
+      {
+        "zh": "道歉以后，他反倒生气了。",
+        "pinyin": "Dàoqiàn yǐhòu, tā fǎndào shēngqì le.",
+        "translation": "Sau lời xin lỗi, anh ấy hóa ra giận."
+      }
+    ],
+    "related": [
+      "hsk7-9-052"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-134",
+    "no": 134,
+    "standard_no": 558,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "分明",
+    "meaning": "分明: 'rõ ràng, không nhầm được'.",
+    "formation": "分明 + Verb/是",
+    "notes": [
+      "Sự thật hiển nhiên, và người nói đang đẩy lại một sự phủ nhận."
+    ],
+    "examples": [
+      {
+        "zh": "这笔字分明是你写的，怎么说不是？",
+        "pinyin": "Zhè bǐ zì fēnmíng shì nǐ xiě de, zěnme shuō bú shì?",
+        "translation": "Chữ này rõ ràng là của bạn. Sao bảo không phải?"
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-135",
+    "no": 135,
+    "standard_no": 559,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "怪不得",
+    "meaning": "怪不得: 'hèn chi', khi lý do đã rõ.",
+    "formation": "Reason，怪不得 + Result",
+    "notes": [
+      "Sự thật trước hết lạ một khi nguyên nhân rõ. Thuộc lời nói."
+    ],
+    "examples": [
+      {
+        "zh": "电梯停了，怪不得楼道都堵着。",
+        "pinyin": "Diàntī tíng le, guàibude lóudào dōu dǔzhe.",
+        "translation": "Thang máy dừng rồi. Hèn chi cầu thang đông nghẹt."
+      }
+    ],
+    "related": [
+      "hsk7-9-138"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-136",
+    "no": 136,
+    "standard_no": 560,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "好在",
+    "meaning": "好在: 'may là còn', điểm cứu khiến việc vẫn làm được.",
+    "formation": "好在 + Clause",
+    "notes": [
+      "Nó nêu một lợi bù đã có sẵn trong tình huống vốn khó xử."
+    ],
+    "examples": [
+      {
+        "zh": "离公寓很远，好在地铁直达。",
+        "pinyin": "Lí gōngyù hěn yuǎn, hǎozài dìtiě zhídá.",
+        "translation": "Căn hộ thì xa, nhưng tàu điện đi thẳng tới đó."
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-145"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-137",
+    "no": 137,
+    "standard_no": 561,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "乃",
+    "meaning": "乃: 'là' văn ngôn, hoặc 'mãi lúc ấy / bèn'.",
+    "formation": "乃 + Noun; 乃 + Verb",
+    "notes": [
+      "Trước danh từ nó đồng nhất, theo cách 是 viết. Trước động từ nó đẩy lời kể: 'mãi lúc ấy'."
+    ],
+    "examples": [
+      {
+        "zh": "此乃去年的原始记录。",
+        "pinyin": "Cǐ nǎi qùnián de yuánshǐ jìlù.",
+        "translation": "Đây là hồ sơ gốc năm ngoái."
+      },
+      {
+        "zh": "他沉默了很久，乃把缘故说出。",
+        "pinyin": "Tā chénmò le hěn jiǔ, nǎi bǎ yuángù shuō chū.",
+        "translation": "Anh ấy im rất lâu, mãi lúc ấy mới nêu lý do."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-138",
+    "no": 138,
+    "standard_no": 562,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "难怪",
+    "meaning": "难怪: 'hèn chi', kết quả là dễ hiểu.",
+    "formation": "Reason，难怪 + Result",
+    "notes": [
+      "Gần với 怪不得. Khi nguyên nhân đã rõ, kết quả là điều người ta chờ."
+    ],
+    "examples": [
+      {
+        "zh": "原来今晚没有早班，难怪车站空荡荡的。",
+        "pinyin": "Yuánlái jīnwǎn méiyǒu zǎobān, nánguài chēzhàn kōngdàngdàng de.",
+        "translation": "Hóa ra tối nay không có xe sớm. Hèn chi ga vắng."
+      }
+    ],
+    "related": [
+      "hsk7-9-135"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-139",
+    "no": 139,
+    "standard_no": 563,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "偏偏",
+    "meaning": "偏偏: 'lại cứ', ngược ý muốn hoặc chiều chung.",
+    "formation": "偏偏 + Verb",
+    "notes": [
+      "Có thể là lựa chọn ngược của một người, hoặc sự trùng khó xử chọn đúng trường hợp không muốn."
+    ],
+    "examples": [
+      {
+        "zh": "到处都在降价，这家偏偏涨价。",
+        "pinyin": "Dàochù dōu zài jiàngjià, zhè jiā piānpiān zhǎngjià.",
+        "translation": "Giá đang hạ khắp nơi, riêng cửa hàng này lại tăng."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-140",
+    "no": 140,
+    "standard_no": 564,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "索性",
+    "meaning": "索性: 'chi bằng làm cho trọn'.",
+    "formation": "索性 + Verb",
+    "notes": [
+      "Nửa vời thì vô ích, nên làm cả việc."
+    ],
+    "examples": [
+      {
+        "zh": "剩下的菜已经凉了，我们索性到外面吃。",
+        "pinyin": "Shèng xià de cài yǐjīng liáng le, wǒmen suǒxìng dào wàimiàn chī.",
+        "translation": "Đồ thừa đã nguội, chi bằng ra ngoài ăn."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-141",
+    "no": 141,
+    "standard_no": 565,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "万万",
+    "meaning": "万万: 'tuyệt đối', khóa một phủ định.",
+    "formation": "万万 + 不/没 + Verb",
+    "notes": [
+      "万万不能 là 'tuyệt đối không được'. 万万没想到 là 'không ngờ tới'."
+    ],
+    "examples": [
+      {
+        "zh": "这种错万万不能再犯。",
+        "pinyin": "Zhè zhǒng cuò wànwàn bùnéng zài fàn.",
+        "translation": "Loại sai này tuyệt đối không được mắc lại."
+      },
+      {
+        "zh": "我万万没想到门锁坏在这一天。",
+        "pinyin": "Wǒ wànwàn méi xiǎng dào ménsuǒ huài zài zhè yì tiān.",
+        "translation": "Tôi không ngờ đúng ngày này ổ khóa lại hỏng."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-142",
+    "no": 142,
+    "standard_no": 566,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "未免",
+    "meaning": "未免: 'hơi quá', phán đoán nhẹ về sự quá mức.",
+    "formation": "未免 + （太/有点儿）+ Adjective/Verb",
+    "notes": [
+      "Nó làm nhẹ lời chê rằng cái gì đó đi quá. 太 thường theo sau."
+    ],
+    "examples": [
+      {
+        "zh": "这么晚还打电话，未免太打扰了。",
+        "pinyin": "Zhème wǎn hái dǎ diànhuà, wèimiǎn tài dǎrǎo le.",
+        "translation": "Gọi muộn thế này thì hơi quá."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-143",
+    "no": 143,
+    "standard_no": 567,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "无非",
+    "meaning": "无非: 'chẳng qua', hạ việc xuống chỉ còn thế.",
+    "formation": "无非（是）+ Clause",
+    "notes": [
+      "Cả việc quy về thế này và không hơn. 而已 thường khép cùng ý ấy."
+    ],
+    "examples": [
+      {
+        "zh": "他这样做，无非是想早点儿下班。",
+        "pinyin": "Tā zhèyàng zuò, wúfēi shì xiǎng zǎo diǎnr xiàbān.",
+        "translation": "Làm thế, anh ấy chỉ muốn tan làm sớm một chút."
+      }
+    ],
+    "related": [
+      "hsk7-9-147",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-144",
+    "no": 144,
+    "standard_no": 568,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸好",
+    "meaning": "幸好: 'may mà', một khúc tốt giữ rắc rối ra ngoài.",
+    "formation": "幸好 + Clause",
+    "notes": [
+      "Chi tiết may thường nhỏ và ngay trước mắt."
+    ],
+    "examples": [
+      {
+        "zh": "幸好口袋里还有一张地铁卡。",
+        "pinyin": "Xìnghǎo kǒudài lǐ hái yǒu yì zhāng dìtiěkǎ.",
+        "translation": "May mà trong túi vẫn còn thẻ tàu điện."
+      }
+    ],
+    "related": [
+      "hsk7-9-145",
+      "hsk7-9-136"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-145",
+    "no": 145,
+    "standard_no": 569,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "幸亏",
+    "meaning": "幸亏: 'may mà', với kết quả tệ hơn sát phía sau.",
+    "formation": "幸亏 + Clause，不然/否则……",
+    "notes": [
+      "Sự thật may đứng trước. 不然, 否则 hoặc 要不然 thường nêu điều đã tránh được."
+    ],
+    "examples": [
+      {
+        "zh": "幸亏有人把着门，不然风把纸全刮走了。",
+        "pinyin": "Xìngkuī yǒu rén bǎzhe mén, bùrán fēng bǎ zhǐ quán guā zǒu le.",
+        "translation": "May mà có người giữ cửa, không thì gió đã thổi bay hết giấy."
+      }
+    ],
+    "related": [
+      "hsk7-9-144",
+      "hsk7-9-055"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-146",
+    "no": 146,
+    "standard_no": 570,
+    "level": "7-9",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "终究",
+    "meaning": "终究: 'rốt cuộc, dù sao', sự thật còn lại.",
+    "formation": "终究 + Verb/是",
+    "notes": [
+      "终究 là sự thật vẫn còn đó. 终于 là lúc được chờ cuối cùng cũng tới."
+    ],
+    "examples": [
+      {
+        "zh": "他终究还是个新手，别把全部交给他。",
+        "pinyin": "Tā zhōngjiū hái shì ge xīnshǒu, bié bǎ quánbù jiāo gěi tā.",
+        "translation": "Dù sao anh ấy vẫn là người mới. Đừng giao cả việc cho anh ấy."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-147",
+    "no": 147,
+    "standard_no": 571,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "而已",
+    "meaning": "而已: 'có vậy thôi' ở cuối câu.",
+    "formation": "（只是/不过/无非）Clause + 而已",
+    "notes": [
+      "Nó thu nhỏ lời khẳng định, và 只是, 不过 hoặc 无非 thường dẫn tới nó. Cả hai âm tiết giữ thanh."
+    ],
+    "examples": [
+      {
+        "zh": "这不过是一个草稿而已。",
+        "pinyin": "Zhè búguò shì yí gè cǎogǎo éryǐ.",
+        "translation": "Đây chỉ là bản nháp, không hơn."
+      }
+    ],
+    "related": [
+      "hsk7-9-143",
+      "hsk7-9-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk7-9-148",
+    "no": 148,
+    "standard_no": 572,
+    "level": "7-9",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "矣",
+    "meaning": "矣: kết câu cổ, một điểm đã tới, như 了 trong văn viết.",
+    "formation": "Clause + 矣",
+    "notes": [
+      "Một thay đổi đã trọn, hoặc một phán đoán đã tới. 矣 đọc yǐ, một âm tiết đủ, không phải trợ từ nhẹ."
+    ],
+    "examples": [
+      {
+        "zh": "稿子改了三遍，可以交矣。",
+        "pinyin": "Gǎozi gǎi le sān biàn, kěyǐ jiāo yǐ.",
+        "translation": "Bản thảo đã sửa ba lần. Bây giờ nộp được rồi."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  }
+]

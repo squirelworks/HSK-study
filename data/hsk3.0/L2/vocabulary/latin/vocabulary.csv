@@ -1,0 +1,773 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,啊,啊,a,Aux,particula affectus
+2,爱情,愛情,àiqíng,N,amor
+3,爱人,愛人,àiren,N,coniunx
+4,安静,安靜,ānjìng,Adj/V,quietus; silescere
+5,安全,安全,ānquán,Adj/N,tutus; salus
+6,白色,白色,báisè,N,color albus
+7,班长,班長,bānzhǎng,N,princeps classis
+8,办,辦,bàn,V,tractare; disponere
+9,办法,辦法,bànfǎ,N,ratio agendi
+10,办公室,辦公室,bàngōngshì,N,officium
+11,半夜,半夜,bànyè,N,media nox
+12,帮助,幫助,bāngzhù,V,auxilium ferre
+13,饱,飽,bǎo,Adj,satur
+14,报名,報名,bàomíng,,nomen dare
+15,报纸,報紙,bàozhǐ,N,acta
+16,北方,北方,běifāng,N,septentrio
+17,背,背,bèi,V,memoriter recitare
+18,比如,比如,bǐrú,V,exempli gratia
+19,比如说,比如說,bǐrú shuō,,exemplum afferre
+20,笔,筆,bǐ,N/M,calamus; summa pecuniae
+21,笔记,筆記,bǐjì,N,notae
+22,笔记本,筆記本,bǐjìběn,N,libellus
+23,必须,必須,bìxū,Adv,debere
+24,边,邊,biān,N,latus; margo
+25,变,變,biàn,V,mutare
+26,变成,變成,biànchéng,,fieri
+27,遍,遍,biàn,M,semel per
+28,表,表,biǎo,N,tabula; horologium
+29,表示,表示,biǎoshì,V/N,ostendere; indicium
+30,不错,不錯,bùcuò,Adj,satis bonus
+31,不但,不但,bùdàn,Conj,non solum
+32,不够,不夠,bùgòu,V/Adv,non satis
+33,不过,不過,bùguò,Conj,tamen
+34,不太,不太,bù tài,,non admodum
+35,不要,不要,bùyào,Adv,noli
+36,不好意思,不好意思,bù hǎoyìsi,,pudet
+37,不久,不久,bùjiǔ,Adj,mox
+38,不满,不滿,bùmǎn,Adj,offensus
+39,不如,不如,bùrú,V,inferior
+40,不少,不少,bù shǎo,,complures
+41,不同,不同,bù tóng,,non idem
+42,不行,不行,bùxíng,V/Adj,nihil boni
+43,不一定,不一定,bùyīdìng,Adv,non necessario
+44,不一会儿,不一會兒,bù yīhuìr,,mox
+45,部分,部分,bùfen,N,pars
+46,才,才,cái,Adv,tum demum; tantum
+47,菜单,菜單,càidān,N,index ciborum
+48,参观,參觀,cānguān,V,locum circumspicere
+49,参加,參加,cānjiā,V,interesse
+50,草,草,cǎo,N,herba
+51,草地,草地,cǎodì,N,pratum
+52,层,層,céng,M,tabulatum; stratum
+53,查,查,chá,V,consulere; inspicere
+54,差不多,差不多,chàbuduō,Adj/Adv,fere; paene idem
+55,长,長,cháng,Adj,longus
+56,常见,常見,cháng jiàn,,saepe visus
+57,常用,常用,cháng yòng,,saepe usus
+58,场,場,chǎng,M,mensura spectaculi aut imbris
+59,超过,超過,chāoguò,V,excedere
+60,超市,超市,chāoshì,N,emporium magnum
+61,车辆,車輛,chēliàng,N,vehicula
+62,称1,稱1,chēng,V,ponderare
+63,成,成,chéng,V,fieri; succedere
+64,成绩,成績,chéngjì,N,gradus; eventus
+65,成为,成為,chéngwéi,V,fieri
+66,重复,重複,chóngfù,V,repetere
+67,重新,重新,chóngxīn,Adv,denuo
+68,出发,出發,chūfā,V,proficisci
+69,出国,出國,chūguó,,peregre ire
+70,出口,出口,chūkǒu,N,exitus
+71,出门,出門,chūmén,,egredi
+72,出生,出生,chūshēng,V,nasci
+73,出现,出現,chūxiàn,V,apparere
+74,出院,出院,chūyuàn,,valetudinarium relinquere
+75,出租,出租,chūzū,V,locare
+76,出租车,出租車,chūzūchē,N,raeda meritoria
+77,船,船,chuán,N,navis
+78,吹,吹,chuī,V,flare
+79,春节,春節,Chūnjié,N,festum veris
+80,春天,春天,chūntiān,N,ver
+81,词,詞,cí,N,verbum
+82,词典,詞典,cídiǎn,N,lexicon verborum
+83,词语,詞語,cíyǔ,N,verbum aut locutio
+84,从小,從小,cóngxiǎo,Adv,a pueritia
+85,答应,答應,dāying,V,assentiri; polliceri
+86,打工,打工,dǎgōng,,mercede laborare
+87,打算,打算,dǎsuàn,V/N,consilium capere; consilium
+88,打印,打印,dǎyìn,V,imprimere
+89,大部分,大部分,dàbùfen,N,maior pars
+90,大大,大大,dàdà,Adv,magnopere
+91,大多数,大多數,dàduōshù,N,pars maxima
+92,大海,大海,dàhǎi,N,oceanus
+93,大家,大家,dàjiā,Pron,omnes
+94,大量,大量,dàliàng,Adj,magna copia
+95,大门,大門,dàmén,N,porta principalis
+96,大人,大人,dàren,N,adultus
+97,大声,大聲,dà shēng,,magna voce
+98,大小,大小,dàxiǎo,N,magnitudo
+99,大衣,大衣,dàyī,N,paenula
+100,大自然,大自然,dàzìrán,N,natura
+101,带,帶,dài,V,afferre; ducere
+102,带来,帶來,dàilái,,secum ferre
+103,单位,單位,dānwèi,N,locus operis; unitas
+104,但,但,dàn,Conj,sed
+105,但是,但是,dànshì,Conj,tamen
+106,蛋,蛋,dàn,N,ovum
+107,当,當,dāng,V/Prep,fungi; cum
+108,当时,當時,dāngshí,N,illo tempore
+109,倒,倒,dǎo,V,cadere
+110,到处,到處,dàochù,Adv,ubique
+111,倒,倒,dào,V,fundere; invertere
+112,道,道,dào,M,mensura ferculi aut quaestionis
+113,道理,道理,dàolǐ,N,ratio; punctum
+114,道路,道路,dàolù,N,via
+115,得,得,dé,V,accipere; adipisci
+116,得出,得出,déchū,,conficere
+117,的话,的話,dehuà,Aux,particula condicionis
+118,得,得,de,Aux,particula gradus
+119,灯,燈,dēng,N,lucerna
+120,等,等,děng,Aux/N,et cetera; gradus
+121,等到,等到,děngdào,Prep,usque ad
+122,等于,等於,děngyú,V,aequare
+123,低,低,dī,Adj/V,humilis; demittere
+124,地球,地球,dìqiú,N,terra
+125,地铁,地鐵,dìtiě,N,ferrivia subterranea
+126,地铁站,地鐵站,dìtiězhàn,N,statio subterranea
+127,点头,點頭,diǎntóu,,nutare
+128,店,店,diàn,N,taberna
+129,掉,掉,diào,V,cadere
+130,东北,東北,dōngběi,N,septentrio orientalis
+131,东方,東方,dōngfāng,N,oriens
+132,东南,東南,dōngnán,N,auster orientalis
+133,冬天,冬天,dōngtiān,N,hiems
+134,懂,懂,dǒng,V,intellegere
+135,懂得,懂得,dǒngde,V,scire; intellegere
+136,动物,動物,dòngwù,N,animal
+137,动物园,動物園,dòngwùyuán,N,vivarium
+138,读音,讀音,dúyīn,N,pronuntiatio
+139,度,度,dù,N/M,gradus; semel
+140,短,短,duǎn,Adj,brevis
+141,短信,短信,duǎnxìn,N,nuntius litterarum
+142,段,段,duàn,M,pars; spatium
+143,队,隊,duì,N,turma
+144,队长,隊長,duìzhǎng,N,praefectus turmae
+145,对,對,duì,Prep/V,versus; tractare
+146,对话,對話,duìhuà,V/N,colloquium; colloqui
+147,对面,對面,duìmiàn,N,pars adversa
+148,多,多,duō,Adv,quomodo; magis
+149,多久,多久,duōjiǔ,Pron,quamdiu
+150,多么,多麼,duōme,Adv,quomodo
+151,多数,多數,duōshù,N,maior pars
+152,多云,多雲,duōyún,N,caelum nubilum
+153,而且,而且,érqiě,Conj,atque
+154,发,發,fā,V,emittere; edere
+155,发现,發現,fāxiàn,V/N,invenire; inventum
+156,饭馆,飯館,fànguǎn,N,popina
+157,方便,方便,fāngbiàn,Adj,commodus
+158,方便面,方便麵,fāngbiànmiàn,N,pasta praeparata
+159,方法,方法,fāngfǎ,N,ratio
+160,方面,方面,fāngmiàn,N,pars
+161,方向,方向,fāngxiàng,N,plaga
+162,放下,放下,fàngxia,,deponere
+163,放心,放心,fàngxīn,,securum esse
+164,分,分,fēn,V,dividere
+165,分开,分開,fēnkāi,,separare
+166,分数,分數,fēnshù,N,puncta
+167,分钟,分鐘,fēnzhōng,M,minutum
+168,份,份,fèn,M,portio
+169,封,封,fēng,M,mensura epistulae
+170,服务,服務,fúwù,V,ministrare
+171,复习,複習,fùxí,V,lectiones repetere
+172,该,該,gāi,V,oportere
+173,改,改,gǎi,V,mutare; corrigere
+174,改变,改變,gǎibiàn,V/N,mutare; mutatio
+175,干杯,乾杯,gānbēi,,propinare
+176,感到,感到,gǎndào,V,sentire
+177,感动,感動,gǎndòng,Adj/V,commotus; commovere
+178,感觉,感覺,gǎnjué,V/N,sentire; sensus
+179,感谢,感謝,gǎnxiè,V,gratias agere
+180,干活儿,幹活兒,gànhuór,,opus facere
+181,刚,剛,gāng,Adv,modo
+182,刚才,剛才,gāngcái,N,modo
+183,刚刚,剛剛,gānggāng,Adv,vix
+184,高级,高級,gāojí,Adj,altioris gradus
+185,高中,高中,gāozhōng,N,schola superior
+186,个子,個子,gèzi,N,statura
+187,更,更,gèng,Adv,etiam magis
+188,公共汽车,公共汽車,gōnggòng qìchē,,raeda publica
+189,公交车,公交車,gōngjiāochē,N,raeda urbana
+190,公斤,公斤,gōngjīn,M,chiliogramma
+191,公里,公里,gōnglǐ,M,chiliometrum
+192,公路,公路,gōnglù,N,via publica
+193,公平,公平,gōngpíng,Adj,aequus
+194,公司,公司,gōngsī,N,societas
+195,公园,公園,gōngyuán,N,viridarium
+196,狗,狗,gǒu,N,canis
+197,够,夠,gòu,V/Adv,sufficere; satis
+198,故事,故事,gùshi,N,fabula
+199,故意,故意,gùyì,Adv,de industria
+200,顾客,顧客,gùkè,N,emptor
+201,关机,關機,guānjī,,exstinguere
+202,关心,關心,guānxīn,V,curare
+203,观点,觀點,guāndiǎn,N,sententia
+204,广场,廣場,guǎngchǎng,N,forum
+205,广告,廣告,guǎnggào,N,praeconium
+206,国际,國際,guójì,N,inter gentes
+207,过来,過來,guòlái,V,advenire
+208,过年,過年,guònián,,annum novum agere
+209,过去,過去,guòqù,V,transire
+210,过,過,guo,Aux,particula experientiae
+211,海,海,hǎi,N,mare
+212,海边,海邊,hǎi biān,,litus
+213,喊,喊,hǎn,V,clamare
+214,好,好,hǎo,Adv,valde; tam
+215,好处,好處,hǎochù,N,beneficium
+216,好多,好多,hǎoduō,Num,multum
+217,好久,好久,hǎojiǔ,Adj,diu
+218,好人,好人,hǎorén,N,homo bonus
+219,好事,好事,hǎoshì,N,res bona
+220,好像,好像,hǎoxiàng,Adv/V,videri; quasi
+221,合适,合適,héshì,Adj,aptus
+222,河,河,hé,N,flumen
+223,黑,黑,hēi,Adj,niger
+224,黑板,黑板,hēibǎn,N,tabula nigra
+225,黑色,黑色,hēisè,N,color niger
+226,红,紅,hóng,Adj,ruber
+227,红色,紅色,hóngsè,N,color ruber
+228,后来,後來,hòulái,N,postea
+229,忽然,忽然,hūrán,Adv,subito
+230,湖,湖,hú,N,lacus
+231,护照,護照,hùzhào,N,diploma transitus
+232,花,花,huā,V,impendere
+233,花园,花園,huāyuán,N,hortus
+234,画,畫,huà,V,pingere
+235,画家,畫家,huàjiā,N,pictor
+236,画儿,畫兒,huàr,N,pictura
+237,坏处,壞處,huàichù,N,vitium
+238,坏人,壞人,huàirén,N,homo malus
+239,欢迎,歡迎,huānyíng,V,excipere
+240,换,換,huàn,V,mutare
+241,黄,黃,huáng,Adj,flavus
+242,黄色,黃色,huángsè,N,color flavus
+243,回,回,huí,M,semel
+244,回国,回國,huí guó,,in patriam redire
+245,会,會,huì,N,conventus
+246,活动,活動,huódòng,V/N,se movere; actio
+247,或,或,huò,Conj,aut
+248,或者,或者,huòzhě,Conj,aut
+249,机会,機會,jīhuì,N,occasio
+250,鸡,雞,jī,N,gallus
+251,级,級,jí,N,gradus
+252,急,急,jí,Adj,anxius; urgens
+253,计划,計劃,jìhuà,N/V,consilium; consilium capere
+254,计算机,計算機,jìsuànjī,N,computatrum
+255,加,加,jiā,V,addere
+256,加油,加油,jiāyóu,,adhortari; oleum supplere
+257,家（科学家）,家（科學家）,jiā (kēxuéjiā),Suffix,suffixum periti
+258,家庭,家庭,jiātíng,N,familia
+259,家长,家長,jiāzhǎng,N,parens
+260,假,假,jiǎ,Adj,falsus
+261,假期,假期,jiàqī,N,feriae
+262,检查,檢查,jiǎnchá,V/N,inspicere; inspectio
+263,见到,見到,jiàndào,,videre contingit
+264,见过,見過,jiànguo,,vidisse
+265,件,件,jiàn,M,mensura rei
+266,健康,健康,jiànkāng,Adj/N,sanus; valetudo
+267,讲,講,jiǎng,V,loqui; explicare
+268,讲话,講話,jiǎnghuà,,orationem habere
+269,交,交,jiāo,V,tradere; consociari
+270,交给,交給,jiāo gěi,,tradere
+271,交朋友,交朋友,jiāo péngyou,,amicitiam iungere
+272,交通,交通,jiāotōng,N,commeatus
+273,角,角,jiǎo,M/N,decima yuanis; angulus
+274,角度,角度,jiǎodù,N,angulus; sententia
+275,饺子,餃子,jiǎozi,N,offulae
+276,脚,腳,jiǎo,N,pes
+277,叫作,叫作,jiàozuò,V,appellari
+278,教师,教師,jiàoshī,N,magister
+279,教室,教室,jiàoshì,N,schola
+280,教学,教學,jiàoxué,N,doctrina
+281,教育,教育,jiàoyù,V/N,educatio; erudire
+282,接,接,jiē,V,accipere; obviam ire
+283,接到,接到,jiēdào,,accipere
+284,接受,接受,jiēshòu,V,accipere
+285,接下来,接下來,jiē xiàlái,,sequens
+286,接着,接著,jiēzhe,V/Adv,tum; pergere
+287,街,街,jiē,N,platea
+288,节,節,jié,N/M,festum; hora scholae
+289,节目,節目,jiémù,N,pars spectaculi
+290,节日,節日,jiérì,N,festum
+291,结果,結果,jiéguǒ,N/Conj,eventus; tandem
+292,借,借,jiè,V,mutuari
+293,斤,斤,jīn,M,dimidium chiliogramma
+294,今后,今後,jīnhòu,N,dehinc
+295,进入,進入,jìnrù,V,intrare
+296,进行,進行,jìnxíng,V,exsequi
+297,近,近,jìn,Adj,prope
+298,经常,經常,jīngcháng,Adv,saepe
+299,经过,經過,jīngguò,V/N,transire; processus
+300,经理,經理,jīnglǐ,N,procurator
+301,酒,酒,jiǔ,N,alcohol
+302,酒店,酒店,jiǔdiàn,N,deversorium
+303,就要,就要,jiùyào,Adv,mox
+304,举,舉,jǔ,V,tollere
+305,举手,舉手,jǔshǒu,V,manum tollere
+306,举行,舉行,jǔxíng,V,rem agere
+307,句,句,jù,M,mensura sententiae
+308,句子,句子,jùzi,N,sententia
+309,卡,卡,kǎ,N,charta
+310,开机,開機,kāijī,,accendere
+311,开心,開心,kāixīn,Adj/V,laetus; animum recipere
+312,开学,開學,kāixué,,schola incipit
+313,看法,看法,kànfǎ,N,sententia
+314,考生,考生,kǎoshēng,N,examinandus
+315,靠,靠,kào,V,inniti
+316,科,科,kē,N,disciplina; pars
+317,科学,科學,kēxué,N/Adj,scientia; scientificus
+318,可爱,可愛,kě'ài,Adj,bellus
+319,可能,可能,kěnéng,V/Adj/N,fortasse; fieri potest; occasio
+320,可怕,可怕,kěpà,Adj,terribilis
+321,可是,可是,kěshì,Conj,sed
+322,可以,可以,kěyǐ,V,licet; posse
+323,克,克,kè,M,gramma
+324,刻,刻,kè,M,quadrans horae
+325,客人,客人,kèrén,N,hospes
+326,课堂,課堂,kètáng,N,hora scholae
+327,空气,空氣,kōngqì,N,aer
+328,哭,哭,kū,V,flere
+329,快餐,快餐,kuàicān,N,cibus celer
+330,快点儿,快點兒,kuài diǎnr,,festina
+331,快乐,快樂,kuàilè,Adj,laetus
+332,快要,快要,kuàiyào,Adv,in limine
+333,筷子,筷子,kuàizi,N,bacilla escaria
+334,拉,拉,lā,V,trahere
+335,来自,來自,láizì,V,oriri ex
+336,蓝,藍,lán,Adj,caeruleus
+337,蓝色,藍色,lánsè,N,color caeruleus
+338,篮球,籃球,lánqiú,N,pila canistraria
+339,老,老,lǎo,Adv,semper
+340,老（老王）,老（老王）,lǎo (Lǎo Wáng),Prefix,praefixum nominis familiaris
+341,老年,老年,lǎonián,N,senectus
+342,老朋友,老朋友,lǎo péngyou,,vetus amicus
+343,老是,老是,lǎoshì,Adv,pergit
+344,离,離,lí,V/Prep,procul a
+345,离开,離開,líkāi,,abire
+346,礼物,禮物,lǐwù,N,donum
+347,里头,裡頭,lǐtou,N,intus
+348,理想,理想,lǐxiǎng,N,idea
+349,例如,例如,lìrú,V,exempli gratia
+350,例子,例子,lìzi,N,exemplum
+351,脸,臉,liǎn,N,vultus
+352,练,練,liàn,V,exercere
+353,练习,練習,liànxí,V/N,exercere; exercitatio
+354,凉,涼,liáng,Adj,lautus
+355,凉快,涼快,liángkuai,Adj,frigide iucundus
+356,两,兩,liǎng,M,pondus quinquaginta grammatum
+357,亮,亮,liàng,Adj/V,clarus; illuminare
+358,辆,輛,liàng,M,mensura vehiculi
+359,零下,零下,líng xià,,infra zerum
+360,留,留,liú,V,manere; retinere
+361,留下,留下,liúxia,,relinquere
+362,留学生,留學生,liúxuéshēng,N,discipulus peregrinus
+363,流,流,liú,V,fluere
+364,流利,流利,liúlì,Adj,fluens
+365,流行,流行,liúxíng,V/Adj,in usu venire; popularis
+366,路边,路邊,lù biān,,margo viae
+367,旅客,旅客,lǚkè,N,viator
+368,旅行,旅行,lǚxíng,V,iter facere
+369,旅游,旅遊,lǚyóu,V,lustrare
+370,绿,綠,lǜ,Adj,viridis
+371,绿色,綠色,lǜsè,N,color viridis
+372,卖,賣,mài,V,vendere
+373,满,滿,mǎn,Adj,plenus
+374,满意,滿意,mǎnyì,V,contentum esse
+375,猫,貓,māo,N,feles
+376,米,米,mǐ,M,metrum
+377,面1,面1,miàn,N/M,latus aut facies; mensura rei planae
+378,面2,面2,miàn,N,pasta; farina
+379,面前,面前,miànqián,N,ante
+380,名,名,míng,N/M,nomen; locus ordinis
+381,名称,名稱,míngchēng,N,nomen
+382,名单,名單,míngdān,N,index nominum
+383,明星,明星,míngxīng,N,homo clarus
+384,目的,目的,mùdì,N,consilium
+385,拿出,拿出,náchū,,extrahere
+386,拿到,拿到,nádào,,nancisci
+387,那,那,nà,Conj,igitur
+388,那会儿,那會兒,nàhuìr,Pron,tunc
+389,那么,那麼,nàme,Pron,ita
+390,那时候|那时,那時候|那時,nà shíhou|nà shí,,illo tempore
+391,那样,那樣,nàyàng,Pron,illo modo
+392,南方,南方,nánfāng,N,auster
+393,难过,難過,nánguò,Adj,tristis
+394,难看,難看,nánkàn,Adj,deformis
+395,难受,難受,nánshòu,Adj,male se habere
+396,难题,難題,nántí,N,quaestio difficilis
+397,难听,難聽,nántīng,Adj,auditu ingratus
+398,能够,能夠,nénggòu,V,posse
+399,年级,年級,niánjí,N,annus scholae
+400,年轻,年輕,niánqīng,Adj,iuvenis
+401,鸟,鳥,niǎo,N,avis
+402,弄,弄,nòng,V,tractare; conficere
+403,努力,努力,nǔlì,Adj,industrius
+404,爬,爬,pá,V,scandere; repere
+405,爬山,爬山,pá shān,,montem scandere
+406,怕,怕,pà,V,timere
+407,排,排,pái,N/M,ordo; linea
+408,排队,排隊,páiduì,,ordinari
+409,排球,排球,páiqiú,N,pila volatilis
+410,碰,碰,pèng,V,offendere; tangere
+411,碰到,碰到,pèngdào,,incidere in
+412,碰见,碰見,pèngjiàn,,forte occurrere
+413,篇,篇,piān,M,mensura scripti
+414,便宜,便宜,piányi,Adj/N,vilis; lucellum
+415,片,片,piàn,M,segmentum
+416,漂亮,漂亮,piàoliang,Adj,bellus
+417,平,平,píng,Adj,planus; aequus
+418,平安,平安,píng'ān,Adj,incolumis
+419,平常,平常,píngcháng,N/Adj,solitus; vulgaris
+420,平等,平等,píngděng,Adj,aequalis
+421,平时,平時,píngshí,N,tempore ordinario
+422,瓶,瓶,píng,N/M,lagoena; lagoena plena
+423,瓶子,瓶子,píngzi,N,lagoena
+424,普通,普通,pǔtōng,Adj,vulgaris
+425,普通话,普通話,pǔtōnghuà,N,lingua Mandarina
+426,其他,其他,qítā,Pron,ceteri
+427,其中,其中,qízhōng,N,inter eos
+428,骑,騎,qí,V,vehi
+429,骑车,騎車,qí chē,,birota vehi
+430,起飞,起飛,qǐfēi,V,exuere
+431,气,氣,qì,V/N,irasci; aer
+432,气温,氣溫,qìwēn,N,calor aeris
+433,千,千,qiān,Num,mille
+434,千克,千克,qiānkè,M,chiliogramma
+435,前年,前年,qiánnián,N,annus ante praeteritum
+436,墙,牆,qiáng,N,murus
+437,青年,青年,qīngnián,N,iuvenis
+438,青少年,青少年,qīng-shàonián,N,iuvenes
+439,轻,輕,qīng,Adj,levis
+440,清楚,清楚,qīngchu,Adj,clarus
+441,晴,晴,qíng,Adj,apricus
+442,晴天,晴天,qíngtiān,N,dies apricus
+443,请客,請客,qǐngkè,,aliquem convivio excipere
+444,请求,請求,qǐngqiú,V/N,rogare; petitio
+445,秋天,秋天,qiūtiān,N,autumnus
+446,求,求,qiú,V,petere
+447,球场,球場,qiúchǎng,N,campus ludorum
+448,球队,球隊,qiúduì,N,turma ludicra
+449,球鞋,球鞋,qiúxié,N,calcei ludicri
+450,取,取,qǔ,V,afferre; sumere
+451,取得,取得,qǔdé,V,adipisci
+452,全,全,quán,Adv/Adj,omnino; totus
+453,全部,全部,quánbù,N,totum
+454,全国,全國,quánguó,N,tota patria
+455,全家,全家,quánjiā,N,tota familia
+456,全年,全年,quánnián,N,totus annus
+457,全身,全身,quánshēn,N,totum corpus
+458,全体,全體,quántǐ,N,totus coetus
+459,然后,然後,ránhòu,Conj,deinde
+460,让,讓,ràng,V/Prep,sinere; a
+461,热情,熱情,rèqíng,N/Adj,calor; calidus
+462,人口,人口,rénkǒu,N,multitudo
+463,人们,人們,rénmen,N,homines
+464,人数,人數,rénshù,N,numerus hominum
+465,认为,認為,rènwéi,V,putare; censere
+466,日报,日報,rìbào,N,acta diurna
+467,日子,日子,rìzi,N,dies; vita
+468,如果,如果,rúguǒ,Conj,si
+469,入口,入口,rùkǒu,N,introitus
+470,商量,商量,shāngliang,V,rem colloqui
+471,商人,商人,shāngrén,N,mercator
+472,上周,上週,shàng zhōu,,hebdomade superiore
+473,少数,少數,shǎoshù,N,parvus numerus
+474,少年,少年,shàonián,N,adulescens
+475,身边,身邊,shēnbiān,N,ad latus
+476,什么样,什麼樣,shénmeyàng,Pron,qualis
+477,生,生,shēng,V,parere; crescere
+478,生词,生詞,shēngcí,N,verbum novum
+479,生活,生活,shēnghuó,N/V,vita; vivere
+480,声音,聲音,shēngyīn,N,sonus
+481,省,省,shěng,N,provincia
+482,省,省,shěng,V,servare; parcius uti
+483,十分,十分,shífēn,Adv,valde
+484,实际,實際,shíjì,N/Adj,res vera; verus
+485,实习,實習,shíxí,V/N,tiro; tirocinium
+486,实现,實現,shíxiàn,V,verum facere
+487,实在,實在,shízài,Adv,vere
+488,实在,實在,shízai,Adj,probus; solidus
+489,食物,食物,shíwù,N,cibus
+490,使用,使用,shǐyòng,V,uti
+491,市,市,shì,N,urbs
+492,市长,市長,shìzhǎng,N,praefectus urbis
+493,事情,事情,shìqing,N,res
+494,收,收,shōu,V,accipere; colligere
+495,收到,收到,shōudào,,accipere
+496,收入,收入,shōurù,V/N,recipere; reditus
+497,手表,手錶,shǒubiǎo,N,horologium brachiale
+498,受到,受到,shòudào,,accipere; pati
+499,舒服,舒服,shūfu,Adj,commodus
+500,熟,熟,shú/shóu,Adj,maturus; coctus; notus
+501,数,數,shǔ,V,numerare
+502,数字,數字,shùzì,N,numerus
+503,水平,水平,shuǐpíng,N,gradus artis
+504,顺利,順利,shùnlì,Adj,levis; sine mora
+505,说明,說明,shuōmíng,V/N,explicare; explicatio
+506,司机,司機,sījī,N,auriga
+507,送到,送到,sòngdào,,tradere
+508,送给,送給,sòng gěi,,dare
+509,算,算,suàn,V,reputare; habere
+510,虽然,雖然,suīrán,Conj,quamquam
+511,随便,隨便,suíbiàn,Adj,neglegens; ut libet
+512,随时,隨時,suíshí,Adv,quovis tempore
+513,所以,所以,suǒyǐ,Conj,itaque
+514,所有,所有,suǒyǒu,Adj,omnes
+515,它,它,tā,Pron,id
+516,它们,它們,tāmen,Pron,ea
+517,太太,太太,tàitai,N,uxor; domina
+518,太阳,太陽,tàiyáng,N,sol
+519,态度,態度,tàidù,N,animus
+520,讨论,討論,tǎolùn,V,disputare
+521,套,套,tào,M,apparatus
+522,特别,特別,tèbié,Adj/Adv,peculiaris; praesertim
+523,特点,特點,tèdiǎn,N,nota
+524,疼,疼,téng,V,dolere
+525,提,提,tí,V,tollere; mentionem facere
+526,提出,提出,tíchū,,proponere
+527,提到,提到,tídào,,commemorare
+528,提高,提高,tígāo,,tollere; melius facere
+529,题,題,tí,N,quaestio; thema
+530,体育,體育,tǐyù,N,ludi
+531,体育场,體育場,tǐyùchǎng,N,stadium
+532,体育馆,體育館,tǐyùguǎn,N,gymnasium
+533,天上,天上,tiānshàng,N,in caelo
+534,条,條,tiáo,M,mensura rei longae et tenuis
+535,条件,條件,tiáojiàn,N,condicio
+536,听讲,聽講,tīngjiǎng,,orationem audire
+537,听说,聽說,tīngshuō,V,audire
+538,停,停,tíng,V,sistere
+539,停车,停車,tíngchē,,consistere
+540,停车场,停車場,tíngchēchǎng,N,area stativa
+541,挺,挺,tǐng,Adv,satis
+542,挺好,挺好,tǐng hǎo,,satis bonus
+543,通,通,tōng,V/Adj,pervenire; aperire
+544,通过,通過,tōngguò,Prep/V,per; transire
+545,通知,通知,tōngzhī,V/N,nuntiare; nuntius
+546,同时,同時,tóngshí,Conj/N,simul
+547,同事,同事,tóngshì,N,collega
+548,同样,同樣,tóngyàng,Adj/Conj,idem; item
+549,头,頭,tóu,N/M,caput; mensura animalis
+550,头（里头）,頭（裡頭）,tou (lǐtou),Suffix,suffixum loci
+551,头发,頭髮,tóufa,N,capillus
+552,图片,圖片,túpiàn,N,pictura
+553,推,推,tuī,V,pellere
+554,腿,腿,tuǐ,N,crus
+555,外地,外地,wàidì,N,alius locus
+556,外卖,外賣,wàimài,N/V,cibus exportandus; exportare
+557,完,完,wán,V,finire
+558,完成,完成,wánchéng,,complere
+559,完全,完全,wánquán,Adj/Adv,completus; plane
+560,晚安,晚安,wǎn'ān,V,bene quiescas dicere
+561,晚报,晚報,wǎnbào,N,acta vespertina
+562,晚餐,晚餐,wǎncān,N,cena
+563,晚会,晚會,wǎnhuì,N,convivium vespertinum
+564,碗,碗,wǎn,N,patera
+565,万,萬,wàn,Num,decem milia
+566,网,網,wǎng,N,rete; interrete
+567,网球,網球,wǎngqiú,N,teniludium
+568,网站,網站,wǎngzhàn,N,situs interretialis
+569,往,往,wǎng,V/Prep,petere
+570,为,為,wèi,Prep,pro; propter
+571,为什么,為什麼,wèi shénme,,cur
+572,位,位,wèi,M,mensura hominis
+573,味道,味道,wèidào,N,sapor; odor
+574,喂,喂,wèi,Intj,heus; salve
+575,温度,溫度,wēndù,N,calor
+576,闻,聞,wén,V,olfacere
+577,问路,問路,wènlù,V,viam rogare
+578,问题,問題,wèntí,N,quaestio; difficultas
+579,午餐,午餐,wǔcān,N,prandium
+580,午睡,午睡,wǔshuì,N/V,somnus meridianus; meridie dormire
+581,西北,西北,xīběi,N,septentrio occidentalis
+582,西餐,西餐,xīcān,N,cibus occidentalis
+583,西方,西方,xīfāng,N,occidens
+584,西南,西南,xīnán,N,auster occidentalis
+585,西医,西醫,xīyī,N,medicina occidentalis
+586,习惯,習慣,xíguàn,N/V,consuetudo; assuescere
+587,洗衣机,洗衣機,xǐyījī,N,machina lavatoria
+588,洗澡,洗澡,xǐzǎo,,lavari
+589,下,下,xià,M,actio brevis
+590,下雪,下雪,xià xuě,,ningit
+591,下周,下週,xià zhōu,,hebdomade proxima
+592,夏天,夏天,xiàtiān,N,aestas
+593,相同,相同,xiāngtóng,Adj,idem
+594,相信,相信,xiāngxìn,V,credere
+595,响,響,xiǎng,Adj,sonorus
+596,想到,想到,xiǎngdào,,in mentem venire
+597,想法,想法,xiǎngfǎ,N,consilium
+598,想起,想起,xiǎngqǐ,,recordari
+599,向,向,xiàng,Prep/V,versus; spectare
+600,相机,相機,xiàngjī,N,camera photographica
+601,像,像,xiàng,V,similis esse
+602,小（小王）,小（小王）,xiǎo (Xiǎo Wáng),Prefix,praefixum nominis levis
+603,小声,小聲,xiǎo shēng,,submissa voce
+604,小时候,小時候,xiǎoshíhou,N,in pueritia
+605,小说,小說,xiǎoshuō,N,fabula
+606,小心,小心,xiǎoxīn,Adj/V,diligens; cave
+607,小组,小組,xiǎozǔ,N,parvus coetus
+608,校园,校園,xiàoyuán,N,campus scholae
+609,校长,校長,xiàozhǎng,N,praefectus scholae
+610,笑话,笑話,xiàohua,V,irridere
+611,笑话儿,笑話兒,xiàohuar,N,iocus
+612,鞋,鞋,xié,N,calceus
+613,心里,心裡,xīnlǐ,N,in mente
+614,心情,心情,xīnqíng,N,animus
+615,心中,心中,xīnzhōng,N,in corde
+616,新闻,新聞,xīnwén,N,nuntii
+617,信,信,xìn,N,epistula
+618,信号,信號,xìnhào,N,signum
+619,信息,信息,xìnxī,N,indicium
+620,信心,信心,xìnxīn,N,fiducia
+621,信用卡,信用卡,xìnyòngkǎ,N,charta credita
+622,星星,星星,xīngxing,N,stella
+623,行动,行動,xíngdòng,V/N,agere; actio
+624,行人,行人,xíngrén,N,pedes
+625,行为,行為,xíngwéi,N,mores
+626,姓,姓,xìng,N/V,cognomen; cognomine uti
+627,姓名,姓名,xìngmíng,N,nomen plenum
+628,休假,休假,xiūjià,,commeatum petere
+629,许多,許多,xǔduō,Num,multi
+630,选,選,xuǎn,V,eligere
+631,学期,學期,xuéqī,N,tempus scholae
+632,雪,雪,xuě,N,nix
+633,颜色,顏色,yánsè,N,color
+634,眼,眼,yǎn,N/M,oculus; aspectus
+635,眼睛,眼睛,yǎnjing,N,oculus
+636,养,養,yǎng,V,alere
+637,样子,樣子,yàngzi,N,species; modus
+638,要求,要求,yāoqiú,V/N,exigere; postulatio
+639,药,藥,yào,N,medicina
+640,药店,藥店,yàodiàn,N,officina medicamentaria
+641,药片,藥片,yàopiàn,N,pilula
+642,药水,藥水,yàoshuǐ,N,medicamentum liquidum
+643,也许,也許,yěxǔ,Adv,fortasse
+644,夜,夜,yè,N,nox
+645,夜里,夜裡,yèlǐ,N,noctu
+646,一部分,一部分,yī bùfen,,una pars
+647,一定,一定,yīdìng,Adj/Adv,certus; certe
+648,一共,一共,yīgòng,Adv,omnino
+649,一会儿,一會兒,yīhuìr,Adv,paulisper
+650,一路平安,一路平安,yīlù-píng'ān,,iter tutum
+651,一路顺风,一路順風,yīlù-shùnfēng,,iter facile
+652,已经,已經,yǐjīng,Adv,iam
+653,以后,以後,yǐhòu,N,post
+654,以前,以前,yǐqián,N,ante
+655,以上,以上,yǐshàng,N,supra
+656,以外,以外,yǐwài,N,praeter
+657,以为,以為,yǐwéi,V,sumere
+658,以下,以下,yǐxià,N,infra
+659,椅子,椅子,yǐzi,N,sella
+660,一般,一般,yībān,Adj,vulgaris; communis
+661,一点点,一點點,yī diǎndiǎn,,paulum
+662,一生,一生,yīshēng,N,vita
+663,一直,一直,yīzhí,Adv,usque; rectus
+664,亿,億,yì,Num,centum milia milium
+665,意见,意見,yìjiàn,N,sententia
+666,意思,意思,yìsi,N,significatio
+667,因为,因為,yīnwèi,Conj/Prep,quia
+668,阴,陰,yīn,Adj,nubilus
+669,阴天,陰天,yīntiān,N,dies nubilus
+670,音节,音節,yīnjié,N,syllaba
+671,音乐,音樂,yīnyuè,N,musica
+672,音乐会,音樂會,yīnyuèhuì,N,concentus
+673,银行,銀行,yínháng,N,argentaria
+674,银行卡,銀行卡,yínhángkǎ,N,charta argentaria
+675,应该,應該,yīnggāi,V,debere
+676,英文,英文,Yīngwén,N,Anglice scriptum
+677,英语,英語,Yīngyǔ,N,lingua Anglica
+678,影片,影片,yǐngpiàn,N,pellicula
+679,影响,影響,yǐngxiǎng,V/N,afficere; effectus
+680,永远,永遠,yǒngyuǎn,Adv,in perpetuum
+681,油,油,yóu,N,oleum
+682,游客,遊客,yóukè,N,peregrinator
+683,友好,友好,yǒuhǎo,Adj,amicus
+684,有空儿,有空兒,yǒukòngr,V,otium habere
+685,有人,有人,yǒu rén,,aliquis
+686,有（一）点儿,有（一）點兒,yǒu(yī)diǎnr,Adv,paulum; aliquantum
+687,有意思,有意思,yǒu yìsi,,iucundus
+688,又,又,yòu,Adv,iterum; etiam
+689,鱼,魚,yú,N,piscis
+690,语言,語言,yǔyán,N,lingua
+691,原来,原來,yuánlái,Adj/Adv,pristinus; fit ut
+692,原因,原因,yuányīn,N,causa
+693,院,院,yuàn,N,area; collegium
+694,院长,院長,yuànzhǎng,N,praefectus collegii aut valetudinarii
+695,院子,院子,yuànzi,N,atrium
+696,愿意,願意,yuànyì,V,velle
+697,月份,月份,yuèfèn,N,mensis
+698,月亮,月亮,yuèliang,N,luna
+699,越,越,yuè,Adv,eo magis
+700,越来越,越來越,yuè lái yuè,,magis magisque
+701,云,雲,yún,N,nubes
+702,运动,運動,yùndòng,V/N,exercitatio; ludus
+703,咱,咱,zán,Pron,ego aut nos
+704,咱们,咱們,zánmen,Pron,nos tecum
+705,脏,髒,zāng,Adj,sordidus
+706,早餐,早餐,zǎocān,N,ientaculum
+707,早晨,早晨,zǎochen,N,prima luce
+708,早就,早就,zǎo jiù,,iam pridem
+709,怎么办,怎麼辦,zěnme bàn,,quid agendum
+710,怎么样,怎麼樣,zěnmeyàng,Pron,quomodo; quid si
+711,怎样,怎樣,zěnyàng,Pron,quomodo
+712,占,佔,zhàn,V,occupare
+713,站,站,zhàn,V,stare
+714,站住,站住,zhànzhù,,consistere
+715,长,長,zhǎng,V,crescere
+716,长大,長大,zhǎngdà,,adolescere
+717,找出,找出,zhǎochū,,invenire
+718,照顾,照顧,zhàogù,V,curare
+719,照片,照片,zhàopiàn,N,imago photographica
+720,照相,照相,zhàoxiàng,,imaginem photographicam capere
+721,这么,這麼,zhème,Pron,sic
+722,这时候|这时,這時候|這時,zhè shíhou|zhè shí,,hoc tempore
+723,这样,這樣,zhèyàng,Pron,hoc modo
+724,真正,真正,zhēnzhèng,Adj,verus
+725,正常,正常,zhèngcháng,Adj,solitus
+726,正好,正好,zhènghǎo,Adj/Adv,apte; forte
+727,正确,正確,zhèngquè,Adj,rectus
+728,正是,正是,zhèngshì,V,prorsus esse
+729,直接,直接,zhíjiē,Adj,directus
+730,只,只,zhǐ,Adv,solum
+731,只能,只能,zhǐ néng,,tantum posse
+732,只要,只要,zhǐyào,Conj,dummodo
+733,纸,紙,zhǐ,N,charta
+734,中餐,中餐,zhōngcān,N,cibus Sinicus
+735,中级,中級,zhōngjí,Adj,medius
+736,中年,中年,zhōngnián,N,media aetas
+737,中小学,中小學,zhōng-xiǎoxué,,scholae primae et mediae
+738,中心,中心,zhōngxīn,N,centrum
+739,中医,中醫,zhōngyī,N,medicina Sinica
+740,重点,重點,zhòngdiǎn,N/Adv,caput; praecipue
+741,重视,重視,zhòngshì,V,serio habere
+742,周,周,zhōu,M,hebdomas
+743,周末,週末,zhōumò,N,finis hebdomadis
+744,周年,週年,zhōunián,N,dies anniversarius
+745,主人,主人,zhǔrén,N,hospes; dominus
+746,主要,主要,zhǔyào,Adj,praecipuus
+747,住房,住房,zhùfáng,N,habitatio
+748,住院,住院,zhùyuàn,,in valetudinario manere
+749,装,裝,zhuāng,V,componere; collocare
+750,准确,準確,zhǔnquè,Adj,accuratus
+751,自己,自己,zìjǐ,Pron,ipse
+752,自行车,自行車,zìxíngchē,N,birota
+753,自由,自由,zìyóu,N/Adj,libertas; liber
+754,字典,字典,zìdiǎn,N,lexicon litterarum
+755,走过,走過,zǒuguò,,praeterire
+756,走进,走進,zǒujìn,,introire
+757,走开,走開,zǒukāi,,abire
+758,租,租,zū,V,conducere
+759,组,組,zǔ,V/N,coetus; coetum facere
+760,组成,組成,zǔchéng,V,componere
+761,组长,組長,zǔzhǎng,N,dux coetus
+762,嘴,嘴,zuǐ,N,os
+763,最近,最近,zuìjìn,N,nuper; proximus
+764,作家,作家,zuòjiā,N,scriptor
+765,作文,作文,zuòwén,N,scriptum
+766,作业,作業,zuòyè,N,pensum
+767,作用,作用,zuòyòng,N,partes; effectus
+768,座,座,zuò,M,mensura aedificii magni
+769,座位,座位,zuòwèi,N,sedes
+770,做到,做到,zuòdào,,consequi ut
+771,做法,做法,zuòfǎ,N,ratio
+772,做饭,做飯,zuòfàn,,cibum coquere

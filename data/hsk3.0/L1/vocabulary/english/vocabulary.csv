@@ -1,0 +1,501 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,爱,愛,ài,V,love
+2,爱好,愛好,àihào,V/N,hobby; enjoy
+3,八,八,bā,Num,eight
+4,爸爸|爸,爸爸|爸,bàba|bà,N,dad; father
+5,吧,吧,ba,Aux,suggestion particle
+6,白,白,bái,Adj,white
+7,白天,白天,báitiān,N,daytime
+8,百,百,bǎi,Num,hundred
+9,班,班,bān,N/M,class
+10,半,半,bàn,Num,half
+11,半年,半年,bàn nián,,half a year
+12,半天,半天,bàntiān,,half a day; a long time
+13,帮,幫,bāng,V,help
+14,帮忙,幫忙,bāngmáng,,help out
+15,包,包,bāo,N/M/V,bag; wrap
+16,包子,包子,bāozi,N,steamed bun
+17,杯,杯,bēi,M,cupful
+18,杯子,杯子,bēizi,N,cup
+19,北,北,běi,N,north
+20,北边,北邊,běibian,N,north side
+21,北京,北京,Běijīng,N,Beijing
+22,本,本,běn,M,measure for books
+23,本子,本子,běnzi,N,notebook
+24,比,比,bǐ,Prep/V,than; compare
+25,别,別,bié,Adv,don't
+26,别的,別的,biéde,Pron,other
+27,别人,別人,biérén,Pron,others
+28,病,病,bìng,N/V,illness; be sick
+29,病人,病人,bìngrén,N,patient
+30,不大,不大,bù dà,,not very; not big
+31,不对,不對,bùduì,Adj,incorrect
+32,不客气,不客氣,bù kèqì,,you're welcome
+33,不用,不用,bùyòng,Adv,no need
+34,不,不,bù,Adv,not
+35,菜,菜,cài,N,dish; vegetable
+36,茶,茶,chá,N,tea
+37,差,差,chà,V/Adj,poor; lacking
+38,常,常,cháng,Adv,often
+39,常常,常常,chángcháng,Adv,often
+40,唱,唱,chàng,V,sing
+41,唱歌,唱歌,chànggē,,sing a song
+42,车,車,chē,N,vehicle
+43,车票,車票,chēpiào,N,travel ticket
+44,车上,車上,chē shang,,in the vehicle
+45,车站,車站,chēzhàn,N,station
+46,吃,吃,chī,V,eat
+47,吃饭,吃飯,chīfàn,,have a meal
+48,出,出,chū,V,exit
+49,出来,出來,chūlái,,come out
+50,出去,出去,chūqù,,go out
+51,穿,穿,chuān,V,wear; put on
+52,床,床,chuáng,N,bed
+53,次,次,cì,M,time; occasion
+54,从,從,cóng,Prep,from
+55,错,錯,cuò,Adj/N,wrong; mistake
+56,打,打,dǎ,V,hit; play
+57,打车,打車,dǎchē,,take a taxi
+58,打电话,打電話,dǎ diànhuà,,make a call
+59,打开,打開,dǎkāi,,open
+60,打球,打球,dǎ qiú,,play ball
+61,大,大,dà,Adj,big
+62,大学,大學,dàxué,N,university
+63,大学生,大學生,dàxuéshēng,N,university student
+64,到,到,dào,V,arrive
+65,得到,得到,dédào,,obtain
+66,地,地,de,Aux,adverb particle
+67,的,的,de,Aux,modifier particle
+68,等,等,děng,V,wait
+69,地,地,dì,N,ground
+70,地点,地點,dìdiǎn,N,location
+71,地方,地方,dìfang,N,place
+72,地上,地上,dìshang,,on the ground
+73,地图,地圖,dìtú,N,map
+74,弟弟|弟,弟弟|弟,dìdi|dì,N,younger brother
+75,第（第二）,第（第二）,dì (dì-èr),Prefix,ordinal prefix
+76,点,點,diǎn,M/V/N,o'clock; bit
+77,电,電,diàn,N,electricity
+78,电话,電話,diànhuà,N,phone; call
+79,电脑,電腦,diànnǎo,N,computer
+80,电视,電視,diànshì,N,television
+81,电视机,電視機,diànshìjī,N,television set
+82,电影,電影,diànyǐng,N,movie
+83,电影院,電影院,diànyǐngyuàn,N,cinema
+84,东,東,dōng,N,east
+85,东边,東邊,dōngbian,N,east side
+86,东西,東西,dōngxi,N,thing
+87,动,動,dòng,V,move
+88,动作,動作,dòngzuò,N,action; movement
+89,都,都,dōu,Adv,all; both
+90,读,讀,dú,V,read
+91,读书,讀書,dúshū,,read; study
+92,对,對,duì,Adj,correct
+93,对不起,對不起,duìbuqǐ,V,sorry
+94,多,多,duō,Adj/Pron,many; much
+95,多少,多少,duōshao,Pron,how many; how much
+96,饿,餓,è,Adj/V,hungry
+97,儿子,兒子,érzi,N,son
+98,二,二,èr,Num,two
+99,饭,飯,fàn,N,meal
+100,饭店,飯店,fàndiàn,N,restaurant
+101,房间,房間,fángjiān,N,room
+102,房子,房子,fángzi,N,house
+103,放,放,fàng,V,put
+104,放假,放假,fàngjià,,have a holiday
+105,放学,放學,fàngxué,,school is out
+106,飞,飛,fēi,V,fly
+107,飞机,飛機,fēijī,N,airplane
+108,非常,非常,fēicháng,Adv,extremely
+109,分,分,fēn,N/M,minute; point; cent
+110,风,風,fēng,N,wind
+111,干,幹,gān,Adj,dry
+112,干净,乾淨,gānjìng,Adj,clean
+113,干,幹,gàn,V,do
+114,干什么,幹什麼,gàn shénme,,do what
+115,高,高,gāo,Adj,tall; high
+116,高兴,高興,gāoxìng,Adj,happy
+117,告诉,告訴,gàosu,V,tell
+118,哥哥|哥,哥哥|哥,gēge|gē,N,older brother
+119,歌,歌,gē,N,song
+120,个,個,gè,M,general measure word
+121,给,給,gěi,V/Prep,give; for
+122,跟,跟,gēn,Prep/Conj/V,with; and; follow
+123,工人,工人,gōngrén,N,worker
+124,工作,工作,gōngzuò,V/N,work; job
+125,关,關,guān,V,close; turn off
+126,关上,關上,guānshang,,shut
+127,贵,貴,guì,Adj,expensive
+128,国,國,guó,N,country
+129,国家,國家,guójiā,N,nation
+130,国外,國外,guó wài,,abroad
+131,过,過,guò,V,pass; cross
+132,还,還,hái,Adv,still; also
+133,还是,還是,háishi,Adv/Conj,or; still
+134,还有,還有,hái yǒu,,and also
+135,孩子,孩子,háizi,N,child
+136,汉语,漢語,Hànyǔ,N,Chinese language
+137,汉字,漢字,Hànzì,N,Chinese character
+138,好,好,hǎo,Adj,good
+139,好吃,好吃,hǎochī,Adj,tasty
+140,好看,好看,hǎokàn,Adj,nice to see
+141,好听,好聽,hǎotīng,Adj,nice to hear
+142,好玩儿,好玩兒,hǎowánr,Adj,fun
+143,号,號,hào,N/M,number; date
+144,喝,喝,hē,V,drink
+145,和,和,hé,Prep/Conj,and; with
+146,很,很,hěn,Adv,very
+147,后,後,hòu,N,back; after
+148,后边,後邊,hòubian,N,behind
+149,后天,後天,hòutiān,N,day after tomorrow
+150,花,花,huā,N,flower
+151,话,話,huà,N,words
+152,坏,壞,huài,Adj,bad; broken
+153,还,還,huán,V,give back
+154,回,回,huí,V,return
+155,回答,回答,huídá,V/N,answer
+156,回到,回到,huídào,V,return to
+157,回家,回家,huí jiā,,go home
+158,回来,回來,huílái,,come back
+159,回去,回去,huíqù,,go back
+160,会,會,huì,V,can; will
+161,火车,火車,huǒchē,N,train
+162,机场,機場,jīchǎng,N,airport
+163,机票,機票,jīpiào,N,plane ticket
+164,鸡蛋,雞蛋,jīdàn,N,egg
+165,几,幾,jǐ,Num/Pron,how many; a few
+166,记,記,jì,V,note; remember
+167,记得,記得,jìde,V,remember
+168,记住,記住,jìzhù,,memorize
+169,家,家,jiā,N/M,home; family
+170,家里,家裡,jiā li,,at home
+171,家人,家人,jiārén,N,family member
+172,间,間,jiān,M,measure for rooms
+173,见,見,jiàn,V,meet; see
+174,见面,見面,jiànmiàn,,meet in person
+175,教,教,jiāo,V,teach
+176,叫,叫,jiào,V,call; be named
+177,教学楼,教學樓,jiàoxuélóu,N,teaching building
+178,姐姐|姐,姐姐|姐,jiějie|jiě,N,older sister
+179,介绍,介紹,jièshào,V,introduce
+180,今年,今年,jīnnián,N,this year
+181,今天,今天,jīntiān,N,today
+182,进,進,jìn,V,enter
+183,进来,進來,jìnlái,,come in
+184,进去,進去,jìnqù,,go in
+185,九,九,jiǔ,Num,nine
+186,就,就,jiù,Adv,then; just
+187,觉得,覺得,juéde,V,feel; think
+188,开,開,kāi,V,open; turn on
+189,开车,開車,kāichē,,drive
+190,开会,開會,kāihuì,,have a meeting
+191,开玩笑,開玩笑,kāi wánxiào,,joke
+192,看,看,kàn,V,look; watch
+193,看病,看病,kànbìng,,see a doctor
+194,看到,看到,kàndào,,notice
+195,看见,看見,kànjiàn,,see
+196,考,考,kǎo,V,test
+197,考试,考試,kǎoshì,,exam
+198,渴,渴,kě,Adj,thirsty
+199,课,課,kè,N,lesson; class
+200,课本,課本,kèběn,N,textbook
+201,课文,課文,kèwén,N,lesson text
+202,口,口,kǒu,M/N,mouth
+203,块,塊,kuài,N/M,piece; yuan
+204,快,快,kuài,Adj/Adv,fast; soon
+205,来,來,lái,V,come
+206,来到,來到,láidào,V,arrive at
+207,老,老,lǎo,Adj,old
+208,老人,老人,lǎorén,N,old person
+209,老师,老師,lǎoshī,N,teacher
+210,了,了,le,Aux,done or changed
+211,累,累,lèi,Adj,tired
+212,冷,冷,lěng,Adj,cold
+213,里,裡,lǐ,N,inside
+214,里边,裡邊,lǐbian,N,inside
+215,两,兩,liǎng,Num,two
+216,零|〇,零|〇,líng|líng,Num,zero
+217,六,六,liù,Num,six
+218,楼,樓,lóu,N,building; floor
+219,楼上,樓上,lóu shàng,,upstairs
+220,楼下,樓下,lóu xià,,downstairs
+221,路,路,lù,N/M,road
+222,路口,路口,lùkǒu,N,intersection
+223,路上,路上,lùshang,N,on the way
+224,妈妈|妈,媽媽|媽,māma|mā,N,mom; mother
+225,马路,馬路,mǎlù,N,street
+226,马上,馬上,mǎshàng,Adv,right away
+227,吗,嗎,ma,Aux,yes-no particle
+228,买,買,mǎi,V,buy
+229,慢,慢,màn,Adj,slow
+230,忙,忙,máng,Adj,busy
+231,毛,毛,máo,M,tenth of a yuan
+232,没,沒,méi,Adv/V,not; haven't
+233,没关系,沒關係,méi guānxi,,doesn't matter
+234,没什么,沒什麼,méi shénme,,it's nothing
+235,没事儿,沒事兒,méishìr,,no problem
+236,没有,沒有,méiyǒu,V/Adv,not have
+237,妹妹|妹,妹妹|妹,mèimei|mèi,N,younger sister
+238,门,門,mén,N/M,door
+239,门口,門口,ménkǒu,N,doorway
+240,门票,門票,ménpiào,N,admission ticket
+241,们（朋友们）,們（朋友們）,men (péngyoumen),Suffix,plural suffix
+242,米饭,米飯,mǐfàn,N,cooked rice
+243,面包,麵包,miànbāo,N,bread
+244,面条儿,麵條兒,miàntiáor,N,noodles
+245,名字,名字,míngzi,N,name
+246,明白,明白,míngbai,Adj/V,clear; understand
+247,明年,明年,míngnián,N,next year
+248,明天,明天,míngtiān,N,tomorrow
+249,拿,拿,ná,V,take; hold
+250,哪,哪,nǎ,Pron,which
+251,哪里,哪裡,nǎlǐ,Pron,where
+252,哪儿,哪兒,nǎr,Pron,where
+253,哪些,哪些,nǎxiē,Pron,which ones
+254,那,那,nà,Pron,that
+255,那边,那邊,nàbiān,Pron,that side
+256,那里,那裡,nàlǐ,Pron,there
+257,那儿,那兒,nàr,Pron,there
+258,那些,那些,nàxiē,Pron,those
+259,奶,奶,nǎi,N,milk
+260,奶奶,奶奶,nǎinai,N,paternal grandma
+261,男,男,nán,Adj,male
+262,男孩儿,男孩兒,nánháir,N,boy
+263,男朋友,男朋友,nánpéngyou,N,boyfriend
+264,男人,男人,nánrén,N,man
+265,男生,男生,nánshēng,N,male student
+266,南,南,nán,N,south
+267,南边,南邊,nánbian,N,south side
+268,难,難,nán,Adj,difficult
+269,呢,呢,ne,Aux,follow-up particle
+270,能,能,néng,V,can; be able
+271,你,你,nǐ,Pron,you
+272,你们,你們,nǐmen,Pron,you (plural)
+273,年,年,nián,M,year
+274,您,您,nín,Pron,you (polite)
+275,牛奶,牛奶,niúnǎi,N,cow's milk
+276,女,女,nǚ,Adj,female
+277,女儿,女兒,nǚ'ér,N,daughter
+278,女孩儿,女孩兒,nǚháir,N,girl
+279,女朋友,女朋友,nǚpéngyou,N,girlfriend
+280,女人,女人,nǚrén,N,woman
+281,女生,女生,nǚshēng,N,female student
+282,旁边,旁邊,pángbiān,N,beside
+283,跑,跑,pǎo,V,run
+284,朋友,朋友,péngyou,N,friend
+285,票,票,piào,N,ticket
+286,七,七,qī,Num,seven
+287,起,起,qǐ,V,rise
+288,起床,起床,qǐchuáng,,get up
+289,起来,起來,qǐlái,,rise; start
+290,汽车,汽車,qìchē,N,car
+291,前,前,qián,N,front; before
+292,前边,前邊,qiánbian,N,in front
+293,前天,前天,qiántiān,N,day before yesterday
+294,钱,錢,qián,N,money
+295,钱包,錢包,qiánbāo,N,wallet
+296,请,請,qǐng,V,please; invite
+297,请假,請假,qǐngjià,,ask for leave
+298,请进,請進,qǐng jìn,,please come in
+299,请问,請問,qǐngwèn,V,may I ask
+300,请坐,請坐,qǐng zuò,,please sit
+301,球,球,qiú,N,ball
+302,去,去,qù,V,go
+303,去年,去年,qùnián,N,last year
+304,热,熱,rè,Adj/V,hot
+305,人,人,rén,N,person
+306,认识,認識,rènshi,V/N,know; recognize
+307,认真,認真,rènzhēn,Adj,serious; careful
+308,日,日,rì,N,day; sun
+309,日期,日期,rìqī,N,date
+310,肉,肉,ròu,N,meat
+311,三,三,sān,Num,three
+312,山,山,shān,N,mountain
+313,商场,商場,shāngchǎng,N,shopping mall
+314,商店,商店,shāngdiàn,N,shop
+315,上,上,shàng,N/V,up; on
+316,上班,上班,shàngbān,,go to work
+317,上边,上邊,shàngbian,N,above
+318,上车,上車,shàng chē,,get on
+319,上次,上次,shàng cì,,last time
+320,上课,上課,shàngkè,,have class
+321,上网,上網,shàngwǎng,,go online
+322,上午,上午,shàngwǔ,N,before noon
+323,上学,上學,shàngxué,,go to school
+324,少,少,shǎo,Adj/V,few; little
+325,谁,誰,shéi/shuí,Pron,who
+326,身上,身上,shēnshang,N,on the body
+327,身体,身體,shēntǐ,N,body; health
+328,什么,什麼,shénme,Pron,what
+329,生病,生病,shēngbìng,,get sick
+330,生气,生氣,shēngqì,,get angry
+331,生日,生日,shēngrì,N,birthday
+332,十,十,shí,Num,ten
+333,时候,時候,shíhou,N,when; moment
+334,时间,時間,shíjiān,N,time
+335,事,事,shì,N,matter
+336,试,試,shì,V,try
+337,是,是,shì,V,be
+338,是不是,是不是,shì bu shì,,yes or no
+339,手,手,shǒu,N,hand
+340,手机,手機,shǒujī,N,mobile phone
+341,书,書,shū,N,book
+342,书包,書包,shūbāo,N,schoolbag
+343,书店,書店,shūdiàn,N,bookshop
+344,树,樹,shù,N,tree
+345,水,水,shuǐ,N,water
+346,水果,水果,shuǐguǒ,N,fruit
+347,睡,睡,shuì,V,sleep
+348,睡觉,睡覺,shuìjiào,,go to sleep
+349,说,說,shuō,V,say; speak
+350,说话,說話,shuōhuà,,talk
+351,四,四,sì,Num,four
+352,送,送,sòng,V,give; escort
+353,岁,歲,suì,M,years old
+354,他,他,tā,Pron,he; him
+355,他们,他們,tāmen,Pron,they; them
+356,她,她,tā,Pron,she; her
+357,她们,她們,tāmen,Pron,they (female)
+358,太,太,tài,Adv,too; so
+359,天,天,tiān,N/M,day; sky
+360,天气,天氣,tiānqì,N,weather
+361,听,聽,tīng,V,listen
+362,听到,聽到,tīngdào,,hear
+363,听见,聽見,tīngjiàn,,hear
+364,听写,聽寫,tīngxiě,V,dictation
+365,同学,同學,tóngxué,N,classmate
+366,图书馆,圖書館,túshūguǎn,N,library
+367,外,外,wài,N,outside
+368,外边,外邊,wàibian,N,outside
+369,外国,外國,wàiguó,N,foreign country
+370,外语,外語,wàiyǔ,N,foreign language
+371,玩儿,玩兒,wánr,V,play
+372,晚,晚,wǎn,Adj,late
+373,晚饭,晚飯,wǎnfàn,N,dinner
+374,晚上,晚上,wǎnshang,N,evening
+375,网上,網上,wǎng shang,,online
+376,网友,網友,wǎngyǒu,N,online friend
+377,忘,忘,wàng,V,forget
+378,忘记,忘記,wàngjì,V,forget
+379,问,問,wèn,V,ask
+380,我,我,wǒ,Pron,I; me
+381,我们,我們,wǒmen,Pron,we; us
+382,五,五,wǔ,Num,five
+383,午饭,午飯,wǔfàn,N,lunch
+384,西,西,xī,N,west
+385,西边,西邊,xībian,N,west side
+386,洗,洗,xǐ,V,wash
+387,洗手间,洗手間,xǐshǒujiān,N,restroom
+388,喜欢,喜歡,xǐhuan,V,like
+389,下,下,xià,N/V,down; under
+390,下班,下班,xiàbān,,finish work
+391,下边,下邊,xiàbian,N,below
+392,下车,下車,xià chē,,get off
+393,下次,下次,xià cì,,next time
+394,下课,下課,xiàkè,,class is over
+395,下午,下午,xiàwǔ,N,afternoon
+396,下雨,下雨,xià yǔ,,be raining
+397,先,先,xiān,Adv,first
+398,先生,先生,xiānsheng,N,Mr.
+399,现在,現在,xiànzài,N,now
+400,想,想,xiǎng,V,want; think; miss
+401,小,小,xiǎo,Adj,small
+402,小孩儿,小孩兒,xiǎoháir,N,little child
+403,小姐,小姐,xiǎojiě,N,Miss
+404,小朋友,小朋友,xiǎopéngyǒu,N,little friend
+405,小时,小時,xiǎoshí,N,hour
+406,小学,小學,xiǎoxué,N,primary school
+407,小学生,小學生,xiǎoxuéshēng,N,primary school student
+408,笑,笑,xiào,V,laugh; smile
+409,写,寫,xiě,V,write
+410,谢谢,謝謝,xièxie,V,thanks
+411,新,新,xīn,Adj,new
+412,新年,新年,xīnnián,N,New Year
+413,星期,星期,xīngqī,N,week
+414,星期日,星期日,xīngqīrì,N,Sunday
+415,星期天,星期天,xīngqītiān,N,Sunday
+416,行,行,xíng,V/Adj,all right
+417,休息,休息,xiūxi,V,rest
+418,学,學,xué,V,learn
+419,学生,學生,xuéshēng,N,student
+420,学习,學習,xuéxí,V,study
+421,学校,學校,xuéxiào,N,school
+422,学院,學院,xuéyuàn,N,college
+423,要,要,yào,V,want; going to
+424,爷爷,爺爺,yéye,N,paternal grandpa
+425,也,也,yě,Adv,also
+426,页,頁,yè,M,page
+427,一,一,yī,Num,one
+428,衣服,衣服,yīfu,N,clothes
+429,医生,醫生,yīshēng,N,doctor
+430,医院,醫院,yīyuàn,N,hospital
+431,一半,一半,yībàn,Num,one half
+432,一会儿,一會兒,yīhuìr,,a little while
+433,一块儿,一塊兒,yīkuàir,N/Adv,together
+434,一下儿,一下兒,yīxiàr,,briefly
+435,一样,一樣,yīyàng,Adj,same
+436,一边,一邊,yībiān,N/Adv,one side; while
+437,一点儿,一點兒,yīdiǎnr,,a little
+438,一起,一起,yīqǐ,Adv/N,together
+439,一些,一些,yīxiē,,some
+440,用,用,yòng,V,use
+441,有,有,yǒu,V,have; there is
+442,有的,有的,yǒude,Pron,some of them
+443,有名,有名,yǒumíng,,famous
+444,有时候|有时,有時候|有時,yǒushíhou|yǒushí,Adv,sometimes
+445,有（一）些,有（一）些,yǒu(yī)xiē,Pron,there are some
+446,有用,有用,yǒuyòng,V,useful
+447,右,右,yòu,N,right-hand side
+448,右边,右邊,yòubian,N,right side
+449,雨,雨,yǔ,N,rain
+450,元,元,yuán,M,yuan
+451,远,遠,yuǎn,Adj,far
+452,月,月,yuè,N,month; moon
+453,再,再,zài,Adv,again
+454,再见,再見,zàijiàn,V,goodbye
+455,在,在,zài,V/Prep/Adv,be at
+456,在家,在家,zàijiā,V,be at home
+457,早,早,zǎo,Adj,early
+458,早饭,早飯,zǎofàn,N,breakfast
+459,早上,早上,zǎoshang,N,early morning
+460,怎么,怎麼,zěnme,Pron,how
+461,站,站,zhàn,N,station; stop
+462,找,找,zhǎo,V,look for
+463,找到,找到,zhǎodào,,find
+464,这,這,zhè,Pron,this
+465,这边,這邊,zhèbiān,Pron,this side
+466,这里,這裡,zhèlǐ,Pron,here
+467,这儿,這兒,zhèr,Pron,here
+468,这些,這些,zhèxiē,Pron,these
+469,着,著,zhe,Aux,ongoing particle
+470,真,真,zhēn,Adv/Adj,really; true
+471,真的,真的,zhēn de,,really
+472,正,正,zhèng,Adv,just doing
+473,正在,正在,zhèngzài,Adv,in the middle of
+474,知道,知道,zhīdào,V,know
+475,知识,知識,zhīshi,N,knowledge
+476,中,中,zhōng,N,middle
+477,中国,中國,Zhōngguó,N,China
+478,中间,中間,zhōngjiān,N,middle; between
+479,中文,中文,Zhōngwén,N,Chinese
+480,中午,中午,zhōngwǔ,N,noon
+481,中学,中學,zhōngxué,N,secondary school
+482,中学生,中學生,zhōngxuéshēng,N,secondary school student
+483,重,重,zhòng,Adj,heavy
+484,重要,重要,zhòngyào,Adj,important
+485,住,住,zhù,V,live; stay
+486,准备,準備,zhǔnbèi,V,prepare
+487,桌子,桌子,zhuōzi,N,table
+488,字,字,zì,N,character
+489,子（桌子）,子（桌子）,zi (zhuōzi),Suffix,noun suffix
+490,走,走,zǒu,V,walk; leave
+491,走路,走路,zǒulù,,walk
+492,最,最,zuì,Adv,most
+493,最好,最好,zuìhǎo,Adv,had better
+494,最后,最後,zuìhòu,N,last; final
+495,昨天,昨天,zuótiān,N,yesterday
+496,左,左,zuǒ,N,left
+497,左边,左邊,zuǒbian,N,left side
+498,坐,坐,zuò,V,sit; ride
+499,坐下,坐下,zuò xia,,sit down
+500,做,做,zuò,V,do; make

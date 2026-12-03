@@ -1,0 +1,501 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,爱,愛,ài,V,yêu
+2,爱好,愛好,àihào,V/N,sở thích; thích
+3,八,八,bā,Num,tám
+4,爸爸|爸,爸爸|爸,bàba|bà,N,bố; cha
+5,吧,吧,ba,Aux,trợ từ gợi ý
+6,白,白,bái,Adj,trắng
+7,白天,白天,báitiān,N,ban ngày
+8,百,百,bǎi,Num,trăm
+9,班,班,bān,N/M,lớp
+10,半,半,bàn,Num,nửa
+11,半年,半年,bàn nián,,nửa năm
+12,半天,半天,bàntiān,,nửa ngày; một lúc lâu
+13,帮,幫,bāng,V,giúp
+14,帮忙,幫忙,bāngmáng,,giúp đỡ
+15,包,包,bāo,N/M/V,túi; gói
+16,包子,包子,bāozi,N,bánh bao
+17,杯,杯,bēi,M,một chén đầy
+18,杯子,杯子,bēizi,N,cốc
+19,北,北,běi,N,bắc
+20,北边,北邊,běibian,N,phía bắc
+21,北京,北京,Běijīng,N,Bắc Kinh
+22,本,本,běn,M,lượng từ chỉ sách
+23,本子,本子,běnzi,N,vở
+24,比,比,bǐ,Prep/V,hơn; so sánh
+25,别,別,bié,Adv,đừng
+26,别的,別的,biéde,Pron,khác
+27,别人,別人,biérén,Pron,người khác
+28,病,病,bìng,N/V,bệnh; bị bệnh
+29,病人,病人,bìngrén,N,bệnh nhân
+30,不大,不大,bù dà,,không lắm; không lớn
+31,不对,不對,bùduì,Adj,không đúng
+32,不客气,不客氣,bù kèqì,,không có gì
+33,不用,不用,bùyòng,Adv,không cần
+34,不,不,bù,Adv,không
+35,菜,菜,cài,N,món ăn; rau
+36,茶,茶,chá,N,trà
+37,差,差,chà,V/Adj,kém; thiếu
+38,常,常,cháng,Adv,thường
+39,常常,常常,chángcháng,Adv,thường
+40,唱,唱,chàng,V,hát
+41,唱歌,唱歌,chànggē,,hát một bài
+42,车,車,chē,N,xe
+43,车票,車票,chēpiào,N,vé đi lại
+44,车上,車上,chē shang,,trên xe
+45,车站,車站,chēzhàn,N,nhà ga
+46,吃,吃,chī,V,ăn
+47,吃饭,吃飯,chīfàn,,ăn cơm
+48,出,出,chū,V,ra
+49,出来,出來,chūlái,,đi ra
+50,出去,出去,chūqù,,đi ra ngoài
+51,穿,穿,chuān,V,mặc; mang vào
+52,床,床,chuáng,N,giường
+53,次,次,cì,M,lần
+54,从,從,cóng,Prep,từ
+55,错,錯,cuò,Adj/N,sai; lỗi
+56,打,打,dǎ,V,đánh; chơi
+57,打车,打車,dǎchē,,bắt taxi
+58,打电话,打電話,dǎ diànhuà,,gọi điện
+59,打开,打開,dǎkāi,,mở ra
+60,打球,打球,dǎ qiú,,chơi bóng
+61,大,大,dà,Adj,lớn
+62,大学,大學,dàxué,N,đại học
+63,大学生,大學生,dàxuéshēng,N,sinh viên
+64,到,到,dào,V,tới
+65,得到,得到,dédào,,có được
+66,地,地,de,Aux,trợ từ trạng ngữ
+67,的,的,de,Aux,trợ từ định ngữ
+68,等,等,děng,V,đợi
+69,地,地,dì,N,mặt đất
+70,地点,地點,dìdiǎn,N,địa điểm
+71,地方,地方,dìfang,N,nơi
+72,地上,地上,dìshang,,trên mặt đất
+73,地图,地圖,dìtú,N,bản đồ
+74,弟弟|弟,弟弟|弟,dìdi|dì,N,em trai
+75,第（第二）,第（第二）,dì (dì-èr),Prefix,tiền tố số thứ tự
+76,点,點,diǎn,M/V/N,giờ; chút
+77,电,電,diàn,N,điện
+78,电话,電話,diànhuà,N,điện thoại; cuộc gọi
+79,电脑,電腦,diànnǎo,N,máy tính
+80,电视,電視,diànshì,N,truyền hình
+81,电视机,電視機,diànshìjī,N,tivi
+82,电影,電影,diànyǐng,N,phim
+83,电影院,電影院,diànyǐngyuàn,N,rạp chiếu phim
+84,东,東,dōng,N,đông
+85,东边,東邊,dōngbian,N,phía đông
+86,东西,東西,dōngxi,N,đồ vật
+87,动,動,dòng,V,động
+88,动作,動作,dòngzuò,N,động tác; cử động
+89,都,都,dōu,Adv,đều; cả hai
+90,读,讀,dú,V,đọc
+91,读书,讀書,dúshū,,đọc; học
+92,对,對,duì,Adj,đúng
+93,对不起,對不起,duìbuqǐ,V,xin lỗi
+94,多,多,duō,Adj/Pron,nhiều
+95,多少,多少,duōshao,Pron,bao nhiêu
+96,饿,餓,è,Adj/V,đói
+97,儿子,兒子,érzi,N,con trai
+98,二,二,èr,Num,hai
+99,饭,飯,fàn,N,bữa ăn
+100,饭店,飯店,fàndiàn,N,nhà hàng
+101,房间,房間,fángjiān,N,phòng
+102,房子,房子,fángzi,N,nhà
+103,放,放,fàng,V,để
+104,放假,放假,fàngjià,,được nghỉ
+105,放学,放學,fàngxué,,tan học
+106,飞,飛,fēi,V,bay
+107,飞机,飛機,fēijī,N,máy bay
+108,非常,非常,fēicháng,Adv,vô cùng
+109,分,分,fēn,N/M,phút; điểm; xu
+110,风,風,fēng,N,gió
+111,干,幹,gān,Adj,khô
+112,干净,乾淨,gānjìng,Adj,sạch
+113,干,幹,gàn,V,làm
+114,干什么,幹什麼,gàn shénme,,làm gì
+115,高,高,gāo,Adj,cao
+116,高兴,高興,gāoxìng,Adj,vui
+117,告诉,告訴,gàosu,V,nói cho biết
+118,哥哥|哥,哥哥|哥,gēge|gē,N,anh trai
+119,歌,歌,gē,N,bài hát
+120,个,個,gè,M,lượng từ chung
+121,给,給,gěi,V/Prep,cho; dành cho
+122,跟,跟,gēn,Prep/Conj/V,với; và; theo
+123,工人,工人,gōngrén,N,công nhân
+124,工作,工作,gōngzuò,V/N,làm việc; công việc
+125,关,關,guān,V,đóng; tắt
+126,关上,關上,guānshang,,đóng lại
+127,贵,貴,guì,Adj,đắt
+128,国,國,guó,N,nước
+129,国家,國家,guójiā,N,quốc gia
+130,国外,國外,guó wài,,nước ngoài
+131,过,過,guò,V,qua; vượt
+132,还,還,hái,Adv,vẫn; cũng
+133,还是,還是,háishi,Adv/Conj,hay; vẫn
+134,还有,還有,hái yǒu,,và còn
+135,孩子,孩子,háizi,N,trẻ con
+136,汉语,漢語,Hànyǔ,N,tiếng Hán
+137,汉字,漢字,Hànzì,N,chữ Hán
+138,好,好,hǎo,Adj,tốt
+139,好吃,好吃,hǎochī,Adj,ngon
+140,好看,好看,hǎokàn,Adj,đẹp mắt
+141,好听,好聽,hǎotīng,Adj,dễ nghe
+142,好玩儿,好玩兒,hǎowánr,Adj,vui chơi
+143,号,號,hào,N/M,số; ngày
+144,喝,喝,hē,V,uống
+145,和,和,hé,Prep/Conj,và; với
+146,很,很,hěn,Adv,rất
+147,后,後,hòu,N,sau
+148,后边,後邊,hòubian,N,phía sau
+149,后天,後天,hòutiān,N,ngày kia
+150,花,花,huā,N,hoa
+151,话,話,huà,N,lời nói
+152,坏,壞,huài,Adj,xấu; hỏng
+153,还,還,huán,V,trả lại
+154,回,回,huí,V,trở về
+155,回答,回答,huídá,V/N,trả lời
+156,回到,回到,huídào,V,trở lại
+157,回家,回家,huí jiā,,về nhà
+158,回来,回來,huílái,,trở lại
+159,回去,回去,huíqù,,quay về
+160,会,會,huì,V,có thể; sẽ
+161,火车,火車,huǒchē,N,tàu hỏa
+162,机场,機場,jīchǎng,N,sân bay
+163,机票,機票,jīpiào,N,vé máy bay
+164,鸡蛋,雞蛋,jīdàn,N,trứng
+165,几,幾,jǐ,Num/Pron,mấy; vài
+166,记,記,jì,V,ghi; nhớ
+167,记得,記得,jìde,V,nhớ
+168,记住,記住,jìzhù,,học thuộc
+169,家,家,jiā,N/M,nhà; gia đình
+170,家里,家裡,jiā li,,ở nhà
+171,家人,家人,jiārén,N,người trong nhà
+172,间,間,jiān,M,lượng từ chỉ phòng
+173,见,見,jiàn,V,gặp; thấy
+174,见面,見面,jiànmiàn,,gặp mặt
+175,教,教,jiāo,V,dạy
+176,叫,叫,jiào,V,gọi; tên là
+177,教学楼,教學樓,jiàoxuélóu,N,nhà học
+178,姐姐|姐,姐姐|姐,jiějie|jiě,N,chị gái
+179,介绍,介紹,jièshào,V,giới thiệu
+180,今年,今年,jīnnián,N,năm nay
+181,今天,今天,jīntiān,N,hôm nay
+182,进,進,jìn,V,vào
+183,进来,進來,jìnlái,,đi vào
+184,进去,進去,jìnqù,,vào trong
+185,九,九,jiǔ,Num,chín
+186,就,就,jiù,Adv,thì; vừa mới
+187,觉得,覺得,juéde,V,cảm thấy; nghĩ
+188,开,開,kāi,V,mở; bật
+189,开车,開車,kāichē,,lái xe
+190,开会,開會,kāihuì,,họp
+191,开玩笑,開玩笑,kāi wánxiào,,nói đùa
+192,看,看,kàn,V,nhìn; xem
+193,看病,看病,kànbìng,,khám bệnh
+194,看到,看到,kàndào,,nhận thấy
+195,看见,看見,kànjiàn,,nhìn thấy
+196,考,考,kǎo,V,kiểm tra
+197,考试,考試,kǎoshì,,kỳ thi
+198,渴,渴,kě,Adj,khát
+199,课,課,kè,N,bài học; tiết học
+200,课本,課本,kèběn,N,sách giáo khoa
+201,课文,課文,kèwén,N,bài khóa
+202,口,口,kǒu,M/N,miệng
+203,块,塊,kuài,N/M,miếng; tệ
+204,快,快,kuài,Adj/Adv,nhanh; sắp
+205,来,來,lái,V,đến
+206,来到,來到,láidào,V,đến nơi
+207,老,老,lǎo,Adj,già
+208,老人,老人,lǎorén,N,người già
+209,老师,老師,lǎoshī,N,giáo viên
+210,了,了,le,Aux,đã xong hoặc đã đổi
+211,累,累,lèi,Adj,mệt
+212,冷,冷,lěng,Adj,lạnh
+213,里,裡,lǐ,N,bên trong
+214,里边,裡邊,lǐbian,N,bên trong
+215,两,兩,liǎng,Num,hai
+216,零|〇,零|〇,líng|líng,Num,số không
+217,六,六,liù,Num,sáu
+218,楼,樓,lóu,N,tòa nhà; tầng
+219,楼上,樓上,lóu shàng,,trên lầu
+220,楼下,樓下,lóu xià,,dưới lầu
+221,路,路,lù,N/M,đường
+222,路口,路口,lùkǒu,N,ngã tư
+223,路上,路上,lùshang,N,trên đường
+224,妈妈|妈,媽媽|媽,māma|mā,N,mẹ
+225,马路,馬路,mǎlù,N,đường phố
+226,马上,馬上,mǎshàng,Adv,ngay lập tức
+227,吗,嗎,ma,Aux,trợ từ hỏi có-không
+228,买,買,mǎi,V,mua
+229,慢,慢,màn,Adj,chậm
+230,忙,忙,máng,Adj,bận
+231,毛,毛,máo,M,một phần mười tệ
+232,没,沒,méi,Adv/V,không; chưa
+233,没关系,沒關係,méi guānxi,,không sao
+234,没什么,沒什麼,méi shénme,,không có gì
+235,没事儿,沒事兒,méishìr,,không sao
+236,没有,沒有,méiyǒu,V/Adv,không có
+237,妹妹|妹,妹妹|妹,mèimei|mèi,N,em gái
+238,门,門,mén,N/M,cửa
+239,门口,門口,ménkǒu,N,cửa ra vào
+240,门票,門票,ménpiào,N,vé vào cửa
+241,们（朋友们）,們（朋友們）,men (péngyoumen),Suffix,hậu tố số nhiều
+242,米饭,米飯,mǐfàn,N,cơm
+243,面包,麵包,miànbāo,N,bánh mì
+244,面条儿,麵條兒,miàntiáor,N,mì
+245,名字,名字,míngzi,N,tên
+246,明白,明白,míngbai,Adj/V,rõ; hiểu
+247,明年,明年,míngnián,N,năm sau
+248,明天,明天,míngtiān,N,ngày mai
+249,拿,拿,ná,V,cầm; nắm
+250,哪,哪,nǎ,Pron,nào
+251,哪里,哪裡,nǎlǐ,Pron,ở đâu
+252,哪儿,哪兒,nǎr,Pron,ở đâu
+253,哪些,哪些,nǎxiē,Pron,những cái nào
+254,那,那,nà,Pron,đó
+255,那边,那邊,nàbiān,Pron,phía đó
+256,那里,那裡,nàlǐ,Pron,ở đó
+257,那儿,那兒,nàr,Pron,ở đó
+258,那些,那些,nàxiē,Pron,những cái đó
+259,奶,奶,nǎi,N,sữa
+260,奶奶,奶奶,nǎinai,N,bà nội
+261,男,男,nán,Adj,nam
+262,男孩儿,男孩兒,nánháir,N,bé trai
+263,男朋友,男朋友,nánpéngyou,N,bạn trai
+264,男人,男人,nánrén,N,đàn ông
+265,男生,男生,nánshēng,N,nam sinh
+266,南,南,nán,N,nam
+267,南边,南邊,nánbian,N,phía nam
+268,难,難,nán,Adj,khó
+269,呢,呢,ne,Aux,trợ từ nối tiếp
+270,能,能,néng,V,có thể; làm được
+271,你,你,nǐ,Pron,bạn
+272,你们,你們,nǐmen,Pron,các bạn
+273,年,年,nián,M,năm
+274,您,您,nín,Pron,ngài
+275,牛奶,牛奶,niúnǎi,N,sữa bò
+276,女,女,nǚ,Adj,nữ
+277,女儿,女兒,nǚ'ér,N,con gái
+278,女孩儿,女孩兒,nǚháir,N,bé gái
+279,女朋友,女朋友,nǚpéngyou,N,bạn gái
+280,女人,女人,nǚrén,N,phụ nữ
+281,女生,女生,nǚshēng,N,nữ sinh
+282,旁边,旁邊,pángbiān,N,bên cạnh
+283,跑,跑,pǎo,V,chạy
+284,朋友,朋友,péngyou,N,bạn bè
+285,票,票,piào,N,vé
+286,七,七,qī,Num,bảy
+287,起,起,qǐ,V,dậy
+288,起床,起床,qǐchuáng,,thức dậy
+289,起来,起來,qǐlái,,dậy; bắt đầu
+290,汽车,汽車,qìchē,N,ô tô
+291,前,前,qián,N,trước
+292,前边,前邊,qiánbian,N,phía trước
+293,前天,前天,qiántiān,N,hôm kia
+294,钱,錢,qián,N,tiền
+295,钱包,錢包,qiánbāo,N,ví tiền
+296,请,請,qǐng,V,xin; mời
+297,请假,請假,qǐngjià,,xin nghỉ
+298,请进,請進,qǐng jìn,,mời vào
+299,请问,請問,qǐngwèn,V,xin hỏi
+300,请坐,請坐,qǐng zuò,,mời ngồi
+301,球,球,qiú,N,bóng
+302,去,去,qù,V,đi
+303,去年,去年,qùnián,N,năm ngoái
+304,热,熱,rè,Adj/V,nóng
+305,人,人,rén,N,người
+306,认识,認識,rènshi,V/N,biết; nhận ra
+307,认真,認真,rènzhēn,Adj,nghiêm túc; cẩn thận
+308,日,日,rì,N,ngày; mặt trời
+309,日期,日期,rìqī,N,ngày tháng
+310,肉,肉,ròu,N,thịt
+311,三,三,sān,Num,ba
+312,山,山,shān,N,núi
+313,商场,商場,shāngchǎng,N,trung tâm thương mại
+314,商店,商店,shāngdiàn,N,cửa hàng
+315,上,上,shàng,N/V,trên
+316,上班,上班,shàngbān,,đi làm
+317,上边,上邊,shàngbian,N,phía trên
+318,上车,上車,shàng chē,,lên xe
+319,上次,上次,shàng cì,,lần trước
+320,上课,上課,shàngkè,,lên lớp
+321,上网,上網,shàngwǎng,,lên mạng
+322,上午,上午,shàngwǔ,N,buổi sáng
+323,上学,上學,shàngxué,,đi học
+324,少,少,shǎo,Adj/V,ít
+325,谁,誰,shéi/shuí,Pron,ai
+326,身上,身上,shēnshang,N,trên người
+327,身体,身體,shēntǐ,N,cơ thể; sức khỏe
+328,什么,什麼,shénme,Pron,gì
+329,生病,生病,shēngbìng,,bị bệnh
+330,生气,生氣,shēngqì,,nổi giận
+331,生日,生日,shēngrì,N,sinh nhật
+332,十,十,shí,Num,mười
+333,时候,時候,shíhou,N,lúc; khoảnh khắc
+334,时间,時間,shíjiān,N,thời gian
+335,事,事,shì,N,việc
+336,试,試,shì,V,thử
+337,是,是,shì,V,là
+338,是不是,是不是,shì bu shì,,có phải không
+339,手,手,shǒu,N,tay
+340,手机,手機,shǒujī,N,điện thoại di động
+341,书,書,shū,N,sách
+342,书包,書包,shūbāo,N,cặp sách
+343,书店,書店,shūdiàn,N,hiệu sách
+344,树,樹,shù,N,cây
+345,水,水,shuǐ,N,nước
+346,水果,水果,shuǐguǒ,N,trái cây
+347,睡,睡,shuì,V,ngủ
+348,睡觉,睡覺,shuìjiào,,đi ngủ
+349,说,說,shuō,V,nói
+350,说话,說話,shuōhuà,,nói chuyện
+351,四,四,sì,Num,bốn
+352,送,送,sòng,V,tặng; tiễn
+353,岁,歲,suì,M,tuổi
+354,他,他,tā,Pron,anh ấy
+355,他们,他們,tāmen,Pron,họ
+356,她,她,tā,Pron,cô ấy
+357,她们,她們,tāmen,Pron,họ (nữ)
+358,太,太,tài,Adv,quá
+359,天,天,tiān,N/M,ngày; trời
+360,天气,天氣,tiānqì,N,thời tiết
+361,听,聽,tīng,V,nghe
+362,听到,聽到,tīngdào,,nghe thấy
+363,听见,聽見,tīngjiàn,,nghe thấy
+364,听写,聽寫,tīngxiě,V,chính tả
+365,同学,同學,tóngxué,N,bạn học
+366,图书馆,圖書館,túshūguǎn,N,thư viện
+367,外,外,wài,N,bên ngoài
+368,外边,外邊,wàibian,N,bên ngoài
+369,外国,外國,wàiguó,N,nước ngoài
+370,外语,外語,wàiyǔ,N,ngoại ngữ
+371,玩儿,玩兒,wánr,V,chơi
+372,晚,晚,wǎn,Adj,muộn
+373,晚饭,晚飯,wǎnfàn,N,bữa tối
+374,晚上,晚上,wǎnshang,N,buổi tối
+375,网上,網上,wǎng shang,,trên mạng
+376,网友,網友,wǎngyǒu,N,bạn trên mạng
+377,忘,忘,wàng,V,quên
+378,忘记,忘記,wàngjì,V,quên
+379,问,問,wèn,V,hỏi
+380,我,我,wǒ,Pron,tôi
+381,我们,我們,wǒmen,Pron,chúng tôi
+382,五,五,wǔ,Num,năm
+383,午饭,午飯,wǔfàn,N,bữa trưa
+384,西,西,xī,N,tây
+385,西边,西邊,xībian,N,phía tây
+386,洗,洗,xǐ,V,rửa
+387,洗手间,洗手間,xǐshǒujiān,N,nhà vệ sinh
+388,喜欢,喜歡,xǐhuan,V,thích
+389,下,下,xià,N/V,dưới
+390,下班,下班,xiàbān,,tan làm
+391,下边,下邊,xiàbian,N,phía dưới
+392,下车,下車,xià chē,,xuống xe
+393,下次,下次,xià cì,,lần sau
+394,下课,下課,xiàkè,,tan lớp
+395,下午,下午,xiàwǔ,N,buổi chiều
+396,下雨,下雨,xià yǔ,,trời mưa
+397,先,先,xiān,Adv,trước hết
+398,先生,先生,xiānsheng,N,ông
+399,现在,現在,xiànzài,N,bây giờ
+400,想,想,xiǎng,V,muốn; nghĩ; nhớ
+401,小,小,xiǎo,Adj,nhỏ
+402,小孩儿,小孩兒,xiǎoháir,N,trẻ nhỏ
+403,小姐,小姐,xiǎojiě,N,cô
+404,小朋友,小朋友,xiǎopéngyǒu,N,bạn nhỏ
+405,小时,小時,xiǎoshí,N,giờ
+406,小学,小學,xiǎoxué,N,trường tiểu học
+407,小学生,小學生,xiǎoxuéshēng,N,học sinh tiểu học
+408,笑,笑,xiào,V,cười
+409,写,寫,xiě,V,viết
+410,谢谢,謝謝,xièxie,V,cảm ơn
+411,新,新,xīn,Adj,mới
+412,新年,新年,xīnnián,N,năm mới
+413,星期,星期,xīngqī,N,tuần
+414,星期日,星期日,xīngqīrì,N,Chủ Nhật
+415,星期天,星期天,xīngqītiān,N,Chủ Nhật
+416,行,行,xíng,V/Adj,được
+417,休息,休息,xiūxi,V,nghỉ ngơi
+418,学,學,xué,V,học
+419,学生,學生,xuéshēng,N,học sinh
+420,学习,學習,xuéxí,V,học tập
+421,学校,學校,xuéxiào,N,trường học
+422,学院,學院,xuéyuàn,N,học viện
+423,要,要,yào,V,muốn; sắp
+424,爷爷,爺爺,yéye,N,ông nội
+425,也,也,yě,Adv,cũng
+426,页,頁,yè,M,trang
+427,一,一,yī,Num,một
+428,衣服,衣服,yīfu,N,quần áo
+429,医生,醫生,yīshēng,N,bác sĩ
+430,医院,醫院,yīyuàn,N,bệnh viện
+431,一半,一半,yībàn,Num,một nửa
+432,一会儿,一會兒,yīhuìr,,một lát
+433,一块儿,一塊兒,yīkuàir,N/Adv,cùng nhau
+434,一下儿,一下兒,yīxiàr,,một chút
+435,一样,一樣,yīyàng,Adj,giống nhau
+436,一边,一邊,yībiān,N/Adv,một bên; vừa
+437,一点儿,一點兒,yīdiǎnr,,một chút
+438,一起,一起,yīqǐ,Adv/N,cùng nhau
+439,一些,一些,yīxiē,,một số
+440,用,用,yòng,V,dùng
+441,有,有,yǒu,V,có
+442,有的,有的,yǒude,Pron,một số trong đó
+443,有名,有名,yǒumíng,,nổi tiếng
+444,有时候|有时,有時候|有時,yǒushíhou|yǒushí,Adv,đôi khi
+445,有（一）些,有（一）些,yǒu(yī)xiē,Pron,có một số
+446,有用,有用,yǒuyòng,V,có ích
+447,右,右,yòu,N,bên phải
+448,右边,右邊,yòubian,N,bên phải
+449,雨,雨,yǔ,N,mưa
+450,元,元,yuán,M,tệ
+451,远,遠,yuǎn,Adj,xa
+452,月,月,yuè,N,tháng; mặt trăng
+453,再,再,zài,Adv,lại
+454,再见,再見,zàijiàn,V,tạm biệt
+455,在,在,zài,V/Prep/Adv,ở
+456,在家,在家,zàijiā,V,ở nhà
+457,早,早,zǎo,Adj,sớm
+458,早饭,早飯,zǎofàn,N,bữa sáng
+459,早上,早上,zǎoshang,N,buổi sáng sớm
+460,怎么,怎麼,zěnme,Pron,thế nào
+461,站,站,zhàn,N,trạm
+462,找,找,zhǎo,V,tìm
+463,找到,找到,zhǎodào,,tìm thấy
+464,这,這,zhè,Pron,này
+465,这边,這邊,zhèbiān,Pron,phía này
+466,这里,這裡,zhèlǐ,Pron,đây
+467,这儿,這兒,zhèr,Pron,đây
+468,这些,這些,zhèxiē,Pron,những cái này
+469,着,著,zhe,Aux,trợ từ tiếp diễn
+470,真,真,zhēn,Adv/Adj,thật
+471,真的,真的,zhēn de,,thật sự
+472,正,正,zhèng,Adv,đang làm
+473,正在,正在,zhèngzài,Adv,đang
+474,知道,知道,zhīdào,V,biết
+475,知识,知識,zhīshi,N,kiến thức
+476,中,中,zhōng,N,giữa
+477,中国,中國,Zhōngguó,N,Trung Quốc
+478,中间,中間,zhōngjiān,N,ở giữa
+479,中文,中文,Zhōngwén,N,tiếng Trung
+480,中午,中午,zhōngwǔ,N,buổi trưa
+481,中学,中學,zhōngxué,N,trường trung học
+482,中学生,中學生,zhōngxuéshēng,N,học sinh trung học
+483,重,重,zhòng,Adj,nặng
+484,重要,重要,zhòngyào,Adj,quan trọng
+485,住,住,zhù,V,ở; trú
+486,准备,準備,zhǔnbèi,V,chuẩn bị
+487,桌子,桌子,zhuōzi,N,bàn
+488,字,字,zì,N,chữ
+489,子（桌子）,子（桌子）,zi (zhuōzi),Suffix,hậu tố danh từ
+490,走,走,zǒu,V,đi bộ; rời đi
+491,走路,走路,zǒulù,,đi bộ
+492,最,最,zuì,Adv,nhất
+493,最好,最好,zuìhǎo,Adv,tốt nhất nên
+494,最后,最後,zuìhòu,N,cuối cùng
+495,昨天,昨天,zuótiān,N,hôm qua
+496,左,左,zuǒ,N,trái
+497,左边,左邊,zuǒbian,N,bên trái
+498,坐,坐,zuò,V,ngồi; đi xe
+499,坐下,坐下,zuò xia,,ngồi xuống
+500,做,做,zuò,V,làm

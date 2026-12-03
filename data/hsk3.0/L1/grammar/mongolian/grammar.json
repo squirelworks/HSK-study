@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "hsk1-001",
+    "no": 1,
+    "standard_no": 1,
+    "level": "1",
+    "group": "词类",
+    "category": "名词",
+    "details": "方位名词",
+    "pattern": "上、下、里、外、前、后、左、右、东、南、西、北；上边、下边、 里边、外边、前边、后边、左边、右边、东边、南边、西边、北边",
+    "meaning": "Байрлал ба дөрвөн зүгийн байрын үг.",
+    "formation": "Noun + 上/下/里/外/前/后/左/右/东/南/西/北（+边）",
+    "notes": [
+      "上边、里边 болон бусад 边 хэлбэр нь нэг үетэй байрын үгтэй адил. Тэд нэр үгийн ард, ихэвчлэн 在-ийн дараа орно."
+    ],
+    "examples": [
+      {
+        "zh": "书在桌子上。",
+        "pinyin": "Shū zài zhuōzi shàng.",
+        "translation": "Ном ширээн дээр байна."
+      },
+      {
+        "zh": "银行在学校北边。",
+        "pinyin": "Yínháng zài xuéxiào běibian.",
+        "translation": "Банк сургуулийн хойд талд байна."
+      }
+    ],
+    "related": [
+      "hsk1-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-002",
+    "no": 2,
+    "standard_no": 2,
+    "level": "1",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "会、能",
+    "meaning": "Чадварын туслах үйл: 会 нь сурсан чадвар, 能 нь хийж чадах байдал.",
+    "formation": "会/能 + Verb",
+    "notes": [
+      "会 нь сурсан зүйл. 能 нь чадах эсэх, эсвэл нөхцөл зөвшөөрөх эсэх."
+    ],
+    "examples": [
+      {
+        "zh": "我会说中文。",
+        "pinyin": "Wǒ huì shuō Zhōngwén.",
+        "translation": "Би хятад хэлээр ярьж чадна."
+      },
+      {
+        "zh": "今天我不能来。",
+        "pinyin": "Jīntiān wǒ bù néng lái.",
+        "translation": "Би өнөөдөр ирж чадахгүй."
+      }
+    ],
+    "related": [
+      "hsk2-001"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-003",
+    "no": 3,
+    "standard_no": 3,
+    "level": "1",
+    "group": "词类",
+    "category": "动词",
+    "details": "能愿动词",
+    "pattern": "想、要",
+    "meaning": "Хүслийн туслах үйл: 想 нь хүсэл, 要 нь хатуу зорилго.",
+    "formation": "想/要 + Verb",
+    "notes": [
+      "想 илүү зөөлөн, «хүсэж байна». 要 нь илүү хатуу төлөвлөгөө бөгөөд үйл үгийн өмнө «хийх гэж байна» гэсэн утгатай."
+    ],
+    "examples": [
+      {
+        "zh": "我想喝茶。",
+        "pinyin": "Wǒ xiǎng hē chá.",
+        "translation": "Би жаахан цай авмаар байна."
+      },
+      {
+        "zh": "我要去北京。",
+        "pinyin": "Wǒ yào qù Běijīng.",
+        "translation": "Би Бээжин явна."
+      }
+    ],
+    "related": [
+      "hsk1-002"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-004",
+    "no": 4,
+    "standard_no": 4,
+    "level": "1",
+    "group": "词类",
+    "category": "代词",
+    "details": "疑问代词",
+    "pattern": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么",
+    "meaning": "Тоо хэмжээ, аль, юу, хэн, яаж гэсэн асуух үг.",
+    "formation": "多/多少/几/哪/哪儿/哪里/哪些/什么/谁/怎么 (+ Noun)",
+    "notes": [
+      "几 нь цөөн тоо хүлээнэ; 多少 тийм биш. 哪儿 ба 哪里 хоёулаа «хаана». 哪 нь «аль» гэж асууна."
+    ],
+    "examples": [
+      {
+        "zh": "这是什么？",
+        "pinyin": "Zhè shì shénme?",
+        "translation": "Энэ юу вэ?"
+      },
+      {
+        "zh": "你要几本？",
+        "pinyin": "Nǐ yào jǐ běn?",
+        "translation": "Та хэд авах вэ?"
+      }
+    ],
+    "related": [
+      "hsk1-046"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-005",
+    "no": 5,
+    "standard_no": 5,
+    "level": "1",
+    "group": "词类",
+    "category": "代词",
+    "details": "人称代词",
+    "pattern": "我、你、您、他、她、我们、你们、他们、她们",
+    "meaning": "Хувийн төлөөний үг, үүнд хүндэтгэлийн 您.",
+    "formation": "我/你/您/他/她/我们/你们/他们/她们",
+    "notes": [
+      "您 нь 你-ийн хүндэтгэлийн хэлбэр. 她们 нь эмэгтэй бүлэг; 他们 нь ерөнхий олон тоо."
+    ],
+    "examples": [
+      {
+        "zh": "您好，我是李月。",
+        "pinyin": "Nín hǎo, wǒ shì Lǐ Yuè.",
+        "translation": "Сайн байна уу, би Ли Юэ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-006",
+    "no": 6,
+    "standard_no": 6,
+    "level": "1",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "这、那、这儿、那儿、这里、那里、这些、那些、别的、有的",
+    "meaning": "«Энэ», «тэр» гэсэн заах үг, мөн «бусад», «зарим».",
+    "formation": "这/那 + (儿/里/些); 别的; 有的",
+    "notes": [
+      "这儿 ба 这里 нь газар, 那儿 ба 那里 ч мөн адил. 有的 нь «зарим нь» гэсэн утгатай."
+    ],
+    "examples": [
+      {
+        "zh": "这些书是我的。",
+        "pinyin": "Zhèxiē shū shì wǒ de.",
+        "translation": "Эдгээр ном минийх."
+      },
+      {
+        "zh": "有的人喜欢茶。",
+        "pinyin": "Yǒu de rén xǐhuan chá.",
+        "translation": "Зарим хүмүүс цайнд дуртай."
+      }
+    ],
+    "related": [
+      "hsk1-005"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-007",
+    "no": 7,
+    "standard_no": 7,
+    "level": "1",
+    "group": "词类",
+    "category": "数词",
+    "details": "",
+    "pattern": "一、二/两、三、四、五、六、七、八、九、零；十、百；半",
+    "meaning": "Үндсэн тоо, арав, зуу, хагас.",
+    "formation": "一 to 九 / 十 / 百 / 零 / 半; 二 or 两",
+    "notes": [
+      "两 нь тооллын үгийн өмнө орно. 二 нь тоолох, утасны дугаар, 二十 зэрэг нийлмэлд орно. 零 нь хоосон байрыг барина."
+    ],
+    "examples": [
+      {
+        "zh": "我要两个苹果。",
+        "pinyin": "Wǒ yào liǎng gè píngguǒ.",
+        "translation": "Би хоёр алим авмаар байна."
+      },
+      {
+        "zh": "现在三点半。",
+        "pinyin": "Xiànzài sān diǎn bàn.",
+        "translation": "Гурван цаг хагас болж байна."
+      }
+    ],
+    "related": [
+      "hsk1-008",
+      "hsk1-043"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-008",
+    "no": 8,
+    "standard_no": 8,
+    "level": "1",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "杯、本、个、家、间、口、块、页",
+    "meaning": "Аяга, ном, юм, дэлгүүр, өрөө, гэр бүлийн хүн, мөнгө, хуудсын тооллын үг.",
+    "formation": "Number + 杯/本/个/家/间/口/块/页 + Noun",
+    "notes": [
+      "个 нь ерөнхий тооллын үг. 块 нь юаньд орно. 口 нь гэр бүлийн хүнийг тоолно. Тооны дараа нэр үгийн өмнө тооллын үг заавал орно."
+    ],
+    "examples": [
+      {
+        "zh": "请给我一杯茶。",
+        "pinyin": "Qǐng gěi wǒ yì bēi chá.",
+        "translation": "Надад нэг аяга цай өгөөч."
+      },
+      {
+        "zh": "我家有三口人。",
+        "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+        "translation": "Манай гэр бүлд гурван хүн бий."
+      }
+    ],
+    "related": [
+      "hsk1-007",
+      "hsk1-023"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-009",
+    "no": 9,
+    "standard_no": 9,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "非常、很、太、真、最",
+    "meaning": "Зэргийн дайвар үг: маш, хэтэрхий, үнэхээр, хамгийн.",
+    "formation": "非常/很/太/真/最 + Adjective",
+    "notes": [
+      "太 ихэвчлэн 了-той хослоно. 最 нь дээд зэрэг. 很 тэмдэг нэрийн өмнө ердийн холбоос бөгөөд үргэлж хүчтэй «маш» биш."
+    ],
+    "examples": [
+      {
+        "zh": "今天很冷。",
+        "pinyin": "Jīntiān hěn lěng.",
+        "translation": "Өнөөдөр хүйтэн байна."
+      },
+      {
+        "zh": "这个最好。",
+        "pinyin": "Zhège zuì hǎo.",
+        "translation": "Энэ хамгийн сайн."
+      }
+    ],
+    "related": [
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-010",
+    "no": 10,
+    "standard_no": 10,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "都1、一块儿、一起",
+    "meaning": "都 нь «бүгд», 一块儿 эсвэл 一起 нь «хамт».",
+    "formation": "都 + Verb/Adjective; 一块儿/一起 + Verb",
+    "notes": [
+      "都 олон тоот өгүүлэгдэхүүний ард, үйл үгийн өмнө орно. 一块儿 ба 一起 хоёулаа бүлгээрээ хийхийг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "我们都是学生。",
+        "pinyin": "Wǒmen dōu shì xuéshēng.",
+        "translation": "Бид бүгд оюутан."
+      },
+      {
+        "zh": "我们一起走吧。",
+        "pinyin": "Wǒmen yìqǐ zǒu ba.",
+        "translation": "Хамтдаа явцгаая."
+      }
+    ],
+    "related": [
+      "hsk1-013"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-011",
+    "no": 11,
+    "standard_no": 11,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "马上、先、有时、在、正、正在",
+    "meaning": "Цагийн дайвар үг: удахгүй, эхлээд, заримдаа, мөн үргэлжилж буй 在, 正, 正在.",
+    "formation": "马上/先/有时/在/正/正在 + Verb",
+    "notes": [
+      "在, 正, 正在 нь үргэлжилж буй үйлдлийг тэмдэглэнэ. 先 нь «эхлээд». 马上 нь «яг одоо»."
+    ],
+    "examples": [
+      {
+        "zh": "我马上来。",
+        "pinyin": "Wǒ mǎshàng lái.",
+        "translation": "Би яг одоо ирнэ."
+      },
+      {
+        "zh": "他正在看书。",
+        "pinyin": "Tā zhèngzài kàn shū.",
+        "translation": "Тэр ном уншиж байна."
+      }
+    ],
+    "related": [
+      "hsk1-042"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-012",
+    "no": 12,
+    "standard_no": 12,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "常、常常、再1",
+    "meaning": "Байнга, мөн 再 нь дараа дахин хийх.",
+    "formation": "常/常常 + Verb; 再 + Verb",
+    "notes": [
+      "再 нь ирээдүйд дахин нэг удаа. 又 нь хожим үг бөгөөд аль хэдийн болсон давталт."
+    ],
+    "examples": [
+      {
+        "zh": "我常常喝茶。",
+        "pinyin": "Wǒ chángcháng hē chá.",
+        "translation": "Би байнга цай уудаг."
+      },
+      {
+        "zh": "明天再来。",
+        "pinyin": "Míngtiān zài lái.",
+        "translation": "Маргааш дахин ирээрэй."
+      }
+    ],
+    "related": [
+      "hsk2-016"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-013",
+    "no": 13,
+    "standard_no": 13,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "关联副词",
+    "pattern": "还1、也",
+    "meaning": "还 ба 也: «бас».",
+    "formation": "Subject + 还/也 + Verb",
+    "notes": [
+      "也 нь ижил нөхцөлд «бас». 还 нь нэмэлт зүйл нэмнэ. Хоёулаа үйл үгийн өмнө орно."
+    ],
+    "examples": [
+      {
+        "zh": "我也是学生。",
+        "pinyin": "Wǒ yě shì xuéshēng.",
+        "translation": "Би ч бас оюутан."
+      },
+      {
+        "zh": "我还要一杯茶。",
+        "pinyin": "Wǒ hái yào yì bēi chá.",
+        "translation": "Би бас нэг аяга цай авмаар байна."
+      }
+    ],
+    "related": [
+      "hsk1-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-014",
+    "no": 14,
+    "standard_no": 14,
+    "level": "1",
+    "group": "词类",
+    "category": "副词",
+    "details": "否定副词",
+    "pattern": "别、不、没、没有",
+    "meaning": "Үгүйсгэл: 不, 没 эсвэл 没有, мөн 别 нь «битгий».",
+    "formation": "不/没/没有/别 + Verb",
+    "notes": [
+      "不 нь дадал, чанар, ирээдүйн үйлдлийг үгүйсгэнэ. 没 ба 没有 нь болсон эсвэл байгааг үгүйсгэнэ. 别 нь үгүйсгэсэн тушаал."
+    ],
+    "examples": [
+      {
+        "zh": "我不喝茶。",
+        "pinyin": "Wǒ bù hē chá.",
+        "translation": "Би цай уудаггүй."
+      },
+      {
+        "zh": "别走。",
+        "pinyin": "Bié zǒu.",
+        "translation": "Битгий яв."
+      }
+    ],
+    "related": [
+      "hsk1-034"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-015",
+    "no": 15,
+    "standard_no": 15,
+    "level": "1",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "从1",
+    "meaning": "从: цаг эсвэл газраас.",
+    "formation": "从 + Time/Place + Verb",
+    "notes": [
+      "从 нь эхлэх цэгийг заана. Үйл үг ихэвчлэн хүрэх газар руу үргэлжилнэ."
+    ],
+    "examples": [
+      {
+        "zh": "我从学校来。",
+        "pinyin": "Wǒ cóng xuéxiào lái.",
+        "translation": "Би сургуулиас ирж байна."
+      }
+    ],
+    "related": [
+      "hsk2-024",
+      "hsk1-044"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-016",
+    "no": 16,
+    "standard_no": 16,
+    "level": "1",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "在",
+    "meaning": "在: газар эсвэл цагт.",
+    "formation": "在 + Place/Time + Verb",
+    "notes": [
+      "在 газар нэрийн өмнө үйлдэл хаана болж байгааг хэлнэ. Энэ нь үргэлжилж буй дайвар 在-аас өөр үг."
+    ],
+    "examples": [
+      {
+        "zh": "我在家看书。",
+        "pinyin": "Wǒ zài jiā kàn shū.",
+        "translation": "Би гэртээ уншдаг."
+      }
+    ],
+    "related": [
+      "hsk1-001",
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-017",
+    "no": 17,
+    "standard_no": 17,
+    "level": "1",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "跟1、和1",
+    "meaning": "跟 ба 和 угтвар үгээр: хэн нэгэнтэй хамт.",
+    "formation": "跟/和 + Person + Verb",
+    "notes": [
+      "Энд 跟 ба 和 нь «хамт». «ба» гэсэн утгатай ижил тэмдэгтүүд нь тусдаа цэг."
+    ],
+    "examples": [
+      {
+        "zh": "我跟朋友吃饭。",
+        "pinyin": "Wǒ gēn péngyou chī fàn.",
+        "translation": "Би найзтайгаа хамт хооллодог."
+      }
+    ],
+    "related": [
+      "hsk1-019"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-018",
+    "no": 18,
+    "standard_no": 18,
+    "level": "1",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出对象",
+    "pattern": "比",
+    "meaning": "比 харьцуулалтыг тэмдэглэнэ.",
+    "formation": "A + 比 + B + Adjective",
+    "notes": [
+      "Тэмдэг нэр нүцгэн үлдэнэ. 比-ийн ард 很 тавьж болохгүй."
+    ],
+    "examples": [
+      {
+        "zh": "今天比昨天冷。",
+        "pinyin": "Jīntiān bǐ zuótiān lěng.",
+        "translation": "Өнөөдөр өчигдрөөс хүйтэн."
+      }
+    ],
+    "related": [
+      "hsk1-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-019",
+    "no": 19,
+    "standard_no": 19,
+    "level": "1",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接词或词组",
+    "pattern": "跟2、还是、和2",
+    "meaning": "跟 ба 和 нэр үгийг холбоно; 还是 нь асуулт дахь «эсвэл».",
+    "formation": "Noun + 跟/和 + Noun; A + 还是 + B",
+    "notes": [
+      "还是 нь сонголтын асуултын «эсвэл». 或者 нь хожим үг бөгөөд мэдэгдэл дэх «эсвэл»."
+    ],
+    "examples": [
+      {
+        "zh": "你要茶还是咖啡？",
+        "pinyin": "Nǐ yào chá háishi kāfēi?",
+        "translation": "Та цай уух уу, кофе уух уу?"
+      },
+      {
+        "zh": "老师和同学都在。",
+        "pinyin": "Lǎoshī hé tóngxué dōu zài.",
+        "translation": "Багш болон сурагчид бүгд энд байна."
+      }
+    ],
+    "related": [
+      "hsk1-017",
+      "hsk1-047"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-020",
+    "no": 20,
+    "standard_no": 20,
+    "level": "1",
+    "group": "词类",
+    "category": "助词",
+    "details": "结构助词",
+    "pattern": "的1、地",
+    "meaning": "的 нь тодотголыг нэр үгтэй, 地 нь тодотголыг үйл үгтэй холбоно.",
+    "formation": "Modifier + 的 + Noun; Adjective + 地 + Verb",
+    "notes": [
+      "的 нь нэр үгэнд. 地 нь үйл үгийг яаж хийхийг заана."
+    ],
+    "examples": [
+      {
+        "zh": "这是我的书。",
+        "pinyin": "Zhè shì wǒ de shū.",
+        "translation": "Энэ миний ном."
+      },
+      {
+        "zh": "他慢慢地走。",
+        "pinyin": "Tā mànmàn de zǒu.",
+        "translation": "Тэр удаан алхдаг."
+      }
+    ],
+    "related": [
+      "hsk1-027",
+      "hsk1-028"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-021",
+    "no": 21,
+    "standard_no": 21,
+    "level": "1",
+    "group": "词类",
+    "category": "助词",
+    "details": "动态助词",
+    "pattern": "了1",
+    "meaning": "Үйл үгийн ар дахь 了: үйлдэл дууссан.",
+    "formation": "Verb + 了 (+ Object)",
+    "notes": [
+      "Энэ 了 нь төлөвийн бөөмс. Шинэ нөхцөлийг заах өгүүлбэрийн төгсгөлийн 了 биш."
+    ],
+    "examples": [
+      {
+        "zh": "我吃了饭。",
+        "pinyin": "Wǒ chī le fàn.",
+        "translation": "Би хоол идсэн."
+      }
+    ],
+    "related": [
+      "hsk1-041",
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-022",
+    "no": 22,
+    "standard_no": 22,
+    "level": "1",
+    "group": "词类",
+    "category": "助词",
+    "details": "语气助词",
+    "pattern": "吧1、了2、吗、呢",
+    "meaning": "Өгүүлбэрийн бөөмс: 吗 нь тийм-үгүй асуулт, 呢 нь дагалдах асуулт, 吧 нь санал, 了 нь шинэ нөхцөл.",
+    "formation": "Sentence + 吗/呢/吧/了",
+    "notes": [
+      "吗 нь тийм-үгүй асуулт болгоно. 吧 нь санал эсвэл таамаглалыг зөөлрүүлнэ. Өгүүлбэрийн төгсгөлийн 了 нь нөхцөл өөрчлөгдсөнийг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "你是学生吗？",
+        "pinyin": "Nǐ shì xuéshēng ma?",
+        "translation": "Та оюутан уу?"
+      },
+      {
+        "zh": "下雨了。",
+        "pinyin": "Xià yǔ le.",
+        "translation": "Бороо орж эхэллээ."
+      }
+    ],
+    "related": [
+      "hsk1-040",
+      "hsk1-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-023",
+    "no": 23,
+    "standard_no": 23,
+    "level": "1",
+    "group": "短语",
+    "category": "结构类型",
+    "details": "其他结构类型",
+    "pattern": "数量短语",
+    "meaning": "Тоо ба тооллын үг нэг хэлц болж орно.",
+    "formation": "Number + Measure (+ Noun)",
+    "notes": [
+      "Хэлц нь нэр үгийг тодотгож, эсвэл өөрөө хэмжээг зааж болно. Тооллын үгийг хасаж болохгүй."
+    ],
+    "examples": [
+      {
+        "zh": "我买了三本书。",
+        "pinyin": "Wǒ mǎi le sān běn shū.",
+        "translation": "Би гурван ном худалдаж авсан."
+      }
+    ],
+    "related": [
+      "hsk1-007",
+      "hsk1-008"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-024",
+    "no": 24,
+    "standard_no": 24,
+    "level": "1",
+    "group": "句子成分",
+    "category": "主语",
+    "details": "",
+    "pattern": "名词、代词或名词性短语作主语",
+    "meaning": "Өгүүлэгдэхүүн нь нэр үг, төлөөний үг эсвэл нэр үгийн хэлц.",
+    "formation": "Noun/Pronoun/Noun phrase + Predicate",
+    "notes": [
+      "Өгүүлэгдэхүүн нь өгүүлбэр юуны тухай болохыг хэлэх бөгөөд ихэвчлэн эхэнд орно. Хятад хэлэнд түүний өмнө артикль тавьдаггүй."
+    ],
+    "examples": [
+      {
+        "zh": "我朋友很忙。",
+        "pinyin": "Wǒ péngyou hěn máng.",
+        "translation": "Миний найз завгүй байна."
+      }
+    ],
+    "related": [
+      "hsk1-025",
+      "hsk1-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-025",
+    "no": 25,
+    "standard_no": 25,
+    "level": "1",
+    "group": "句子成分",
+    "category": "谓语",
+    "details": "",
+    "pattern": "动词或动词性短语、形容词或形容词性短语作谓语",
+    "meaning": "Өгүүлэхүүн нь үйл үгийн хэлц эсвэл тэмдэг нэрийн хэлц.",
+    "formation": "Subject + Verb phrase / Adjective phrase",
+    "notes": [
+      "Тэмдэг нэр бүхэл өгүүлэхүүн байж болно. 很 нь ердийн холбоос; английн am, is, are энд тусдаа үг биш."
+    ],
+    "examples": [
+      {
+        "zh": "他看书。",
+        "pinyin": "Tā kàn shū.",
+        "translation": "Тэр уншиж байна."
+      },
+      {
+        "zh": "茶很好。",
+        "pinyin": "Chá hěn hǎo.",
+        "translation": "Цай сайхан байна."
+      }
+    ],
+    "related": [
+      "hsk1-029",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-026",
+    "no": 26,
+    "standard_no": 26,
+    "level": "1",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "名词、代词或名词性短语作宾语",
+    "meaning": "Тусагдахуун нь үйл үгийн ар дахь нэр үг, төлөөний үг эсвэл нэр үгийн хэлц.",
+    "formation": "Verb + Noun/Pronoun/Noun phrase",
+    "notes": [
+      "Тусагдахуун нь үйл үг юунд үйлчилж байгааг хэлнэ. Төлөөний үг өгүүлэгдэхүүний хэлбэрээ хадгална."
+    ],
+    "examples": [
+      {
+        "zh": "老师看我。",
+        "pinyin": "Lǎoshī kàn wǒ.",
+        "translation": "Багш намайг харж байна."
+      }
+    ],
+    "related": [
+      "hsk1-024"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-027",
+    "no": 27,
+    "standard_no": 27,
+    "level": "1",
+    "group": "句子成分",
+    "category": "定语",
+    "details": "",
+    "pattern": "名词性词语、形容词性词语、数量短语作定语",
+    "meaning": "Тодотгол нь нэр үгийг тодотгоно: нэр үг, тэмдэг нэр эсвэл тоо хэмжээний хэлц.",
+    "formation": "Attribute + (的) + Noun",
+    "notes": [
+      "Ойр нэр-нэр холбоонд ихэвчлэн 的 байхгүй. Тэмдэг нэрийн хэлц эсвэл урт тодотгол 的 авна."
+    ],
+    "examples": [
+      {
+        "zh": "一杯热水。",
+        "pinyin": "Yì bēi rè shuǐ.",
+        "translation": "Нэг аяга халуун ус."
+      }
+    ],
+    "related": [
+      "hsk1-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-028",
+    "no": 28,
+    "standard_no": 28,
+    "level": "1",
+    "group": "句子成分",
+    "category": "状语",
+    "details": "",
+    "pattern": "副词、形容词作状语； 表示时间、处所的词语作状语",
+    "meaning": "Байц нь үйл үгийг тодотгоно: дайвар үг, тэмдэг нэр, эсвэл цаг, байрын үг.",
+    "formation": "Adverb/Adjective/Time/Place + Verb",
+    "notes": [
+      "Цаг, газар ихэвчлэн үйл үгийн өмнө орно. Үйл үгийн өмнөх байдлын бөөмс нь 地, 的 биш."
+    ],
+    "examples": [
+      {
+        "zh": "我明天去。",
+        "pinyin": "Wǒ míngtiān qù.",
+        "translation": "Би маргааш явна."
+      },
+      {
+        "zh": "他在学校看书。",
+        "pinyin": "Tā zài xuéxiào kàn shū.",
+        "translation": "Тэр сургууль дээр уншиж байна."
+      }
+    ],
+    "related": [
+      "hsk1-011",
+      "hsk1-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-029",
+    "no": 29,
+    "standard_no": 29,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句1：动词谓语句",
+    "meaning": "Өгүүлэхүүн нь үйл үг байх өгүүлэгдэхүүн-өгүүлэхүүний өгүүлбэр.",
+    "formation": "Subject + Verb (+ Object)",
+    "notes": [
+      "Энэ нь ердийн мэдэгдэл. Үйл үг тусагдахуун авч, эсвэл дангаараа зогсож болно."
+    ],
+    "examples": [
+      {
+        "zh": "妈妈喝茶。",
+        "pinyin": "Māma hē chá.",
+        "translation": "Ээж цай ууж байна."
+      }
+    ],
+    "related": [
+      "hsk1-025",
+      "hsk1-030"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-030",
+    "no": 30,
+    "standard_no": 30,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "主谓句2：形容词谓语句",
+    "meaning": "Өгүүлэхүүн нь тэмдэг нэр байх өгүүлбэр.",
+    "formation": "Subject + 很/非常/太 + Adjective",
+    "notes": [
+      "Өгүүлэгдэхүүн ба тэмдэг нэрийн хооронд 是 тавьж болохгүй. 很 ихэвчлэн зүгээр холбоос, хүчтэй «маш» биш."
+    ],
+    "examples": [
+      {
+        "zh": "今天很热。",
+        "pinyin": "Jīntiān hěn rè.",
+        "translation": "Өнөөдөр халуун байна."
+      }
+    ],
+    "related": [
+      "hsk1-009",
+      "hsk1-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-031",
+    "no": 31,
+    "standard_no": 31,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句型",
+    "details": "单句",
+    "pattern": "非主谓句",
+    "meaning": "Өгүүлэгдэхүүн-өгүүлэхүүн гэж хуваагдахгүй өгүүлбэр.",
+    "formation": "Noun phrase / Verb phrase, alone",
+    "notes": [
+      "Юу ч орхигдоогүй. Шошго, мэндчилгээ, цаг агаарын өгүүлбэр хэлцээрээ бүрэн байж болно."
+    ],
+    "examples": [
+      {
+        "zh": "下雨了。",
+        "pinyin": "Xià yǔ le.",
+        "translation": "Бороо орж байна."
+      },
+      {
+        "zh": "好书！",
+        "pinyin": "Hǎo shū!",
+        "translation": "Ямар сайхан ном бэ!"
+      }
+    ],
+    "related": [
+      "hsk1-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-032",
+    "no": 32,
+    "standard_no": 32,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句类",
+    "details": "陈述句",
+    "pattern": "陈述句",
+    "meaning": "Мэдэгдэл: яригч мэдээлэл өгнө.",
+    "formation": "Subject + Predicate",
+    "notes": [
+      "Аялгуу бууна. 吗 ч, асуух үг ч байхгүй. 不 эсвэл 没 мэдэгдлийг үгүйсгэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "我是中国人。",
+        "pinyin": "Wǒ shì Zhōngguó rén.",
+        "translation": "Би хятад хүн."
+      }
+    ],
+    "related": [
+      "hsk1-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-033",
+    "no": 33,
+    "standard_no": 33,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句类",
+    "details": "疑问句",
+    "pattern": "（1）是非问句（2）特指问句（3）选择问句（4）正反问句",
+    "meaning": "Дөрвөн асуултын хэлбэр: тийм-үгүй, асуух үг, сонголт, үйл-үгүйсгэл.",
+    "formation": "Statement + 吗; Question word in place; A + 还是 + B; Verb + 不/没 + Verb",
+    "notes": [
+      "Тийм-үгүй асуулт 吗 авна. Сонголт 还是 авна. Эерэг-сөрөг асуулт үйл үгийг давтаж, 吗 авдаггүй."
+    ],
+    "examples": [
+      {
+        "zh": "你去吗？",
+        "pinyin": "Nǐ qù ma?",
+        "translation": "Та явах уу?"
+      },
+      {
+        "zh": "你去不去？",
+        "pinyin": "Nǐ qù bu qù?",
+        "translation": "Та явах уу, үгүй юу?"
+      }
+    ],
+    "related": [
+      "hsk1-045",
+      "hsk1-046",
+      "hsk1-047",
+      "hsk1-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-034",
+    "no": 34,
+    "standard_no": 34,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句类",
+    "details": "祈使句",
+    "pattern": "祈使句",
+    "meaning": "Тушаал эсвэл хүсэлт.",
+    "formation": "(请/别) + Verb; Verb + 吧",
+    "notes": [
+      "别 тушаалыг үгүйсгэнэ. 吧 санал болгон зөөлрүүлнэ. 你 ихэвчлэн орхигдоно."
+    ],
+    "examples": [
+      {
+        "zh": "请坐。",
+        "pinyin": "Qǐng zuò.",
+        "translation": "Сууна уу."
+      },
+      {
+        "zh": "别进来。",
+        "pinyin": "Bié jìn lái.",
+        "translation": "Битгий ор."
+      }
+    ],
+    "related": [
+      "hsk1-014",
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-035",
+    "no": 35,
+    "standard_no": 35,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "句类",
+    "details": "感叹句",
+    "pattern": "感叹句",
+    "meaning": "Дуу алдалт.",
+    "formation": "太 + Adjective + 了; 真 + Adjective",
+    "notes": [
+      "太……了 нь ердийн дуу алдалт. 很-тэй энгийн мэдэгдлээс хүчтэй."
+    ],
+    "examples": [
+      {
+        "zh": "太好了！",
+        "pinyin": "Tài hǎo le!",
+        "translation": "Гайхалтай!"
+      }
+    ],
+    "related": [
+      "hsk1-009"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-036",
+    "no": 36,
+    "standard_no": 36,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“是”字句",
+    "pattern": "（1）表示等同或类属；（2）表示说明或特征；（3）表示存在",
+    "meaning": "是 тэнцүүлнэ, ангилна, тодорхойлно, эсвэл юм хаана байгааг хэлнэ.",
+    "formation": "A + 是 + B; Place + 是 + Noun",
+    "notes": [
+      "是 нүцгэн тэмдэг нэрийн өмнө ордоггүй. Оршихуйд газар эхэнд орно."
+    ],
+    "examples": [
+      {
+        "zh": "我是老师。",
+        "pinyin": "Wǒ shì lǎoshī.",
+        "translation": "Би багш хүн."
+      },
+      {
+        "zh": "桌子上是书。",
+        "pinyin": "Zhuōzi shàng shì shū.",
+        "translation": "Ширээн дээр байгаа нь ном."
+      }
+    ],
+    "related": [
+      "hsk1-037",
+      "hsk2-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-037",
+    "no": 37,
+    "standard_no": 37,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句1：（1）表示领有；（2）表示存在",
+    "meaning": "有 эзэмшил ба оршихуйд.",
+    "formation": "Owner + 有 + Noun; Place + 有 + Noun",
+    "notes": [
+      "没有 хоёуланг үгүйсгэнэ. Оршихуйн өгүүлбэрт байгаа зүйлийн өмнө 在 тавьдаггүй."
+    ],
+    "examples": [
+      {
+        "zh": "我有一本书。",
+        "pinyin": "Wǒ yǒu yì běn shū.",
+        "translation": "Надад ном бий."
+      },
+      {
+        "zh": "房间里有人。",
+        "pinyin": "Fángjiān lǐ yǒu rén.",
+        "translation": "Өрөөнд хүн байна."
+      }
+    ],
+    "related": [
+      "hsk1-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-038",
+    "no": 38,
+    "standard_no": 38,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句1：（1）A比B +形容词（2）A没有B +形容词",
+    "meaning": "А нь Б-ээс илүү тэмдэгтэй, эсвэл А нь Б шиг тэмдэгтэй биш.",
+    "formation": "A + 比 + B + Adjective; A + 没有 + B + Adjective",
+    "notes": [
+      "Энд 没有 нь «шиг биш». Аль ч хэлбэрт тэмдэг нэр дээр 很 тавьж болохгүй."
+    ],
+    "examples": [
+      {
+        "zh": "他比我高。",
+        "pinyin": "Tā bǐ wǒ gāo.",
+        "translation": "Тэр надаас өндөр."
+      },
+      {
+        "zh": "我没有他高。",
+        "pinyin": "Wǒ méiyǒu tā gāo.",
+        "translation": "Би түүн шиг өндөр биш."
+      }
+    ],
+    "related": [
+      "hsk1-018",
+      "hsk2-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-039",
+    "no": 39,
+    "standard_no": 39,
+    "level": "1",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "并列复句",
+    "pattern": "（1）不用关联词语 （2）用关联词语：一边……，一边……；……，也……",
+    "meaning": "Хоёр өгүүлбэр зүйл зэрэгцэнэ, холбоосгүй, эсвэл 一边……一边……, 也-той.",
+    "formation": "Clause, Clause; 一边 + Verb, 一边 + Verb; Clause, 也 + Clause",
+    "notes": [
+      "一边……一边…… нь нэгэн зэрэг хоёр үйлдэл. 也 нь таарах хоёр дахь зүйлийг нэмнэ."
+    ],
+    "examples": [
+      {
+        "zh": "他一边走，一边说。",
+        "pinyin": "Tā yìbiān zǒu, yìbiān shuō.",
+        "translation": "Тэр алхах зуураа ярьдаг."
+      },
+      {
+        "zh": "我喝茶，他也喝茶。",
+        "pinyin": "Wǒ hē chá, tā yě hē chá.",
+        "translation": "Би цай уудаг, тэр ч бас цай уудаг."
+      }
+    ],
+    "related": [
+      "hsk1-013"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-040",
+    "no": 40,
+    "standard_no": 40,
+    "level": "1",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "变化态",
+    "pattern": "用语气助词“了2”表示",
+    "meaning": "Өгүүлбэрийн төгсгөлийн 了: шинэ нөхцөл.",
+    "formation": "Clause + 了",
+    "notes": [
+      "Энэ 了 нь хандлагын бөөмс. Үйл үгийн яг ар дахь дууссан төлөвийн 了 биш. 太……了 мөн энэ бөөмсийг хэрэглэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "他现在是老师了。",
+        "pinyin": "Tā xiànzài shì lǎoshī le.",
+        "translation": "Тэр одоо багш болсон."
+      }
+    ],
+    "related": [
+      "hsk1-022",
+      "hsk1-041"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-041",
+    "no": 41,
+    "standard_no": 41,
+    "level": "1",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "完成态",
+    "pattern": "用动态助词“了1”表示",
+    "meaning": "Үйл үгийн ар дахь 了: үйлдэл биелсэн.",
+    "formation": "Verb + 了 (+ Object)",
+    "notes": [
+      "Тэр дууссан үйлдлийг 没-ээр үгүйсгэж, 了-г хасна: 没吃饭. 不 дууссан үйлдлийг үгүйсгэхгүй."
+    ],
+    "examples": [
+      {
+        "zh": "我买了一本书。",
+        "pinyin": "Wǒ mǎi le yì běn shū.",
+        "translation": "Би нэг ном худалдаж авсан."
+      }
+    ],
+    "related": [
+      "hsk1-021",
+      "hsk1-040"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-042",
+    "no": 42,
+    "standard_no": 42,
+    "level": "1",
+    "group": "动作的态",
+    "category": "动作的态",
+    "details": "进行态",
+    "pattern": "（1）……在/正在+动词 （2）……在/正/正在+动词……+呢 （3）……呢",
+    "meaning": "Үргэлжилж буй үйлдэл, 在 эсвэл 正在, эсвэл 呢-тэй.",
+    "formation": "在/正在 + Verb; 正/在/正在 + Verb + 呢; ……呢",
+    "notes": [
+      "Төгсгөлийн 呢 дангаараа үргэлжилж буй утгыг авч болно. 正 яг тэр агшинг онцолно."
+    ],
+    "examples": [
+      {
+        "zh": "我在吃饭。",
+        "pinyin": "Wǒ zài chī fàn.",
+        "translation": "Би хоол идэж байна."
+      },
+      {
+        "zh": "他睡觉呢。",
+        "pinyin": "Tā shuì jiào ne.",
+        "translation": "Тэр унтаж байна."
+      }
+    ],
+    "related": [
+      "hsk1-011"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-043",
+    "no": 43,
+    "standard_no": 43,
+    "level": "1",
+    "group": "特殊表达法",
+    "category": "数的表示法",
+    "details": "",
+    "pattern": "钱数表示法",
+    "meaning": "Үнийг хэрхэн хэлэх.",
+    "formation": "Number + 块/元 (+ Number + 毛/角) (+ Number + 分)",
+    "notes": [
+      "块 нь юанийн ярианы үг; 元 илүү албан. 毛 нь цзяогийн ярианы үг. 两块五 нь хоёр юань таван цзяо."
+    ],
+    "examples": [
+      {
+        "zh": "这本书二十块。",
+        "pinyin": "Zhè běn shū èrshí kuài.",
+        "translation": "Энэ ном хорин юань."
+      },
+      {
+        "zh": "一共三块五。",
+        "pinyin": "Yígòng sān kuài wǔ.",
+        "translation": "Нийт гурван юань тавин."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-044",
+    "no": 44,
+    "standard_no": 44,
+    "level": "1",
+    "group": "特殊表达法",
+    "category": "时间表示法",
+    "details": "",
+    "pattern": "（1）年、月、日、星期表示法（2）钟点表示法",
+    "meaning": "Огноо, гараг, цагийг хэрхэн хэлэх.",
+    "formation": "Year + 年 + Month + 月 + Day + 日/号; 星期 + Number; Hour + 点 (+ Minute + 分)",
+    "notes": [
+      "Том нэгж эхэнд орно. 点-ийн ар дахь 半 нь хагас цаг. 两点 нь 二 биш 两 авна."
+    ],
+    "examples": [
+      {
+        "zh": "今天是五月三日。",
+        "pinyin": "Jīntiān shì wǔ yuè sān rì.",
+        "translation": "Өнөөдөр тавдугаар сарын гурав."
+      },
+      {
+        "zh": "现在两点十分。",
+        "pinyin": "Xiànzài liǎng diǎn shí fēn.",
+        "translation": "Хоёр цаг арван минут болж байна."
+      }
+    ],
+    "related": [
+      "hsk1-007"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-045",
+    "no": 45,
+    "standard_no": 45,
+    "level": "1",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“吗”提问",
+    "meaning": "吗-тай тийм-үгүй асуулт.",
+    "formation": "Statement + 吗",
+    "notes": [
+      "Асуух үг эсвэл үйл-үгүйсгэл хэлбэртэй өгүүлбэрт 吗 нэмж болохгүй."
+    ],
+    "examples": [
+      {
+        "zh": "你忙吗？",
+        "pinyin": "Nǐ máng ma?",
+        "translation": "Та завгүй юу?"
+      }
+    ],
+    "related": [
+      "hsk1-033",
+      "hsk1-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-046",
+    "no": 46,
+    "standard_no": 46,
+    "level": "1",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么”提问",
+    "meaning": "Асуух үг хариу зогсох байранд зогсоно.",
+    "formation": "……多/多少/几/哪/哪儿/哪里/哪些/什么/谁/怎么……",
+    "notes": [
+      "Үгийн дараалал эргэхгүй. Асуух үг үл мэдэгдэх хэсгийн оронд орно."
+    ],
+    "examples": [
+      {
+        "zh": "你去哪儿？",
+        "pinyin": "Nǐ qù nǎr?",
+        "translation": "Та хаашаа явж байна?"
+      },
+      {
+        "zh": "他是谁？",
+        "pinyin": "Tā shì shuí?",
+        "translation": "Тэр хэн бэ?"
+      }
+    ],
+    "related": [
+      "hsk1-004",
+      "hsk1-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-047",
+    "no": 47,
+    "standard_no": 47,
+    "level": "1",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“还是”提问",
+    "meaning": "还是-тэй сонголтын асуулт.",
+    "formation": "A + 还是 + B",
+    "notes": [
+      "Сонголтыг 或者 биш 还是 холбоно. Хариу нэг талыг сонгоно."
+    ],
+    "examples": [
+      {
+        "zh": "你喝茶还是喝咖啡？",
+        "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+        "translation": "Та цай уух уу, кофе уух уу?"
+      }
+    ],
+    "related": [
+      "hsk1-019",
+      "hsk1-033"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk1-048",
+    "no": 48,
+    "standard_no": 48,
+    "level": "1",
+    "group": "提问的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用正反疑问形式提问",
+    "meaning": "Үйл үг ба түүний үгүйсгэлийг санал болгосон асуулт.",
+    "formation": "Verb + 不 + Verb; Verb + 了 + 没有; Adjective + 不 + Adjective",
+    "notes": [
+      "吗 нэмж болохгүй. Өнгөрсөн үйлдэлд хэлбэр нь үйл + 了 + 没有."
+    ],
+    "examples": [
+      {
+        "zh": "你去不去？",
+        "pinyin": "Nǐ qù bu qù?",
+        "translation": "Та явах уу, үгүй юу?"
+      },
+      {
+        "zh": "他忙不忙？",
+        "pinyin": "Tā máng bu máng?",
+        "translation": "Тэр завгүй юу?"
+      }
+    ],
+    "related": [
+      "hsk1-033",
+      "hsk2-078"
+    ],
+    "review": "original"
+  }
+]

@@ -1,0 +1,974 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,爱心,愛心,àixīn,N,loving kindness
+2,安排,安排,ānpái,V/N,arrange; an arrangement
+3,安装,安裝,ānzhuāng,V,install
+4,按,按,àn,V/Prep,press; by a set rule
+5,按照,按照,ànzhào,Prep,in line with
+6,把,把,bǎ,Prep,object marker
+7,把,把,bǎ,M,for a handful or a handled thing
+8,把握,把握,bǎwò,V/N,take firm hold; confidence
+9,白,白,bái,Adv,with no result
+10,白菜,白菜,báicài,N,Chinese cabbage
+11,班级,班級,bānjí,N,a school class
+12,搬,搬,bān,V,move something elsewhere
+13,搬家,搬家,bānjiā,,move to a new home
+14,板,板,bǎn,N,a board
+15,办理,辦理,bànlǐ,V,see to official business
+16,保,保,bǎo,V,keep safe
+17,保安,保安,bǎo'ān,N,a security guard
+18,保持,保持,bǎochí,V,keep unchanged
+19,保存,保存,bǎocún,V,store and keep
+20,保护,保護,bǎohù,V,shield from harm
+21,保留,保留,bǎoliú,V,hold on to
+22,保险,保險,bǎoxiǎn,Adj/N,safe; insurance
+23,保证,保證,bǎozhèng,V/N,give a firm promise; a promise
+24,报,報,bào,N,a newspaper
+25,报到,報到,bàodào,,sign in on arrival
+26,报道,報道,bàodào,V/N,cover in the news; a news story
+27,报告,報告,bàogào,V/N,state a report; a report
+28,背,背,bēi,V,carry on the back
+29,北部,北部,běibù,N,the northern part
+30,背,背,bèi,N,the back of the body
+31,背后,背後,bèihòu,N,at the rear
+32,被,被,bèi,Prep,by (passive)
+33,被子,被子,bèizi,N,a quilt
+34,本来,本來,běnlái,Adj/Adv,original; from the start
+35,本领,本領,běnlǐng,N,a trained skill
+36,本事,本事,běnshi,N,practical ability
+37,比较,比較,bǐjiào,Adv/V,rather; compare
+38,比例,比例,bǐlì,N,a ratio
+39,比赛,比賽,bǐsài,V/N,compete; a contest
+40,必然,必然,bìrán,Adj,bound to happen
+41,必要,必要,bìyào,Adj/N,needed; a need
+42,变化,變化,biànhuà,V/N,become different; a shift
+43,变为,變為,biànwéi,,change into
+44,标题,標題,biāotí,N,a title
+45,标准,標準,biāozhǔn,N/Adj,a yardstick; up to the mark
+46,表达,表達,biǎodá,V,put thoughts into words
+47,表格,表格,biǎogé,N,a form
+48,表面,表面,biǎomiàn,N,the outer face
+49,表明,表明,biǎomíng,V,make plain
+50,表现,表現,biǎoxiàn,V/N,show outwardly; behavior
+51,表演,表演,biǎoyǎn,V/N,act for viewers; a show
+52,并,並,bìng,Adv/Conj,and; actually not
+53,并且,並且,bìngqiě,Conj,and besides
+54,播出,播出,bōchū,,send out on air
+55,播放,播放,bōfàng,V,play a recording
+56,不必,不必,bùbì,Adv,need not
+57,不断,不斷,bùduàn,V/Adv,without a stop
+58,不论,不論,bùlùn,Conj,no matter whether
+59,补,補,bǔ,V,patch; make up
+60,补充,補充,bǔchōng,V/N,add what is missing
+61,不安,不安,bù'ān,Adj,uneasy
+62,不得不,不得不,bùdébù,,no other choice
+63,不光,不光,bùguāng,Adv/Conj,not just
+64,不仅,不僅,bùjǐn,Conj,not only
+65,布,布,bù,N,cloth
+66,步,步,bù,N/M,a step
+67,部,部,bù,N/M,a division; for books and films
+68,部门,部門,bùmén,N,a department
+69,部长,部長,bùzhǎng,N,head of a ministry
+70,才能,才能,cáinéng,N,inborn ability
+71,采取,採取,cǎiqǔ,V,adopt a course
+72,采用,採用,cǎiyòng,V,choose to use
+73,彩色,彩色,cǎisè,N,in color
+74,曾经,曾經,céngjīng,Adv,at some past time
+75,产生,產生,chǎnshēng,V,bring into being
+76,长城,長城,Chángchéng,N,the Great Wall
+77,长处,長處,chángchù,N,what someone does well
+78,长期,長期,chángqī,N,a long stretch of time
+79,厂,廠,chǎng,N,a factory
+80,场合,場合,chǎnghé,N,a social setting
+81,场所,場所,chǎngsuǒ,N,a place for an activity
+82,超级,超級,chāojí,Adj,super
+83,朝,朝,cháo,Prep/V,toward; face
+84,吵,吵,chǎo,Adj/V,noisy; quarrel
+85,吵架,吵架,chǎojià,,quarrel loudly
+86,衬衫,襯衫,chènshān,N,a buttoned shirt
+87,衬衣,襯衣,chènyī,N,a shirt
+88,称为,稱為,chēngwéi,,be known as
+89,成功,成功,chénggōng,V/Adj,succeed; successful
+90,成果,成果,chéngguǒ,N,a result achieved
+91,成就,成就,chéngjiù,N/V,an achievement; achieve
+92,成立,成立,chénglì,V,be founded
+93,成熟,成熟,chéngshú,Adj,ripe; grown up
+94,成员,成員,chéngyuán,N,a member
+95,成长,成長,chéngzhǎng,V,grow up
+96,城,城,chéng,N,a city
+97,城市,城市,chéngshì,N,a city
+98,程度,程度,chéngdù,N,how far something goes
+99,持续,持續,chíxù,V,last on
+100,充满,充滿,chōngmǎn,V,be full of
+101,重,重,chóng,Adv,again
+102,初,初,chū,Adv,for the first time
+103,初（初一）,初（初一）,chū (chūyī),Prefix,prefix for the first lunar days
+104,初步,初步,chūbù,Adj,early and rough
+105,初级,初級,chūjí,Adj,beginner level
+106,初中,初中,chūzhōng,N,junior high school
+107,除了,除了,chúle,Prep,apart from
+108,处理,處理,chǔlǐ,V/N,deal with; the handling
+109,传,傳,chuán,V,pass along
+110,传播,傳播,chuánbō,V,spread widely
+111,传来,傳來,chuánlái,,come through to here
+112,传说,傳說,chuánshuō,V/N,pass down as a tale; a legend
+113,创新,創新,chuàngxīn,V/N,do something in a new way; a new approach
+114,创业,創業,chuàngyè,V,start an enterprise
+115,创造,創造,chuàngzào,V/N,bring into existence; a creation
+116,创作,創作,chuàngzuò,V/N,create a work; a creative work
+117,从来,從來,cónglái,Adv,always; ever
+118,从前,從前,cóngqián,N,in earlier days
+119,从事,從事,cóngshì,V,work in a field
+120,村,村,cūn,N,a village
+121,存,存,cún,V,keep in store
+122,存在,存在,cúnzài,V,exist
+123,错误,錯誤,cuòwù,Adj/N,wrong; a mistake
+124,达到,達到,dádào,,reach a level
+125,打破,打破,dǎpò,,break past; smash
+126,打听,打聽,dǎting,V,ask around
+127,大概,大概,dàgài,Adj/Adv,a rough idea; probably
+128,大使馆,大使館,dàshǐguǎn,N,an embassy
+129,大约,大約,dàyuē,Adv,roughly
+130,大夫,大夫,dàifu,N,a doctor
+131,代,代,dài,V/N,stand in for; a generation
+132,代表,代表,dàibiǎo,N/V,a delegate; speak for
+133,代表团,代表團,dàibiǎotuán,N,a delegation
+134,带动,帶動,dàidòng,V,get others moving
+135,带领,帶領,dàilǐng,V,lead a group
+136,单元,單元,dānyuán,N,a unit
+137,当初,當初,dāngchū,N,back at that time
+138,当地,當地,dāngdì,N,the local place
+139,当然,當然,dāngrán,Adj/Adv,natural; of course
+140,当中,當中,dāngzhōng,N,in the midst
+141,刀,刀,dāo,N,a knife
+142,导演,導演,dǎoyǎn,V/N,direct a film; a director
+143,到达,到達,dàodá,V,arrive
+144,到底,到底,dàodǐ,Adv,after all; to the end
+145,得分,得分,défēn,V/N,score points; points scored
+146,等待,等待,děngdài,V,wait
+147,底下,底下,dǐxia,N,underneath
+148,地区,地區,dìqū,N,a region
+149,电视剧,電視劇,diànshìjù,N,a television drama
+150,电视台,電視臺,diànshìtái,N,a television station
+151,电台,電臺,diàntái,N,a radio station
+152,电子邮件,電子郵件,diànzǐ yóujiàn,,email
+153,调,調,diào,V,transfer to another post
+154,调查,調查,diàochá,V/N,look into; an inquiry
+155,订,訂,dìng,V,order; reserve
+156,定期,定期,dìngqī,V/Adj,set a fixed time; regular
+157,东部,東部,dōngbù,N,the eastern part
+158,动力,動力,dònglì,N,driving power
+159,动人,動人,dòngrén,Adj,moving to the feelings
+160,读者,讀者,dúzhě,N,a reader
+161,短处,短處,duǎnchù,N,what someone does poorly
+162,短裤,短褲,duǎnkù,N,shorts
+163,短期,短期,duǎnqī,N,a short stretch of time
+164,断,斷,duàn,V,snap off
+165,队员,隊員,duìyuán,N,a team member
+166,对待,對待,duìdài,V,treat someone a certain way
+167,对方,對方,duìfāng,N,the other party
+168,对手,對手,duìshǒu,N,an opponent
+169,对象,對象,duìxiàng,N,a target; a romantic partner
+170,顿,頓,dùn,M,one meal
+171,发表,發表,fābiǎo,V,make public
+172,发出,發出,fāchū,V,send out
+173,发达,發達,fādá,Adj,highly developed
+174,发动,發動,fādòng,V,start up; rouse people
+175,发明,發明,fāmíng,V/N,invent; an invention
+176,发生,發生,fāshēng,V,happen
+177,发送,發送,fāsòng,V,send off
+178,发言,發言,fāyán,V/N,speak at a meeting; a speech
+179,发展,發展,fāzhǎn,V/N,develop; development
+180,反对,反對,fǎnduì,V,oppose
+181,反复,反覆,fǎnfù,Adv/N,over and over; a back-and-forth
+182,反应,反應,fǎnyìng,V/N,react; a response
+183,反正,反正,fǎnzhèng,Adv,anyway
+184,范围,範圍,fànwéi,N,the bounds of something
+185,方式,方式,fāngshì,N,a way of doing
+186,防,防,fáng,V,guard against
+187,防止,防止,fángzhǐ,V,keep from happening
+188,房东,房東,fángdōng,N,a landlord
+189,房屋,房屋,fángwū,N,a house
+190,房租,房租,fángzū,N,rent for housing
+191,访问,訪問,fǎngwèn,V,go and visit
+192,放到,放到,fàngdào,,put onto
+193,飞行,飛行,fēixíng,V,fly through the air
+194,费,費,fèi,V/N,spend; a charge
+195,费用,費用,fèiyong,N,costs
+196,分别,分別,fēnbié,V/Adv,tell apart; separately
+197,分配,分配,fēnpèi,V,share out
+198,分组,分組,fēn zǔ,,split into groups
+199,丰富,豐富,fēngfù,Adj,full and varied
+200,风险,風險,fēngxiǎn,N,risk
+201,否定,否定,fǒudìng,V/Adj,reject as untrue; negative
+202,否认,否認,fǒurèn,V,refuse to admit
+203,服装,服裝,fúzhuāng,N,clothing
+204,福,福,fú,N,good fortune
+205,父母,父母,fùmǔ,N,parents
+206,父亲,父親,fùqīn,N,father
+207,付,付,fù,V,pay
+208,负责,負責,fùzé,V/Adj,take charge; responsible
+209,复印,複印,fùyìn,V,make a photocopy
+210,复杂,複雜,fùzá,Adj,complicated
+211,富,富,fù,Adj,wealthy
+212,改进,改進,gǎijìn,V,make better
+213,改造,改造,gǎizào,V,remake
+214,概念,概念,gàiniàn,N,a general idea
+215,赶,趕,gǎn,V,hurry; catch up
+216,赶到,趕到,gǎndào,,arrive in a hurry
+217,赶紧,趕緊,gǎnjǐn,Adv,without delay
+218,赶快,趕快,gǎnkuài,Adv,be quick
+219,敢,敢,gǎn,V,dare
+220,感冒,感冒,gǎnmào,N/V,a cold; catch a cold
+221,感情,感情,gǎnqíng,N,feeling
+222,感受,感受,gǎnshòu,N/V,what one feels; feel
+223,干吗,幹嗎,gànmá,Pron,what for
+224,高速,高速,gāosù,Adj,high-speed
+225,高速公路,高速公路,gāosù gōnglù,,a freeway
+226,告别,告別,gàobié,,say goodbye
+227,歌迷,歌迷,gēmí,N,a fan of a singer
+228,歌声,歌聲,gēshēng,N,the sound of singing
+229,歌手,歌手,gēshǒu,N,a singer
+230,个人,個人,gèrén,N,an individual
+231,个性,個性,gèxìng,N,personal character
+232,各,各,gè,Pron/Adv,each
+233,各地,各地,gèdì,N,every place
+234,各位,各位,gèwèi,Pron,all of you
+235,各种,各種,gèzhǒng,Pron,every kind
+236,各自,各自,gèzì,Pron,each on their own
+237,根本,根本,gēnběn,Adv/Adj/N,at all; basic; the root
+238,更加,更加,gèngjiā,Adv,even more
+239,工厂,工廠,gōngchǎng,N,a factory
+240,工程师,工程師,gōngchéngshī,N,an engineer
+241,工夫,工夫,gōngfu,N,time and effort
+242,工具,工具,gōngjù,N,a tool
+243,工业,工業,gōngyè,N,industry
+244,工资,工資,gōngzī,N,wages
+245,公布,公佈,gōngbù,V,tell the public
+246,公共,公共,gōnggòng,Adj,public
+247,公开,公開,gōngkāi,Adj/V,open to view; make open
+248,公民,公民,gōngmín,N,a citizen
+249,公务员,公務員,gōngwùyuán,N,a government employee
+250,功夫,功夫,gōngfu,N,kung fu
+251,功课,功課,gōngkè,N,schoolwork
+252,功能,功能,gōngnéng,N,what something can do
+253,共同,共同,gòngtóng,Adj,shared
+254,共有,共有,gòngyǒu,V,own jointly
+255,姑娘,姑娘,gūniang,N,a young woman
+256,古,古,gǔ,Adj,ancient
+257,古代,古代,gǔdài,N,ancient times
+258,故乡,故鄉,gùxiāng,N,one's old home
+259,挂,掛,guà,V,hang
+260,关系,關係,guānxì,N/V,a tie; have a bearing on
+261,关注,關注,guānzhù,V,follow with interest
+262,观察,觀察,guānchá,V,watch and note
+263,观看,觀看,guānkàn,V,watch
+264,观念,觀念,guānniàn,N,a way of seeing
+265,观众,觀眾,guānzhòng,N,people watching
+266,管,管,guǎn,V,be in charge of
+267,管理,管理,guǎnlǐ,V,manage
+268,光,光,guāng,Adv/N/Adj,only; light; bare
+269,光明,光明,guāngmíng,Adj/N,bright; brightness
+270,广播,廣播,guǎngbō,V/N,broadcast; a broadcast
+271,广大,廣大,guǎngdà,Adj,vast
+272,规定,規定,guīdìng,V/N,lay down; a rule
+273,规范,規範,guīfàn,Adj/N/V,in proper form; a norm; make standard
+274,国内,國內,guó nèi,,inside the country
+275,国庆,國慶,guóqìng,N,National Day
+276,果然,果然,guǒrán,Adv,just as expected
+277,果汁,果汁,guǒzhī,N,fruit juice
+278,过程,過程,guòchéng,N,how something unfolds
+279,过去,過去,guòqù,N,the past
+280,哈哈,哈哈,hāhā,Phonetic,ha-ha
+281,海关,海關,hǎiguān,N,customs
+282,害怕,害怕,hàipà,,feel afraid
+283,行,行,háng,M,a row
+284,好好,好好,hǎohǎo,Adj/Adv,in a proper way; thoroughly
+285,好奇,好奇,hàoqí,Adj,eager to know
+286,合,合,hé,V,come together; fit
+287,合法,合法,héfǎ,Adj,within the law
+288,合格,合格,hégé,Adj,meeting the grade
+289,合理,合理,hélǐ,Adj,makes sense
+290,合作,合作,hézuò,V,work together
+291,和平,和平,hépíng,N,peace
+292,红茶,紅茶,hóngchá,N,black tea
+293,红酒,紅酒,hóngjiǔ,N,red wine
+294,后果,後果,hòuguǒ,N,what follows after
+295,后面,後面,hòumiàn,N,the rear
+296,后年,後年,hòunián,N,the year after next
+297,互联网,互聯網,hùliánwǎng,N,the internet
+298,互相,互相,hùxiāng,Adv,each other
+299,划船,划船,huáchuán,V,row a boat
+300,华人,華人,huárén,N,a person of Chinese heritage
+301,化（现代化）,化（現代化）,huà (xiàndàihuà),Suffix,-ize ending
+302,话剧,話劇,huàjù,N,a spoken stage play
+303,话题,話題,huàtí,N,a subject to talk about
+304,欢乐,歡樂,huānlè,Adj,joyful
+305,环,環,huán,N,a ring
+306,环保,環保,huánbǎo,N/Adj,care for nature; eco-minded
+307,环境,環境,huánjìng,N,the surroundings
+308,会议,會議,huìyì,N,a meeting
+309,会员,會員,huìyuán,N,a club member
+310,活,活,huó,Adj/V,alive; live
+311,火,火,huǒ,N,fire
+312,机器,機器,jīqì,N,a machine
+313,积极,積極,jījí,Adj,keen and positive
+314,基本,基本,jīběn,Adj,basic
+315,基本上,基本上,jīběnshàng,Adv,for the most part
+316,基础,基礎,jīchǔ,N,a base
+317,及时,及時,jíshí,Adj,in time
+318,…极了,…極了,…jí le,,extremely
+319,集体,集體,jítǐ,N,the group as a whole
+320,集中,集中,jízhōng,V/Adj,bring to one place; focused
+321,计算,計算,jìsuàn,V,work out a figure
+322,记录,記錄,jìlù,N/V,notes kept; write down
+323,记者,記者,jìzhě,N,a news reporter
+324,纪录,紀錄,jìlù,N,a best mark on record
+325,纪念,紀念,jìniàn,V/N,honor a memory; a keepsake
+326,技术,技術,jìshù,N,practical technique
+327,继续,繼續,jìxù,V,go on
+328,加工,加工,jiāgōng,,process further
+329,加快,加快,jiākuài,V,make faster
+330,加强,加強,jiāqiáng,V,make stronger
+331,家具,傢俱,jiājù,N,furniture
+332,家属,家屬,jiāshǔ,N,family dependents
+333,家乡,家鄉,jiāxiāng,N,hometown
+334,价格,價格,jiàgé,N,the listed price
+335,价钱,價錢,jiàqián,N,what must be paid
+336,价值,價值,jiàzhí,N,worth
+337,架,架,jià,M/N/V,for aircraft; a rack; prop up
+338,坚持,堅持,jiānchí,V,keep at it
+339,坚决,堅決,jiānjué,Adj,firm in will
+340,坚强,堅強,jiānqiáng,Adj,tough in spirit
+341,简单,簡單,jiǎndān,Adj,simple
+342,简直,簡直,jiǎnzhí,Adv,simply; utterly
+343,建,建,jiàn,V,put up a building
+344,建成,建成,jiànchéng,,finish the building
+345,建立,建立,jiànlì,V,set up
+346,建设,建設,jiànshè,V/N,build; construction
+347,建议,建議,jiànyì,V/N,offer an idea; an idea
+348,将近,將近,jiāngjìn,Adv,nearly
+349,将来,將來,jiānglái,N,time yet to come
+350,交费,交費,jiāofèi,V,pay a fee
+351,交警,交警,jiāojǐng,N,a traffic officer
+352,交流,交流,jiāoliú,V/N,exchange; an exchange
+353,交往,交往,jiāowǎng,V,mix with people
+354,交易,交易,jiāoyì,N,a business deal
+355,叫,叫,jiào,Prep,by (casual passive)
+356,较,較,jiào,Adv,comparatively
+357,教材,教材,jiàocái,N,material for teaching
+358,教练,教練,jiàoliàn,N,a coach
+359,结实,結實,jiēshi,Adj,sturdy
+360,接待,接待,jiēdài,V,receive a guest
+361,接近,接近,jiējìn,V,draw near
+362,节约,節約,jiéyuē,V,use less
+363,结合,結合,jiéhé,V,bind together
+364,结婚,結婚,jiéhūn,,get married
+365,结束,結束,jiéshù,V,come to an end
+366,解决,解決,jiějué,V,find a way through
+367,解开,解開,jiěkāi,,undo
+368,金,金,jīn,N,gold
+369,金牌,金牌,jīnpái,N,a gold medal
+370,仅,僅,jǐn,Adv,merely
+371,仅仅,僅僅,jǐnjǐn,Adv,no more than
+372,尽量,儘量,jǐnliàng,Adv,as far as one can
+373,紧,緊,jǐn,Adj,tight
+374,紧急,緊急,jǐnjí,Adj,calling for quick action
+375,紧张,緊張,jǐnzhāng,Adj,nervous; tense
+376,进步,進步,jìnbù,V/Adj,move ahead; advanced
+377,进一步,進一步,jìnyībù,Adv,one step more
+378,进展,進展,jìnzhǎn,V,make headway
+379,近期,近期,jìnqī,N,the near term
+380,京剧,京劇,jīngjù,N,Beijing opera
+381,经济,經濟,jīngjì,N/Adj,the economy; sparing
+382,经历,經歷,jīnglì,V/N,live through; what one has lived
+383,经验,經驗,jīngyàn,N,know-how from doing
+384,经营,經營,jīngyíng,V,run a business
+385,精彩,精彩,jīngcǎi,Adj,brilliant
+386,精神,精神,jīngshén,N,spirit
+387,精神,精神,jīngshen,Adj/N,pep; lively
+388,景色,景色,jǐngsè,N,scenery
+389,警察,警察,jǐngchá,N,a police officer
+390,静,靜,jìng,Adj/V,quiet; calm down
+391,久,久,jiǔ,Adj,long in time
+392,旧,舊,jiù,Adj,old; worn
+393,救,救,jiù,V,rescue
+394,就是,就是,jiùshì,Conj,even if; just that
+395,就业,就業,jiùyè,,take up work
+396,举办,舉辦,jǔbàn,V,put on an event
+397,具体,具體,jùtǐ,Adj,specific
+398,具有,具有,jùyǒu,V,have as a quality
+399,剧场,劇場,jùchǎng,N,a theater
+400,据说,據說,jùshuō,V,so people say
+401,决定,決定,juédìng,V/N,decide; a decision
+402,决赛,決賽,juésài,V/N,the final round
+403,决心,決心,juéxīn,N/V,firm will; resolve to
+404,绝对,絕對,juéduì,Adv,absolutely
+405,咖啡,咖啡,kāfēi,N,coffee
+406,开发,開發,kāifā,V,open up for use
+407,开放,開放,kāifàng,V,throw open
+408,开始,開始,kāishǐ,V/N,begin; the beginning
+409,开业,開業,kāiyè,,open for business
+410,开展,開展,kāizhǎn,V,set an effort going
+411,看起来,看起來,kàn qǐlái,,it seems
+412,看上去,看上去,kàn shàngqù,,it appears
+413,考验,考驗,kǎoyàn,V,put to a hard test
+414,科技,科技,kējì,N,science and technology
+415,可靠,可靠,kěkào,Adj,one can count on
+416,可乐,可樂,kělè,N,cola
+417,克服,克服,kèfú,V,get past a difficulty
+418,客观,客觀,kèguān,Adj,based on facts
+419,课程,課程,kèchéng,N,a course of study
+420,空,空,kōng,Adj/Adv,empty; in vain
+421,空调,空調,kōngtiáo,N,an air conditioner
+422,恐怕,恐怕,kǒngpà,Adv,I fear; likely
+423,空儿,空兒,kòngr,N,a free moment
+424,裤子,褲子,kùzi,N,trousers
+425,快速,快速,kuàisù,Adj,rapid
+426,困,困,kùn,Adj/V,sleepy; trapped
+427,困难,困難,kùnnan,N/Adj,a difficulty; hard
+428,浪费,浪費,làngfèi,V,use wastefully
+429,老百姓,老百姓,lǎobǎixìng,N,ordinary people
+430,老板,老闆,lǎobǎn,N,a boss
+431,老太太,老太太,lǎotàitai,N,an elderly woman
+432,老头儿,老頭兒,lǎotóur,N,an elderly man
+433,乐,樂,lè,V,be glad
+434,乐观,樂觀,lèguān,Adj,expecting a good outcome
+435,类,類,lèi,N/M,a kind
+436,类似,類似,lèisì,V/Adj,be much alike; alike
+437,离婚,離婚,líhūn,,end a marriage
+438,里面,裡面,lǐmiàn,N,the inside
+439,理发,理髮,lǐfà,,get a haircut
+440,理解,理解,lǐjiě,V,grasp the meaning
+441,理论,理論,lǐlùn,N,theory
+442,理由,理由,lǐyóu,N,grounds for something
+443,力,力,lì,N,force
+444,力量,力量,lìliàng,N,strength
+445,立刻,立刻,lìkè,Adv,this very moment
+446,利用,利用,lìyòng,V,put to use
+447,连,連,lián,V/Adv,link; even
+448,连忙,連忙,liánmáng,Adv,in a rush
+449,连续,連續,liánxù,V,come one after another
+450,连续剧,連續劇,liánxùjù,N,a drama in episodes
+451,联合,聯合,liánhé,V,join forces
+452,联合国,聯合國,Liánhéguó,N,the United Nations
+453,联系,聯繫,liánxì,V/N,get in touch; a link
+454,凉水,涼水,liángshuǐ,N,cool water
+455,了,了,liǎo,V,finish; settle
+456,领,領,lǐng,V,lead; go and get
+457,领导,領導,lǐngdǎo,V/N,lead; a leader
+458,领先,領先,lǐngxiān,,be out in front
+459,另外,另外,lìngwài,Pron/Adv/Conj,another; besides
+460,另一方面,另一方面,lìng yīfāngmiàn,,the other side of the matter
+461,留学,留學,liúxué,,study in another country
+462,龙,龍,lóng,N,a dragon
+463,录,錄,lù,V,copy down; record
+464,录音,錄音,lùyīn,V/N,record sound; a sound recording
+465,路线,路線,lùxiàn,N,a route
+466,旅馆,旅館,lǚguǎn,N,a lodging house
+467,旅行社,旅行社,lǚxíngshè,N,a firm that arranges trips
+468,绿茶,綠茶,lǜchá,N,green tea
+469,乱,亂,luàn,Adj,in a mess
+470,落后,落後,luòhòu,,fall behind
+471,麻烦,麻煩,máfan,V/Adj,bother someone; annoying
+472,马,馬,mǎ,N,a horse
+473,满足,滿足,mǎnzú,V,fill a want
+474,慢慢,慢慢,mànmàn,,at a slow pace
+475,毛,毛,máo,N,hair; fur
+476,毛病,毛病,máobìng,N,a fault; a minor illness
+477,没用,沒用,méiyòng,V,be of no use
+478,媒体,媒體,méitǐ,N,the news media
+479,每,每,měi,Pron/Adv,every
+480,美,美,měi,Adj,beautiful
+481,美好,美好,měihǎo,Adj,fine and pleasing
+482,美丽,美麗,měilì,Adj,lovely
+483,美食,美食,měishí,N,food worth eating
+484,美术,美術,měishù,N,visual art
+485,美元,美元,měiyuán,N,the US dollar
+486,迷,迷,mí,V,be crazy about
+487,米,米,mǐ,N,rice
+488,面对,面對,miànduì,V,face directly
+489,面积,面積,miànjī,N,size of a surface
+490,民间,民間,mínjiān,N,among ordinary people
+491,民族,民族,mínzú,N,an ethnic group
+492,明确,明確,míngquè,Adj/V,clear; make clear
+493,明显,明顯,míngxiǎn,Adj,plain to see
+494,命运,命運,mìngyùn,N,one's lot
+495,某,某,mǒu,Pron,some particular
+496,母亲,母親,mǔqīn,N,mother
+497,木头,木頭,mùtou,N,a piece of wood
+498,目标,目標,mùbiāo,N,an aim
+499,目前,目前,mùqián,N,the time now
+500,奶茶,奶茶,nǎichá,N,tea with milk
+501,男子,男子,nánzǐ,N,a man
+502,南部,南部,nánbù,N,the southern part
+503,难道,難道,nándào,Adv,could it really be
+504,难度,難度,nándù,N,how hard something is
+505,内,內,nèi,N,the inner part
+506,内容,內容,nèiróng,N,what is contained
+507,内心,內心,nèixīn,N,the heart within
+508,能不能,能不能,néng bu néng,,whether one can
+509,能力,能力,nénglì,N,what one is able to do
+510,年初,年初,niánchū,N,early in the year
+511,年代,年代,niándài,N,a decade or age
+512,年底,年底,niándǐ,N,late in the year
+513,年纪,年紀,niánjì,N,how old someone is
+514,念,念,niàn,V,read aloud; long for
+515,牛,牛,niú,N,cattle
+516,农村,農村,nóngcūn,N,farming villages
+517,农民,農民,nóngmín,N,a person who farms
+518,农业,農業,nóngyè,N,agriculture
+519,女子,女子,nǚzǐ,N,a woman
+520,暖和,暖和,nuǎnhuo,Adj,pleasantly warm
+521,怕,怕,pà,Adv,perhaps
+522,拍,拍,pāi,V,pat; film
+523,排,排,pái,V,set in a line
+524,排名,排名,páimíng,,place in a ranked list
+525,牌子,牌子,páizi,N,a brand
+526,派,派,pài,V/N,send out; a camp
+527,判断,判斷,pànduàn,V/N,size something up; a conclusion
+528,胖,胖,pàng,Adj,plump
+529,跑步,跑步,pǎobù,,run for exercise
+530,配,配,pèi,V,match; allot
+531,配合,配合,pèihé,V,act in step with
+532,批评,批評,pīpíng,V,point out faults
+533,批准,批准,pīzhǔn,V,give official approval
+534,皮,皮,pí,N,skin
+535,皮包,皮包,píbāo,N,a leather bag
+536,啤酒,啤酒,píjiǔ,N,beer
+537,票价,票價,piàojià,N,what a ticket costs
+538,评价,評價,píngjià,V/N,weigh the worth; a review
+539,苹果,蘋果,píngguǒ,N,an apple
+540,破,破,pò,Adj/V,broken; break
+541,破坏,破壞,pòhuài,V,ruin
+542,普遍,普遍,pǔbiàn,Adj,found all around
+543,普及,普及,pǔjí,V/Adj,spread to many; widely shared
+544,期,期,qī,M,an issue or term
+545,齐,齊,qí,Adj/V,even; make even
+546,其次,其次,qícì,Pron,the next one
+547,其实,其實,qíshí,Adv,the truth is
+548,奇怪,奇怪,qíguài,Adj,odd
+549,气候,氣候,qìhòu,N,the usual weather of a place
+550,千万,千萬,qiānwàn,Adv,be sure to
+551,前后,前後,qiánhòu,N,front and back; around then
+552,前进,前進,qiánjìn,V,press ahead
+553,前面,前面,qiánmiàn,N,the front
+554,前往,前往,qiánwǎng,V,set off for
+555,强,強,qiáng,Adj,strong
+556,强大,強大,qiángdà,Adj,mighty
+557,强调,強調,qiángdiào,V,give special weight to
+558,强烈,強烈,qiángliè,Adj,fierce in degree
+559,桥,橋,qiáo,N,a bridge
+560,巧,巧,qiǎo,Adj,clever
+561,亲,親,qīn,Adj,close by feeling or blood
+562,亲切,親切,qīnqiè,Adj,warm in manner
+563,亲人,親人,qīnrén,N,one's own kin
+564,亲自,親自,qīnzì,Adv,with one's own presence
+565,情感,情感,qínggǎn,N,tender feeling
+566,情况,情況,qíngkuàng,N,how matters stand
+567,请教,請教,qǐngjiào,V,ask someone to teach you
+568,庆祝,慶祝,qìngzhù,V,mark with a celebration
+569,球迷,球迷,qiúmí,N,a fan of a ball game
+570,区,區,qū,N,a district
+571,区别,區別,qūbié,N/V,what sets things apart; tell apart
+572,取消,取消,qǔxiāo,V,call off
+573,去世,去世,qùshì,V,pass away
+574,全场,全場,quánchǎng,N,the whole hall
+575,全面,全面,quánmiàn,Adj,covering every side
+576,全球,全球,quánqiú,N,the whole world
+577,缺,缺,quē,V,be missing
+578,缺点,缺點,quēdiǎn,N,a shortcoming
+579,缺少,缺少,quēshǎo,V,not have enough of
+580,确保,確保,quèbǎo,V,make sure
+581,确定,確定,quèdìng,Adj/V,settled; settle
+582,确实,確實,quèshí,Adj/Adv,true; really
+583,裙子,裙子,qúnzi,N,a skirt
+584,群,群,qún,M,a gathered group
+585,热爱,熱愛,rè'ài,V,love warmly
+586,热烈,熱烈,rèliè,Adj,full of warmth
+587,人才,人才,réncái,N,a person of real ability
+588,人工,人工,réngōng,N/Adj,work by people; man-made
+589,人类,人類,rénlèi,N,human beings
+590,人民,人民,rénmín,N,the people
+591,人民币,人民幣,rénmínbì,N,China's yuan
+592,人群,人群,rénqún,N,a mass of people
+593,人生,人生,rénshēng,N,the course of a life
+594,人员,人員,rényuán,N,people on a staff
+595,认出,認出,rènchū,,know again who it is
+596,认得,認得,rènde,V,know by sight
+597,认可,認可,rènkě,V,accept as valid
+598,任,任,rèn,V,hold a post
+599,任,任,rèn,Conj,no matter
+600,任何,任何,rènhé,Pron,any
+601,任务,任務,rènwu,N,an assigned job
+602,仍,仍,réng,Adv,still
+603,仍然,仍然,réngrán,Adv,even now
+604,日常,日常,rìcháng,Adj,of ordinary days
+605,容易,容易,róngyì,Adj,easy
+606,如何,如何,rúhé,Pron,in what way
+607,散步,散步,sànbù,,walk for pleasure
+608,沙发,沙發,shāfā,N,a sofa
+609,沙子,沙子,shāzi,N,grains of sand
+610,伤,傷,shāng,V/N,injure; an injury
+611,伤心,傷心,shāngxīn,,feel a sore heart
+612,商品,商品,shāngpǐn,N,goods for sale
+613,商业,商業,shāngyè,N,buying and selling as a trade
+614,上来,上來,shànglái,,come up
+615,上面,上面,shàngmiàn,N,the upper side
+616,上去,上去,shàngqù,,go up
+617,上升,上升,shàngshēng,V,move upward
+618,上衣,上衣,shàngyī,N,clothing for the upper body
+619,设备,設備,shèbèi,N,equipment
+620,设计,設計,shèjì,V/N,plan a design; a design
+621,设立,設立,shèlì,V,establish a body
+622,社会,社會,shèhuì,N,society
+623,身份证,身份證,shēnfènzhèng,N,a personal identity card
+624,深,深,shēn,Adj,deep
+625,深刻,深刻,shēnkè,Adj,going deep
+626,深入,深入,shēnrù,V/Adj,go deep; thorough
+627,升,升,shēng,V,go up a level
+628,生,生,shēng,Adj,raw; unfamiliar
+629,生产,生產,shēngchǎn,V,turn out goods
+630,生存,生存,shēngcún,V,stay alive
+631,生动,生動,shēngdòng,Adj,full of life
+632,生命,生命,shēngmìng,N,life
+633,生意,生意,shēngyi,N,trade one runs
+634,生长,生長,shēngzhǎng,V,grow in size
+635,声明,聲明,shēngmíng,V/N,state publicly; a public statement
+636,胜,勝,shèng,V,come out on top
+637,胜利,勝利,shènglì,V/N,prevail; a win
+638,失去,失去,shīqù,V,no longer have
+639,石头,石頭,shítou,N,a stone
+640,石油,石油,shíyóu,N,petroleum
+641,时,時,shí,N,time; hour
+642,时代,時代,shídài,N,the age one lives in
+643,时刻,時刻,shíkè,N/Adv,an exact moment; constantly
+644,实际上,實際上,shíjìshàng,Adv,in real terms
+645,实力,實力,shílì,N,actual capability
+646,实行,實行,shíxíng,V,put into practice
+647,实验,實驗,shíyàn,V/N,run a test; a test
+648,实验室,實驗室,shíyànshì,N,a room for tests
+649,食品,食品,shípǐn,N,items of food
+650,使,使,shǐ,V,cause
+651,始终,始終,shǐzhōng,Adv,from start to finish
+652,世纪,世紀,shìjì,N,a hundred-year span
+653,世界,世界,shìjiè,N,the world
+654,世界杯,世界盃,shìjièbēi,N,the World Cup
+655,市场,市場,shìchǎng,N,a market
+656,事故,事故,shìgù,N,a mishap
+657,事件,事件,shìjiàn,N,a happening of note
+658,事实,事實,shìshí,N,what is actually so
+659,事实上,事實上,shìshíshang,,looking at the facts
+660,事业,事業,shìyè,N,a life's work
+661,试题,試題,shìtí,N,an exam question
+662,试验,試驗,shìyàn,V,try something out
+663,适合,適合,shìhé,V,be a good fit
+664,适应,適應,shìyìng,V,get used to
+665,适用,適用,shìyòng,Adj,fit for use
+666,室,室,shì,N,a room
+667,收费,收費,shōufèi,V,collect a charge
+668,收看,收看,shōukàn,V,watch a broadcast
+669,收听,收聽,shōutīng,V,listen to a broadcast
+670,收音机,收音機,shōuyīnjī,N,a radio set
+671,手续,手續,shǒuxù,N,steps one must go through
+672,手指,手指,shǒuzhǐ,N,a finger
+673,首都,首都,shǒudū,N,a capital city
+674,首先,首先,shǒuxiān,Adv,before anything else
+675,受,受,shòu,V,receive; undergo
+676,受伤,受傷,shòushāng,,get injured
+677,书架,書架,shūjià,N,a shelf for books
+678,输,輸,shū,V,be beaten
+679,输入,輸入,shūrù,V,feed in
+680,熟人,熟人,shúrén,N,a person one knows well
+681,属,屬,shǔ,V,fall under
+682,属于,屬於,shǔyú,V,belong to
+683,束,束,shù,M,a tied bunch
+684,数量,數量,shùliàng,N,how many or how much
+685,双,雙,shuāng,M/Adj,a pair; double
+686,双方,雙方,shuāngfāng,N,the two parties
+687,思想,思想,sīxiǎng,N,ideas in the mind
+688,死,死,sǐ,V/Adj,die; dead
+689,速度,速度,sùdù,N,how fast
+690,随,隨,suí,V,go along with
+691,所,所,suǒ,N/M,an office; for buildings
+692,所长,所長,suǒzhǎng,N,head of an institute
+693,台,臺,tái,N/M,a platform; for machines and shows
+694,谈,談,tán,V,talk about
+695,谈话,談話,tánhuà,,have a conversation
+696,谈判,談判,tánpàn,V/N,bargain formally; formal talks
+697,汤,湯,tāng,N,soup
+698,糖,糖,táng,N,sugar; candy
+699,特色,特色,tèsè,N,a distinctive trait
+700,提前,提前,tíqián,V,do sooner than planned
+701,提问,提問,tíwèn,V,raise a question
+702,题目,題目,tímù,N,the subject set
+703,体会,體會,tǐhuì,V/N,feel from experience; a felt sense
+704,体现,體現,tǐxiàn,V,show in concrete form
+705,体验,體驗,tǐyàn,V,try firsthand
+706,天空,天空,tiānkōng,N,the sky
+707,甜,甜,tián,Adj,tasting sweet
+708,调,調,tiáo,V,tune; regulate
+709,调整,調整,tiáozhěng,V,make an adjustment
+710,跳,跳,tiào,V,jump
+711,跳高,跳高,tiàogāo,V,the high jump
+712,跳舞,跳舞,tiàowǔ,,dance
+713,跳远,跳遠,tiàoyuǎn,V,the long jump
+714,铁,鐵,tiě,N,iron
+715,铁路,鐵路,tiělù,N,a railway
+716,听力,聽力,tīnglì,N,skill at listening
+717,听众,聽眾,tīngzhòng,N,people listening
+718,停止,停止,tíngzhǐ,V,come to a halt
+719,通常,通常,tōngcháng,Adj,usual
+720,通信,通信,tōngxìn,,send word to each other
+721,同意,同意,tóngyì,V,say yes
+722,痛,痛,tòng,Adj,hurting
+723,痛苦,痛苦,tòngkǔ,Adj,deep hurt
+724,头,頭,tóu,Adj,leading; first
+725,头脑,頭腦,tóunǎo,N,the thinking mind
+726,突出,突出,tūchū,Adj/V,standing out; give prominence
+727,突然,突然,tūrán,Adj,sudden
+728,图,圖,tú,N,a diagram
+729,图画,圖畫,túhuà,N,a drawn picture
+730,土,土,tǔ,N,soil
+731,团,團,tuán,N/M,a group; a round mass
+732,团结,團結,tuánjié,V,pull together as one
+733,团体,團體,tuántǐ,N,an organized group
+734,推动,推動,tuīdòng,,push so it moves ahead
+735,推广,推廣,tuīguǎng,V,spread for wider use
+736,推进,推進,tuījìn,V,drive forward
+737,推开,推開,tuīkāi,,push open
+738,退,退,tuì,V,move back
+739,退出,退出,tuìchū,V,step out of
+740,退休,退休,tuìxiū,,retire from work
+741,外交,外交,wàijiāo,N,dealings between states
+742,外面,外面,wàimiàn,N,the exterior
+743,外文,外文,wàiwén,N,writing in a foreign language
+744,完美,完美,wánměi,Adj,without a flaw
+745,完善,完善,wánshàn,Adj/V,fully rounded; round out
+746,完整,完整,wánzhěng,Adj,with nothing missing
+747,玩具,玩具,wánjù,N,a plaything
+748,往往,往往,wǎngwǎng,Adv,more often than not
+749,危害,危害,wēihài,V/N,do harm; harm
+750,危险,危險,wēixiǎn,Adj/N,unsafe; peril
+751,为,為,wéi,V,act as
+752,为,為,wéi,Prep,by (formal passive)
+753,围,圍,wéi,V,circle around
+754,伟大,偉大,wěidà,Adj,grand
+755,卫生,衛生,wèishēng,Adj/N,clean and healthy; hygiene
+756,卫生间,衛生間,wèishēngjiān,N,a washroom
+757,为了,為了,wèile,Prep,in order to
+758,温暖,溫暖,wēnnuǎn,Adj/V,gently warm; give warmth
+759,文化,文化,wénhuà,N,culture
+760,文件,文件,wénjiàn,N,an official paper
+761,文明,文明,wénmíng,N/Adj,a civilization; well mannered
+762,文学,文學,wénxué,N,written literature
+763,文章,文章,wénzhāng,N,a piece of writing
+764,文字,文字,wénzì,N,written signs
+765,握手,握手,wòshǒu,,clasp hands
+766,屋子,屋子,wūzi,N,a room in a house
+767,武器,武器,wǔqì,N,arms for fighting
+768,武术,武術,wǔshù,N,Chinese fighting arts
+769,舞台,舞臺,wǔtái,N,a performance stage
+770,西部,西部,xībù,N,the western part
+771,希望,希望,xīwàng,V/N,hope; a hope
+772,系,系,xì,N,a college department
+773,下来,下來,xiàlái,,come down
+774,下面,下面,xiàmiàn,N,the lower side
+775,下去,下去,xiàqù,,go down; carry on
+776,先进,先進,xiānjìn,Adj/N,ahead of the times
+777,显得,顯得,xiǎnde,V,give the look of
+778,显然,顯然,xiǎnrán,Adj,easy to tell
+779,显示,顯示,xiǎnshì,V,bring into view
+780,现场,現場,xiànchǎng,N,the spot where it happens
+781,现代,現代,xiàndài,N,the present age
+782,现金,現金,xiànjīn,N,money in hand
+783,现实,現實,xiànshí,N,what is real
+784,现象,現象,xiànxiàng,N,a phenomenon
+785,线,線,xiàn,N,a line
+786,相比,相比,xiāngbǐ,V,set side by side
+787,相当,相當,xiāngdāng,Adv/V,quite; be equal to
+788,相关,相關,xiāngguān,V,have a bearing on
+789,相互,相互,xiānghù,Adv,between one another
+790,相似,相似,xiāngsì,Adj,looking alike
+791,香,香,xiāng,Adj,sweet-smelling
+792,香蕉,香蕉,xiāngjiāo,N,a banana
+793,消费,消費,xiāofèi,V,spend on goods
+794,消失,消失,xiāoshī,V,pass out of sight
+795,消息,消息,xiāoxi,N,a piece of news
+796,效果,效果,xiàoguǒ,N,the result produced
+797,写作,寫作,xiězuò,V,compose in writing
+798,血,血,xiě,N,blood
+799,心,心,xīn,N,the heart
+800,信,信,xìn,V,believe
+801,信封,信封,xìnfēng,N,a cover for a letter
+802,信任,信任,xìnrèn,V,place trust in
+803,行李,行李,xíngli,N,bags for a trip
+804,形成,形成,xíngchéng,V,come to have a form
+805,形式,形式,xíngshì,N,outward form
+806,形象,形象,xíngxiàng,N/Adj,an image; vivid
+807,形状,形狀,xíngzhuàng,N,outer shape
+808,幸福,幸福,xìngfú,Adj/N,full of joy; joy
+809,幸运,幸運,xìngyùn,Adj,favored by luck
+810,性（积极性）,性（積極性）,xìng(jījíxìng),Suffix,suffix for a quality
+811,性别,性別,xìngbié,N,male or female
+812,性格,性格,xìnggé,N,disposition
+813,修,修,xiū,V,mend
+814,修改,修改,xiūgǎi,V,alter and correct
+815,需求,需求,xūqiú,N,what is called for
+816,需要,需要,xūyào,V/N,require; a requirement
+817,宣布,宣佈,xuānbù,V,proclaim
+818,宣传,宣傳,xuānchuán,V/N,spread a message; publicity
+819,选手,選手,xuǎnshǒu,N,someone picked to compete
+820,学费,學費,xuéfèi,N,school fees
+821,训练,訓練,xùnliàn,V/N,drill; drills
+822,压,壓,yā,V,press down
+823,压力,壓力,yālì,N,a pressing force
+824,烟,煙,yān,N,smoke; a cigarette
+825,眼前,眼前,yǎnqián,N,right before the eyes
+826,演,演,yǎn,V,play a part
+827,演唱,演唱,yǎnchàng,V,sing in performance
+828,演唱会,演唱會,yǎnchànghuì,N,a singing concert
+829,演出,演出,yǎnchū,V/N,put on a show; a show
+830,演员,演員,yǎnyuán,N,a stage performer
+831,羊,羊,yáng,N,a sheep
+832,阳光,陽光,yángguāng,N,rays of the sun
+833,要是,要是,yàoshi,Conj,if
+834,衣架,衣架,yījià,N,a hanger for clothes
+835,一切,一切,yīqiè,Pron,all of it
+836,已,已,yǐ,Adv,already
+837,以来,以來,yǐlái,N,the stretch of time since
+838,一方面,一方面,yīfāngmiàn,N,one aspect
+839,艺术,藝術,yìshù,N,art
+840,意外,意外,yìwài,Adj/N,not expected; a mishap
+841,意义,意義,yìyì,N,what something means
+842,因此,因此,yīncǐ,Conj,for that reason
+843,银,銀,yín,N,silver
+844,银牌,銀牌,yínpái,N,a silver medal
+845,印象,印象,yìnxiàng,N,a mark left on the mind
+846,应当,應當,yīngdāng,V,ought to
+847,迎接,迎接,yíngjiē,V,meet and welcome
+848,营养,營養,yíngyǎng,N,nourishment
+849,赢,贏,yíng,V,come out the winner
+850,影视,影視,yǐngshì,N,film and television
+851,应用,應用,yìngyòng,V,put into real use
+852,优点,優點,yōudiǎn,N,a good point
+853,优势,優勢,yōushì,N,a favorable edge
+854,由,由,yóu,Prep,from; by
+855,由于,由於,yóuyú,Prep/Conj,because
+856,邮件,郵件,yóujiàn,N,a mailed item
+857,邮票,郵票,yóupiào,N,a postage stamp
+858,邮箱,郵箱,yóuxiāng,N,a post box
+859,游,遊,yóu,V,roam; swim
+860,游戏,遊戲,yóuxì,N,a game
+861,游泳,游泳,yóuyǒng,N/V,swimming; swim
+862,有的是,有的是,yǒudeshì,,plenty on hand
+863,有利,有利,yǒulì,Adj,to one's benefit
+864,有效,有效,yǒuxiào,V,be effective
+865,预报,預報,yùbào,V/N,say ahead; an advance report
+866,预防,預防,yùfáng,V,act early to avoid
+867,预计,預計,yùjì,V,reckon beforehand
+868,预习,預習,yùxí,V,study a lesson ahead
+869,员（服务员）,員（服務員）,yuán (fúwùyuán),Suffix,suffix for a person in a role
+870,员工,員工,yuángōng,N,a person on the payroll
+871,愿望,願望,yuànwàng,N,something hoped for
+872,约,約,yuē,V,set a time to meet
+873,乐队,樂隊,yuèduì,N,a music group
+874,运输,運輸,yùnshū,V,carry from place to place
+875,杂志,雜誌,zázhì,N,a magazine
+876,早已,早已,zǎoyǐ,Adv,already a long while ago
+877,造,造,zào,V,make
+878,造成,造成,zàochéng,V,lead to as a result
+879,责任,責任,zérèn,N,what one must answer for
+880,增加,增加,zēngjiā,V,make the number larger
+881,增长,增長,zēngzhǎng,V,grow in amount
+882,展开,展開,zhǎnkāi,,open out
+883,张,張,zhāng,M/V,a flat sheet; spread open
+884,照,照,zhào,V/Prep,shine; photograph; as stated
+885,者（志愿者）,者（志願者）,zhě (zhìyuànzhě),Suffix,suffix for a person who
+886,真实,真實,zhēnshí,Adj,in line with fact
+887,争,爭,zhēng,V,struggle to win
+888,争取,爭取,zhēngqǔ,V,fight to obtain
+889,整,整,zhěng,Adj/V,whole; set straight
+890,整个,整個,zhěnggè,Adj,taken as a whole
+891,整理,整理,zhěnglǐ,V,put into order
+892,整齐,整齊,zhěngqí,Adj,lined up neatly
+893,整体,整體,zhěngtǐ,N,the thing as one
+894,整天,整天,zhěngtiān,N,the entire day
+895,整整,整整,zhěngzhěng,Adv,a full unbroken amount
+896,正,正,zhèng,Adj,upright; proper
+897,正式,正式,zhèngshì,Adj,done in due form
+898,证,證,zhèng,N,a paper that proves
+899,证件,證件,zhèngjiàn,N,identity papers
+900,证据,證據,zhèngjù,N,something that proves a claim
+901,证明,證明,zhèngmíng,V/N,show to be true; proof
+902,支,支,zhī,M,for long thin things
+903,支持,支持,zhīchí,V,stand behind
+904,支付,支付,zhīfù,V,hand over money
+905,只,只,zhī,M,for an animal or one of a pair
+906,直,直,zhí,Adj/V/Adv,straight; directly
+907,直播,直播,zhíbō,V,air as it happens
+908,直到,直到,zhídào,V,all the way to
+909,值,值,zhí,V,have a certain worth
+910,值得,值得,zhídé,,merit the effort
+911,职工,職工,zhígōng,N,a worker on staff
+912,职业,職業,zhíyè,N,a line of work
+913,只好,只好,zhǐhǎo,Adv,the only option left
+914,只是,只是,zhǐshì,Adv/Conj,merely; except that
+915,只有,只有,zhǐyǒu,Conj,only if
+916,指,指,zhǐ,V,point; refer to
+917,指出,指出,zhǐchū,,single out and say
+918,指导,指導,zhǐdǎo,V,show how to do
+919,至今,至今,zhìjīn,Adv,up to now
+920,至少,至少,zhìshǎo,Adv,no less than
+921,志愿,志願,zhìyuàn,N,an aim one volunteers for
+922,志愿者,志願者,zhìyuànzhě,N,someone who volunteers
+923,制定,制定,zhìdìng,V,work out and set
+924,制度,制度,zhìdù,N,an established set of rules
+925,制造,製造,zhìzào,V,manufacture
+926,制作,製作,zhìzuò,V,make by craft
+927,中部,中部,zhōngbù,N,the central part
+928,中华民族,中華民族,Zhōnghuá Mínzú,,the Chinese nation
+929,终于,終於,zhōngyú,Adv,after all the waiting
+930,钟,鍾,zhōng,N,a clock; a bell
+931,种,種,zhǒng,M,one type
+932,种子,種子,zhǒngzi,N,a plant seed
+933,重大,重大,zhòngdà,Adj,of great weight
+934,周围,周圍,zhōuwéi,N,the area around
+935,猪,豬,zhū,N,a pig
+936,主持,主持,zhǔchí,V,run an event as host
+937,主动,主動,zhǔdòng,Adj,acting without being pushed
+938,主任,主任,zhǔrèn,N,the person in charge
+939,主意,主意,zhǔyi,N,a notion of what to do
+940,主张,主張,zhǔzhāng,V/N,argue for; a stance
+941,注意,注意,zhùyì,,give heed
+942,祝,祝,zhù,V,offer good wishes
+943,抓,抓,zhuā,V,seize with the hand
+944,抓住,抓住,zhuāzhù,,take and not let go
+945,专家,專家,zhuānjiā,N,a specialist
+946,专门,專門,zhuānmén,Adv,for this purpose alone
+947,专题,專題,zhuāntí,N,one set topic
+948,专业,專業,zhuānyè,N,a specialty
+949,转,轉,zhuǎn,V,turn; shift
+950,转变,轉變,zhuǎnbiàn,V,shift from one state to another
+951,状况,狀況,zhuàngkuàng,N,how things are going
+952,状态,狀態,zhuàngtài,N,the condition something is in
+953,追,追,zhuī,V,run after
+954,准,準,zhǔn,Adj/Adv,on the mark; for sure
+955,资格,資格,zīgé,N,the standing required
+956,资金,資金,zījīn,N,money set aside for a purpose
+957,子女,子女,zǐnǚ,N,one's children
+958,自从,自從,zìcóng,Prep,from the time when
+959,自动,自動,zìdòng,Adj/Adv,by itself; self-moving
+960,自觉,自覺,zìjué,Adj,conscientious
+961,自然,自然,zìrán,N/Adj/Adv,nature; natural; of course
+962,自身,自身,zìshēn,N,one's own self
+963,自主,自主,zìzhǔ,V,decide for oneself
+964,总,總,zǒng,Adv,in every case
+965,总结,總結,zǒngjié,V/N,draw together; a wrap-up
+966,总是,總是,zǒngshì,Adv,on every occasion
+967,足够,足夠,zúgòu,V,reach the amount needed
+968,足球,足球,zúqiú,N,soccer
+969,组合,組合,zǔhé,V,group into a set
+970,左右,左右,zuǒyòu,N/V,or so; control
+971,作品,作品,zuòpǐn,N,a finished creative piece
+972,作者,作者,zuòzhě,N,the person who wrote it
+973,做客,做客,zuòkè,,stay somewhere as a guest
