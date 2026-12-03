@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
-"""Build HSK 1.0 release files outside the repository. Does not publish them.
+"""Build release files for one edition outside the repository. Does not publish them.
 
-usage: make_release.py LANGUAGE|all --output DIR [--edition v1]
+usage: make_release.py --edition hsk1.0|hsk2.0 LANGUAGE|all --output DIR [--edition-tag v1]
 """
 import argparse
 import hashlib
+import importlib
 import sys
 import zipfile
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import validate_hsk10
-from hsk10build import DATA_ROOT, LEVELS, REPO_ROOT, build_language, languages, pdf_name
+
+EDITIONS = {
+    "hsk1.0": ("hsk10build", "validate_hsk10", "HSK 1.0"),
+    "hsk2.0": ("hsk20build", "validate_hsk20", "HSK 2.0"),
+}
 
 
 def sha256(path: Path) -> str:
@@ -25,50 +29,57 @@ def sha256(path: Path) -> str:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--edition", required=True, choices=sorted(EDITIONS))
     parser.add_argument("language")
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--edition", default="v1")
-    parser.add_argument("--root", type=Path, default=DATA_ROOT)
+    parser.add_argument("--edition-tag", default="v1")
+    parser.add_argument("--root", type=Path)
     parser.add_argument("--date", default=date.today().isoformat())
     args = parser.parse_args(argv)
+    module_name, validator_name, title = EDITIONS[args.edition]
+    build = importlib.import_module(module_name)
+    validator = importlib.import_module(validator_name)
+    root = args.root or build.DATA_ROOT
     output = args.output.expanduser().resolve()
-    if output == REPO_ROOT or REPO_ROOT in output.parents:
+    if output == build.REPO_ROOT or build.REPO_ROOT in output.parents:
         print(f"error: --output {output} is inside the repository; PDFs are never committed", file=sys.stderr)
         return 2
     saved = sys.argv
-    sys.argv = ["validate_hsk10.py", str(args.root)]
+    sys.argv = [validator_name + ".py", str(root)]
     try:
-        valid = validate_hsk10.main()
+        valid = validator.main()
     finally:
         sys.argv = saved
     if valid != 0:
         return 1
-    chosen = languages() if args.language == "all" else [item for item in languages() if item["folder"] == args.language]
+    chosen = build.languages() if args.language == "all" else [
+        item for item in build.languages() if item["folder"] == args.language
+    ]
     if not chosen:
         print("error: unknown language", file=sys.stderr)
         return 2
     for lang in chosen:
-        folder = output / lang["folder"]
+        folder = output / args.edition / lang["folder"]
         folder.mkdir(parents=True, exist_ok=True)
-        build_language(args.root, output, lang)
-        names = [pdf_name(level, lang["folder"]) for level in LEVELS]
-        zip_path = folder / f"HSK-study-{lang['folder']}.zip"
+        build.build_language(root, output / args.edition, lang)
+        names = [build.pdf_name(level, lang["folder"]) for level in build.LEVELS]
+        zip_path = folder / f"HSK-study-{args.edition}-{lang['folder']}.zip"
         with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:
             for name in names:
                 archive.write(folder / name, name)
-            archive.write(REPO_ROOT / "ATTRIBUTION.txt", "ATTRIBUTION.txt")
+            archive.write(build.REPO_ROOT / "ATTRIBUTION.txt", "ATTRIBUTION.txt")
         sums = [f"{sha256(folder / name)}  {name}" for name in names + [zip_path.name]]
         (folder / "SHA256SUMS.txt").write_text("\n".join(sums) + "\n", encoding="utf-8")
         (folder / "RELEASE-NOTES.md").write_text(
-            f"# HSK 1.0 {lang['name']} ({args.edition})\n\nDate: {args.date}\n\n"
-            "English glosses are Tanos's published wording. Other glosses are by this project, CC BY 4.0.\n"
+            f"# {title} {lang['name']} ({args.edition_tag})\n\nDate: {args.date}\n\n"
+            "Glosses written for this project are CC BY 4.0. See ATTRIBUTION.txt.\n"
             "This file was built locally. This tool does not publish a release.\n",
             encoding="utf-8",
         )
         print(
-            f'gh release create {args.edition}-{lang["folder"]} "{folder}"/*.pdf '
+            f'gh release create {args.edition_tag}-{args.edition}-{lang["folder"]} "{folder}"/*.pdf '
             f'"{zip_path}" "{folder}/SHA256SUMS.txt" -R squirelworks/HSK-study --target main '
-            f'--title "HSK 1.0: {lang["name"]} ({args.edition})" --notes-file "{folder}/RELEASE-NOTES.md"'
+            f'--title "{title}: {lang["name"]} ({args.edition_tag})" --notes-file "{folder}/RELEASE-NOTES.md"'
         )
     print("Not published. The commands above are not run.")
     return 0

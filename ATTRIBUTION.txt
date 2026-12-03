@@ -12,3 +12,11 @@ Credit Jonathan Waller for the source lists and this project for our additions. 
 The code in tools/ has no licence of its own in this repository. It stays under the licence statement this repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.
 
 The full text of CC BY 4.0 is at https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+HSK 2.0 headword lists (data/L1–L6) are the 2009/2012 six-level vocabulary. The file usually cited as official is https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls . No open licence was found on that file. On 3 December 2026 the owner decided to republish these headword lists on the basis of the MIT-licensed machine-readable copy, the same way as for HSK 3.0, with the source credited:
+
+- Headword order: https://github.com/glxxyz/hskhsk.com , "HSK Official 2012 L1.txt"–"L6.txt", Copyright (c) 2020 Alan Davies, MIT.
+- Traditional characters and tone-mark pinyin: the same repository's "HSK Official With Definitions 2012" tab files. The English column of those files was not copied.
+
+The MIT notice applies to that redistribution. It is not a licence printed by Hanban or chinesetest.cn. CC-CEDICT text was not copied. The glosses in all fourteen languages were written for this project and are CC BY 4.0. See docs/provenance.md.

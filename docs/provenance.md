@@ -71,3 +71,34 @@ These are recorded so the published text can be read against the page. The rows 
 ## Pages that are not lists
 
 Grammar, listening, reading, speaking, writing and extras are link pages. They were read so the inventory could say what the section contained. They did not contribute rows. The level checker was read from the last capture that has a body (2021-09-23); later captures stop in the HTML head. Its quiz URLs were not parsed.
+
+
+## HSK 2.0 (this branch)
+
+The six-level lists in `data/L1`–`data/L6` are the 2009/2012 HSK vocabulary (often called HSK 2.0). The Tanos files above are the HSK 1.0 recovery this branch was cut from. They are unchanged.
+
+### What was used
+
+Headword order is `HSK Official 2012 L1.txt` through `L6.txt` in [glxxyz/hskhsk.com](https://github.com/glxxyz/hskhsk.com) (`data/lists/`). That repository is MIT, Copyright (c) 2020 Alan Davies. The MIT licence is his repository licence. It is not a licence from Hanban or chinesetest.cn.
+
+Pinyin with tone marks, and the traditional column, come from the same repository's `HSK Official With Definitions 2012 L1.txt` through `L6.txt`. The English column of those files was not copied. It reads like a dictionary.
+
+### Counts
+
+The word files have 150, 152, 302, 600, 1,300 and 2,500 lines (5,004). The figure usually quoted is 150 / 150 / 300 / 600 / 1,300 / 2,500 new words, cumulative 150 / 300 / 600 / 1,200 / 2,500 / 5,000.
+
+The difference is in the files, and it was kept:
+
+- Level 2 has 152 lines and 151 distinct headwords. 对 is listed twice (rows 24 and 25). The tab file has one line for 对, so both rows share its traditional form and pinyin.
+- Level 3 has 302 lines and 300 distinct headwords. 花 is listed twice (rows 97 and 98) and 只 is listed twice (rows 284 and 285). Each pair shares the one tab-file line.
+- Levels 1, 4, 5 and 6 match the tab file one for one. Level 1's word file orders 不 before 不客气; the tab file swaps those two. The word-file order is the one stored.
+
+Part of speech is empty. The word file does not give it.
+
+### Decision, 3 December 2026
+
+The file usually cited as the official 2012 list is `https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls`. No open licence was found on that file. [leonsilicon/hsk2.0](https://github.com/leonsilicon/hsk2.0) has no licence file. The owner decided to republish the official HSK 2.0 headword lists on the basis of the MIT-licensed machine-readable copy named above, the same way as for HSK 3.0. Headword order is taken from glxxyz/hskhsk.com. The spreadsheet itself is not committed. The MIT notice is Alan Davies's repository licence, Copyright (c) 2020 Alan Davies. It is not a licence from Hanban or chinesetest.cn.
+
+Our glosses, notes, and tooling are CC BY 4.0. That licence is not a claim about the official list. The glosses are not taken from the English column of the tab file and not from CC-CEDICT.
+
+No separate character list and no grammar syllabus were imported. See `docs/hsk20-grammar.md`.

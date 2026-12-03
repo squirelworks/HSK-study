@@ -1,22 +1,26 @@
-This repository holds three HSK editions side by side. This branch is **HSK 1.0**, in `data/hsk1.0/`: Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. Glosses in the other thirteen languages are written for this project (CC BY 4.0).
+This repository holds the HSK editions side by side.
 
-HSK 2.0 (the 2009/2012 six levels) and HSK 3.0 (GF 0025-2021, levels 1–9) are merged after this set, under `data/hsk2.0/` and `data/hsk3.0/`.
+**HSK 1.0** is in `data/hsk1.0/`. It is Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. The other thirteen languages are written for this project (CC BY 4.0).
+
+**HSK 2.0** is in `data/hsk2.0/`. It is the 2009/2012 six-level vocabulary (150, 152, 302, 600, 1,300, 2,500 rows in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). On 3 December 2026 the owner decided to republish the headwords from the MIT copy. Glosses in all fourteen languages are written for this project (CC BY 4.0). See ATTRIBUTION.txt.
+
+**HSK 3.0** (GF 0025-2021, levels 1–9) is merged after this set, under `data/hsk3.0/`.
 
 # HSK-study
 
 Study lists for the Chinese proficiency test (HSK), recovered from Jonathan Waller's Tanos.co.uk through the Internet Archive. This is a documents-only sibling of [JLPT-study](https://github.com/squirelworks/JLPT-study). It does not feed any other project.
 
-The archived site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. They are not the six-level HSK and not HSK 3.0 (levels 1–9). Nothing for those later editions was on the site.
+The archived Tanos site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. Those folders are HSK 1.0, now under `data/hsk1.0/`. The six-level HSK 2.0 lists are in `data/hsk2.0/L1` through `data/hsk2.0/L6` and were not on that site.
 
 | Folder | What the site calls it |
 | --- | --- |
-| [`data/hsk1/`](data/hsk1/vocabulary/vocabulary.csv) | Basic (Old. Was HSK 1) |
-| [`data/hsk2/`](data/hsk2/vocabulary/vocabulary.csv) | Elementary (HSK 2) |
-| [`data/hsk3/`](data/hsk3/vocabulary/vocabulary.csv) | Intermediate (HSK 3) |
-| [`data/hsk4/`](data/hsk4/vocabulary/vocabulary.csv) | Advanced (HSK 4) |
-| [`data/hanzi-by-grade/`](data/hanzi-by-grade/hanzi.csv) | A character list by school grade, not by HSK level |
+| [`data/hsk1.0/hsk1/`](data/hsk1.0/hsk1/vocabulary/vocabulary.csv) | Basic (Old. Was HSK 1) |
+| [`data/hsk1.0/hsk2/`](data/hsk1.0/hsk2/vocabulary/vocabulary.csv) | Elementary (HSK 2) |
+| [`data/hsk1.0/hsk3/`](data/hsk1.0/hsk3/vocabulary/vocabulary.csv) | Intermediate (HSK 3) |
+| [`data/hsk1.0/hsk4/`](data/hsk1.0/hsk4/vocabulary/vocabulary.csv) | Advanced (HSK 4) |
+| [`data/hsk1.0/hanzi-by-grade/`](data/hsk1.0/hanzi-by-grade/hanzi.csv) | A character list by school grade, not by HSK level |
 
-Each vocabulary folder has the simplified list and, beside it, the traditional-character list in the same order. `no` is the row's place in that Tanos list, from 1. Row counts are not written in this file. `python3 tools/validate_csv.py` prints them, and [`data/sources.json`](data/sources.json) records them with the capture each file came from.
+Each vocabulary folder has the simplified list and, beside it, the traditional-character list in the same order. `no` is the row's place in that Tanos list, from 1. Row counts are not written in this file. `python3 tools/validate_csv.py` prints them, and [`data/hsk1.0/sources.json`](data/hsk1.0/sources.json) records them with the capture each file came from.
 
 ## What was recovered
 
@@ -56,7 +60,8 @@ The code in `tools/` has no licence of its own. It stays under the CC BY 4.0 sta
 
 | Folder | What it is |
 | --- | --- |
-| [`data/`](data/README.md) | The lists (CSV) and [`sources.json`](data/sources.json). |
+| [`data/hsk1.0/`](data/hsk1.0/README.md) | HSK 1.0 lists and [`sources.json`](data/hsk1.0/sources.json). |
+| [`data/hsk2.0/`](data/hsk2.0/L1/vocabulary/vocabulary.csv) | HSK 2.0 levels 1–6. |
 | [`docs/`](docs/archive-inventory.md) | The archive inventory and the provenance. |
 | [`tools/`](tools/README.md) | The validator. |
 

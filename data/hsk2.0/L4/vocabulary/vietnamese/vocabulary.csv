@@ -1,0 +1,601 @@
+no,hanzi,traditional,pinyin,pos,gloss
+1,爱情,愛情,àiqíng,,tình yêu
+2,安排,安排,ānpái,,sắp xếp
+3,安全,安全,ānquán,,an toàn
+4,按时,按時,ànshí,,đúng giờ
+5,按照,按照,ànzhào,,theo
+6,百分之,百分之,bǎifēnzhī,,phần trăm
+7,棒,棒,bàng,,tuyệt
+8,包子,包子,bāozi,,bánh bao
+9,保护,保護,bǎohù,,bảo vệ
+10,保证,保證,bǎozhèng,,cam đoan
+11,报名,報名,bào míng,,đăng ký
+12,抱,抱,bào,,ôm
+13,抱歉,抱歉,bàoqiàn,,xin lỗi
+14,倍,倍,bèi,,gấp
+15,本来,本來,běnlái,,vốn dĩ
+16,笨,笨,bèn,,ngu
+17,比如,比如,bǐrú,,chẳng hạn
+18,毕业,畢業,bì yè,,tốt nghiệp
+19,遍,遍,biàn,,lượt
+20,标准,標准,biāozhǔn,,tiêu chuẩn
+21,表格,表格,biǎogé,,bảng biểu
+22,表示,表示,biǎoshì,,bày tỏ
+23,表演,表演,biǎoyǎn,,biểu diễn
+24,表扬,表揚,biǎoyáng,,khen ngợi
+25,饼干,餅幹,bǐnggān,,bánh quy
+26,并且,並且,bìngqiě,,và lại
+27,博士,博士,bóshì,,tiến sĩ
+28,不得不,不得不,bù dé bù,,đành phải
+29,不管,不管,bùguǎn,,bất kể
+30,不过,不過,búguò,,nhưng mà
+31,不仅,不僅,bùjǐn,,không chỉ
+32,部分,部分,bùfen,,phần
+33,擦,擦,cā,,lau
+34,猜,猜,cāi,,đoán
+35,材料,材料,cáiliào,,tài liệu
+36,参观,參觀,cānguān,,tham quan
+37,餐厅,餐廳,cāntīng,,nhà ăn
+38,厕所,廁所,cèsuǒ,,nhà vệ sinh
+39,差不多,差不多,chàbuduō,,suýt soát
+40,长城,長城,chángchéng,,Vạn Lý Trường Thành
+41,长江,長江,Chángjiāng,,Trường Giang
+42,尝,嘗,cháng,,nếm
+43,场,場,chǎng,,buổi
+44,超过,超過,chāoguò,,vượt quá
+45,成功,成功,chénggōng,,thành công
+46,成为,成爲,chéngwéi,,trở thành
+47,诚实,誠實,chéngshí,,thật thà
+48,乘坐,乘坐,chéngzuò,,đi bằng
+49,吃惊,吃驚,chī jīng,,giật mình
+50,重新,重新,chóngxīn,,làm lại
+51,抽烟,抽煙,chōuyān,,hút thuốc
+52,出差,出差,chū chāi,,đi công tác
+53,出发,出發,chūfā,,xuất phát
+54,出生,出生,chūshēng,,ra đời
+55,出现,出現,chūxiàn,,xuất hiện
+56,厨房,廚房,chúfáng,,bếp
+57,传真,傳真,chuánzhēn,,fax
+58,窗户,窗戶,chuānghu,,cửa sổ
+59,词语,詞語,cíyǔ,,từ ngữ
+60,从来,從來,cónglái,,từ trước
+61,粗心,粗心,cūxīn,,cẩu thả
+62,存,存,cún,,gửi tiết kiệm
+63,错误,錯誤,cuòwù,,sai sót
+64,答案,答案,dá'àn,,đáp án
+65,打扮,打扮,dǎban,,ăn diện
+66,打扰,打擾,dǎrǎo,,làm phiền
+67,打印,打印,dǎyìn,,in
+68,打招呼,打招呼,dǎzhāohu,,chào hỏi
+69,打折,打折,dǎzhé,,giảm giá
+70,打针,打針,dǎzhēn,,tiêm
+71,大概,大概,dàgài,,đại khái
+72,大使馆,大使館,dàshǐguǎn,,đại sứ quán
+73,大约,大約,dàyuē,,khoảng
+74,大夫,大夫,dàifu,,thầy thuốc
+75,戴,戴,dài,,đeo
+76,当,當,dāng,,làm
+77,当时,當時,dāngshí,,lúc ấy
+78,刀,刀,dāo,,dao
+79,导游,導遊,dǎoyóu,,hướng dẫn viên
+80,到处,到處,dàochù,,khắp nơi
+81,到底,到底,dào dǐ,,rốt cuộc
+82,倒,倒,"dǎo, dào",,ngã
+83,道歉,道歉,dàoqiàn,,tạ lỗi
+84,得意,得意,déyì,,đắc ý
+85,得,得,de,,được
+86,登机牌,登機牌,dēngjīpái,,thẻ lên máy bay
+87,等,等,děng,,đợi
+88,低,低,dī,,thấp
+89,底,底,dǐ,,đáy
+90,地点,地點,dìdiǎn,,địa điểm
+91,地球,地球,dìqiú,,Trái Đất
+92,地址,地址,dìzhǐ,,địa chỉ
+93,调查,調查,diàochá,,điều tra
+94,掉,掉,diào,,rơi
+95,丢,丟,diū,,mất
+96,动作,動作,dòngzuò,,động tác
+97,堵车,堵車,dǔchē,,tắc đường
+98,肚子,肚子,dùzi,,bụng
+99,短信,短信,duǎnxìn,,tin nhắn
+100,对话,對話,duìhuà,,đối thoại
+101,对面,對面,duìmiàn,,đối diện
+102,对于,對于,duìyú,,đối với
+103,儿童,兒童,értóng,,trẻ em
+104,而,而,ér,,mà
+105,发生,發生,fāshēng,,xảy ra
+106,发展,發展,fāzhǎn,,phát triển
+107,法律,法律,fǎlǜ,,pháp luật
+108,翻译,翻譯,fānyì,,dịch
+109,烦恼,煩惱,fánnǎo,,phiền não
+110,反对,反對,fǎnduì,,phản đối
+111,方法,方法,fāngfǎ,,phương pháp
+112,方面,方面,fāngmiàn,,phương diện
+113,方向,方向,fāngxiàng,,hướng
+114,房东,房東,fángdōng,,chủ nhà
+115,放弃,放棄,fàngqì,,từ bỏ
+116,放暑假,放暑假,fàng shǔjià,,nghỉ hè
+117,放松,放松,fàngsōng,,thư giãn
+118,份,份,fèn,,suất
+119,丰富,豐富,fēngfù,,phong phú
+120,否则,否則,fǒuzé,,nếu không
+121,符合,符合,fúhé,,phù hợp
+122,父亲,父親,fùqin,,cha
+123,付款,付款,fù kuǎn,,trả tiền
+124,负责,負責,fùzé,,phụ trách
+125,复印,複印,fùyìn,,sao chụp
+126,复杂,複雜,fùzá,,phức tạp
+127,富,富,fù,,giàu
+128,改变,改變,gǎibiàn,,thay đổi
+129,干杯,幹杯,gān bēi,,cạn ly
+130,赶,趕,gǎn,,kịp
+131,敢,敢,gǎn,,dám
+132,感动,感動,gǎndòng,,xúc động
+133,感觉,感覺,gǎnjué,,cảm giác
+134,感情,感情,gǎnqíng,,tình cảm
+135,感谢,感謝,gǎnxiè,,cảm tạ
+136,干,幹,gān,,làm
+137,刚,剛,gāng,,vừa mới
+138,高速公路,高速公路,gāosù gōnglù,,đường cao tốc
+139,胳膊,胳膊,gēbo,,cánh tay
+140,各,各,gè,,mỗi
+141,工资,工資,gōngzī,,lương
+142,公里,公裏,gōnglǐ,,cây số
+143,功夫,功夫,gōngfu,,công phu
+144,共同,共同,gòngtóng,,chung
+145,购物,購物,gòuwù,,mua sắm
+146,够,夠,gòu,,đủ
+147,估计,估計,gūjì,,ước lượng
+148,鼓励,鼓勵,gǔlì,,khuyến khích
+149,故意,故意,gùyì,,cố ý
+150,顾客,顧客,gùkè,,khách hàng
+151,挂,挂,guà,,treo
+152,关键,關鍵,guānjiàn,,then chốt
+153,观众,觀衆,guānzhòng,,khán giả
+154,管理,管理,guǎnlǐ,,quản lý
+155,光,光,guāng,,ánh sáng
+156,广播,廣播,guǎngbō,,phát thanh
+157,广告,廣告,guǎnggào,,quảng cáo
+158,逛,逛,guàng,,dạo chơi
+159,规定,規定,guīdìng,,quy định
+160,国籍,國籍,guójí,,quốc tịch
+161,国际,國際,guójì,,quốc tế
+162,果汁,果汁,guǒzhī,,nước ép
+163,过程,過程,guòchéng,,quá trình
+164,海洋,海洋,hǎiyáng,,đại dương
+165,害羞,害羞,hài xiū,,ngượng
+166,寒假,寒假,hánjià,,nghỉ đông
+167,汗,汗,hàn,,mồ hôi
+168,航班,航班,hángbān,,chuyến bay
+169,好处,好處,hǎochu,,điều hay
+170,好像,好像,hǎoxiàng,,hình như
+171,号码,號碼,hàomǎ,,số hiệu
+172,合格,合格,hégé,,đạt
+173,合适,合適,héshì,,vừa vặn
+174,盒子,盒子,hézi,,hộp
+175,后悔,後悔,hòuhuǐ,,hối hận
+176,厚,厚,hòu,,dày
+177,互联网,互聯網,Hùliánwǎng,,mạng internet
+178,互相,互相,hùxiāng,,lẫn nhau
+179,护士,護士,hùshi,,y tá
+180,怀疑,懷疑,huáiyí,,nghi ngờ
+181,回忆,回憶,huíyì,,hồi ức
+182,活动,活動,huódòng,,hoạt động
+183,活泼,活潑,huópo,,hoạt bát
+184,火,火,huǒ,,lửa
+185,获得,獲得,huòdé,,giành được
+186,积极,積極,jījí,,tích cực
+187,积累,積累,jīlěi,,tích lũy
+188,基础,基礎,jīchǔ,,nền tảng
+189,激动,激動,jīdòng,,phấn khích
+190,及时,及時,jíshí,,kịp thời
+191,即使,即使,jíshǐ,,dù cho
+192,计划,計劃,jìhuà,,kế hoạch
+193,记者,記者,jìzhě,,phóng viên
+194,技术,技術,jìshù,,kỹ thuật
+195,既然,既然,jìrán,,đã
+196,继续,繼續,jìxù,,tiếp tục
+197,寄,寄,jì,,gửi bưu
+198,加班,加班,jiā bān,,làm thêm giờ
+199,加油站,加油站,jiāyóuzhàn,,cây xăng
+200,家具,家具,jiājù,,đồ gỗ
+201,假,假,"jiǎ, jià",,giả
+202,价格,價格,jiàgé,,giá cả
+203,坚持,堅持,jiānchí,,kiên trì
+204,减肥,減肥,jiǎnféi,,giảm cân
+205,减少,減少,jiǎnshǎo,,giảm bớt
+206,建议,建議,jiànyì,,đề nghị
+207,将来,將來,jiānglái,,tương lai
+208,奖金,獎金,jiǎngjīn,,tiền thưởng
+209,降低,降低,jiàngdī,,hạ thấp
+210,降落,降落,jiàngluò,,hạ cánh
+211,交,交,jiāo,,nộp
+212,交流,交流,jiāoliú,,giao lưu
+213,交通,交通,jiāotōng,,giao thông
+214,郊区,郊區,jiāoqū,,ngoại ô
+215,骄傲,驕傲,jiāo'ào,,kiêu ngạo
+216,饺子,餃子,jiǎozi,,sủi cảo
+217,教授,教授,jiàoshòu,,giáo sư
+218,教育,教育,jiàoyù,,giáo dục
+219,接受,接受,jiēshòu,,chấp nhận
+220,接着,接著,jiēzhe,,tiếp đó
+221,节,節,jié,,mục
+222,节约,節約,jiéyuē,,tiết kiệm
+223,结果,結果,jiéguǒ,,kết quả
+224,解释,解釋,jiěshì,,giải thích
+225,尽管,盡管,jǐnguǎn,,dù
+226,紧张,緊張,jǐnzhāng,,căng thẳng
+227,进行,進行,jìnxíng,,tiến hành
+228,禁止,禁止,jìnzhǐ,,cấm
+229,京剧,京劇,jīngjù,,kinh kịch
+230,经济,經濟,jīngjì,,kinh tế
+231,经历,經曆,jīnglì,,trải nghiệm
+232,经验,經驗,jīngyàn,,kinh nghiệm
+233,精彩,精彩,jīngcǎi,,tuyệt hay
+234,景色,景色,jǐngsè,,phong cảnh
+235,警察,警察,jǐngchá,,cảnh sát
+236,竞争,競爭,jìngzhēng,,cạnh tranh
+237,竟然,竟然,jìngrán,,thế mà
+238,镜子,鏡子,jìngzi,,gương
+239,究竟,究竟,jiūjìng,,rốt cục
+240,举,舉,jǔ,,giơ
+241,举办,舉辦,jǔbàn,,tổ chức
+242,举行,舉行,jǔxíng,,cử hành
+243,拒绝,拒絕,jùjué,,từ chối
+244,距离,距離,jùlí,,khoảng cách
+245,聚会,聚會,jùhuì,,buổi họp mặt
+246,开玩笑,開玩笑,kāi wánxiào,,đùa giỡn
+247,开心,開心,kāixīn,,vui vẻ
+248,看法,看法,kànfǎ,,cách nhìn
+249,考虑,考慮,kǎolǜ,,cân nhắc
+250,烤鸭,烤鴨,kǎoyā,,vịt quay
+251,科学,科學,kēxué,,khoa học
+252,棵,棵,kē,,cây
+253,咳嗽,咳嗽,késou,,ho
+254,可怜,可憐,kělián,,đáng thương
+255,可是,可是,kěshì,,nhưng
+256,可惜,可惜,kěxī,,tiếc
+257,客厅,客廳,kètīng,,phòng khách
+258,肯定,肯定,kěndìng,,chắc chắn
+259,空,空,"kōng, kòng",,trống
+260,空气,空氣,kōngqì,,không khí
+261,恐怕,恐怕,kǒngpà,,e là
+262,苦,苦,kǔ,,đắng
+263,矿泉水,礦泉水,kuàngquánshuǐ,,nước khoáng
+264,困,困,kùn,,buồn ngủ
+265,困难,困難,kùnnan,,khó khăn
+266,垃圾桶,垃圾桶,lājītǒng,,thùng rác
+267,拉,拉,lā,,kéo
+268,辣,辣,là,,cay
+269,来不及,來不及,lái bu jí,,không kịp
+270,来得及,來得及,lái de jí,,kịp rồi
+271,来自,來自,láizì,,đến từ
+272,懒,懶,lǎn,,lười
+273,浪费,浪費,làngfèi,,lãng phí
+274,浪漫,浪漫,làngmàn,,lãng mạn
+275,老虎,老虎,lǎohǔ,,hổ
+276,冷静,冷靜,lěngjìng,,bình tĩnh
+277,礼拜天,禮拜天,lǐbàitiān,,chủ nhật
+278,礼貌,禮貌,lǐmào,,lễ phép
+279,理发,理發,lǐfà,,cắt tóc
+280,理解,理解,lǐjiě,,hiểu
+281,理想,理想,lǐxiǎng,,lý tưởng
+282,力气,力氣,lìqi,,sức lực
+283,厉害,厲害,lìhai,,ghê gớm
+284,例如,例如,lìrú,,ví dụ
+285,俩,倆,liǎng,,hai
+286,连,連,lián,,ngay cả
+287,联系,聯系,liánxì,,liên lạc
+288,凉快,涼快,liángkuai,,mát mẻ
+289,零钱,零錢,língqián,,tiền lẻ
+290,另外,另外,lìngwài,,ngoài ra
+291,留,留,liú,,ở lại
+292,流利,流利,liúlì,,trôi chảy
+293,流行,流行,liúxíng,,thịnh hành
+294,旅行,旅行,lǚxíng,,du lịch
+295,律师,律師,lǜshī,,luật sư
+296,乱,亂,luàn,,lộn xộn
+297,麻烦,麻煩,máfan,,phiền
+298,马虎,馬虎,mǎhu,,ẩu
+299,满,滿,mǎn,,đầy
+300,毛,毛,máo,,lông
+301,毛巾,毛巾,máojīn,,khăn
+302,美丽,美麗,měilì,,đẹp
+303,梦,夢,mèng,,giấc mơ
+304,迷路,迷路,mílù,,lạc đường
+305,密码,密碼,mìmǎ,,mật khẩu
+306,免费,免費,miǎn fèi,,miễn phí
+307,秒,秒,miǎo,,giây
+308,民族,民族,mínzú,,dân tộc
+309,母亲,母親,mǔqin,,mẹ
+310,目的,目的,mùdì,,mục đích
+311,耐心,耐心,nàixīn,,kiên nhẫn
+312,难道,難道,nándào,,chẳng lẽ
+313,难受,難受,nánshòu,,khó chịu
+314,内,內,nèi,,bên trong
+315,内容,內容,nèiróng,,nội dung
+316,能力,能力,nénglì,,năng lực
+317,年龄,年齡,niánlíng,,tuổi tác
+318,弄,弄,nòng,,xoay xở
+319,暖和,暖和,nuǎnhuo,,ấm áp
+320,偶尔,偶爾,ǒu'ěr,,thỉnh thoảng
+321,排队,排隊,pái duì,,xếp hàng
+322,排列,排列,páiliè,,sắp xếp
+323,判断,判斷,pànduàn,,phán đoán
+324,陪,陪,péi,,đi cùng
+325,批评,批評,pīpíng,,phê bình
+326,皮肤,皮膚,pífū,,da
+327,脾气,脾氣,píqi,,tính khí
+328,篇,篇,piān,,bài
+329,骗,騙,piàn,,lừa
+330,乒乓球,乒乓球,pīngpāngqiú,,bóng bàn
+331,平时,平時,píngshí,,lúc thường
+332,破,破,pò,,vỡ
+333,葡萄,葡萄,pútao,,nho
+334,普遍,普遍,pǔbiàn,,phổ biến
+335,普通话,普通話,pǔtōnghuà,,tiếng phổ thông
+336,其次,其次,qícì,,thứ đến
+337,其中,其中,qízhōng,,trong đó
+338,气候,氣候,qìhòu,,khí hậu
+339,千万,千萬,qiānwàn,,nhất định
+340,签证,簽證,qiānzhèng,,thị thực
+341,敲,敲,qiāo,,gõ
+342,桥,橋,qiáo,,cầu
+343,巧克力,巧克力,qiǎokèlì,,sôcôla
+344,亲戚,親戚,qīnqi,,họ hàng
+345,轻,輕,qīng,,nhẹ
+346,轻松,輕松,qīngsōng,,nhẹ nhõm
+347,情况,情況,qíngkuàng,,tình hình
+348,穷,窮,qióng,,nghèo
+349,区别,區別,qūbié,,khác biệt
+350,取,取,qǔ,,lấy
+351,全部,全部,quánbù,,toàn bộ
+352,缺点,缺點,quēdiǎn,,nhược điểm
+353,缺少,缺少,quēshǎo,,thiếu
+354,却,卻,què,,thế nhưng
+355,确实,確實,quèshí,,quả thực
+356,然而,然而,rán'ér,,tuy nhiên
+357,热闹,熱鬧,rènao,,nhộn nhịp
+358,任何,任何,rènhé,,bất kỳ
+359,任务,任務,rènwu,,nhiệm vụ
+360,扔,扔,rēng,,vứt
+361,仍然,仍然,réngrán,,vẫn
+362,日记,日記,rìjì,,nhật ký
+363,入口,入口,rùkǒu,,lối vào
+364,散步,散步,sàn bù,,đi dạo
+365,森林,森林,sēnlín,,rừng
+366,沙发,沙發,shāfā,,ghế sofa
+367,伤心,傷心,shāngxīn,,đau lòng
+368,商量,商量,shāngliang,,bàn bạc
+369,稍微,稍微,shāowēi,,hơi
+370,勺子,勺子,sháozi,,thìa
+371,社会,社會,shèhuì,,xã hội
+372,申请,申請,shēnqǐng,,nộp đơn
+373,深,深,shēn,,sâu
+374,甚至,甚至,shènzhì,,thậm chí
+375,生活,生活,shēnghuó,,cuộc sống
+376,生命,生命,shēngmìng,,sinh mệnh
+377,生意,生意,shēngyi,,buôn bán
+378,省,省,shěng,,tỉnh
+379,剩,剩,shèng,,còn lại
+380,失败,失敗,shībài,,thất bại
+381,失望,失望,shīwàng,,thất vọng
+382,师傅,師傅,shīfu,,thợ cả
+383,十分,十分,shífēn,,hết sức
+384,实际,實際,shíjì,,thực tế
+385,实在,實在,shízài,,thật sự
+386,使,使,shǐ,,khiến
+387,使用,使用,shǐyòng,,sử dụng
+388,世纪,世紀,shìjì,,thế kỷ
+389,是否,是否,shìfǒu,,có phải
+390,适合,適合,shìhé,,hợp
+391,适应,適應,shìyìng,,thích nghi
+392,收,收,shōu,,nhận
+393,收入,收入,shōurù,,thu nhập
+394,收拾,收拾,shōushi,,dọn dẹp
+395,首都,首都,shǒudū,,thủ đô
+396,首先,首先,shǒuxiān,,trước hết
+397,受不了,受不了,shòu bu liǎo,,chịu hết nổi
+398,受到,受到,shòudào,,nhận được
+399,售货员,售貨員,shòuhuòyuán,,người bán hàng
+400,输,輸,shū,,thua
+401,熟悉,熟悉,shúxī,,quen thuộc
+402,数量,數量,shùliàng,,số lượng
+403,数字,數字,shùzì,,con số
+404,帅,帥,shuài,,đẹp trai
+405,顺便,順便,shùnbiàn,,tiện thể
+406,顺利,順利,shùnlì,,suôn sẻ
+407,顺序,順序,shùnxù,,thứ tự
+408,说明,說明,shuōmíng,,giải thích
+409,硕士,碩士,shuòshì,,thạc sĩ
+410,死,死,sǐ,,chết
+411,速度,速度,sùdù,,tốc độ
+412,塑料袋,塑料袋,sùliàodài,,túi nilon
+413,酸,酸,suān,,chua
+414,随便,隨便,suíbiàn,,tùy ý
+415,随着,隨著,suízhe,,theo
+416,孙子,孫子,sūnzi,,cháu
+417,所有,所有,suǒyǒu,,tất cả
+418,台,台,tái,,đài
+419,抬,擡,tái,,nhấc
+420,态度,態度,tàidu,,thái độ
+421,谈,談,tán,,nói chuyện
+422,弹钢琴,彈鋼琴,tán gāngqín,,chơi piano
+423,汤,湯,tāng,,canh
+424,糖,糖,táng,,đường
+425,躺,躺,tǎng,,nằm
+426,趟,趟,"tàng, tāng",,chuyến
+427,讨论,討論,tǎolùn,,thảo luận
+428,讨厌,討厭,tǎoyàn,,ghét
+429,特点,特點,tèdiǎn,,đặc điểm
+430,提,提,tí,,xách
+431,提供,提供,tígōng,,cung cấp
+432,提前,提前,tíqián,,trước hạn
+433,提醒,提醒,tíxǐng,,nhắc nhở
+434,填空,填空,tiánkòng,,điền chỗ trống
+435,条件,條件,tiáojiàn,,điều kiện
+436,停,停,tíng,,dừng
+437,挺,挺,tǐng,,khá
+438,通过,通過,tōngguò,,thông qua
+439,通知,通知,tōngzhī,,thông báo
+440,同情,同情,tóngqíng,,đồng cảm
+441,同时,同時,tóngshí,,đồng thời
+442,推,推,tuī,,đẩy
+443,推迟,推遲,tuīchí,,hoãn lại
+444,脱,脫,tuō,,cởi
+445,袜子,襪子,wàzi,,tất
+446,完全,完全,wánquán,,hoàn toàn
+447,网球,網球,wǎngqiú,,quần vợt
+448,网站,網站,wǎngzhàn,,trang web
+449,往往,往往,wǎngwǎng,,thường hay
+450,危险,危險,wēixiǎn,,nguy hiểm
+451,卫生间,衛生間,wèishēngjiān,,phòng vệ sinh
+452,味道,味道,wèidao,,hương vị
+453,温度,溫度,wēndù,,nhiệt độ
+454,文章,文章,wénzhāng,,bài viết
+455,污染,汙染,wūrǎn,,ô nhiễm
+456,无,無,wú,,không
+457,无聊,無聊,wúliáo,,chán
+458,无论,無論,wúlùn,,dù là
+459,误会,誤會,wùhuì,,hiểu lầm
+460,西红柿,西紅柿,xīhóngshì,,cà chua
+461,吸引,吸引,xīyǐn,,thu hút
+462,咸,鹹,xián,,mặn
+463,现金,現金,xiànjīn,,tiền mặt
+464,羡慕,羨慕,xiànmù,,ngưỡng mộ
+465,相反,相反,xiāngfǎn,,ngược lại
+466,相同,相同,xiāngtóng,,giống nhau
+467,香,香,xiāng,,thơm
+468,详细,詳細,xiángxì,,tỉ mỉ
+469,响,響,xiǎng,,kêu
+470,橡皮,橡皮,xiàngpí,,tẩy
+471,消息,消息,xiāoxi,,tin
+472,小吃,小吃,xiǎochī,,món vặt
+473,小伙子,小夥子,xiǎohuǒzi,,chàng trai
+474,小说,小說,xiǎoshuō,,tiểu thuyết
+475,笑话,笑話,xiàohua,,chuyện cười
+476,效果,效果,xiàoguǒ,,hiệu quả
+477,心情,心情,xīnqíng,,tâm trạng
+478,辛苦,辛苦,xīnkǔ,,vất vả
+479,信封,信封,xìnfēng,,phong bì
+480,信息,信息,xìnxī,,thông tin
+481,信心,信心,xìnxīn,,niềm tin
+482,兴奋,興奮,xīngfèn,,hưng phấn
+483,行,行,xíng,,ổn
+484,醒,醒,xǐng,,tỉnh dậy
+485,幸福,幸福,xìngfú,,hạnh phúc
+486,性别,性別,xìngbié,,giới tính
+487,性格,性格,xìnggé,,tính cách
+488,修理,修理,xiūlǐ,,sửa
+489,许多,許多,xǔduō,,nhiều
+490,学期,學期,xuéqī,,học kỳ
+491,压力,壓力,yālì,,áp lực
+492,呀,呀,ya,,nhé
+493,牙膏,牙膏,yágāo,,kem đánh răng
+494,亚洲,亞洲,Yàzhōu,,châu Á
+495,严格,嚴格,yángé,,nghiêm ngặt
+496,严重,嚴重,yánzhòng,,nghiêm trọng
+497,研究,研究,yánjiū,,nghiên cứu
+498,盐,鹽,yán,,muối
+499,眼镜,眼鏡,yǎnjìng,,kính
+500,演出,演出,yǎnchū,,buổi diễn
+501,演员,演員,yǎnyuán,,diễn viên
+502,阳光,陽光,yángguāng,,ánh nắng
+503,养成,養成,yǎngchéng,,nuôi dưỡng
+504,样子,樣子,yàngzi,,vẻ
+505,邀请,邀請,yāoqǐng,,mời mọc
+506,要是,要是,yàoshi,,nếu
+507,钥匙,鑰匙,yàoshi,,chìa khóa
+508,也许,也許,yěxǔ,,có lẽ
+509,叶子,葉子,yèzi,,lá
+510,页,頁,yè,,trang
+511,一切,一切,yíqiè,,mọi thứ
+512,以,以,yǐ,,bằng
+513,以为,以爲,yǐwéi,,tưởng
+514,艺术,藝術,yìshù,,nghệ thuật
+515,意见,意見,yìjiàn,,ý kiến
+516,因此,因此,yīncǐ,,vì vậy
+517,引起,引起,yǐnqǐ,,gây ra
+518,印象,印象,yìnxiàng,,ấn tượng
+519,赢,贏,yíng,,thắng
+520,应聘,應聘,yìngpìn,,ứng tuyển
+521,永远,永遠,yǒngyuǎn,,mãi mãi
+522,勇敢,勇敢,yǒnggǎn,,dũng cảm
+523,优点,優點,yōudiǎn,,ưu điểm
+524,优秀,優秀,yōuxiù,,xuất sắc
+525,幽默,幽默,yōumò,,hài hước
+526,尤其,尤其,yóuqí,,nhất là
+527,由,由,yóu,,do
+528,由于,由于,yóuyú,,bởi
+529,邮局,郵局,yóujú,,bưu điện
+530,友好,友好,yǒuhǎo,,thân thiện
+531,友谊,友誼,yǒuyì,,tình bạn
+532,有趣,有趣,yǒuqù,,thú vị
+533,于是,于是,yúshì,,thế là
+534,愉快,愉快,yúkuài,,vui sướng
+535,与,與,yǔ,,với
+536,羽毛球,羽毛球,yǔmáoqiú,,cầu lông
+537,语法,語法,yǔfǎ,,ngữ pháp
+538,语言,語言,yǔyán,,ngôn ngữ
+539,预习,預習,yùxí,,học trước
+540,原来,原來,yuánlái,,hóa ra
+541,原谅,原諒,yuánliàng,,tha thứ
+542,原因,原因,yuányīn,,nguyên nhân
+543,约会,約會,yuēhuì,,hẹn hò
+544,阅读,閱讀,yuèdú,,đọc sách
+545,云,雲,yún,,mây
+546,允许,允許,yǔnxǔ,,cho phép
+547,杂志,雜志,zázhì,,tạp chí
+548,咱们,咱們,zánmen,,chúng ta
+549,暂时,暫時,zànshí,,tạm thời
+550,脏,髒,zāng,,bẩn
+551,责任,責任,zérèn,,trách nhiệm
+552,增加,增加,zēngjiā,,tăng
+553,占线,占線,zhànxiàn,,máy bận
+554,招聘,招聘,zhāopìn,,tuyển dụng
+555,照,照,zhào,,chiếu
+556,真正,真正,zhēnzhèng,,thật
+557,整理,整理,zhěnglǐ,,chỉnh lý
+558,正常,正常,zhèngcháng,,bình thường
+559,正好,正好,zhènghǎo,,vừa khéo
+560,正确,正確,zhèngquè,,đúng đắn
+561,正式,正式,zhèngshì,,chính thức
+562,证明,證明,zhèngmíng,,chứng minh
+563,之,之,zhī,,của
+564,支持,支持,zhīchí,,ủng hộ
+565,知识,知識,zhīshi,,kiến thức
+566,直接,直接,zhíjiē,,trực tiếp
+567,值得,值得,zhíde,,đáng
+568,职业,職業,zhíyè,,nghề nghiệp
+569,植物,植物,zhíwù,,thực vật
+570,只好,只好,zhǐhǎo,,đành
+571,只要,只要,zhǐyào,,chỉ cần
+572,指,指,zhǐ,,chỉ
+573,至少,至少,zhìshǎo,,ít nhất
+574,质量,質量,zhìliàng,,chất lượng
+575,重,重,zhòng,,nặng
+576,重点,重點,zhòngdiǎn,,trọng điểm
+577,重视,重視,zhòngshì,,coi trọng
+578,周围,周圍,zhōuwéi,,xung quanh
+579,主意,主意,zhǔyi,,ý hay
+580,祝贺,祝賀,zhùhè,,chúc mừng
+581,著名,著名,zhùmíng,,nổi tiếng
+582,专门,專門,zhuānmén,,chuyên
+583,专业,專業,zhuānyè,,chuyên ngành
+584,转,轉,"zhuǎn, zhuàn",,rẽ
+585,赚,賺,zhuàn,,kiếm
+586,准确,准確,zhǔnquè,,chính xác
+587,准时,准時,zhǔnshí,,đúng hẹn
+588,仔细,仔細,zǐxì,,kỹ lưỡng
+589,自然,自然,zìrán,,tự nhiên
+590,自信,自信,zìxìn,,tự tin
+591,总结,總結,zǒngjié,,tổng kết
+592,租,租,zū,,thuê
+593,最好,最好,zuìhǎo,,tốt nhất
+594,尊重,尊重,zūnzhòng,,tôn trọng
+595,左右,左右,zuǒyòu,,độ chừng
+596,作家,作家,zuòjiā,,nhà văn
+597,作用,作用,zuòyòng,,tác dụng
+598,作者,作者,zuòzhě,,tác giả
+599,座,座,zuò,,tòa
+600,座位,座位,zuòwèi,,chỗ ngồi

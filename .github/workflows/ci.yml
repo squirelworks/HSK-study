@@ -20,3 +20,5 @@ jobs:
         run: python tools/validate_csv.py
       - name: Validate HSK 1.0 glosses
         run: python tools/validate_hsk10.py --strict
+      - name: Validate HSK 2.0 lists and glosses
+        run: python tools/validate_hsk20.py --strict
