@@ -1,4 +1,4 @@
-This branch is **HSK 2.0**: the 2009/2012 six-level vocabulary (new words 150, 152, 302, 600, 1,300, 2,500 in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). Glosses are written for this project (CC BY 4.0). The Hanban file's licence is not established; see ATTRIBUTION.txt.
+This branch is **HSK 2.0**: the 2009/2012 six-level vocabulary (new words 150, 152, 302, 600, 1,300, 2,500 in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). Glosses are written for this project (CC BY 4.0). On 3 December 2026 the owner decided to republish the headwords from the MIT copy; see ATTRIBUTION.txt.
 
 The `data/hsk1`–`data/hsk4` folders are the HSK 1.0 Tanos lists this branch was cut from. They are unchanged. Jonathan Waller states Creative Commons "BY".
 

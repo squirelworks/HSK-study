@@ -93,10 +93,10 @@ The difference is in the files, and it was kept:
 
 Part of speech is empty. The word file does not give it.
 
-### Licence question (not decided)
+### Decision, 3 December 2026
 
-The file usually cited as the official 2012 list is `https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls`. No open licence was found on that file. [leonsilicon/hsk2.0](https://github.com/leonsilicon/hsk2.0) has no licence file. This branch uses Alan Davies's MIT redistribution for headword order, traditional characters, and pinyin, and does not claim that Hanban released the list under MIT or CC. The owner has not yet said to republish these headwords the way they did for the HSK 3.0 transcriptions.
+The file usually cited as the official 2012 list is `https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls`. No open licence was found on that file. [leonsilicon/hsk2.0](https://github.com/leonsilicon/hsk2.0) has no licence file. The owner decided to republish the official HSK 2.0 headword lists on the basis of the MIT-licensed machine-readable copy named above, the same way as for HSK 3.0. Headword order is taken from glxxyz/hskhsk.com. The spreadsheet itself is not committed. The MIT notice is Alan Davies's repository licence, Copyright (c) 2020 Alan Davies. It is not a licence from Hanban or chinesetest.cn.
 
-Glosses, where added, are written for this project under CC BY 4.0. They are not taken from the English column of the tab file and not from CC-CEDICT.
+Our glosses, notes, and tooling are CC BY 4.0. That licence is not a claim about the official list. The glosses are not taken from the English column of the tab file and not from CC-CEDICT.
 
 No separate character list and no grammar syllabus were imported. See `docs/hsk20-grammar.md`.
