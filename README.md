@@ -1,10 +1,12 @@
-There is no official HSK list. These pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
+This branch is **HSK 2.0**: the 2009/2012 six-level vocabulary (new words 150, 152, 302, 600, 1,300, 2,500 in the file that was used; the usual totals are 150 / 150 / 300 / 600 / 1,300 / 2,500). Glosses are written for this project (CC BY 4.0). The Hanban file's licence is not established; see ATTRIBUTION.txt.
+
+The `data/hsk1`–`data/hsk4` folders are the HSK 1.0 Tanos lists this branch was cut from. They are unchanged. Jonathan Waller states Creative Commons "BY".
 
 # HSK-study
 
 Study lists for the Chinese proficiency test (HSK), recovered from Jonathan Waller's Tanos.co.uk through the Internet Archive. This is a documents-only sibling of [JLPT-study](https://github.com/squirelworks/JLPT-study). It does not feed any other project.
 
-The archived site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. They are not the six-level HSK and not HSK 3.0 (levels 1–9). Nothing for those later editions was on the site.
+The archived Tanos site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. Those folders are HSK 1.0. The six-level HSK 2.0 lists are in `data/L1` through `data/L6` and were not on that site.
 
 | Folder | What the site calls it |
 | --- | --- |

@@ -12,3 +12,6 @@ Credit Jonathan Waller for the source lists and this project for our additions. 
 The code in tools/ has no licence of its own in this repository. It stays under the licence statement this repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.
 
 The full text of CC BY 4.0 is at https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+HSK 2.0 headwords (data/L1–L6): order from glxxyz/hskhsk.com "HSK Official 2012 L1.txt"–"L6.txt", MIT, Copyright (c) 2020 Alan Davies. That MIT licence is the repository licence, not a statement that Hanban or chinesetest.cn licensed the 2012 list. The usual official file, https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls , had no open licence that this project could find. Traditional characters and tone-mark pinyin are from the same repository's "HSK Official With Definitions 2012" tab files. The English column of those files was not copied. Project glosses are CC BY 4.0. See docs/provenance.md. This is an open question for the owner, not a claim that the official list is MIT.

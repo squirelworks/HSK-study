@@ -1,7 +1,7 @@
 name: Check
 
-# Validates the recovered lists only. JLPT-study's workflow also builds PDFs
-# and checks translations; this repository does not have those yet.
+# Validates the inherited HSK 1.0 Tanos lists and the HSK 2.0 six-level lists.
+# PDFs are not built here.
 on:
   pull_request:
   push:
@@ -17,5 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate recovered lists
+      - name: Validate HSK 1.0 Tanos lists
         run: python tools/validate_csv.py
+      - name: Validate HSK 2.0 lists and glosses
+        run: python tools/validate_hsk20.py
