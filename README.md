@@ -1,4 +1,4 @@
-There is no official HSK list. These pages use Jonathan Waller's lists from Tanos.co.uk (Creative Commons "BY", as the author states it).
+There is no official HSK list in these pages. They are **HSK 1.0**: Jonathan Waller's Tanos.co.uk lists for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced). The English glosses are his published wording, flagged as Tanos text. Glosses in the other thirteen languages, where present, are written for this project (CC BY 4.0).
 
 # HSK-study
 

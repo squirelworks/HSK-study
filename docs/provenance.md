@@ -1,6 +1,8 @@
 # Provenance
 
-The lists in `data/` are Jonathan Waller's HSK vocabulary and the grade hanzi list from Tanos.co.uk, read from the Internet Archive. Cells were not rewritten. The only column added is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
+These lists are **HSK 1.0**, Jonathan Waller's Tanos.co.uk vocabulary for the pre-2009 syllabus (Basic, Elementary, Intermediate, Advanced), read from the Internet Archive. Cells were not rewritten. The only column added on the published files is `no` (and `grade` on the hanzi list, which was a heading on the page rather than a column).
+
+The English glosses in `vocabulary/english/` are that published Tanos wording, copied exactly and flagged as Tanos text, including spellings such as "safty". Glosses in the other thirteen languages are written for this project under CC BY 4.0 and are not taken from a dictionary. No HSK 1.0 grammar syllabus was on the archived Tanos pages, and none was imported. See `docs/hsk10-grammar.md`.
 
 Raw captures are not in the repository. Each row of a data file comes from the single capture named below. Where the HTML read-view is a different capture from the CSV download, the two were compared cell by cell.
 
