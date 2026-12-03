@@ -84,8 +84,8 @@
       "name": "English",
       "native_name": "English",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -121,34 +121,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "ja",
@@ -156,8 +157,8 @@
       "name": "Japanese",
       "native_name": "日本語",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -193,34 +194,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "de",
@@ -228,8 +230,8 @@
       "name": "German",
       "native_name": "Deutsch",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -265,34 +267,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "la",
@@ -300,8 +303,8 @@
       "name": "Latin",
       "native_name": "Latina",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -337,34 +340,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "zh-Hans",
@@ -372,8 +376,8 @@
       "name": "Chinese (Simplified)",
       "native_name": "中文",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -409,34 +413,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "zh-Hant",
@@ -444,8 +449,8 @@
       "name": "Traditional Chinese (Taiwan)",
       "native_name": "繁體中文",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -481,34 +486,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "ko",
@@ -516,8 +522,8 @@
       "name": "Korean",
       "native_name": "한국어",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -553,34 +559,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "ru",
@@ -588,8 +595,8 @@
       "name": "Russian",
       "native_name": "Русский",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -625,34 +632,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "vi",
@@ -660,8 +668,8 @@
       "name": "Vietnamese",
       "native_name": "Tiếng Việt",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -697,34 +705,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "el",
@@ -732,8 +741,8 @@
       "name": "Greek",
       "native_name": "Ελληνικά",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -769,34 +778,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "hi",
@@ -804,8 +814,8 @@
       "name": "Hindi",
       "native_name": "हिन्दी",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -841,34 +851,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "ar",
@@ -876,8 +887,8 @@
       "name": "Arabic",
       "native_name": "العربية",
       "direction": "rtl",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -913,34 +924,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "kk",
@@ -948,8 +960,8 @@
       "name": "Kazakh",
       "native_name": "Қазақша",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -985,34 +997,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     },
     {
       "code": "mn",
@@ -1020,8 +1033,8 @@
       "name": "Mongolian",
       "native_name": "Монгол",
       "direction": "ltr",
-      "complete": false,
-      "note": "Vocabulary glosses are filled for every level. Grammar explainers are not in this branch, so the language is not complete.",
+      "complete": true,
+      "note": "Vocabulary glosses and grammar explainers are filled for every level.",
       "vocabulary_complete": true,
       "sections": {
         "vocabulary": {
@@ -1057,34 +1070,35 @@
         "grammar": {
           "L1": {
             "entries": 48,
-            "complete": false
+            "complete": true
           },
           "L2": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L3": {
             "entries": 81,
-            "complete": false
+            "complete": true
           },
           "L4": {
             "entries": 76,
-            "complete": false
+            "complete": true
           },
           "L5": {
             "entries": 71,
-            "complete": false
+            "complete": true
           },
           "L6": {
             "entries": 67,
-            "complete": false
+            "complete": true
           },
           "L7-9": {
             "entries": 148,
-            "complete": false
+            "complete": true
           }
         }
-      }
+      },
+      "grammar_complete": true
     }
   ]
 }

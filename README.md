@@ -1,4 +1,4 @@
-Two sets live in this repository. The HSK 3.0 set follows the 2021 standard GF 0025—2021. The older files are Jonathan Waller's Tanos.co.uk lists (Creative Commons "BY", as he states it), kept as the tanos-legacy set.
+Two sets live in this repository. **HSK 3.0** follows the 2021 standard GF 0025—2021. The older files are Jonathan Waller's Tanos.co.uk lists for **HSK 1.0** (the pre-2009 syllabus: Basic, Elementary, Intermediate, and Advanced), kept as the tanos-legacy set.
 
 ## HSK 3.0 status
 

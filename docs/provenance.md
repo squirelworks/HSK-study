@@ -2,7 +2,7 @@
 
 ## HSK 3.0 (GF 0025-2021)
 
-The HSK 3.0 lists are a separate set from the Tanos lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/`. Those files were not changed.
+This set is named **HSK 3.0**. It is separate from the Tanos lists in `data/hsk1/`–`data/hsk4/` and `data/hanzi-by-grade/`, which are **HSK 1.0** (the pre-2009 syllabus) and are kept as tanos-legacy. Those files were not changed.
 
 ### Official publication
 

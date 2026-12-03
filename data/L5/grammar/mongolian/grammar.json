@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "hsk5-001",
+    "no": 1,
+    "standard_no": 287,
+    "level": "5",
+    "group": "词类",
+    "category": "代词",
+    "details": "指示代词",
+    "pattern": "彼此、如此",
+    "meaning": "Заах үг: 彼此 «бие бие», 如此 «ийм».",
+    "formation": "彼此 + Verb; 如此 + Adjective/Verb",
+    "notes": [
+      "彼此 нь бие биедээ ижил зүйл хийх хоёр талыг холбоно. 如此 нь албан «ийм» эсвэл «тийм»."
+    ],
+    "examples": [
+      {
+        "zh": "两位作者彼此改过对方的章节。",
+        "pinyin": "Liǎng wèi zuòzhě bǐcǐ gǎi guo duìfāng de zhāngjié.",
+        "translation": "Хоёр зохиолч бие биеийнхээ бүлгийг засварласан."
+      },
+      {
+        "zh": "试验已经如此顺利，不必再加一组。",
+        "pinyin": "Shìyàn yǐjīng rúcǐ shùnlì, búbì zài jiā yì zǔ.",
+        "translation": "Туршилт ийм жигд явсан тул өөр бүлэг нэмэх хэрэггүй."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-002",
+    "no": 2,
+    "standard_no": 288,
+    "level": "5",
+    "group": "词类",
+    "category": "量词",
+    "details": "名量词",
+    "pattern": "册、朵、幅、届、颗、匹、扇",
+    "meaning": "Боть, цэцэг, зураг, урсгал, жижиг бөөрөнхий, морь, хаалганы тооллын үг.",
+    "formation": "Number + 册/朵/幅/届/颗/匹/扇 + Noun",
+    "notes": [
+      "册 нь хувь эсвэл боть, 朵 нь цэцэг ба үүл, 幅 нь зураг, 届 нь чуулган эсвэл урсгал, 颗 нь жижиг бөөрөнхий, 匹 нь морь эсвэл даавууны өнхрүүлэг. 扇 нь shàn гэж уншигдаж хаалга, цонхыг тоолно."
+    ],
+    "examples": [
+      {
+        "zh": "这套笔记一共三册，这一届人手一册。",
+        "pinyin": "Zhè tào bǐjì yígòng sān cè, zhè yí jiè rénshǒu yí cè.",
+        "translation": "Энэ тэмдэглэл гурван боть, энэ урсгалын хүн бүр нэгтэй."
+      },
+      {
+        "zh": "墙上挂着一幅素描，花瓶里有两朵白花。",
+        "pinyin": "Qiáng shàng guà zhe yì fú sùmiáo, huāpíng lǐ yǒu liǎng duǒ bái huā.",
+        "translation": "Ханан дээр ноорог өлгөөстэй, ваарнд хоёр цагаан цэцэг байна."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-003",
+    "no": 3,
+    "standard_no": 289,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "程度副词",
+    "pattern": "过于、可1、稍、稍微、尤其",
+    "meaning": "Зэрэг: 过于 «хэт», 可1 «нэлээд», 稍/稍微 «жаахан», 尤其 «ялангуяа».",
+    "formation": "过于/可1/稍/稍微/尤其 + Adjective or Verb",
+    "notes": [
+      "可1 нь «нэлээд» бөгөөд ихэвчлэн 了-оор хаагдана. 稍微 нь үйл үгийн ард 一点 эсвэл 一下-д дуртай; 稍 нь түүний богино бичгийн хэлбэр."
+    ],
+    "examples": [
+      {
+        "zh": "这篇说明过于简略，尤其是安全那一节。",
+        "pinyin": "Zhè piān shuōmíng guòyú jiǎnlüè, yóuqí shì ānquán nà yì jié.",
+        "translation": "Энэ тайлбар хэт товч, ялангуяа аюулгүйн хэсэг."
+      },
+      {
+        "zh": "实验室里可安静了，你把音量稍微调低一点。",
+        "pinyin": "Shíyànshì lǐ kě ānjìng le, nǐ bǎ yīnliàng shāowēi tiáo dī yìdiǎn.",
+        "translation": "Лаборатори нэлээд чимээгүй; дууг жаахан багасга."
+      }
+    ],
+    "related": [
+      "hsk5-008",
+      "hsk5-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-004",
+    "no": 4,
+    "standard_no": 290,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "范围、协同副词",
+    "pattern": "大都",
+    "meaning": "大都: «ихэнх нь», бүлгийн дийлэнх.",
+    "formation": "大都 + Verb/Adjective",
+    "notes": [
+      "大都 нь бүлгийн ихэнхийг хамарч, үйл үг эсвэл тэмдэг нэрийн өмнө орно."
+    ],
+    "examples": [
+      {
+        "zh": "这个班的学员大都有过工作经验。",
+        "pinyin": "Zhège bān de xuéyuán dàdōu yǒu guo gōngzuò jīngyàn.",
+        "translation": "Энэ ангийн суралцагчдын ихэнх нь ажиллаж байсан туршлагатай."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-005",
+    "no": 5,
+    "standard_no": 291,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "时间副词",
+    "pattern": "不时、将、将要、仍旧、时常、时刻、依旧、一向",
+    "meaning": "Цагийн дайвар үг: хааяа, болно, одоо ч, байнга, тасралтгүй, эхнээсээ.",
+    "formation": "不时/将/将要/仍旧/时常/时刻/依旧/一向 + Verb",
+    "notes": [
+      "将 ба 将要 нь болох үйл явдлын бичгийн дайвар үг; угтвар 将 нь тусдаа цэг. 不时 нь хааяа, 时常 нь байнга, 时刻 нь тасралтгүй, 仍旧 ба 依旧 нь нөхцөлийг өөрчлөхгүй, 一向 нь эхнээсээ."
+    ],
+    "examples": [
+      {
+        "zh": "列车将要进站，请往后退一步。",
+        "pinyin": "Lièchē jiāngyào jìn zhàn, qǐng wǎng hòu tuì yí bù.",
+        "translation": "Галт тэрэг буудалд орох гэж байна; ухарч зогсоно уу."
+      },
+      {
+        "zh": "新馆将在月底开放，开放时间依旧是九点。",
+        "pinyin": "Xīn guǎn jiāng zài yuèdǐ kāifàng, kāifàng shíjiān yījiù shì jiǔ diǎn.",
+        "translation": "Шинэ танхим сарын сүүлээр нээгдэнэ, нээх цаг одоо ч есөн цаг."
+      }
+    ],
+    "related": [
+      "hsk5-010"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-006",
+    "no": 6,
+    "standard_no": 292,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "频率、重复副词",
+    "pattern": "偶尔、再次",
+    "meaning": "偶尔 «хааяа»; 再次 «дахин нэг удаа».",
+    "formation": "偶尔/再次 + Verb",
+    "notes": [
+      "偶尔 нь хааяа нэг. 再次 нь дахин нэг удаа бөгөөд 再-аас илүү албан."
+    ],
+    "examples": [
+      {
+        "zh": "他偶尔会把会议开到晚上。",
+        "pinyin": "Tā ǒu'ěr huì bǎ huìyì kāi dào wǎnshang.",
+        "translation": "Тэр хааяа хурлыг орой хүртэл сунгана."
+      },
+      {
+        "zh": "请你再次确认出发日期。",
+        "pinyin": "Qǐng nǐ zàicì quèrèn chūfā rìqī.",
+        "translation": "Гарах өдрийг дахин нэг баталгаажуулна уу."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-007",
+    "no": 7,
+    "standard_no": 293,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "方式副词",
+    "pattern": "偷偷",
+    "meaning": "偷偷: бусдад мэдэгдэхгүйгээр хийх.",
+    "formation": "偷偷（地） + Verb",
+    "notes": [
+      "偷偷 нь үйлдэл бусдаас нуугдаж байгааг хэлнэ. 地 ихэвчлэн дагалдана."
+    ],
+    "examples": [
+      {
+        "zh": "他偷偷把最后一块蛋糕留给了妹妹。",
+        "pinyin": "Tā tōutōu bǎ zuìhòu yí kuài dàngāo liú gěi le mèimei.",
+        "translation": "Тэр сүүлийн бялууг дүүдээ чимээгүйхэн үлдээсэн."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-008",
+    "no": 8,
+    "standard_no": 294,
+    "level": "5",
+    "group": "词类",
+    "category": "副词",
+    "details": "语气副词",
+    "pattern": "毕竟、不免、差（一）点儿、倒是、干脆、就4、居然、可2、明明、总算",
+    "meaning": "Аяны дайвар үг: эцсийн эцэст, заавал, бараг, үнэндээ, зүгээр, онцлох 就, санаандгүй, онцлох 可, илт, эцэст нь.",
+    "formation": "毕竟/不免/差（一）点儿/倒是/干脆/就4/居然/可2/明明/总算 + Verb or Adjective",
+    "notes": [
+      "就4 нь ар дахь үгээ шаардана, 可2 нь онцлох 可. 差（一）点儿 нь бараг алдсан; хүссэн үр дүнгийн өмнө 差点儿没 нь арай ядан болсон гэсэн үг."
+    ],
+    "examples": [
+      {
+        "zh": "你可别催他，他就不肯改口。",
+        "pinyin": "Nǐ kě bié cuī tā, tā jiù bù kěn gǎi kǒu.",
+        "translation": "Түүнийг битгий шах; тэр хэлснээ зүгээр л буцаахгүй."
+      },
+      {
+        "zh": "我们差点儿没赶上末班船，总算在开船前到了。",
+        "pinyin": "Wǒmen chàdiǎnr méi gǎn shàng mòbān chuán, zǒngsuàn zài kāichuán qián dào le.",
+        "translation": "Бид сүүлчийн завинд арай ядан амжиж, гарахаас өмнө хүрлээ."
+      }
+    ],
+    "related": [
+      "hsk5-003",
+      "hsk2-017",
+      "hsk3-013"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-009",
+    "no": 9,
+    "standard_no": 295,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出时间、处所",
+    "pattern": "随着",
+    "meaning": "随着: нөхцөл өөрчлөгдөхөд өөр зүйл хамт өөрчлөгдөнө.",
+    "formation": "随着 + Situation + Clause",
+    "notes": [
+      "随着 нь гол өгүүлбэрийн дагадаг өөрчлөлтийг оруулна. Хоёр тал хамт хөдөлнө."
+    ],
+    "examples": [
+      {
+        "zh": "随着水位下降，桥墩露出来了。",
+        "pinyin": "Suízhe shuǐwèi xiàjiàng, qiáodūn lòu chūlai le.",
+        "translation": "Усны түвшин буурахад гүүрний тулгуур харагдав."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-010",
+    "no": 10,
+    "standard_no": 296,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出目的、原因",
+    "pattern": "将",
+    "meaning": "Албан 将: дараагийнхдаа юм авч хэрэглэнэ.",
+    "formation": "将 + Noun + Verb",
+    "notes": [
+      "Энэ нь дайвар 将要 биш. 将 + нэр + үйл нь юуг авч дараагийн үйлдэлд тавихыг нэрлэнэ. Бичигт ижил хүрээ ихэвчлэн албан 把-ийн ажлыг хийнэ."
+    ],
+    "examples": [
+      {
+        "zh": "她将假期用来整理旧稿。",
+        "pinyin": "Tā jiāng jiàqī yòng lái zhěnglǐ jiù gǎo.",
+        "translation": "Тэр амралтаараа хуучин нооргоо цэгцэлсэн."
+      }
+    ],
+    "related": [
+      "hsk5-005",
+      "hsk3-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-011",
+    "no": 11,
+    "standard_no": 297,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出施事、受事",
+    "pattern": "由2",
+    "meaning": "由2: хийдэг хүн, эсвэл ажил оноогдсон хүн.",
+    "formation": "Noun + 由 + Agent + Verb",
+    "notes": [
+      "Үйл үгийн 由2 нь үйлдэгчийг оруулна. Өмнөх нэр үг нь тэр хүн юуг авч байгааг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "开幕式由他主持。",
+        "pinyin": "Kāimùshì yóu tā zhǔchí.",
+        "translation": "Нээлтийн хуралдааныг тэр даргална."
+      },
+      {
+        "zh": "下一班的记录由你来写。",
+        "pinyin": "Xià yì bān de jìlù yóu nǐ lái xiě.",
+        "translation": "Дараагийн ээлжийн тэмдэглэлийг чи бичнэ."
+      }
+    ],
+    "related": [
+      "hsk3-020"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-012",
+    "no": 12,
+    "standard_no": 298,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "凭",
+    "meaning": "凭: бичиг баримт, чадвар эсвэл шалтгаанд тулгуурлана.",
+    "formation": "凭 + Noun + Verb",
+    "notes": [
+      "凭 нь үйлдлийг юун дээр тулгуурлаж байгааг нэрлэнэ. 凭什么 нь хэлэх, хийхэд ямар үндэслэл байгааг асууна."
+    ],
+    "examples": [
+      {
+        "zh": "凭这张工作证就能进车间。",
+        "pinyin": "Píng zhè zhāng gōngzuòzhèng jiù néng jìn chējiān.",
+        "translation": "Энэ ажлын үнэмлэх цехэд ороход хүрэлцэнэ."
+      },
+      {
+        "zh": "剂量不能凭感觉来改。",
+        "pinyin": "Jìliàng bù néng píng gǎnjué lái gǎi.",
+        "translation": "Туныг мэдрэмжээр өөрчилж болохгүй."
+      }
+    ],
+    "related": [
+      "hsk5-013",
+      "hsk5-014"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-013",
+    "no": 13,
+    "standard_no": 299,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依据",
+    "meaning": "依据: баримт эсвэл дүрэмд «үндэслэн».",
+    "formation": "依据 + Noun/Clause + Verb",
+    "notes": [
+      "依据 нь албан. Үйлдэл үндэслэх нотолгоо эсвэл дүрмийг нэрлэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "依据上次的测量，地基还要加厚。",
+        "pinyin": "Yījù shàng cì de cèliáng, dìjī hái yào jiā hòu.",
+        "translation": "Сүүлийн хэмжилтээр суурийг илүү зузаан болгох хэрэгтэй хэвээр."
+      }
+    ],
+    "related": [
+      "hsk5-012",
+      "hsk4-017"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-014",
+    "no": 14,
+    "standard_no": 300,
+    "level": "5",
+    "group": "词类",
+    "category": "介词",
+    "details": "引出凭借、依据",
+    "pattern": "依照",
+    "meaning": "依照: текст эсвэл журамтай «нийцүүлэн».",
+    "formation": "依照 + Noun + Verb",
+    "notes": [
+      "依照 нь албан. Үйлдэхдээ дагах гэрээ эсвэл алхмыг нэрлэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "依照合同第三条支付运费。",
+        "pinyin": "Yīzhào hétong dì-sān tiáo zhīfù yùnfèi.",
+        "translation": "Тээврийн зардлыг гэрээний гуравдугаар зүйлээр төлнө."
+      }
+    ],
+    "related": [
+      "hsk5-013",
+      "hsk3-029"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-015",
+    "no": 15,
+    "standard_no": 301,
+    "level": "5",
+    "group": "词类",
+    "category": "连词",
+    "details": "连接分句或句子",
+    "pattern": "从而、加上、完了、一旦",
+    "meaning": "从而 «үүгээр», 加上 «үүн дээр», 完了 «тэгээд», 一旦 «нэгэнт».",
+    "formation": "Clause + 从而/加上 + Clause; Clause + 完了 + Clause; 一旦 + Clause",
+    "notes": [
+      "从而 нь өмнөх үйлдлийн үр дүнд хүргэнэ, 加上 нь нэмэлт шалтгаан нэмнэ. Ярианы 完了 нь «тэгээд»; 一旦 нь тэр тохиолдол ирэх агшин."
+    ],
+    "examples": [
+      {
+        "zh": "他把步骤写成了清单，从而少了很多差错。",
+        "pinyin": "Tā bǎ bùzhòu xiě chéng le qīngdān, cóng'ér shǎo le hěn duō chācuò.",
+        "translation": "Тэр алхмуудыг жагсаалт болгон бичээд, олон алдааг хассан."
+      },
+      {
+        "zh": "他先给机器断电，完了才打开盖子。",
+        "pinyin": "Tā xiān gěi jīqì duàn diàn, wánle cái dǎkāi gàizi.",
+        "translation": "Тэр эхлээд цахилгааныг таслаад, тэгээд л тагийг нээсэн."
+      }
+    ],
+    "related": [
+      "hsk5-046",
+      "hsk5-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-016",
+    "no": 16,
+    "standard_no": 302,
+    "level": "5",
+    "group": "词类",
+    "category": "助词",
+    "details": "其他助词",
+    "pattern": "也好",
+    "meaning": "也好: аль ч сонголт зүгээр, эсвэл ижил дүгнэлт хоёрт хоёуланд нь хүчинтэй.",
+    "formation": "A + 也好，B + 也好",
+    "notes": [
+      "Сонголт бүрийн ар дахь 也好 нь дараах үг хоёрыг хоёуланг нь хамарна гэсэн үг. Ганц 也好 нь нэг сонголтыг хүлээн авч болно."
+    ],
+    "examples": [
+      {
+        "zh": "邮件也好，电话也好，今天得有个答复。",
+        "pinyin": "Yóujiàn yě hǎo, diànhuà yě hǎo, jīntiān děi yǒu gè dáfù.",
+        "translation": "Имэйлээр ч, утсаар ч, өнөөдөр хариу байх ёстой."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-017",
+    "no": 17,
+    "standard_no": 303,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "A来A去",
+    "meaning": "A来A去: ижил үйлдэл дахин дахин.",
+    "formation": "Verb + 来 + Verb + 去",
+    "notes": [
+      "Үйл үг 来 ба 去-ийн хоёр талд давтагдана. Үйлдэл нааш цааш явж, ихэвчлэн шинэ үр дүнгүй."
+    ],
+    "examples": [
+      {
+        "zh": "他把方案看来看去，还是定不了稿。",
+        "pinyin": "Tā bǎ fāng'àn kàn lái kàn qù, háishi dìng bù liǎo gǎo.",
+        "translation": "Тэр төлөвлөгөөг дахин дахин харсан ч нооргоо тогтоож чадсангүй."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-018",
+    "no": 18,
+    "standard_no": 304,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "A着A着",
+    "meaning": "A着A着: үйлдэл үргэлжилж байхад өөр зүйл орж ирнэ.",
+    "formation": "Verb + 着 + Verb + 着 + New event",
+    "notes": [
+      "Үйл үг 着-тэй давтагдана. Хоёр дахь үйл явдал тэр үйлдлийн дунд ирнэ."
+    ],
+    "examples": [
+      {
+        "zh": "孩子听着听着故事就睡着了。",
+        "pinyin": "Háizi tīng zhe tīng zhe gùshi jiù shuìzháo le.",
+        "translation": "Хүүхэд үлгэр сонсож байгаад дундаас нь унтчихсан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-019",
+    "no": 19,
+    "standard_no": 305,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "没A没B",
+    "meaning": "没A没B: хос байхгүй, эсвэл хязгааргүй үргэлжилнэ.",
+    "formation": "没 + A + 没 + B",
+    "notes": [
+      "A ба B нь байгалийн хос, ихэвчлэн эсрэг. Зарим нийлэмж нь тогтмол хэлц, 没日没夜, 没大没小 шиг."
+    ],
+    "examples": [
+      {
+        "zh": "交稿前那一周，他没日没夜地改。",
+        "pinyin": "Jiāo gǎo qián nà yì zhōu, tā méi rì méi yè de gǎi.",
+        "translation": "Ноорог өгөхөөс өмнөх долоо хоногт тэр өдөр шөнөгүй засварласан."
+      },
+      {
+        "zh": "他说话没大没小，客户听了很不高兴。",
+        "pinyin": "Tā shuōhuà méi dà méi xiǎo, kèhù tīng le hěn bù gāoxìng.",
+        "translation": "Тэр хэн ахмад болохыг үл тоон ярьсан тул захиалагч таалагдсангүй."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-020",
+    "no": 20,
+    "standard_no": 306,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "说A就A",
+    "meaning": "说A就A: хэлэнгүүт хийнэ.",
+    "formation": "说 + A + 就 + A",
+    "notes": [
+      "Шийдвэр ба үйлдэл бараг нэг агшин. Сэтгэл санаа тэр даруй эргэхийг ч тодорхойлж болно."
+    ],
+    "examples": [
+      {
+        "zh": "天气说变就变，出门还是带上外套。",
+        "pinyin": "Tiānqì shuō biàn jiù biàn, chūmén háishi dài shàng wàitào.",
+        "translation": "Цаг агаар дурдангүүт эргэнэ, гарахдаа пальто ав."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-021",
+    "no": 21,
+    "standard_no": 307,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "四字格",
+    "pattern": "有A有B",
+    "meaning": "有A有B: хосын хоёр тал хоёулаа байгаа.",
+    "formation": "有 + A + 有 + B",
+    "notes": [
+      "A ба B нь хос. Хамтдаа амьд дүр зураг, эсвэл хоёр талтай тохиолдлыг зурна."
+    ],
+    "examples": [
+      {
+        "zh": "讨论有来有往，结论才站得住。",
+        "pinyin": "Tǎolùn yǒu lái yǒu wǎng, jiélùn cái zhàn de zhù.",
+        "translation": "Хэлэлцүүлэг хоёр талтай явсан үед л дүгнэлт тогтоно."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-022",
+    "no": 22,
+    "standard_no": 308,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不得了",
+    "meaning": "不得了: энэ ноцтой, эсвэл зэрэг туйлдсан.",
+    "formation": "不得了；Adjective + 得 + 不得了",
+    "notes": [
+      "Дангаараа 不得了 нь нөхцөл гар хяналтаас гарсаныг хэлнэ. 得-ийн ард зэргийг туйлд хүргэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "仓库的温度计升到了红线，这可不得了。",
+        "pinyin": "Cāngkù de wēndùjì shēng dào le hóngxiàn, zhè kě bùdéliǎo.",
+        "translation": "Агуулахын термометр улаан зурааст хүрсэн; энэ ноцтой."
+      }
+    ],
+    "related": [
+      "hsk5-036"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-023",
+    "no": 23,
+    "standard_no": 309,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "不敢当",
+    "meaning": "不敢当: «би үүнд торохгүй», магтаалын эелдэг хариу.",
+    "formation": "不敢当",
+    "notes": [
+      "不敢当 нь магтаал эсвэл хэт хүндэтгэсэн цолд хариулна. Хүндэтгэлийг эелдгээр татгалзана."
+    ],
+    "examples": [
+      {
+        "zh": "叫我老师，我可不敢当，我只是来帮忙的。",
+        "pinyin": "Jiào wǒ lǎoshī, wǒ kě bùgǎndāng, wǒ zhǐ shì lái bāngmáng de.",
+        "translation": "Намайг багш гэж дуудах нь хэтэрсэн; би зүгээр туслахаар ирсэн."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-024",
+    "no": 24,
+    "standard_no": 310,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "得了",
+    "meaning": "得了: «больё» эсвэл «за, ингээд тогтъё».",
+    "formation": "得了，+ Clause",
+    "notes": [
+      "Ярианы 得了 нь маргааныг зогсоож, эсвэл шийдвэрийг хаана. déle гэж уншина."
+    ],
+    "examples": [
+      {
+        "zh": "得了，这笔账先记上，下周再对。",
+        "pinyin": "Déle, zhè bǐ zhàng xiān jì shàng, xiàzhōu zài duì.",
+        "translation": "За, энэ дүнг одоогоор тэмдэглээд, ирэх долоо хоногт шалгана."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-025",
+    "no": 25,
+    "standard_no": 311,
+    "level": "5",
+    "group": "短语",
+    "category": "固定短语",
+    "details": "其他",
+    "pattern": "用不着",
+    "meaning": "用不着: хэрэггүй.",
+    "formation": "用不着 + Verb",
+    "notes": [
+      "用不着 нь үйлдэл шаардлагагүйг хэлнэ. Энд 着 нь zháo, «хүрэх» үр дүн, бөөмс zhe биш."
+    ],
+    "examples": [
+      {
+        "zh": "用不着把整箱工具都带上，一把扳手就够了。",
+        "pinyin": "Yòng bù zháo bǎ zhěng xiāng gōngjù dōu dài shàng, yì bǎ bānshou jiù gòu le.",
+        "translation": "Багажны хайрцгийг бүхэлд нь авчрах хэрэггүй; нэг түлхүүр хүрэлцэнэ."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-026",
+    "no": 26,
+    "standard_no": 312,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "从……来看",
+    "meaning": "从……来看: баримт эсвэл өнцгөөс дүгнэнэ.",
+    "formation": "从 + Noun/Clause + 来看",
+    "notes": [
+      "从……来看 нь нотолгооны хэсгийг дүгнэлтийн үндэс болгоно. 在……看来 нь харин хэний үзэл болохыг нэрлэнэ."
+    ],
+    "examples": [
+      {
+        "zh": "从退货的原因来看，问题出在包装上。",
+        "pinyin": "Cóng tuìhuò de yuányīn lái kàn, wèntí chū zài bāozhuāng shàng.",
+        "translation": "Буцаалтын шалтгаанаас үзвэл асуудал савлагаанд байна."
+      }
+    ],
+    "related": [
+      "hsk5-031"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-027",
+    "no": 27,
+    "standard_no": 313,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "到……为止",
+    "meaning": "到……为止: цэг хүртэл, тэр цэг өөрөө орно.",
+    "formation": "到 + Time/Event + 为止",
+    "notes": [
+      "到……为止 нь хугацааны төгсгөлийг тогтооно. Төгсгөлийн цэг өөрөө орно."
+    ],
+    "examples": [
+      {
+        "zh": "到本周五为止，我们已经收到八十份申请。",
+        "pinyin": "Dào běn zhōuwǔ wéizhǐ, wǒmen yǐjīng shōu dào bāshí fèn shēnqǐng.",
+        "translation": "Энэ баасан хүртэл бид наян өргөдөл хүлээн авсан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-028",
+    "no": 28,
+    "standard_no": 314,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "够……的",
+    "meaning": "够……的: үнэхээр нэлээд, ихэвчлэн хүссэнээс илүү.",
+    "formation": "够 + Adjective/Verb + 的",
+    "notes": [
+      "够……的 нь зэргийг өргөж, ихэвчлэн гомдоллож эсвэл гайхна. 的 нь хэлцийг хаана."
+    ],
+    "examples": [
+      {
+        "zh": "这段山路够难开的。",
+        "pinyin": "Zhè duàn shānlù gòu nán kāi de.",
+        "translation": "Энэ уулын зам үнэхээр жолоодоход хэцүү."
+      },
+      {
+        "zh": "连续三班倒，真够累的。",
+        "pinyin": "Liánxù sān bān dǎo, zhēn gòu lèi de.",
+        "translation": "Гурван ээлж дараалан үнэхээр ядраана."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-029",
+    "no": 29,
+    "standard_no": 315,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "拿……来说",
+    "meaning": "拿……来说: юмыг жишээ болгоно.",
+    "formation": "拿 + Noun + 来说",
+    "notes": [
+      "拿……来说 нь нэг тохиолдлыг сонгож, тэндээс ярина. Жишээ нь илүү өргөн цэгийг төлөөлнө."
+    ],
+    "examples": [
+      {
+        "zh": "拿电费来说，这个月就比上月多了一千。",
+        "pinyin": "Ná diànfèi lái shuō, zhège yuè jiù bǐ shàng yuè duō le yìqiān.",
+        "translation": "Цахилгааны төлбөрийг авч үзвэл, зөвхөн энэ сар өнгөрсөн сараас мянгаар илүү."
+      }
+    ],
+    "related": [
+      "hsk5-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-030",
+    "no": 30,
+    "standard_no": 316,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "A的A，B的B",
+    "meaning": "A的A，B的B: бүлэг салж, тус бүр өөрийнхөө юмыг хийнэ.",
+    "formation": "A + 的 + A，B + 的 + B",
+    "notes": [
+      "Үйл үг бүр 的-ийн хоёр талд давтагдана. Зарим нь нэг зүйл, бусад нь өөр зүйл хийнэ."
+    ],
+    "examples": [
+      {
+        "zh": "放假那天，大家睡的睡，收拾的收拾，屋里没人做饭。",
+        "pinyin": "Fàngjià nà tiān, dàjiā shuì de shuì, shōushi de shōushi, wū lǐ méi rén zuò fàn.",
+        "translation": "Амралтын өдөр зарим нь унтаж, зарим нь цэгцэлсэн, гэрт хэн ч хоол хийгээгүй."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-031",
+    "no": 31,
+    "standard_no": 317,
+    "level": "5",
+    "group": "固定格式",
+    "category": "",
+    "details": "",
+    "pattern": "在……看来",
+    "meaning": "在……看来: хэн нэгний үзлээр.",
+    "formation": "在 + Person + 看来",
+    "notes": [
+      "在……看来 нь хэний санал дагахыг нэрлэнэ. Энэ нь хүний үзэл, нотолгоо болгон ашигласан баримт биш."
+    ],
+    "examples": [
+      {
+        "zh": "在维修师傅看来，风扇的轴承该换了。",
+        "pinyin": "Zài wéixiū shīfu kàn lái, fēngshàn de zhóuchéng gāi huàn le.",
+        "translation": "Засварчны үзлээр сэнсний холхивчийг солих хэрэгтэй."
+      }
+    ],
+    "related": [
+      "hsk5-026"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-032",
+    "no": 32,
+    "standard_no": 318,
+    "level": "5",
+    "group": "句子成分",
+    "category": "宾语",
+    "details": "",
+    "pattern": "宾语的语义类型1：（1）施事宾语；（2）受事宾语",
+    "meaning": "Тусагдахуун нь үйлдэгч ч, үйлдэлд өртсөн зүйл ч байж болно.",
+    "formation": "Verb + Agent object; Verb + Patient object",
+    "notes": [
+      "施事宾语 нь үйлдлийг хийдэг хүн эсвэл юм, ихэвчлэн ирэх үйл үгийн ард. 受事宾语 нь үйл үгийн үйлчлэх ердийн зүйл."
+    ],
+    "examples": [
+      {
+        "zh": "后院飞来了两只白鹤。",
+        "pinyin": "Hòuyuàn fēi lái le liǎng zhī bái hè.",
+        "translation": "Хоёр цагаан тогоруу арын хашаанд нисэж ирсэн."
+      },
+      {
+        "zh": "编辑删掉了三个重复的例子。",
+        "pinyin": "Biānjí shān diào le sān gè chóngfù de lìzi.",
+        "translation": "Редактор давтагдсан гурван жишээг устгасан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-033",
+    "no": 33,
+    "standard_no": 319,
+    "level": "5",
+    "group": "句子成分",
+    "category": "状语",
+    "details": "",
+    "pattern": "多项状语",
+    "meaning": "Нэг үйл үгийн өмнө хэд хэдэн байц, тогтсон дараалалтай.",
+    "formation": "Time + Tone + Scope/Repetition + Manner + Verb",
+    "notes": [
+      "Цаг эхэнд, дараа нь яригчийн ая, дараа нь хамрах хүрээ эсвэл давталт, байдлын үг үйл үгэнд хамгийн ойр."
+    ],
+    "examples": [
+      {
+        "zh": "他昨天居然又悄悄地来了。",
+        "pinyin": "Tā zuótiān jūrán yòu qiāoqiāo de lái le.",
+        "translation": "Өчигдөр тэр үнэхээр дахин орж ирсэн."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-034",
+    "no": 34,
+    "standard_no": 320,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "趋向补语",
+    "pattern": "趋向补语4 表示时间意义（引申用法） （1）表示动作行为的开始：动词+上/起来（2）表示动作行为的持续：动词+下去/下来",
+    "meaning": "Эхлэх эсвэл үргэлжлүүлэхэд хэрэглэсэн чиглэлийн нөхвөр.",
+    "formation": "Verb + 上/起来; Verb + 下去/下来",
+    "notes": [
+      "上 ба 起来 нь үйлдэл эхэлж байгааг тэмдэглэнэ. 下去 нь одооноос үргэлжлүүлнэ, 下来 нь үргэлжлүүлж ирснийг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "两人一坐下来就聊上了。",
+        "pinyin": "Liǎng rén yí zuò xiàlai jiù liáo shàng le.",
+        "translation": "Тэр хоёр суунгуут ярьж эхэлсэн."
+      },
+      {
+        "zh": "这个发音他练下来了，还打算练下去。",
+        "pinyin": "Zhège fāyīn tā liàn xiàlai le, hái dǎsuàn liàn xiàqu.",
+        "translation": "Тэр энэ дуудлагыг хадгалсаар ирсэн бөгөөд үргэлжлүүлэн дасгал хийх гэж байна."
+      }
+    ],
+    "related": [
+      "hsk4-037",
+      "hsk6-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-035",
+    "no": 35,
+    "standard_no": 321,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "可能补语",
+    "pattern": "可能补语2：动词+得/不得",
+    "meaning": "Үйл + 得 эсвэл 不得: үйлдэл зөвшөөрөгдөх эсэх.",
+    "formation": "Verb + 得; Verb + 不得",
+    "notes": [
+      "得 нь үйлдлийг хийж болно, эсвэл хийхэд тохирно гэсэн үг. 不得 нь хийж болохгүй, эсвэл эрсдэлтэй гэсэн үг."
+    ],
+    "examples": [
+      {
+        "zh": "河边的水现在喝不得。",
+        "pinyin": "Hé biān de shuǐ xiànzài hē bù dé.",
+        "translation": "Голын усыг одоо ууж болохгүй."
+      },
+      {
+        "zh": "这种布料夏天穿得。",
+        "pinyin": "Zhè zhǒng bùliào xiàtiān chuān de.",
+        "translation": "Энэ даавууг зуны улиралд өмсөж болно."
+      }
+    ],
+    "related": [
+      "hsk3-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-036",
+    "no": 36,
+    "standard_no": 322,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "程度补语",
+    "pattern": "程度补语2： （1）形容词/心理动词+得+不得了/慌/厉害；（2）动词/形容词+坏/透+了",
+    "meaning": "Туйлын зэрэг: 得不得了, 得慌, 得厉害, мөн 坏了 эсвэл 透了.",
+    "formation": "Adjective/Verb + 得 + 不得了/慌/厉害; Verb/Adjective + 坏/透 + 了",
+    "notes": [
+      "不得了, 慌, 厉害 нь 得 шаардана. 坏 ба 透 үг дээр шууд суугаад 了 авна, ихэвчлэн хэтэрсэн мэдрэмжид."
+    ],
+    "examples": [
+      {
+        "zh": "等候室里热得不得了，孩子已经闷得慌。",
+        "pinyin": "Děnghòushì lǐ rè de bùdéliǎo, háizi yǐjīng mēn de huāng.",
+        "translation": "Хүлээлгийн өрөөнд тэвчихийн аргагүй халуун, хүүхэд аль хэдийн бүтэж байна."
+      },
+      {
+        "zh": "这个漏洞把测试员愁坏了，也把原作者气透了。",
+        "pinyin": "Zhège lòudòng bǎ cèshìyuán chóu huài le, yě bǎ yuán zuòzhě qì tòu le.",
+        "translation": "Энэ алдаа шалгагчдыг үхтэл нь зовоож, эх зохиогчийг бүрэн хилэгнүүлсэн."
+      }
+    ],
+    "related": [
+      "hsk3-049",
+      "hsk5-022"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-037",
+    "no": 37,
+    "standard_no": 323,
+    "level": "5",
+    "group": "句子成分",
+    "category": "补语",
+    "details": "状态补语",
+    "pattern": "状态补语2：动词/形容词+得+短语 （1）动词/形容词+得+动词短语（2）动词/形容词+得+主谓短语（3）动词/形容词+得+固定短语",
+    "meaning": "Төлөвийн нөхвөр нь хэлц, өгүүлбэр зүйл эсвэл тогтмол хэлц байж болно.",
+    "formation": "Verb/Adjective + 得 + Verb phrase / Clause / Set phrase",
+    "notes": [
+      "得-ийн ард тодорхойлолт нь үйл үгийн хэлц, өгүүлэгдэхүүн дээр үйл үг, эсвэл тогтсон хэлц байж болно. Тусагдахуун үйл үг ба 得-ийн хооронд суухгүй."
+    ],
+    "examples": [
+      {
+        "zh": "她高兴得唱了起来。",
+        "pinyin": "Tā gāoxìng de chàng le qǐlai.",
+        "translation": "Тэр баярласандаа дуулж эхэлсэн."
+      },
+      {
+        "zh": "她说得大家都停了笔。",
+        "pinyin": "Tā shuō de dàjiā dōu tíng le bǐ.",
+        "translation": "Тэр бүгдийг бичихийг зогсоотол ярьсан."
+      }
+    ],
+    "related": [
+      "hsk2-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-038",
+    "no": 38,
+    "standard_no": 324,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“有”字句",
+    "pattern": "“有”字句3： （1）表示存在、具有：主语+有+着+宾语（2）表示附着：主语+动词+有+宾语",
+    "meaning": "有着 нь барьж буй чанар; үйл + 有 нь наалдаж үлдсэн зүйл.",
+    "formation": "Subject + 有着 + Object; Subject + Verb + 有 + Object",
+    "notes": [
+      "有着 нь юм эзэмшиж буй зүйлийн бичгийн 有, ихэвчлэн хийсвэр. Үйл + 有 нь үйл үг юм наалдуулж эсвэл байлгасныг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "这条老街有着很多手工作坊。",
+        "pinyin": "Zhè tiáo lǎo jiē yǒu zhe hěn duō shǒugōng zuōfang.",
+        "translation": "Энэ хуучин гудамжинд гар урлалын цех олон."
+      },
+      {
+        "zh": "通知栏上贴有停水安排。",
+        "pinyin": "Tōngzhīlán shàng tiē yǒu tíngshuǐ ānpái.",
+        "translation": "Самбар дээр ус хаах мэдэгдэл наастай."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-039",
+    "no": 39,
+    "standard_no": 325,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "“把”字句",
+    "pattern": "“把”字句3：表处置 （1）主语+把+宾语+状语+动词 （2）主语+把+宾语+一+动词 （3）主语+把+宾语+动词+了 （4）主语+把+宾语1+动词+宾语2",
+    "meaning": "Дайвар үг, гэнэтийн 一, 了, эсвэл хоёр дахь нэр үгтэй шийдвэрлэх 把.",
+    "formation": "把 + Noun + Adverb + Verb; 把 + Noun + 一 + Verb; 把 + Noun + Verb + 了; 把 + Noun1 + Verb + Noun2",
+    "notes": [
+      "把-ийн ар дахь нэр үгийг үйл үг хандлана. Дайвар үг тэр үйл үгийн өмнө зогсож болно, 一 нь богино гэнэтийн хөдөлгөөн, 了 дангаараа хааж болно, хэсэг эсвэл хэмжээ зэрэг хоёр дахь нэр үг дагаж болно."
+    ],
+    "examples": [
+      {
+        "zh": "请把名单仔细核对。他把帽子一摘就出去了。",
+        "pinyin": "Qǐng bǎ míngdān zǐxì héduì. Tā bǎ màozi yì zhāi jiù chūqu le.",
+        "translation": "Нэрийн жагсаалтыг анхааралтай шалгана уу. Тэр малгайгаа авч шууд гарсан."
+      },
+      {
+        "zh": "妹妹把旧报纸扔了，又把信封贴上了邮票。",
+        "pinyin": "Mèimei bǎ jiù bàozhǐ rēng le, yòu bǎ xìnfēng tiē shàng le yóupiào.",
+        "translation": "Дүү маань хуучин сонингоо хаяж, дугтуйнд марк наасан."
+      }
+    ],
+    "related": [
+      "hsk3-054",
+      "hsk4-038"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-040",
+    "no": 40,
+    "standard_no": 326,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "被动句",
+    "pattern": "被动句3：意念被动句",
+    "meaning": "Утгын идэвхгүй: өгүүлэгдэхүүн үйл үгийг туулна, 被-гүй.",
+    "formation": "Patient + Verb + Result/了",
+    "notes": [
+      "Өгүүлэгдэхүүн нь үйлдэл тохиолдсон зүйл бөгөөд үйлдэгчийг нэрлэхгүй. Үйл үг үр дүн, чиглэл эсвэл 了 шаардана, ингэснээр өгүүлбэр бүрэн."
+    ],
+    "examples": [
+      {
+        "zh": "会议室的椅子摆好了。",
+        "pinyin": "Huìyìshì de yǐzi bǎi hǎo le.",
+        "translation": "Хурлын өрөөний сандлыг тавьсан."
+      },
+      {
+        "zh": "三份样本送走了。",
+        "pinyin": "Sān fèn yàngběn sòng zǒu le.",
+        "translation": "Гурван дээжийг илгээсэн."
+      }
+    ],
+    "related": [
+      "hsk4-035",
+      "hsk4-039"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-041",
+    "no": 41,
+    "standard_no": 327,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "连动句",
+    "pattern": "连动句3：前后两个动词性词语具有因果、转折、条件关系",
+    "meaning": "Хоёр хэсэг нь шалтгаан, эсрэгцэл эсвэл нөхцөл байх дараалсан үйл.",
+    "formation": "Subject + Verb phrase1 + Verb phrase2",
+    "notes": [
+      "Хоёр үйл үгийн хэсэг өгүүлэгдэхүүнээ хуваалцаж, холбоосгүй. Эхнийх нь хоёр дахьг үүсгэж, зөрчилдөж, эсвэл түүний нөхцөлийг тавьж болно."
+    ],
+    "examples": [
+      {
+        "zh": "他发烧没参加演练。",
+        "pinyin": "Tā fāshāo méi cānjiā yǎnliàn.",
+        "translation": "Тэр халуурсан тул дасгалд суугаагүй."
+      },
+      {
+        "zh": "有问题找前台。",
+        "pinyin": "Yǒu wèntí zhǎo qiántái.",
+        "translation": "Асуудал гарвал хүлээн авах хэсэгт оч."
+      }
+    ],
+    "related": [
+      "hsk3-056"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-042",
+    "no": 42,
+    "standard_no": 328,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "兼语句",
+    "pattern": "兼语句3 表致使：主语+叫/令/使/让+人称代词+动词短语",
+    "meaning": "叫, 令, 使 эсвэл 让 дээр төлөөний үг: юм хэн нэгнийг мэдрүүлж эсвэл хийлгэнэ.",
+    "formation": "Subject + 叫/令/使/让 + Pronoun + Verb phrase",
+    "notes": [
+      "Төлөөний үг нь 叫, 令, 使, 让-ийн тусагдахуун, мөн дараах хэлцийн өгүүлэгдэхүүн. 使 ба 令 нь илүү бичгийн сонголт."
+    ],
+    "examples": [
+      {
+        "zh": "迟到的消息让他改变了路线。",
+        "pinyin": "Chídào de xiāoxi ràng tā gǎibiàn le lùxiàn.",
+        "translation": "Хоцролтын мэдээ түүнийг замаа өөрчлөхөд хүргэсэн."
+      },
+      {
+        "zh": "新的排班使她不得不改签。",
+        "pinyin": "Xīn de páibān shǐ tā bùdébù gǎiqiān.",
+        "translation": "Шинэ хуваарь түүнд тасалбараа солихоос өөр арга үлдээгээгүй."
+      }
+    ],
+    "related": [
+      "hsk3-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-043",
+    "no": 43,
+    "standard_no": 329,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "特殊句型",
+    "details": "比较句",
+    "pattern": "比较句5：（1）跟……相比 （2）A+形容词+B+数量补语",
+    "meaning": "跟……相比, мөн тоо хэмжээний зөрүүтэй нүцгэн тэмдэг нэр.",
+    "formation": "跟 + B + 相比，A……; A + Adjective + B + Quantity",
+    "notes": [
+      "跟……相比 нь суурь шугамыг нэрлэж, дүгнэлт дараа нь ирнэ. A + тэмдэг нэр + B + тоо хэмжээ нь A нь B-ээс хэр илүүг хэлнэ, 比-гүй."
+    ],
+    "examples": [
+      {
+        "zh": "跟海边那套相比，这套公寓采光更好。",
+        "pinyin": "Gēn hǎibiān nà tào xiāngbǐ, zhè tào gōngyù cǎiguāng gèng hǎo.",
+        "translation": "Далайн эргийн байртай харьцуулахад энэ байр илүү гэрэлтэй."
+      },
+      {
+        "zh": "哥哥高我半头。",
+        "pinyin": "Gēge gāo wǒ bàn tóu.",
+        "translation": "Ах маань надаас хагас толгой өндөр."
+      }
+    ],
+    "related": [
+      "hsk3-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-044",
+    "no": 44,
+    "standard_no": 330,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "选择复句",
+    "pattern": "或是……，或是……",
+    "meaning": "或是……，或是……: нэг нь эсвэл нөгөө нь.",
+    "formation": "或是 + A，或是 + B",
+    "notes": [
+      "或是……或是…… нь мэдэгдэлд хоёр боломжийг дэлгэнэ. Нэг нь үнэн байх гэж хүлээнэ."
+    ],
+    "examples": [
+      {
+        "zh": "或是你去车站接他，或是让他坐机场大巴。",
+        "pinyin": "Huòshì nǐ qù chēzhàn jiē tā, huòshì ràng tā zuò jīchǎng dàbā.",
+        "translation": "Чи түүнийг буудал дээр угт, эсвэл түүнийг нисэх буудлын автобусаар явуул."
+      }
+    ],
+    "related": [
+      "hsk4-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-045",
+    "no": 45,
+    "standard_no": 331,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "转折复句",
+    "pattern": "尽管……，但是/可是……",
+    "meaning": "尽管……，但是/可是……: баримт тогтсон ч эсрэгцэл хэвээр.",
+    "formation": "尽管 + Fact，但是/可是 + Contrast",
+    "notes": [
+      "尽管 нь бодит нөхцөлийг зөвшөөрнө. 但是 эсвэл 可是 нь түүний эсрэг үр дүнг авчирна."
+    ],
+    "examples": [
+      {
+        "zh": "尽管证据还少，但是方向已经清楚了。",
+        "pinyin": "Jǐnguǎn zhèngjù hái shǎo, dànshì fāngxiàng yǐjīng qīngchu le.",
+        "translation": "Нотлох баримт нимгэн хэвээр ч чиглэл аль хэдийн тодорхой."
+      }
+    ],
+    "related": [
+      "hsk5-051"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-046",
+    "no": 46,
+    "standard_no": 332,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "一旦……，就……",
+    "meaning": "一旦……，就……: тэр болох агшинд үр дүн дагалдана.",
+    "formation": "一旦 + Event，就 + Result",
+    "notes": [
+      "一旦 нь эхний үйл явдлыг ирж болзошгүй тохиолдол гэж үзнэ. 就 нь үр дүн түүнтэй ирнэ гэж хэлнэ, ихэвчлэн анхааруулга эсвэл хатуу үр дагавар."
+    ],
+    "examples": [
+      {
+        "zh": "一旦冷却系统停机，生产线就得停下。",
+        "pinyin": "Yídàn lěngquè xìtǒng tíngjī, shēngchǎnxiàn jiù děi tíng xià.",
+        "translation": "Хөргөлтийн систем зогсвол үйлдвэрлэлийн шугам зогсох ёстой."
+      }
+    ],
+    "related": [
+      "hsk5-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-047",
+    "no": 47,
+    "standard_no": 333,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "假设复句",
+    "pattern": "要是……，（就）……，否则……",
+    "meaning": "要是……就……，否则……: тийм бол энэ; үгүй бол нөгөө.",
+    "formation": "要是 + Condition，（就） + Result，否则 + Alternative",
+    "notes": [
+      "要是 нь нөхцөл, 就 нь хүссэн үр дүн. 否则 нь тэр нөхцөл биелээгүй үед юу дагалдахыг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "要是样品合格，下午就发货，否则得整批返工。",
+        "pinyin": "Yàoshi yàngpǐn hégé, xiàwǔ jiù fāhuò, fǒuzé děi zhěng pī fǎngōng.",
+        "translation": "Дээж тэнцвэл өнөөдөр үдээс хойш ачна; эс бөгөөс бүх багцыг дахин хийх ёстой."
+      }
+    ],
+    "related": [
+      "hsk3-069",
+      "hsk4-050"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-048",
+    "no": 48,
+    "standard_no": 334,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "除非……，才……",
+    "meaning": "除非……，才……: зөвхөн энэ бол, тэгж байж тэр.",
+    "formation": "除非 + Necessary condition，才 + Result",
+    "notes": [
+      "除非 нь шаардлагатай ганц нөхцөлийг нэрлэнэ. 才 нь үр дүн зөвхөн тэр нөхцөл биелэхэд болно гэж хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "除非船长签字，船员才能离船。",
+        "pinyin": "Chúfēi chuánzhǎng qiānzì, chuányuán cái néng lí chuán.",
+        "translation": "Ахмад гарын үсэг зурсны дараа л багийнхан хөлөг онгоцноос бууж болно."
+      }
+    ],
+    "related": [
+      "hsk5-049",
+      "hsk3-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-049",
+    "no": 49,
+    "standard_no": 335,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "条件复句",
+    "pattern": "除非……，否则/不然……",
+    "meaning": "除非……，否则/不然……: энэ биш бол, эс бөгөөс тэр.",
+    "formation": "除非 + Condition，否则/不然 + Unwanted result",
+    "notes": [
+      "除非 шаардлагатай нөхцөлийг нэрлэсээр. 否则 эсвэл 不然 нь тэр биелээгүй үед юу болохыг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "除非把电源拔掉，否则报警器还会响。",
+        "pinyin": "Chúfēi bǎ diànyuán bá diào, fǒuzé bàojǐngqì hái huì xiǎng.",
+        "translation": "Цахилгааныг салгахгүй бол дохиолол дуугарсаар байна."
+      }
+    ],
+    "related": [
+      "hsk5-048"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-050",
+    "no": 50,
+    "standard_no": 336,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "因果复句",
+    "pattern": "……，因而……",
+    "meaning": "因而: «тиймээс», бичгийн үр дүн.",
+    "formation": "Cause，因而 + Result",
+    "notes": [
+      "因而 нь бичигт үр дүнг оруулна. Шалтгаан нь түүний өмнөх өгүүлбэр зүйл."
+    ],
+    "examples": [
+      {
+        "zh": "桥面结了冰，因而夜间只许单侧通行。",
+        "pinyin": "Qiáomiàn jié le bīng, yīn'ér yèjiān zhǐ xǔ dāncè tōngxíng.",
+        "translation": "Гүүрний тавцан мөстсөн тул шөнө зөвхөн нэг тал нээлттэй байсан."
+      }
+    ],
+    "related": [
+      "hsk5-015"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-051",
+    "no": 51,
+    "standard_no": 337,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "让步复句",
+    "pattern": "即使……，也……",
+    "meaning": "即使……，也……: бүр тийм байсан ч энэ хэвээр.",
+    "formation": "即使 + Supposition，也 + Unchanged result",
+    "notes": [
+      "即使 нь бодит биш байж болзошгүй тохиолдлыг зөвшөөрнө. 也 нь үр дүн тэр үед ч өөрчлөгдөхгүй гэж хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "即使加班到半夜，他也要把数据核对完。",
+        "pinyin": "Jíshǐ jiābān dào bànyè, tā yě yào bǎ shùjù héduì wán.",
+        "translation": "Тэр шөнө дунд хүртэл ажиллах хэрэгтэй байсан ч тоонуудыг шалгаж дуусгана."
+      }
+    ],
+    "related": [
+      "hsk4-057",
+      "hsk5-045"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-052",
+    "no": 52,
+    "standard_no": 338,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，为的是……",
+    "meaning": "为的是: дөнгөж хэлсэн үйлдлийн зорилго.",
+    "formation": "Action，为的是 + Purpose",
+    "notes": [
+      "为的是 нь үйлдлийг дагаж яагаад хийснийг нэрлэнэ. 以便-тэй зорилгын өгүүлбэр зүйлээс илүү ярианы."
+    ],
+    "examples": [
+      {
+        "zh": "他把闹钟调早了二十分钟，为的是不错过班车。",
+        "pinyin": "Tā bǎ nàozhōng tiáo zǎo le èrshí fēnzhōng, wèi de shì bú cuòguò bānchē.",
+        "translation": "Тэр явах машиныг алдахгүйн тулд сэрүүлгийг хорин минутаар эрт тавьсан."
+      }
+    ],
+    "related": [
+      "hsk5-053",
+      "hsk3-072"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-053",
+    "no": 53,
+    "standard_no": 339,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "目的复句",
+    "pattern": "……，以便……",
+    "meaning": "以便: «тийм учраас», бичгийн зорилго.",
+    "formation": "Action，以便 + Purpose",
+    "notes": [
+      "以便 нь өмнөх үйлдэл юуг боломжтой болгосныг оруулна. Бичгийн заавар, тайлбарт хамаарна."
+    ],
+    "examples": [
+      {
+        "zh": "请把附件用原名保存，以便对方核对。",
+        "pinyin": "Qǐng bǎ fùjiàn yòng yuánmíng bǎocún, yǐbiàn duìfāng héduì.",
+        "translation": "Нөгөө тал шалгаж чадахаар хавсралтыг анхны нэрээр нь хадгална уу."
+      }
+    ],
+    "related": [
+      "hsk5-052",
+      "hsk4-058"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-054",
+    "no": 54,
+    "standard_no": 340,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "没有……就没有……",
+    "meaning": "没有……就没有……: эхнийхгүй бол хоёр дахь нь байхгүй.",
+    "formation": "没有 + A + 就没有 + B",
+    "notes": [
+      "Энэ шахсан өгүүлбэр A-г B-ийн шаардлагатай нөхцөл болгоно. Ихэвчлэн ерөнхий хамаарлыг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "没有现场的照片，就没有办法写这份说明。",
+        "pinyin": "Méiyǒu xiànchǎng de zhàopiàn, jiù méiyǒu bànfǎ xiě zhè fèn shuōmíng.",
+        "translation": "Талбайн зураггүй бол энэ тэмдэглэлийг бичих аргагүй."
+      }
+    ],
+    "related": [
+      "hsk5-055",
+      "hsk4-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-055",
+    "no": 55,
+    "standard_no": 341,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "紧缩复句",
+    "pattern": "再……也……",
+    "meaning": "再……也……: хэчнээн илүү байсан ч үр дүн хэвээр.",
+    "formation": "再 + Adjective/Verb + 也 + Result",
+    "notes": [
+      "再 нь зэргийг цааш түлнэ. 也 нь тэр цаашдын зэрэгт ч үр дүн өөрчлөгдөхгүй гэж хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "再忙也要把午饭吃了。",
+        "pinyin": "Zài máng yě yào bǎ wǔfàn chī le.",
+        "translation": "Хэчнээн завгүй байсан ч үдийн хоолоо идэх ёстой."
+      },
+      {
+        "zh": "路再远他也自己送样品。",
+        "pinyin": "Lù zài yuǎn tā yě zìjǐ sòng yàngpǐn.",
+        "translation": "Хэчнээн хол байсан ч тэр дээжийг өөрөө хүргэсээр."
+      }
+    ],
+    "related": [
+      "hsk5-051",
+      "hsk5-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-056",
+    "no": 56,
+    "standard_no": 342,
+    "level": "5",
+    "group": "句子的类型",
+    "category": "复句",
+    "details": "多重复句",
+    "pattern": "二重复句1：单句+复句；复句+单句",
+    "meaning": "Хоёр давхар өгүүлбэр: энгийн өгүүлбэр зүйл нийлмэлтэй нийлнэ.",
+    "formation": "Simple clause + Complex clause; Complex clause + Simple clause",
+    "notes": [
+      "Нэг хагас нь ганц өгүүлбэр зүйл, нөгөө хагас нь өөрөө холбогдсон хоёр өгүүлбэр зүйл тул өгүүлбэр хоёр давхартай. Ганц өгүүлбэр зүйл эхэнд ч, хоёрт ч ирж болно."
+    ],
+    "examples": [
+      {
+        "zh": "他留下加班，不是因为任务多，而是因为夜里能用那台仪器。",
+        "pinyin": "Tā liú xià jiābān, bú shì yīnwèi rènwu duō, ér shì yīnwèi yèli néng yòng nà tái yíqì.",
+        "translation": "Тэр оройтож ажиллахаар үлдсэн, хийх юм их байсан учраас биш, шөнө тэр багажийг ашиглаж чаддаг учраас."
+      },
+      {
+        "zh": "虽然船期推迟了，可是货物已经装完，客户这才同意不改港。",
+        "pinyin": "Suīrán chuánqī tuīchí le, kěshì huòwù yǐjīng zhuāng wán, kèhù zhè cái tóngyì bù gǎi gǎng.",
+        "translation": "Хэдийгээр хөдөлгөөн хойшлогдсон ч ачаа аль хэдийн ачигдсан, тэгж байж л захиалагч боомтыг солихгүй гэж зөвшөөрсөн."
+      }
+    ],
+    "related": [
+      "hsk6-054"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-057",
+    "no": 57,
+    "standard_no": 343,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“再也不/没”表示强调",
+    "meaning": "再也不 эсвэл 再也没: дахин хэзээ ч үгүй, хүчтэй хэлсэн.",
+    "formation": "再也 + 不/没 + Verb",
+    "notes": [
+      "再不 нь дахин болохгүй зүйлийн шийдвэр. 再没 нь өнгөрсөн цэгээс хойш дахин болоогүйг хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "我再也不把备份留在办公室了。",
+        "pinyin": "Wǒ zài yě bù bǎ bèifèn liú zài bàngōngshì le.",
+        "translation": "Би нөөц хуулбараа дахин хэзээ ч оффис дээр үлдээхгүй."
+      },
+      {
+        "zh": "他离开小组以后再也没登录过那个账号。",
+        "pinyin": "Tā líkāi xiǎozǔ yǐhòu zài yě méi dēnglù guo nàge zhànghào.",
+        "translation": "Тэр багаас гарсны дараа тэр данс руу дахин хэзээ ч нэвтрээгүй."
+      }
+    ],
+    "related": [
+      "hsk5-059"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-058",
+    "no": 58,
+    "standard_no": 344,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用副词“可”表示强调",
+    "meaning": "Дайвар 可 нь анхааруулга, баримт эсвэл мэдрэмжийг шахна.",
+    "formation": "可 + Verb/Adjective",
+    "notes": [
+      "Энэ 可 нь онцлох нь, 可2-той ижил үг. Сонсогч дээр тулна: санаж бай, эсвэл энэ үнэхээр тийм."
+    ],
+    "examples": [
+      {
+        "zh": "你可别把没保存的文件关了。",
+        "pinyin": "Nǐ kě bié bǎ méi bǎocún de wénjiàn guān le.",
+        "translation": "Хадгалаагүй файлыг хааж болохгүй шүү."
+      },
+      {
+        "zh": "这可是全组共用的密码。",
+        "pinyin": "Zhè kě shì quán zǔ gòngyòng de mìmǎ.",
+        "translation": "Энэ бүлгийн хамтын нууц үг шүү, санаарай."
+      }
+    ],
+    "related": [
+      "hsk5-008",
+      "hsk5-003"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-059",
+    "no": 59,
+    "standard_no": 345,
+    "level": "5",
+    "group": "强调的方法",
+    "category": "",
+    "details": "",
+    "pattern": "用“怎么都/也+不/没”表示强调",
+    "meaning": "怎么都 эсвэл 怎么也 дээр 不 эсвэл 没: яаж ч гэсэн үгүй.",
+    "formation": "怎么都/也 + 不/没 + Verb",
+    "notes": [
+      "怎么都 ба 怎么也 нь оролдлого бүр бүтэлгүйтэнэ гэж хэлнэ. 不 нь одоогийн эсвэл ерөнхий бүтэлгүйтэл, 没 нь амжилтад хүрээгүй."
+    ],
+    "examples": [
+      {
+        "zh": "这个盖我怎么也拧不开。",
+        "pinyin": "Zhège gài wǒ zěnme yě nǐng bù kāi.",
+        "translation": "Би энэ тагийг яаж ч оролдоод тайлаж чадахгүй."
+      },
+      {
+        "zh": "电话他怎么都打不通。",
+        "pinyin": "Diànhuà tā zěnme dōu dǎ bù tōng.",
+        "translation": "Тэр юу ч хийсэн дуудлага холбогдохгүй."
+      }
+    ],
+    "related": [
+      "hsk5-057"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-060",
+    "no": 60,
+    "standard_no": 346,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也不是，Y也不是",
+    "meaning": "X也不是，Y也不是: аль ч сонголт зөв санагдахгүй.",
+    "formation": "X + 也不是，Y + 也不是",
+    "notes": [
+      "Хоёр үйлдэл хоёулаа эвгүй тул хүн тэдний хооронд гацна. Энэ нь гацсан байдлыг хэлэх ярианы арга."
+    ],
+    "examples": [
+      {
+        "zh": "答应也不是，拒绝也不是，他只好说再考虑一下。",
+        "pinyin": "Dāying yě bú shì, jùjué yě bú shì, tā zhǐhǎo shuō zài kǎolǜ yíxià.",
+        "translation": "Зөвшөөрөх нь буруу санагдаж, татгалзах нь ч буруу санагдаад, тэр бодоод үзье гэсэн."
+      }
+    ],
+    "related": [
+      "hsk5-061"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-061",
+    "no": 61,
+    "standard_no": 347,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X也X不得，Y也Y不得",
+    "meaning": "X也X不得，Y也Y不得: аль ч үйлдлийг авч болохгүй.",
+    "formation": "X + 也 + X + 不得，Y + 也 + Y + 不得",
+    "notes": [
+      "不得 нь үйлдэл боломжгүй эсвэл зөвшөөрөгдөхгүй гэсэн үг. Хоёр тал хаагдсан тул хөдлөх аргагүй."
+    ],
+    "examples": [
+      {
+        "zh": "进也进不得，退也退不得，电梯停在了两层中间。",
+        "pinyin": "Jìn yě jìn bù dé, tuì yě tuì bù dé, diàntī tíng zài le liǎng céng zhōngjiān.",
+        "translation": "Тэд дээшээ ч явж чадаагүй, буцаж ч чадаагүй; цахилгаан шат хоёр давхрын хооронд зогссон."
+      }
+    ],
+    "related": [
+      "hsk5-060",
+      "hsk5-035"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-062",
+    "no": 62,
+    "standard_no": 348,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X是它，Y也是它",
+    "meaning": "X是它，Y也是它: өөр тохиолдол, нэг л зүйл.",
+    "formation": "X + 是它，Y + 也是它",
+    "notes": [
+      "它 нь аль хэдийн нэрлэгдсэн нэг зүйл рүү буцна. Гомдол нь нэг тохиолдлоос нөгөөд юу ч өөрчлөгдөхгүй."
+    ],
+    "examples": [
+      {
+        "zh": "冰箱里只剩鸡蛋面，早餐是它，夜宵也是它。",
+        "pinyin": "Bīngxiāng lǐ zhǐ shèng jīdàn miàn, zǎocān shì tā, yèxiāo yě shì tā.",
+        "translation": "Хөргөгчинд зөвхөн өндөгтэй гоймон үлдсэн: өглөө тэр, шөнө орой дахин тэр."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-063",
+    "no": 63,
+    "standard_no": 349,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X着也是X着",
+    "meaning": "X着也是X着: ямар ч байсан хийж байгаа тул хэрэг болгож болно.",
+    "formation": "X + 着 + 也是 + X + 着",
+    "notes": [
+      "Төлөв аль ч талаар үргэлжилнэ. Үг ихэвчлэн тэр хүлээлт эсвэл суултыг илүү сайн хэрэглэх рүү үргэлжилнэ."
+    ],
+    "examples": [
+      {
+        "zh": "干等着也是等着，不如先把表格填了。",
+        "pinyin": "Gān děng zhe yě shì děng zhe, bùrú xiān bǎ biǎogé tián le.",
+        "translation": "Хүлээх нь ямар ч байсан хүлээх тул эхлээд маягтаа бөглөе."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-064",
+    "no": 64,
+    "standard_no": 350,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X归X，Y归Y",
+    "meaning": "X归X，Y归Y: хоёрыг салгаж байлга.",
+    "formation": "X + 归 + X，Y + 归 + Y",
+    "notes": [
+      "Тал бүр өөрийн талдаа үлдэнэ. Нэгийг нь зөвшөөрөх нь нөгөөг нь хүчингүй болгохгүй."
+    ],
+    "examples": [
+      {
+        "zh": "朋友归朋友，借出的镜头还是要登记。",
+        "pinyin": "Péngyou guī péngyou, jiè chū de jìngtóu háishi yào dēngjì.",
+        "translation": "Найз бол найз, гэхдээ гарсан линзийг бүртгэсээр байх ёстой."
+      }
+    ],
+    "related": [
+      "hsk4-070"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-065",
+    "no": 65,
+    "standard_no": 351,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "不管怎样说",
+    "meaning": "不管怎样说: өөр юу ч хэлсэн энэ хэвээр.",
+    "formation": "不管怎样说，+ Clause",
+    "notes": [
+      "不管怎样说 нь ярианы буултыг нээнэ. Дараах өгүүлбэр зүйл нь яригч бууж өгөхгүй цэг."
+    ],
+    "examples": [
+      {
+        "zh": "不管怎样说，今晚的演出不能取消。",
+        "pinyin": "Bùguǎn zěnyàng shuō, jīn wǎn de yǎnchū bù néng qǔxiāo.",
+        "translation": "Юу ч хэлсэн, өнөө оройн тоглолтыг цуцлахгүй."
+      }
+    ],
+    "related": [
+      "hsk4-053"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-066",
+    "no": 66,
+    "standard_no": 352,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "看你X的/瞧他X的",
+    "meaning": "看你X的 / 瞧他X的: хэн нэгэн ямар байдалтай байгааг хар.",
+    "formation": "看/瞧 + Person + X + 的",
+    "notes": [
+      "Хүрээ нь хэн нэгэн ямар X харагдаж байгаа тухай дуу алдалт. Тоглоом, зэмлэл, бишрэл байж болно."
+    ],
+    "examples": [
+      {
+        "zh": "看你乐的，连工牌都戴反了。",
+        "pinyin": "Kàn nǐ lè de, lián gōngpái dōu dài fǎn le.",
+        "translation": "Чи ямар баяртай байгааг хар даа; тэмдгээ ч урвуу зүүчихсэн."
+      },
+      {
+        "zh": "瞧他急的，红笔都掉到地上了。",
+        "pinyin": "Qiáo tā jí de, hóng bǐ dōu diào dào dì shàng le.",
+        "translation": "Тэр ямар сандарсан байгааг хар; улаан үзгээ ч шалан дээр унагасан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-067",
+    "no": 67,
+    "standard_no": 353,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "真有你/他/她的",
+    "meaning": "真有你的 / 真有他的 / 真有她的: чи үнэхээр нэг юм байна.",
+    "formation": "真有 + 你/他/她 + 的",
+    "notes": [
+      "Хэлц нь хэн нэгний зориг эсвэл чадварыг гайхна. Магтаж, эсвэл дахин гарсан зуршлыг шоолж болно."
+    ],
+    "examples": [
+      {
+        "zh": "真有你的，这么短的时间把样机做出来了。",
+        "pinyin": "Zhēn yǒu nǐ de, zhème duǎn de shíjiān bǎ yàngjī zuò chūlai le.",
+        "translation": "Чи үнэхээр нэг юм; загварыг ийм богино хугацаанд хийчихсэн."
+      },
+      {
+        "zh": "真有她的，又把会议室约到了午饭时间。",
+        "pinyin": "Zhēn yǒu tā de, yòu bǎ huìyìshì yuē dào le wǔfàn shíjiān.",
+        "translation": "Яг түүний зан; үдийн хоолны үеэр хурлын өрөөг дахин захиалсан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-068",
+    "no": 68,
+    "standard_no": 354,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "X什么X",
+    "meaning": "X什么X: хэн нэгний үгийг тэвчээргүй үгүйсгэнэ.",
+    "formation": "X + 什么 + X",
+    "notes": [
+      "Яригч нөгөө хүний үйл үг эсвэл тэмдэг нэрийг буцааж шиднэ. Ая нь үймээн хэрэггүй гэж хэлнэ."
+    ],
+    "examples": [
+      {
+        "zh": "忙什么忙，离截止还有两天。",
+        "pinyin": "Máng shénme máng, lí jiézhǐ hái yǒu liǎng tiān.",
+        "translation": "Яарах гэж юу вэ? Хугацаа дуусахад хоёр өдөр үлдсэн."
+      }
+    ],
+    "related": [
+      "hsk5-069"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-069",
+    "no": 69,
+    "standard_no": 355,
+    "level": "5",
+    "group": "口语格式",
+    "category": "",
+    "details": "",
+    "pattern": "什么X不X（的）",
+    "meaning": "什么X不X的: X эсэх нь хамаагүй.",
+    "formation": "什么 + X + 不 + X + （的）",
+    "notes": [
+      "Хүрээ нь X ба X биш хоёрын сонголтыг хажуу тийш нь түлнэ. 的 нь зөөлрүүлж, жинхэнэ цэг дараа нь ирнэ."
+    ],
+    "examples": [
+      {
+        "zh": "什么贵不贵的，安全标准不能降。",
+        "pinyin": "Shénme guì bu guì de, ānquán biāozhǔn bù néng jiàng.",
+        "translation": "Үнэтэй эсэх нь хамаагүй; аюулгүйн стандартыг буулгаж болохгүй."
+      }
+    ],
+    "related": [
+      "hsk5-068"
+    ],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-070",
+    "no": 70,
+    "standard_no": 356,
+    "level": "5",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "用代词复指",
+    "pattern": "（1）用人称代词复指（2）用指示代词复指（3）各种代词相间使用",
+    "meaning": "Өмнөх нэр үгийг төлөөний үгээр авсан өгүүлбэрийн бүлэг.",
+    "formation": "Sentence. Personal/Demonstrative pronoun + Sentence.",
+    "notes": [
+      "他, 她 эсвэл 他们 нь хүнийг дараагийн өгүүлбэрт авч, 这 эсвэл 那 нь юмыг авч болно. Төлөөний үг богино хэсэгт ээлжилж ч болно."
+    ],
+    "examples": [
+      {
+        "zh": "老周把样品留在了前台。他下午来取。",
+        "pinyin": "Lǎo Zhōu bǎ yàngpǐn liú zài le qiántái. Tā xiàwǔ lái qǔ.",
+        "translation": "Лао Жоу дээжийг хүлээн авах хэсэгт үлдээсэн. Тэр үдээс хойш авна."
+      },
+      {
+        "zh": "门口停着一辆蓝车。那是客座老师的，我见过他。",
+        "pinyin": "Ménkǒu tíng zhe yí liàng lán chē. Nà shì kèzuò lǎoshī de, wǒ jiàn guo tā.",
+        "translation": "Хаалган дээр цэнхэр машин зогсож байна. Тэр нь зочин багшийнх; би түүнтэй уулзсан."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  },
+  {
+    "id": "hsk5-071",
+    "no": 71,
+    "standard_no": 357,
+    "level": "5",
+    "group": "句群",
+    "category": "形式分类",
+    "details": "带省略成分",
+    "pattern": "（1）省略主语（2）省略宾语",
+    "meaning": "Аль хэдийн мэдэгдэж буй өгүүлэгдэхүүн эсвэл тусагдахууныг орхисон өгүүлбэрийн бүлэг.",
+    "formation": "Full sentence. （Subject/Object omitted） + Rest of the sentence.",
+    "notes": [
+      "Хожуу өгүүлбэр ойр өгүүлбэрийн аль хэдийн өгсөн өгүүлэгдэхүүн эсвэл тусагдахууныг хасна. Дутуу хэсгийг тэр хөршөөс уншина."
+    ],
+    "examples": [
+      {
+        "zh": "小林推开门。放下背包。给大家倒了茶。",
+        "pinyin": "Xiǎo Lín tuī kāi mén. Fàng xià bēibāo. Gěi dàjiā dào le chá.",
+        "translation": "Сяо Линь хаалгаа нээж, үүргэвчээ тавиад, бүгдэд цай авлаа."
+      },
+      {
+        "zh": "我找了半天钥匙。终于找到了。放回抽屉里了。",
+        "pinyin": "Wǒ zhǎo le bàntiān yàoshi. Zhōngyú zhǎodào le. Fàng huí chōuti lǐ le.",
+        "translation": "Би түлхүүрээ удаан хайсан. Эцэст нь олж, шургуулгандаа буцааж хийсэн."
+      }
+    ],
+    "related": [],
+    "review": "original"
+  }
+]
