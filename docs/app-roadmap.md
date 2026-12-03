@@ -4,7 +4,7 @@ This is a plan only. It does not add application code, and it does not merge or 
 
 The app would be a Kotlin and Compose Multiplatform study tool for the lists already in this repository, following the draft native app on `app-dev` in [JLPT-study](https://github.com/squirelworks/JLPT-study/tree/app-dev/app/native) and tracking issue [JLPT-study #34](https://github.com/squirelworks/JLPT-study/issues/34). It works offline, with no account and no network.
 
-GitHub work for this plan lives in the [HSK app](https://github.com/squirelworks/HSK-study/issues) tracking issue and in milestones M0–M4. Issue numbers are listed there and at the end of this file once they are filed.
+GitHub work for this plan lives in the tracking issue [#32 HSK app](https://github.com/squirelworks/HSK-study/issues/32) and in milestones M0–M4. The issue list is at the end of this file.
 
 ## Product shape: separate app or shared engine
 
@@ -227,5 +227,38 @@ Implementation of the issues themselves waits for the owner to say that usage cr
 
 ## Issue index
 
-Filled in on this branch after the issues are filed, so the links stay stable.
+Tracking issue: [#32 HSK app](https://github.com/squirelworks/HSK-study/issues/32). Plan pull request: [#8](https://github.com/squirelworks/HSK-study/pull/8).
+
+### M0 Scaffold
+- [#9](https://github.com/squirelworks/HSK-study/issues/9) Decide: separate HSK app or shared engine with JLPT (`needs-owner`)
+- [#10](https://github.com/squirelworks/HSK-study/issues/10) Add a repository-wide app manifest for HSK 1.0, 2.0 and 3.0
+- [#11](https://github.com/squirelworks/HSK-study/issues/11) Scaffold the Kotlin/Compose Multiplatform project and bundle study data
+- [#12](https://github.com/squirelworks/HSK-study/issues/12) Add app unit tests on pull requests and a workflow_dispatch test APK job
+
+### M1 MVP
+- [#13](https://github.com/squirelworks/HSK-study/issues/13) Parse and load HSK 3.0 vocabulary
+- [#14](https://github.com/squirelworks/HSK-study/issues/14) Language start page and HSK 3.0 level home
+- [#15](https://github.com/squirelworks/HSK-study/issues/15) Vocabulary browse and detail, with scrolling list chrome
+- [#16](https://github.com/squirelworks/HSK-study/issues/16) Persist known and unknown marks on the device
+- [#17](https://github.com/squirelworks/HSK-study/issues/17) Vocabulary flashcards for HSK 3.0
+
+### M2 Editions and languages
+- [#18](https://github.com/squirelworks/HSK-study/issues/18) Edition switcher and HSK 1.0 / 2.0 vocabulary
+- [#19](https://github.com/squirelworks/HSK-study/issues/19) Fourteen-language gloss picker, fonts, and RTL Arabic
+- [#20](https://github.com/squirelworks/HSK-study/issues/20) Search the current edition lists
+- [#21](https://github.com/squirelworks/HSK-study/issues/21) Mark the uncertain HSK 3.0 L7–9 gloss for 罗
+
+### M3 Grammar and hanzi
+- [#22](https://github.com/squirelworks/HSK-study/issues/22) HSK 3.0 grammar explainer browser
+- [#23](https://github.com/squirelworks/HSK-study/issues/23) HSK 3.0 character, syllable and handwriting lists
+- [#24](https://github.com/squirelworks/HSK-study/issues/24) HSK 1.0 hanzi-by-grade reference list
+- [#25](https://github.com/squirelworks/HSK-study/issues/25) Known marks and flashcards for grammar and characters
+
+### M4 Polish and Play
+- [#26](https://github.com/squirelworks/HSK-study/issues/26) About, attribution and disclaimer screens
+- [#27](https://github.com/squirelworks/HSK-study/issues/27) Privacy policy file and a stable public URL (`needs-owner` for the public URL)
+- [#28](https://github.com/squirelworks/HSK-study/issues/28) Accessibility pass
+- [#29](https://github.com/squirelworks/HSK-study/issues/29) PDF release links on the About screen
+- [#30](https://github.com/squirelworks/HSK-study/issues/30) Choose the app name, application id and icon (`needs-owner`)
+- [#31](https://github.com/squirelworks/HSK-study/issues/31) Play Store listing, upload key and repository secrets (`needs-owner`)
 
