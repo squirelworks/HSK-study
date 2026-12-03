@@ -1,0 +1,22 @@
+name: Check
+
+# Validates every edition present in the tree. PDFs are not built here.
+on:
+  pull_request:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate HSK 1.0 published lists
+        run: python tools/validate_csv.py
+      - name: Validate HSK 1.0 glosses
+        run: python tools/validate_hsk10.py --strict
