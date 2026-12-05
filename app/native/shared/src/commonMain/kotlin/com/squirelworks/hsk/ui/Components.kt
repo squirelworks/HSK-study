@@ -1,6 +1,7 @@
 package com.squirelworks.hsk.ui
 
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -17,7 +18,7 @@ import androidx.compose.ui.unit.dp
 fun StudyTextButton(label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     TextButton(
         onClick = onClick,
-        modifier = modifier.semantics { contentDescription = label },
+        modifier = modifier.heightIn(min = 48.dp).semantics { contentDescription = label },
     ) {
         Text(label)
     }
@@ -33,7 +34,7 @@ fun StudyButton(
     Button(
         onClick = onClick,
         enabled = enabled,
-        modifier = modifier.semantics { contentDescription = label },
+        modifier = modifier.heightIn(min = 48.dp).semantics { contentDescription = label },
     ) {
         Text(label)
     }
@@ -49,7 +50,7 @@ fun StudyOutlinedButton(
     OutlinedButton(
         onClick = onClick,
         enabled = enabled,
-        modifier = modifier.semantics { contentDescription = label },
+        modifier = modifier.heightIn(min = 48.dp).semantics { contentDescription = label },
     ) {
         Text(label)
     }

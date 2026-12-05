@@ -7,6 +7,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -17,6 +19,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.squirelworks.hsk.data.Bopomofo
 import com.squirelworks.hsk.data.StudySection
 import com.squirelworks.hsk.data.displayNumber
 
@@ -39,7 +42,7 @@ fun FlashcardScreen(model: StudyAppModel) {
         },
     ) { padding ->
         Column(
-            Modifier.fillMaxSize().padding(padding).padding(16.dp),
+            Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             if (card == null) {
@@ -71,7 +74,11 @@ fun FlashcardScreen(model: StudyAppModel) {
                         if (card.section == StudySection.GRAMMAR) {
                             HanText(card.hanzi, "zh-Hans", style = MaterialTheme.typography.headlineMedium)
                         } else if (card.section == StudySection.SYLLABLES) {
-                            HanText(card.pinyin, "en", style = MaterialTheme.typography.headlineLarge)
+                            HanText(
+                                Bopomofo.format(card.pinyin, model.settings.reading),
+                                if (model.settings.reading == "pinyin") "en" else "zh-TW",
+                                style = MaterialTheme.typography.headlineLarge,
+                            )
                         } else if (card.section == StudySection.HANZI_BY_GRADE) {
                             TraditionalText(card.hanzi, style = MaterialTheme.typography.headlineLarge)
                         } else {
@@ -85,7 +92,13 @@ fun FlashcardScreen(model: StudyAppModel) {
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
                             }
-                            HanText(card.pinyin, "en", style = MaterialTheme.typography.titleMedium)
+                            if (card.pinyin.isNotBlank()) {
+                                HanText(
+                                    Bopomofo.format(card.pinyin, model.settings.reading),
+                                    if (model.settings.reading == "pinyin") "en" else "zh-TW",
+                                    style = MaterialTheme.typography.titleMedium,
+                                )
+                            }
                             if (card.pos.isNotBlank()) {
                                 GlossText(card.pos, model.language.code)
                             }
@@ -96,6 +109,12 @@ fun FlashcardScreen(model: StudyAppModel) {
                             }
                             card.examples.firstOrNull()?.let { example ->
                                 HanText(example.zh, "zh-Hans")
+                                if (example.pinyin.isNotBlank()) {
+                                    HanText(
+                                        Bopomofo.format(example.pinyin, model.settings.reading),
+                                        if (model.settings.reading == "pinyin") "en" else "zh-TW",
+                                    )
+                                }
                                 if (example.translation.isNotBlank()) GlossText(example.translation, model.language.code)
                             }
                             model.uncertainNote(card)?.let { note ->

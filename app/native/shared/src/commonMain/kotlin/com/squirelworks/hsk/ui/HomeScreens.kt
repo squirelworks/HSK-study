@@ -9,7 +9,10 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -67,7 +70,12 @@ fun LanguageScreen(model: StudyAppModel) {
 
 @Composable
 private fun ReferenceCard(title: String, detail: String, onClick: () -> Unit) {
-    WideCard(Modifier.clickable(onClick = onClick).semantics { contentDescription = "$title. $detail" }) {
+    WideCard(
+        Modifier
+            .heightIn(min = 48.dp)
+            .clickable(onClick = onClick)
+            .semantics { contentDescription = "$title. $detail" },
+    ) {
         Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
             StudyText(title, style = MaterialTheme.typography.headlineSmall)
             StudyText(detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -98,7 +106,12 @@ private fun LanguageRow(language: ManifestLanguage, selected: Boolean, onClick: 
             .semantics { contentDescription = language.nativeName },
     ) {
         Row(
-            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 48.dp)
+                .clickable(onClick = onClick)
+                .padding(horizontal = 8.dp, vertical = 4.dp)
+                .semantics(mergeDescendants = true) { contentDescription = language.name },
             verticalAlignment = Alignment.CenterVertically,
         ) {
             RadioButton(selected = selected, onClick = onClick)
@@ -116,16 +129,13 @@ private fun LanguageRow(language: ManifestLanguage, selected: Boolean, onClick: 
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun LevelsScreen(model: StudyAppModel) {
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { StudyText(model.editions().first { it.id == model.editionId }.name, style = MaterialTheme.typography.titleLarge) },
-                actions = {
-                    StudyTextButton("Settings") { model.open(Route.Settings) }
-                },
             )
         },
     ) { padding ->
@@ -134,6 +144,13 @@ fun LevelsScreen(model: StudyAppModel) {
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            item {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    StudyOutlinedButton("References") { model.open(Route.References) }
+                    StudyOutlinedButton("About") { model.open(Route.About) }
+                    StudyOutlinedButton("Settings") { model.open(Route.Settings) }
+                }
+            }
             item {
                 GlossText(
                     model.language.nativeName,
@@ -168,6 +185,7 @@ fun LevelsScreen(model: StudyAppModel) {
                 val title = model.levelTitle(level)
                 WideCard(
                     Modifier
+                        .heightIn(min = 48.dp)
                         .clickable { model.open(Route.LevelHome(level)) }
                         .semantics { contentDescription = "$title, $count vocabulary" },
                 ) {
@@ -199,7 +217,7 @@ fun LevelHomeScreen(model: StudyAppModel, level: String) {
         },
     ) { padding ->
         Column(
-            Modifier.fillMaxSize().padding(padding).padding(16.dp),
+            Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             model.sectionsForLevel().forEach { section ->
@@ -212,6 +230,7 @@ fun LevelHomeScreen(model: StudyAppModel, level: String) {
                 }
                 WideCard(
                     Modifier
+                        .heightIn(min = 48.dp)
                         .clickable { model.openBrowse(level, section) }
                         .semantics { contentDescription = "$label, $note" },
                 ) {

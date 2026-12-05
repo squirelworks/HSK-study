@@ -28,3 +28,5 @@ jobs:
         run: python tools/validate_grammar.py
       - name: Validate repository manifest
         run: python tools/validate_manifest.py
+      - name: Validate Bopomofo conversion
+        run: python tools/validate_bopomofo.py

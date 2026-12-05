@@ -1,0 +1,47 @@
+{
+  "note": "Linked-only sources from ATTRIBUTION.txt and docs/provenance.md. These are not bundled in the app.",
+  "entries": [
+    {
+      "title": "HSK on Chinese Test",
+      "publisher": "Chinese Testing International / chinesetest.cn",
+      "description": "Official HSK information and the site that hosts the 2012 vocabulary spreadsheet.",
+      "url": "https://www.chinesetest.cn/",
+      "licence": "All rights reserved. Linked only. Not copied into this repository."
+    },
+    {
+      "title": "HSK 2012 vocabulary spreadsheet",
+      "publisher": "chinesetest.cn",
+      "description": "The file usually cited as the official 2012 six-level list. The spreadsheet itself is not in this repository.",
+      "url": "https://www.chinesetest.cn/userfiles/file/HSK/HSK-2012.xls",
+      "licence": "No open licence was found. Headwords in the app follow an MIT transcription, which is not a Hanban licence."
+    },
+    {
+      "title": "Chinese proficiency standards announcement",
+      "publisher": "Ministry of Education of the People's Republic of China",
+      "description": "31 March 2021 notice for the GF 0025-2021 standard. The ministry PDF is not in this repository.",
+      "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html",
+      "licence": "版权所有：中华人民共和国教育部. Linked only. The MIT transcriptions used for headwords are not a ministry licence."
+    },
+    {
+      "title": "Language standards topic page",
+      "publisher": "Ministry of Education of the People's Republic of China",
+      "description": "Standards page that also points at the GF 0025-2021 PDF.",
+      "url": "http://www.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/202111/t20211118_580755.html",
+      "licence": "版权所有：中华人民共和国教育部. Linked only."
+    },
+    {
+      "title": "Tanos HSK pages",
+      "publisher": "Jonathan Waller, tanos.co.uk",
+      "description": "The pre-2009 HSK lists. The app stores the lists; this link is the original site.",
+      "url": "https://www.tanos.co.uk/hsk/",
+      "licence": "The author states Creative Commons \"BY\" on \"Use my data!\", with no version number. The site itself is not mirrored."
+    },
+    {
+      "title": "Use my data!",
+      "publisher": "Jonathan Waller, tanos.co.uk",
+      "description": "The licence statement used for the Tanos lists. It lives on the JLPT section of the site.",
+      "url": "http://www.tanos.co.uk/jlpt/sharing/",
+      "licence": "Creative Commons \"BY\" as written by the author. There is no separate captured HSK licence page."
+    }
+  ]
+}

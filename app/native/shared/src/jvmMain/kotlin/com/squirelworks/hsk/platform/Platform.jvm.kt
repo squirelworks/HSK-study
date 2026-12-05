@@ -33,3 +33,8 @@ fun defaultSettingsFile(): File = File(System.getProperty("user.home"), ".hsk-st
 
 @Composable
 actual fun PlatformBackHandler(enabled: Boolean, onBack: () -> Unit) = Unit
+
+@Composable
+actual fun rememberExternalUrlOpener(): (String) -> Unit = { url ->
+    runCatching { java.awt.Desktop.getDesktop().browse(java.net.URI(url)) }
+}

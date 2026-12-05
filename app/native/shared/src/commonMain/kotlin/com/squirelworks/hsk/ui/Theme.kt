@@ -18,6 +18,7 @@ private val LightColors = lightColorScheme(
     onBackground = Ink,
     surface = Paper,
     onSurface = Ink,
+    onSurfaceVariant = Color(0xFF3A342C),
 )
 
 private val DarkColors = darkColorScheme(
@@ -27,6 +28,7 @@ private val DarkColors = darkColorScheme(
     onBackground = Color(0xFFF7F3EA),
     surface = Color(0xFF1C1917),
     onSurface = Color(0xFFF7F3EA),
+    onSurfaceVariant = Color(0xFFE6D9C8),
 )
 
 @Composable

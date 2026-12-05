@@ -25,6 +25,9 @@ sealed interface Route {
     data class Entry(val key: String, val item: Int, val total: Int) : Route
     data object Cards : Route
     data object Settings : Route
+    data object About : Route
+    data object Privacy : Route
+    data object References : Route
 }
 
 class StudyAppModel(
@@ -55,6 +58,8 @@ class StudyAppModel(
     private var loadedKey: String? = null
 
     val manifest get() = repository.manifest
+
+    fun repositorySource(path: String): String? = repository.source.read(path)?.decodeToString()
 
     val language: ManifestLanguage
         get() = manifest.language(settings.languageCode)
@@ -144,6 +149,8 @@ class StudyAppModel(
     fun setCumulative(value: Boolean) = update { it.copy(cumulative = value) }
 
     fun setEasiestFirst(value: Boolean) = update { it.copy(easiestFirst = value) }
+
+    fun setReading(mode: String) = update { it.copy(reading = mode) }
 
     fun mark(key: String, known: Boolean) = update { it.withKnown(key, known) }
 

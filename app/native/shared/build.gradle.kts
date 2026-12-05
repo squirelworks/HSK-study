@@ -20,11 +20,13 @@ val copyStudyData = tasks.register<Copy>("copyStudyData") {
     description = "Copy repository data/ into build/generated for the app classpath. Not committed."
     from(studyDataRoot) {
         include("manifest.json")
+        include("references.json")
         include("hsk1.0/**")
         include("hsk2.0/**")
         include("hsk3.0/**")
     }
     into(generatedStudyData)
+    from(rootProject.projectDir.resolve("../PRIVACY.md"))
     doFirst {
         check(studyDataRoot.resolve("manifest.json").isFile) {
             "Study data not found at ${studyDataRoot.absolutePath}. " +
