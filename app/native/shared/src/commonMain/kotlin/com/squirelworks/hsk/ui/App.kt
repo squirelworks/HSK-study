@@ -41,7 +41,7 @@ fun App(source: StudySource, settings: SettingsStore) {
                     Route.Language -> LanguageScreen(model)
                     Route.Levels -> LevelsScreen(model)
                     is Route.LevelHome -> LevelHomeScreen(model, route.level)
-                    is Route.Browse -> BrowseScreen(model, route.level)
+                    is Route.Browse -> BrowseScreen(model, route.level, route.section)
                     is Route.Entry -> DetailScreen(model, route)
                     Route.Cards -> FlashcardScreen(model)
                     Route.Settings -> SettingsScreen(model)

@@ -28,23 +28,24 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.squirelworks.hsk.data.ListFilter
-import com.squirelworks.hsk.data.VocabularyEntry
+import com.squirelworks.hsk.data.StudyRow
+import com.squirelworks.hsk.data.StudySection
 import com.squirelworks.hsk.data.displayNumber
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun BrowseScreen(model: StudyAppModel, level: String) {
-    LaunchedEffect(level, model.editionId, model.settings.languageCode, model.settings.cumulative, model.settings.easiestFirst) {
-        model.ensurePage(level)
+fun BrowseScreen(model: StudyAppModel, level: String, section: String) {
+    LaunchedEffect(level, section, model.editionId, model.settings.languageCode, model.settings.cumulative, model.settings.easiestFirst) {
+        model.ensurePage(level, section)
     }
-    val ready = model.pageLevel == level && !model.loading
+    val ready = model.pageLevel == level && model.pageSection == section && !model.loading
     val displayed = if (ready) model.displayed() else emptyList()
     val known = if (ready) model.entries.count { it.key in model.settings.knownKeys } else 0
     val total = if (ready) model.entries.size else 0
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { StudyText("$level · Vocabulary", style = MaterialTheme.typography.titleLarge) },
+                title = { StudyText("$level · ${StudySection.title(section)}", style = MaterialTheme.typography.titleLarge) },
                 navigationIcon = { StudyTextButton("Back") { model.back() } },
             )
         },
@@ -65,19 +66,24 @@ fun BrowseScreen(model: StudyAppModel, level: String) {
                     easiestFirst = model.settings.easiestFirst,
                     onEasiest = model::setEasiestFirst,
                     knownLabel = "$known known of $total",
+                    section = section,
+                    band = model.bandFilter,
+                    onBand = { model.bandFilter = it },
+                    grade = model.gradeFilter,
+                    onGrade = { model.gradeFilter = it },
                     flashcardsEnabled = ready,
                     onFlashcards = model::openCards,
                 )
             }
             when {
-                model.loading || (model.pageLevel != level && model.error == null) -> item(key = "loading") {
+                model.loading || ((model.pageLevel != level || model.pageSection != section) && model.error == null) -> item(key = "loading") {
                     CircularProgressIndicator(Modifier.padding(vertical = 12.dp))
                 }
                 model.error != null -> item(key = "error") {
                     StudyText(model.error.orEmpty())
                 }
                 displayed.isEmpty() -> item(key = "empty") {
-                    StudyText("No vocabulary matches these filters.")
+                    StudyText("No entries match these filters.")
                 }
                 else -> itemsIndexed(displayed, key = { _, entry -> entry.key }) { index, entry ->
                     EntryRow(
@@ -96,6 +102,11 @@ fun BrowseScreen(model: StudyAppModel, level: String) {
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun BrowseControls(
+    section: String,
+    band: String,
+    onBand: (String) -> Unit,
+    grade: String,
+    onGrade: (String) -> Unit,
     query: String,
     onQuery: (String) -> Unit,
     filter: ListFilter,
@@ -109,6 +120,33 @@ private fun BrowseControls(
     onFlashcards: () -> Unit,
 ) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        if (section == StudySection.HANDWRITING) {
+            StudyText("Handwriting bands are 初等, 中等 and 高等. They are not L1–L6.")
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                listOf("all", "初等", "中等", "高等").forEach { value ->
+                    FilterChip(
+                        selected = band == value,
+                        onClick = { onBand(value) },
+                        label = { StudyText(if (value == "all") "All bands" else value) },
+                    )
+                }
+            }
+        }
+        if (section == StudySection.HANZI_BY_GRADE) {
+            StudyText("School grades 1–9. Traditional characters. This is not an HSK-level syllabus.")
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                listOf("all", "1", "2", "3", "4", "5", "6", "7", "8", "9").forEach { value ->
+                    FilterChip(
+                        selected = grade == value,
+                        onClick = { onGrade(value) },
+                        label = { StudyText(if (value == "all") "All grades" else "Grade $value") },
+                    )
+                }
+            }
+        }
+        if (section == StudySection.UNOFFICIAL_HANZI) {
+            StudyText("Unofficial, derived from the vocabulary lists. There is no official HSK 2.0 character list.")
+        }
         OutlinedTextField(
             value = query,
             onValueChange = onQuery,
@@ -137,7 +175,7 @@ private fun BrowseControls(
                 modifier = Modifier.semantics { contentDescription = "Show known" },
             )
         }
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        if (section != StudySection.HANDWRITING && section != StudySection.HANZI_BY_GRADE) Row(verticalAlignment = Alignment.CenterVertically) {
             Switch(
                 checked = cumulative,
                 onCheckedChange = onCumulative,
@@ -179,7 +217,7 @@ private fun BrowseControls(
 
 @Composable
 private fun EntryRow(
-    entry: VocabularyEntry,
+    entry: StudyRow,
     glossLocale: String,
     known: Boolean,
     uncertain: Boolean,
@@ -197,7 +235,15 @@ private fun EntryRow(
         ) {
             NumberBadge(label)
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
-                SimplifiedText(entry.hanzi, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+                when (entry.section) {
+                    StudySection.SYLLABLES -> HanText(entry.pinyin, "en", style = MaterialTheme.typography.titleMedium)
+                    StudySection.HANZI_BY_GRADE -> TraditionalText(entry.hanzi, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+                    else -> SimplifiedText(
+                        if (entry.hanzi.isBlank()) entry.pinyin else entry.hanzi,
+                        style = MaterialTheme.typography.titleMedium,
+                        maxLines = 3,
+                    )
+                }
                 if (uncertain) {
                     StudyText("Uncertain gloss", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
                 }

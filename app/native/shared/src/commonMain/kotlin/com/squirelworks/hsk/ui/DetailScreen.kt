@@ -22,10 +22,11 @@ import com.squirelworks.hsk.data.displayNumber
 fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
     val level = route.key.split("/").getOrNull(1)
     LaunchedEffect(model.settings.languageCode, model.editionId, level) {
-        if (level != null) model.ensurePage(level)
+        if (level != null) model.ensurePage(level, model.pageSection)
     }
     val entry = model.entries.firstOrNull { it.key == route.key }
         ?: model.deck.firstOrNull { it.key == route.key }
+        ?: model.focused?.takeIf { it.key == route.key }
     val known = entry != null && entry.key in model.settings.knownKeys
     Scaffold(
         topBar = {
@@ -74,7 +75,22 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
             if (entry.pos.isNotBlank()) {
                 GlossText(entry.pos, model.language.code, style = MaterialTheme.typography.bodyLarge)
             }
-            GlossText(entry.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+            if (entry.gloss.isNotBlank()) {
+                GlossText(entry.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+            }
+            if (entry.formation.isNotBlank()) {
+                StudyText("Formation", style = MaterialTheme.typography.titleMedium)
+                HanText(entry.formation, "zh-Hans")
+            }
+            entry.notes.forEach { note -> GlossText(note, model.language.code) }
+            entry.examples.forEach { example ->
+                HanText(example.zh, "zh-Hans")
+                if (example.pinyin.isNotBlank()) HanText(example.pinyin, "en")
+                if (example.translation.isNotBlank()) GlossText(example.translation, model.language.code)
+            }
+            entry.related.forEach { id ->
+                StudyTextButton(id) { model.openRelated(id) }
+            }
             model.uncertainNote(entry)?.let { note ->
                 StudyText("Uncertain gloss", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
                 StudyText(note)

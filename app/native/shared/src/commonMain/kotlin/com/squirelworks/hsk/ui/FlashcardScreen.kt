@@ -17,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.squirelworks.hsk.data.StudySection
 import com.squirelworks.hsk.data.displayNumber
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -24,7 +25,7 @@ import com.squirelworks.hsk.data.displayNumber
 fun FlashcardScreen(model: StudyAppModel) {
     LaunchedEffect(model.settings.languageCode, model.editionId) {
         val level = model.deck.firstOrNull()?.level ?: return@LaunchedEffect
-        model.ensurePage(level)
+        model.ensurePage(level, model.pageSection)
     }
     val deck = model.deck
     val index = model.cardIndex.coerceIn(0, (deck.size - 1).coerceAtLeast(0))
@@ -67,7 +68,15 @@ fun FlashcardScreen(model: StudyAppModel) {
                             style = MaterialTheme.typography.labelLarge,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
-                        SimplifiedText(card.hanzi, style = MaterialTheme.typography.headlineLarge)
+                        if (card.section == StudySection.GRAMMAR) {
+                            HanText(card.hanzi, "zh-Hans", style = MaterialTheme.typography.headlineMedium)
+                        } else if (card.section == StudySection.SYLLABLES) {
+                            HanText(card.pinyin, "en", style = MaterialTheme.typography.headlineLarge)
+                        } else if (card.section == StudySection.HANZI_BY_GRADE) {
+                            TraditionalText(card.hanzi, style = MaterialTheme.typography.headlineLarge)
+                        } else {
+                            SimplifiedText(card.hanzi, style = MaterialTheme.typography.headlineLarge)
+                        }
                         if (model.cardRevealed) {
                             if (card.traditional.isNotBlank()) {
                                 TraditionalText(
@@ -80,7 +89,15 @@ fun FlashcardScreen(model: StudyAppModel) {
                             if (card.pos.isNotBlank()) {
                                 GlossText(card.pos, model.language.code)
                             }
-                            GlossText(card.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+                            if (card.gloss.isNotBlank()) {
+                                GlossText(card.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+                            } else if (card.section != StudySection.VOCABULARY) {
+                                StudyText("No gloss for this list.")
+                            }
+                            card.examples.firstOrNull()?.let { example ->
+                                HanText(example.zh, "zh-Hans")
+                                if (example.translation.isNotBlank()) GlossText(example.translation, model.language.code)
+                            }
                             model.uncertainNote(card)?.let { note ->
                                 StudyText("Uncertain gloss", color = MaterialTheme.colorScheme.primary)
                                 StudyText(note)
