@@ -24,6 +24,7 @@ val copyStudyData = tasks.register<Copy>("copyStudyData") {
         include("hsk1.0/**")
         include("hsk2.0/**")
         include("hsk3.0/**")
+        include("hanzi/**")
     }
     into(generatedStudyData)
     from(rootProject.projectDir.resolve("../PRIVACY.md"))

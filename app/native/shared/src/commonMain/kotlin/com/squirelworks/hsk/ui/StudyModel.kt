@@ -85,9 +85,8 @@ class StudyAppModel(
     fun vocabularyCount(levelId: String): Int = repository.vocabularyCount(editionId, levelId)
 
     fun uncertainNote(entry: StudyRow): String? {
-        if (entry.section != StudySection.VOCABULARY) return null
         return repository.manifest.uncertainGlosses.firstOrNull {
-            it.applies(entry.edition, entry.level, entry.no, entry.hanzi, language.folder)
+            it.applies(entry.edition, entry.level, entry.no, entry.hanzi, entry.section, language.folder)
         }?.explanation
     }
 

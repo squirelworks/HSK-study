@@ -15,9 +15,17 @@ data class UncertainGloss(
     val exceptFolders: Set<String>,
     val explanation: String,
 ) {
-    fun applies(entryEdition: String, entryLevel: String, entryNo: Int, entryHanzi: String, languageFolder: String): Boolean =
+    fun applies(
+        entryEdition: String,
+        entryLevel: String,
+        entryNo: Int,
+        entryHanzi: String,
+        entrySection: String,
+        languageFolder: String,
+    ): Boolean =
         edition == entryEdition &&
             level == entryLevel &&
+            section == entrySection &&
             no == entryNo &&
             hanzi == entryHanzi &&
             languageFolder !in exceptFolders

@@ -27,3 +27,7 @@ HSK 2.0 headword lists (data/L1–L6) are the 2009/2012 six-level vocabulary. Th
 - Traditional characters and tone-mark pinyin: the same repository's "HSK Official With Definitions 2012" tab files. The English column of those files was not copied.
 
 The MIT notice applies to that redistribution. It is not a licence printed by Hanban or chinesetest.cn. CC-CEDICT text was not copied. The glosses in all fourteen languages were written for this project and are CC BY 4.0. See docs/provenance.md.
+
+Character readings and the short English gloss in `data/hanzi/hanzi-info.csv` come from the Unicode Han Database (Unihan), Unicode 18.0.0. The fields used are `kMandarin`, extra readings from `kHanyuPinyin`, `kTraditionalVariant`, and `kDefinition` shortened to a gloss. The zip is not committed. The licence is the Unicode License V3; the notice is `data/hanzi/UNICODE-LICENSE.txt`. Unicode® is a trademark of Unicode, Inc. Those readings and the English gloss were not taken from CC-CEDICT.
+
+Translations of that short English gloss into the other vocabulary languages were written for this project and are CC BY 4.0. Simplified Chinese is a short explanation written for this project. Traditional Chinese is Taiwan wording. Five characters have no Unihan definition, and 矽 is only an obsolete-form note; those glosses are flagged uncertain in `data/manifest.json`.

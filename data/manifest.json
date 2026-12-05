@@ -14,6 +14,60 @@
       "hanzi": "罗",
       "except_folders": ["korean"],
       "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Korean is the exception."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "9",
+      "section": "hanzi-by-grade",
+      "no": 259,
+      "hanzi": "矽",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan only calls it an obsolete form."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "8",
+      "section": "hanzi-by-grade",
+      "no": 722,
+      "hanzi": "鏍",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan gives no definition."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "9",
+      "section": "hanzi-by-grade",
+      "no": 1601,
+      "hanzi": "扙",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan gives no definition."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "9",
+      "section": "hanzi-by-grade",
+      "no": 1662,
+      "hanzi": "腄",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan gives no definition."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "9",
+      "section": "hanzi-by-grade",
+      "no": 1707,
+      "hanzi": "颲",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan gives no definition."
+    },
+    {
+      "edition": "hsk1.0",
+      "level": "9",
+      "section": "hanzi-by-grade",
+      "no": 1919,
+      "hanzi": "潻",
+      "except_folders": [],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Unihan gives no definition."
     }
   ],
   "languages": [

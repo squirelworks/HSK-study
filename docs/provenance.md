@@ -164,3 +164,15 @@ The file usually cited as the official 2012 list is `https://www.chinesetest.cn/
 Our glosses, notes, and tooling are CC BY 4.0. That licence is not a claim about the official list. The glosses are not taken from the English column of the tab file and not from CC-CEDICT.
 
 No separate character list and no grammar syllabus were imported. See `docs/hsk20-grammar.md`.
+
+## Character readings (Unihan)
+
+The character lists themselves stay `no,hanzi` (or grade/band plus those columns). Readings and meanings for every character in the HSK 3.0 character lists, the HSK 3.0 handwriting list, the HSK 2.0 unofficial hanzi list, and the HSK 1.0 hanzi-by-grade list are stored once in `data/hanzi/hanzi-info.csv`, keyed by character.
+
+- Source: Unicode Han Database, Unicode Character Database 18.0.0. Download: <https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip>. Field documentation: UTS #38.
+- File checked: `Unihan.zip`, SHA-256 `4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e`, dated 2026-07-31 in the archive. The zip is not committed.
+- Licence: Unicode License V3, copied to `data/hanzi/UNICODE-LICENSE.txt` from <https://www.unicode.org/license.txt>.
+- Fields: `kMandarin` first, then extra readings from `kHanyuPinyin` that are not already in `kMandarin`. `kTraditionalVariant` with the character itself left out. `kDefinition` with parenthetical asides and Kangxi-radical clauses removed, kept to two clauses.
+- Build: `tools/build_hanzi_info.py`.
+- Glosses in Arabic, German, Greek, Hindi, Japanese, Kazakh, Korean, Latin, Mongolian, Russian, Vietnamese, Simplified Chinese, and Traditional Chinese (Taiwan wording) were written for this project from that short English gloss. They are CC BY 4.0, in `data/hanzi/<folder>/gloss.csv`, the same folder names as the vocabulary glosses. They are not copied from CC-CEDICT or from another dictionary.
+- No definition in this Unihan: 扙, 潻, 腄, 鏍, 颲. 矽 is only “(obsolete form of 硅)”. Those six are flagged in `uncertain_glosses`.

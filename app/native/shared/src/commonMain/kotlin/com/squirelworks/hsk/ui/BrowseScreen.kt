@@ -258,6 +258,18 @@ private fun EntryRow(
                 if (uncertain) {
                     StudyText("Uncertain gloss", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
                 }
+                if (entry.traditional.isNotBlank() &&
+                    entry.section != StudySection.VOCABULARY &&
+                    entry.section != StudySection.GRAMMAR &&
+                    entry.section != StudySection.SYLLABLES
+                ) {
+                    TraditionalText(
+                        entry.traditional,
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 2,
+                    )
+                }
                 if (entry.section != StudySection.SYLLABLES && entry.pinyin.isNotBlank()) {
                     ReadingText(
                         entry.pinyin,
