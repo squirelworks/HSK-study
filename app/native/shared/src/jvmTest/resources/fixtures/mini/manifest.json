@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "notes": [
+    "HSK 1.0's vocabulary/traditional/ folder is the Tanos traditional-character list, not a gloss language."
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": true
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": true
+    }
+  ],
+  "editions": [
+    {
+      "id": "hsk1.0",
+      "name": "HSK 1.0",
+      "sections": ["vocabulary", "hanzi-by-grade"],
+      "levels": [
+        {
+          "id": "hsk1",
+          "label": "Basic",
+          "sections": { "vocabulary": 1 }
+        }
+      ],
+      "not_a_language": {
+        "folder": "traditional",
+        "note": "Tanos traditional-character list, not a gloss language."
+      }
+    },
+    {
+      "id": "hsk2.0",
+      "name": "HSK 2.0",
+      "sections": ["vocabulary"],
+      "levels": [
+        {
+          "id": "L2",
+          "label": "2",
+          "sections": { "vocabulary": 2 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # HSK study app roadmap
 
-This is a plan only. It does not add application code, and it does not merge or release anything. Implementation starts when the owner says to implement it.
+This document is the plan for the HSK study app. M0 follows Option A: a separate app under `app/`. Later milestones are not part of that scaffold. Nothing is merged, tagged, or released until the owner says so.
 
 The app would be a Kotlin and Compose Multiplatform study tool for the lists already in this repository, following the draft native app on `app-dev` in [JLPT-study](https://github.com/squirelworks/JLPT-study/tree/app-dev/app/native) and tracking issue [JLPT-study #34](https://github.com/squirelworks/JLPT-study/issues/34). It works offline, with no account and no network.
 
@@ -8,13 +8,13 @@ GitHub work for this plan lives in the tracking issue [#32 HSK app](https://gith
 
 ## Product shape: separate app or shared engine
 
-Two options. This plan recommends one. It does not decide for the owner.
+Two options were considered. The owner chose Option A for the M0 scaffold.
 
 **Option A — a separate HSK app in this repository (recommended).** The code lives under `app/`, next to `data/`, the same way the JLPT draft lives in JLPT-study. It is a close copy of that project: modules `shared`, `android` and `desktop`, Compose UI, study files bundled at build time, local settings, no `INTERNET` permission. The package and Play listing are HSK-only. HSK-specific work (three editions, characters, syllables, handwriting, grammar only on 3.0) stays in this repo. The shared module should be written so a library can be extracted later if the owner wants one.
 
 **Option B — a shared engine used by both JLPT and HSK.** Parsers, settings, browse/flashcard UI and the Android/desktop shells move into a shared module or a small third repository. Each study repo keeps its data, branding, application id and store listing, or one combined app switches dataset. Less code to maintain in the long run, and behaviour stays aligned (for example the scrolling list header). It costs more coordination up front, and the JLPT app is still a draft on `app-dev`, not on `main`.
 
-Recommendation: start with Option A in this repository, keep the seams clean, and revisit Option B after an HSK MVP exists. If the owner chooses B before implementation, M0 should extract the engine first instead of copying the project.
+The M0 scaffold follows Option A. Option B can be revisited after an HSK MVP exists. It is not part of this work.
 
 Related owner choices (name, application id, icon, Play listing) are listed under [What the owner decides](#what-the-owner-decides).
 
@@ -69,7 +69,7 @@ Recommended starting stack, copied from the JLPT draft unless the owner says oth
 - Suggested application id `com.squirelworks.hsk`, version `1.0.0`, starting name “HSK Study”
 - No `INTERNET` permission, no analytics, no accounts, no ads
 - Settings on desktop in `~/.hsk-study/settings.json`, and on Android in the app's private preferences
-- Test release APKs signed with a committed debug keystore used only for sideload builds, not a Play upload key. Do not copy LanguageStudentDesk Play upload material, and do not generate a Play upload key. The owner may later choose to reuse the same *debug* certificate as the JLPT test APK so both test builds share an install lineage, or to use a new debug keystore for this app.
+- Test release APKs are signed with the shared LanguageStudentDesk debug keystore, the same file the JLPT `app-dev` test APK uses (`app/native/android/debug.keystore`). It is a sideload debug certificate, not a Play upload key. No Play upload key is generated.
 
 iPhone is out of scope until the owner asks for it. Desktop packaging can be configured, as in JLPT, and need not run in the ordinary test build.
 
@@ -211,19 +211,19 @@ About, attribution, disclaimer, privacy file, accessibility pass, PDF release UR
 
 | Topic | Suggestion | Who acts |
 | --- | --- | --- |
-| Separate HSK app vs shared engine with JLPT | Option A, separate app, extract later if useful | Owner |
-| Public app name | “HSK Study” | Owner |
-| Application id | `com.squirelworks.hsk` | Owner |
-| Icon | A new icon, not the JLPT mark | Owner |
+| Separate HSK app vs shared engine with JLPT | Option A, separate app under `app/` | Chosen for M0 |
+| Public app name | “HSK Study” | Owner (#30). The scaffold uses the suggestion |
+| Application id | `com.squirelworks.hsk` | Owner (#30). The scaffold uses the suggestion |
+| Icon | A new icon, not the JLPT mark | Owner (#30). The scaffold icon is a placeholder |
 | Default edition / default gloss language | HSK 3.0 / English | Owner may change |
-| Test APK debug certificate | New committed debug keystore, or the same debug cert as the JLPT test APK | Owner may choose; no Play key is created |
+| Test APK debug certificate | The shared LanguageStudentDesk debug keystore, the same file as the JLPT `app-dev` test APK | Used for M0. No Play key is created |
 | Privacy policy public URL | `app/PRIVACY.md` on `main`, or GitHub Pages | Owner must approve the merge or Pages site |
 | Play upload key and repo secrets | None until the owner supplies them | Owner only |
 | Store listing, graphics, rating, countries, price | — | Owner only |
 | iOS | Not in M0–M4 | Owner, later |
 | Merging this plan, and later merging app PRs | This PR stays open until the owner says to merge | Owner |
 
-Implementation of the issues themselves waits for the owner to say that usage credits have reset and that work should start.
+M0 is the scaffold in `app/`. M1 and later still wait for the owner. Merging app pull requests waits for the owner.
 
 ## Issue index
 

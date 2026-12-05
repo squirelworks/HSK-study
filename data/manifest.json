@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "notes": [
+    "HSK 1.0's vocabulary/traditional/ folder is the Tanos traditional-character list, not a gloss language.",
+    "HSK 2.0 level 2 has 152 vocabulary rows and level 3 has 302. Those file counts are kept; they are not corrected to the usual 150 and 300 figures.",
+    "Grammar explainers exist only on HSK 3.0. A language's grammar_complete flag refers to that edition."
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "ja",
+      "folder": "japanese",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "de",
+      "folder": "german",
+      "name": "German",
+      "native_name": "Deutsch",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "la",
+      "folder": "latin",
+      "name": "Latin",
+      "native_name": "Latina",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "zh-Hans",
+      "folder": "chinese",
+      "name": "Chinese (Simplified)",
+      "native_name": "中文",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "zh-Hant",
+      "folder": "chinese-traditional",
+      "name": "Traditional Chinese (Taiwan)",
+      "native_name": "繁體中文",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "ko",
+      "folder": "korean",
+      "name": "Korean",
+      "native_name": "한국어",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "ru",
+      "folder": "russian",
+      "name": "Russian",
+      "native_name": "Русский",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "vi",
+      "folder": "vietnamese",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "el",
+      "folder": "greek",
+      "name": "Greek",
+      "native_name": "Ελληνικά",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "hi",
+      "folder": "hindi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "kk",
+      "folder": "kazakh",
+      "name": "Kazakh",
+      "native_name": "Қазақша",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    },
+    {
+      "code": "mn",
+      "folder": "mongolian",
+      "name": "Mongolian",
+      "native_name": "Монгол",
+      "direction": "ltr",
+      "complete": true,
+      "vocabulary_complete": true,
+      "grammar_complete": true
+    }
+  ],
+  "editions": [
+    {
+      "id": "hsk1.0",
+      "name": "HSK 1.0",
+      "description": "Pre-2009 Tanos syllabus",
+      "sections": ["vocabulary", "hanzi-by-grade"],
+      "levels": [
+        {
+          "id": "hsk1",
+          "label": "Basic",
+          "sections": {
+            "vocabulary": 1034
+          }
+        },
+        {
+          "id": "hsk2",
+          "label": "Elementary",
+          "sections": {
+            "vocabulary": 2021
+          }
+        },
+        {
+          "id": "hsk3",
+          "label": "Intermediate",
+          "sections": {
+            "vocabulary": 2202
+          }
+        },
+        {
+          "id": "hsk4",
+          "label": "Advanced",
+          "sections": {
+            "vocabulary": 3571
+          }
+        }
+      ],
+      "hanzi_by_grade": {
+        "file": "hanzi-by-grade/hanzi.csv",
+        "rows": 5568,
+        "grades": {
+          "1": 198,
+          "2": 175,
+          "3": 266,
+          "4": 350,
+          "5": 420,
+          "6": 547,
+          "7": 615,
+          "8": 955,
+          "9": 2042
+        }
+      },
+      "not_a_language": {
+        "folder": "traditional",
+        "path": "vocabulary/traditional/",
+        "note": "Tanos traditional-character list, not a gloss language."
+      }
+    },
+    {
+      "id": "hsk2.0",
+      "name": "HSK 2.0",
+      "description": "2012 six-level vocabulary",
+      "sections": ["vocabulary"],
+      "levels": [
+        {
+          "id": "L1",
+          "label": "1",
+          "sections": {
+            "vocabulary": 150
+          }
+        },
+        {
+          "id": "L2",
+          "label": "2",
+          "sections": {
+            "vocabulary": 152
+          }
+        },
+        {
+          "id": "L3",
+          "label": "3",
+          "sections": {
+            "vocabulary": 302
+          }
+        },
+        {
+          "id": "L4",
+          "label": "4",
+          "sections": {
+            "vocabulary": 600
+          }
+        },
+        {
+          "id": "L5",
+          "label": "5",
+          "sections": {
+            "vocabulary": 1300
+          }
+        },
+        {
+          "id": "L6",
+          "label": "6",
+          "sections": {
+            "vocabulary": 2500
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3.0",
+      "name": "HSK 3.0",
+      "description": "GF 0025-2021",
+      "standard": "GF 0025-2021",
+      "sections": ["vocabulary", "characters", "syllables", "grammar", "handwriting"],
+      "levels": [
+        {
+          "id": "L1",
+          "label": "1",
+          "standard_level": "1",
+          "band": "初等",
+          "sections": {
+            "vocabulary": 500,
+            "characters": 300,
+            "syllables": 269,
+            "grammar": 48
+          }
+        },
+        {
+          "id": "L2",
+          "label": "2",
+          "standard_level": "2",
+          "band": "初等",
+          "sections": {
+            "vocabulary": 772,
+            "characters": 300,
+            "syllables": 199,
+            "grammar": 81
+          }
+        },
+        {
+          "id": "L3",
+          "label": "3",
+          "standard_level": "3",
+          "band": "初等",
+          "sections": {
+            "vocabulary": 973,
+            "characters": 300,
+            "syllables": 140,
+            "grammar": 81
+          }
+        },
+        {
+          "id": "L4",
+          "label": "4",
+          "standard_level": "4",
+          "band": "中等",
+          "sections": {
+            "vocabulary": 1000,
+            "characters": 300,
+            "syllables": 116,
+            "grammar": 76
+          }
+        },
+        {
+          "id": "L5",
+          "label": "5",
+          "standard_level": "5",
+          "band": "中等",
+          "sections": {
+            "vocabulary": 1071,
+            "characters": 300,
+            "syllables": 98,
+            "grammar": 71
+          }
+        },
+        {
+          "id": "L6",
+          "label": "6",
+          "standard_level": "6",
+          "band": "中等",
+          "sections": {
+            "vocabulary": 1140,
+            "characters": 300,
+            "syllables": 86,
+            "grammar": 67
+          }
+        },
+        {
+          "id": "L7-9",
+          "label": "7-9",
+          "standard_level": "7-9",
+          "band": "高等",
+          "sections": {
+            "vocabulary": 5636,
+            "characters": 1200,
+            "syllables": 202,
+            "grammar": 148
+          }
+        }
+      ],
+      "handwriting": {
+        "file": "handwriting/characters.csv",
+        "bands": {
+          "初等": 300,
+          "中等": 400,
+          "高等": 500
+        }
+      }
+    }
+  ]
+}
