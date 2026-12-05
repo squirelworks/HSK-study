@@ -2,6 +2,8 @@ package com.squirelworks.hsk.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -11,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
@@ -61,6 +64,21 @@ fun LanguageScreen(model: StudyAppModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Composable
+private fun EditionSwitcher(model: StudyAppModel) {
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        model.editions().forEach { edition ->
+            FilterChip(
+                selected = edition.id == model.editionId,
+                onClick = { model.setEdition(edition.id) },
+                label = { StudyText(edition.name) },
+                modifier = Modifier.semantics { contentDescription = "Edition ${edition.name}" },
+            )
+        }
+    }
+}
+
 @Composable
 private fun LanguageRow(language: ManifestLanguage, selected: Boolean, onClick: () -> Unit) {
     WideCard(
@@ -93,7 +111,7 @@ fun LevelsScreen(model: StudyAppModel) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { StudyText("HSK 3.0", style = MaterialTheme.typography.titleLarge) },
+                title = { StudyText(model.editions().first { it.id == model.editionId }.name, style = MaterialTheme.typography.titleLarge) },
                 actions = {
                     StudyTextButton("Settings") { model.open(Route.Settings) }
                 },
@@ -113,15 +131,19 @@ fun LevelsScreen(model: StudyAppModel) {
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            items(model.levelIds(), key = { it }) { level ->
+            item {
+                EditionSwitcher(model)
+            }
+            items(model.levelIds(), key = { "${model.editionId}/$it" }) { level ->
                 val count = model.vocabularyCount(level)
+                val title = model.levelTitle(level)
                 WideCard(
                     Modifier
                         .clickable { model.open(Route.LevelHome(level)) }
-                        .semantics { contentDescription = "$level, $count vocabulary" },
+                        .semantics { contentDescription = "$title, $count vocabulary" },
                 ) {
                     Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
-                        StudyText(level, style = MaterialTheme.typography.headlineSmall)
+                        StudyText(title, style = MaterialTheme.typography.headlineSmall)
                         StudyText(
                             "$count vocabulary",
                             style = MaterialTheme.typography.bodyMedium,
@@ -138,10 +160,11 @@ fun LevelsScreen(model: StudyAppModel) {
 @Composable
 fun LevelHomeScreen(model: StudyAppModel, level: String) {
     val count = model.vocabularyCount(level)
+    val title = model.levelTitle(level)
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { StudyText(level, style = MaterialTheme.typography.titleLarge) },
+                title = { StudyText(title, style = MaterialTheme.typography.titleLarge) },
                 navigationIcon = { StudyTextButton("Back") { model.back() } },
             )
         },

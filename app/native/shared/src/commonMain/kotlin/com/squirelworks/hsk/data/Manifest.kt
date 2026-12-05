@@ -6,10 +6,28 @@ import kotlinx.serialization.json.Json
 
 enum class ScriptDirection { Ltr, Rtl }
 
+data class UncertainGloss(
+    val edition: String,
+    val level: String,
+    val section: String,
+    val no: Int,
+    val hanzi: String,
+    val exceptFolders: Set<String>,
+    val explanation: String,
+) {
+    fun applies(entryEdition: String, entryLevel: String, entryNo: Int, entryHanzi: String, languageFolder: String): Boolean =
+        edition == entryEdition &&
+            level == entryLevel &&
+            no == entryNo &&
+            hanzi == entryHanzi &&
+            languageFolder !in exceptFolders
+}
+
 data class StudyManifest(
     val schemaVersion: Int,
     val languages: List<ManifestLanguage>,
     val editions: List<ManifestEdition>,
+    val uncertainGlosses: List<UncertainGloss> = emptyList(),
 ) {
     fun language(code: String): ManifestLanguage? = languages.firstOrNull { it.code == code }
 
@@ -53,6 +71,7 @@ object ManifestParser {
             schemaVersion = dto.schemaVersion,
             languages = dto.languages.map { it.toLanguage() },
             editions = dto.editions.map { it.toEdition() },
+            uncertainGlosses = dto.uncertainGlosses.map { it.toFlag() },
         )
     }
 }
@@ -62,7 +81,29 @@ private data class ManifestDto(
     @SerialName("schema_version") val schemaVersion: Int,
     val languages: List<LanguageDto> = emptyList(),
     val editions: List<EditionDto> = emptyList(),
+    @SerialName("uncertain_glosses") val uncertainGlosses: List<UncertainDto> = emptyList(),
 )
+
+@Serializable
+private data class UncertainDto(
+    val edition: String,
+    val level: String,
+    val section: String,
+    val no: Int,
+    val hanzi: String,
+    @SerialName("except_folders") val exceptFolders: List<String> = emptyList(),
+    val explanation: String,
+) {
+    fun toFlag() = UncertainGloss(
+        edition = edition,
+        level = level,
+        section = section,
+        no = no,
+        hanzi = hanzi,
+        exceptFolders = exceptFolders.toSet(),
+        explanation = explanation,
+    )
+}
 
 @Serializable
 private data class LanguageDto(
