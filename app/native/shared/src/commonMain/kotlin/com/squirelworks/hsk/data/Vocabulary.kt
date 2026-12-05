@@ -17,16 +17,16 @@ enum class ListFilter { All, Known, Unknown }
 class MissingStudyFileException(val path: String) : IllegalStateException("Missing study file $path")
 
 object VocabularyTable {
-    const val EDITION = "hsk3.0"
     const val SECTION = "vocabulary"
+    const val NOT_A_LANGUAGE = "traditional"
     val HEADER = listOf("no", "hanzi", "traditional", "pinyin", "pos", "gloss")
 
-    fun path(level: String, languageFolder: String): String =
-        "$EDITION/$level/$SECTION/$languageFolder/vocabulary.csv"
+    fun path(edition: String, level: String, languageFolder: String): String =
+        "$edition/$level/$SECTION/$languageFolder/vocabulary.csv"
 
-    fun key(level: String, no: Int): String = "$EDITION/$level/$SECTION/$no"
+    fun key(edition: String, level: String, no: Int): String = "$edition/$level/$SECTION/$no"
 
-    fun parse(text: String, level: String): List<VocabularyEntry> {
+    fun parse(text: String, edition: String, level: String): List<VocabularyEntry> {
         val rows = Csv.parse(text)
         if (rows.isEmpty()) throw IllegalArgumentException("Empty vocabulary file for $level")
         if (rows[0] != HEADER) {
@@ -46,8 +46,8 @@ object VocabularyTable {
                 throw IllegalArgumentException("$level row $no is missing hanzi, pinyin, or gloss")
             }
             VocabularyEntry(
-                key = key(level, no),
-                edition = EDITION,
+                key = key(edition, level, no),
+                edition = edition,
                 level = level,
                 no = no,
                 hanzi = row[1],
@@ -120,44 +120,62 @@ class StudyRepository(source: StudySource) {
         source.read("manifest.json")?.decodeToString()
             ?: throw MissingStudyFileException("manifest.json"),
     )
-    private val cache = HashMap<Pair<String, String>, List<VocabularyEntry>>()
+    private val cache = HashMap<String, List<VocabularyEntry>>()
 
-    fun hsk30LevelIds(): List<String> =
-        manifest.edition(VocabularyTable.EDITION)?.levels?.map { it.id }
-            ?: error("HSK 3.0 is missing from the manifest")
+    fun edition(id: String): ManifestEdition =
+        manifest.edition(id) ?: throw IllegalArgumentException("Unknown edition $id")
 
-    fun vocabularyCount(levelId: String): Int =
-        manifest.edition(VocabularyTable.EDITION)
-            ?.levels
-            ?.firstOrNull { it.id == levelId }
-            ?.sections
-            ?.get(VocabularyTable.SECTION)
-            ?: 0
+    fun levelIds(editionId: String): List<String> = edition(editionId).levels.map { it.id }
 
-    fun languageFolder(code: String): String =
-        manifest.language(code)?.folder ?: throw IllegalArgumentException("Unknown language $code")
+    fun levelLabel(editionId: String, levelId: String): String =
+        edition(editionId).levels.firstOrNull { it.id == levelId }?.label ?: levelId
 
-    fun vocabulary(level: String, languageFolder: String): List<VocabularyEntry> {
-        val key = level to languageFolder
-        synchronized(cache) {
-            cache[key]?.let { return it }
+    fun vocabularyCount(editionId: String, levelId: String): Int =
+        edition(editionId).levels.firstOrNull { it.id == levelId }?.sections?.get(VocabularyTable.SECTION) ?: 0
+
+    fun languageFolder(code: String): String {
+        val language = manifest.language(code) ?: throw IllegalArgumentException("Unknown language $code")
+        if (language.folder == VocabularyTable.NOT_A_LANGUAGE) {
+            throw IllegalArgumentException("traditional is not a gloss language")
         }
-        val path = VocabularyTable.path(level, languageFolder)
+        return language.folder
+    }
+
+    fun languagesForPicker(): List<ManifestLanguage> =
+        manifest.languages
+            .filter { it.complete && it.folder != VocabularyTable.NOT_A_LANGUAGE }
+            .sortedBy { it.name.lowercase() }
+
+    fun uncertainExplanation(entry: VocabularyEntry, languageFolder: String): String? =
+        manifest.uncertainGlosses.firstOrNull {
+            it.applies(entry.edition, entry.level, entry.no, entry.hanzi, languageFolder)
+        }?.explanation
+
+    fun vocabulary(editionId: String, level: String, languageFolder: String): List<VocabularyEntry> {
+        if (languageFolder == VocabularyTable.NOT_A_LANGUAGE) {
+            throw IllegalArgumentException("traditional is not a gloss language")
+        }
+        val cacheKey = "$editionId|$level|$languageFolder"
+        synchronized(cache) {
+            cache[cacheKey]?.let { return it }
+        }
+        val path = VocabularyTable.path(editionId, level, languageFolder)
         val text = source.read(path)?.decodeToString() ?: throw MissingStudyFileException(path)
-        val rows = VocabularyTable.parse(text, level)
-        synchronized(cache) { cache[key] = rows }
+        val rows = VocabularyTable.parse(text, editionId, level)
+        synchronized(cache) { cache[cacheKey] = rows }
         return rows
     }
 
     fun page(
+        editionId: String,
         level: String,
         languageFolder: String,
         cumulative: Boolean,
         easiestFirst: Boolean,
     ): List<VocabularyEntry> {
         val ordered = ArrayList<VocabularyEntry>()
-        for (id in levelsFor(hsk30LevelIds(), level, cumulative, easiestFirst)) {
-            ordered.addAll(vocabulary(id, languageFolder))
+        for (id in levelsFor(levelIds(editionId), level, cumulative, easiestFirst)) {
+            ordered.addAll(vocabulary(editionId, id, languageFolder))
         }
         return ordered
     }

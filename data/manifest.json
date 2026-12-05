@@ -5,6 +5,17 @@
     "HSK 2.0 level 2 has 152 vocabulary rows and level 3 has 302. Those file counts are kept; they are not corrected to the usual 150 and 300 figures.",
     "Grammar explainers exist only on HSK 3.0. A language's grammar_complete flag refers to that edition."
   ],
+  "uncertain_glosses": [
+    {
+      "edition": "hsk3.0",
+      "level": "L7-9",
+      "section": "vocabulary",
+      "no": 2751,
+      "hanzi": "罗",
+      "except_folders": ["korean"],
+      "explanation": "This gloss is uncertain. It is shown as written and is not replaced. Korean is the exception."
+    }
+  ],
   "languages": [
     {
       "code": "en",

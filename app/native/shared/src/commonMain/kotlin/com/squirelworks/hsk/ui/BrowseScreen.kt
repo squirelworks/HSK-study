@@ -34,7 +34,7 @@ import com.squirelworks.hsk.data.displayNumber
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BrowseScreen(model: StudyAppModel, level: String) {
-    LaunchedEffect(level, model.settings.languageCode, model.settings.cumulative, model.settings.easiestFirst) {
+    LaunchedEffect(level, model.editionId, model.settings.languageCode, model.settings.cumulative, model.settings.easiestFirst) {
         model.ensurePage(level)
     }
     val ready = model.pageLevel == level && !model.loading
@@ -84,6 +84,7 @@ fun BrowseScreen(model: StudyAppModel, level: String) {
                         entry = entry,
                         glossLocale = model.language.code,
                         known = entry.key in model.settings.knownKeys,
+                        uncertain = model.uncertainNote(entry) != null,
                         onClick = { model.open(Route.Entry(entry.key, index + 1, displayed.size)) },
                     )
                 }
@@ -181,6 +182,7 @@ private fun EntryRow(
     entry: VocabularyEntry,
     glossLocale: String,
     known: Boolean,
+    uncertain: Boolean,
     onClick: () -> Unit,
 ) {
     val label = displayNumber(entry.level, entry.no)
@@ -196,9 +198,12 @@ private fun EntryRow(
             NumberBadge(label)
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
                 SimplifiedText(entry.hanzi, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+                if (uncertain) {
+                    StudyText("Uncertain gloss", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
+                }
                 HanText(
                     entry.pinyin,
-                    glossLocale,
+                    "en",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 2,

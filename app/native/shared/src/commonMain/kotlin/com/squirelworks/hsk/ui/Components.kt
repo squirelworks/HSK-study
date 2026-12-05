@@ -73,6 +73,6 @@ fun StudyText(
     style: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyLarge,
     color: androidx.compose.ui.graphics.Color = androidx.compose.ui.graphics.Color.Unspecified,
 ) {
-    Text(text, modifier = modifier, style = style, color = color)
+    Text(text, modifier = modifier, style = style.withLocale("en"), color = color)
 }
 

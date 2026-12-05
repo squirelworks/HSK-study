@@ -378,6 +378,44 @@ def check_hsk3_language_counts(hsk3_manifest, edition, errors):
                     fail(errors, f"hsk3.0/manifest.json {lang.get('code')} {kind} {level_id} is not complete")
 
 
+def check_uncertain_glosses(root, manifest, languages, errors):
+    flags = manifest.get("uncertain_glosses")
+    if not isinstance(flags, list) or not flags:
+        fail(errors, "uncertain_glosses: expected the 罗 flag")
+        return
+    luo = None
+    for flag in flags:
+        if flag.get("edition") == "hsk3.0" and flag.get("level") == "L7-9" and flag.get("no") == 2751:
+            luo = flag
+    if luo is None:
+        fail(errors, "uncertain_glosses: missing hsk3.0 L7-9 row 2751")
+        return
+    if luo.get("hanzi") != "罗" or luo.get("section") != "vocabulary":
+        fail(errors, f"uncertain_glosses 2751: {luo.get('hanzi')!r} {luo.get('section')!r}")
+    if luo.get("except_folders") != ["korean"]:
+        fail(errors, f"uncertain_glosses except_folders {luo.get('except_folders')}")
+    if "uncertain" not in str(luo.get("explanation", "")).lower():
+        fail(errors, "uncertain_glosses explanation must say the gloss is uncertain")
+    path = os.path.join(root, "hsk3.0", "L7-9", "vocabulary", "vocabulary.csv")
+    body = csv_rows(path, errors)
+    if body is None or len(body) < 2751 or body[2750][1] != "罗":
+        fail(errors, f"{path}: row 2751 is not 罗")
+    except_folders = set(luo.get("except_folders") or [])
+    for lang in languages:
+        folder = lang.get("folder")
+        gloss_path = os.path.join(root, "hsk3.0", "L7-9", "vocabulary", folder, "vocabulary.csv")
+        gloss_body = csv_rows(gloss_path, errors)
+        if gloss_body is None or len(gloss_body) < 2751:
+            fail(errors, f"{gloss_path}: missing row 2751")
+            continue
+        gloss = gloss_body[2750][-1] if gloss_body[2750] else ""
+        if folder in except_folders:
+            if gloss.startswith("[?]"):
+                fail(errors, f"{gloss_path}: Korean gloss should not carry the uncertainty mark")
+        elif "[?]" not in gloss:
+            fail(errors, f"{gloss_path}: row 2751 gloss should stay marked uncertain")
+
+
 def check_tree_shape(root, errors):
     for edition_id, extra in NON_LEVEL_DIRS.items():
         path = os.path.join(root, edition_id)
@@ -429,6 +467,7 @@ def main():
         check_handwriting(root, editions["hsk3.0"], errors)
         check_hsk3_language_block(hsk3_manifest, languages, errors)
         check_hsk3_language_counts(hsk3_manifest, editions["hsk3.0"], errors)
+    check_uncertain_glosses(root, manifest, languages, errors)
     arabic = next((lang.get("direction") for lang in languages if lang.get("code") == "ar"), "missing")
     print(f"languages={len(languages)} arabic={arabic}")
     for edition_id in EDITION_IDS:

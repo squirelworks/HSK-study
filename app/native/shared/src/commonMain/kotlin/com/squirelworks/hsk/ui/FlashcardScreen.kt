@@ -12,6 +12,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -21,6 +22,10 @@ import com.squirelworks.hsk.data.displayNumber
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FlashcardScreen(model: StudyAppModel) {
+    LaunchedEffect(model.settings.languageCode, model.editionId) {
+        val level = model.deck.firstOrNull()?.level ?: return@LaunchedEffect
+        model.ensurePage(level)
+    }
     val deck = model.deck
     val index = model.cardIndex.coerceIn(0, (deck.size - 1).coerceAtLeast(0))
     val card = deck.getOrNull(index)
@@ -71,11 +76,15 @@ fun FlashcardScreen(model: StudyAppModel) {
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
                             }
-                            HanText(card.pinyin, model.language.code, style = MaterialTheme.typography.titleMedium)
+                            HanText(card.pinyin, "en", style = MaterialTheme.typography.titleMedium)
                             if (card.pos.isNotBlank()) {
                                 GlossText(card.pos, model.language.code)
                             }
                             GlossText(card.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+                            model.uncertainNote(card)?.let { note ->
+                                StudyText("Uncertain gloss", color = MaterialTheme.colorScheme.primary)
+                                StudyText(note)
+                            }
                         } else {
                             StudyText("Tap to reveal", color = MaterialTheme.colorScheme.primary)
                         }

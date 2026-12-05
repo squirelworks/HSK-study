@@ -55,12 +55,25 @@ class StudyAppModel(
 
     val direction: ScriptDirection get() = language.direction
 
-    fun languagesForPicker(): List<ManifestLanguage> =
-        manifest.languages.filter { it.complete }.sortedBy { it.name.lowercase() }
+    fun languagesForPicker(): List<ManifestLanguage> = repository.languagesForPicker()
 
-    fun levelIds(): List<String> = repository.hsk30LevelIds()
+    fun editions(): List<com.squirelworks.hsk.data.ManifestEdition> = manifest.editions
 
-    fun vocabularyCount(levelId: String): Int = repository.vocabularyCount(levelId)
+    val editionId: String
+        get() = settings.editionId.takeIf { manifest.edition(it) != null } ?: "hsk3.0"
+
+    fun levelIds(): List<String> = repository.levelIds(editionId)
+
+    fun levelTitle(levelId: String): String {
+        val label = repository.levelLabel(editionId, levelId)
+        val numeric = levelId.removePrefix("L")
+        return if (label.isBlank() || label == levelId || label == numeric) levelId else "$label ($levelId)"
+    }
+
+    fun vocabularyCount(levelId: String): Int = repository.vocabularyCount(editionId, levelId)
+
+    fun uncertainNote(entry: VocabularyEntry): String? =
+        repository.uncertainExplanation(entry, language.folder)
 
     fun canBack(): Boolean = stack.isNotEmpty()
 
@@ -82,8 +95,6 @@ class StudyAppModel(
     fun chooseLanguage(code: String) {
         val firstRun = !settings.languageChosen
         update { it.copy(languageCode = code, languageChosen = true) }
-        entries = emptyList()
-        pageLevel = null
         loadedKey = null
         if (firstRun) {
             stack.clear()
@@ -91,6 +102,19 @@ class StudyAppModel(
         } else {
             back()
         }
+    }
+
+    fun setEdition(id: String) {
+        if (manifest.edition(id) == null || id == settings.editionId) return
+        update { it.copy(editionId = id) }
+        entries = emptyList()
+        pageLevel = null
+        loadedKey = null
+        query = ""
+        listFilter = ListFilter.All
+        deck = emptyList()
+        stack.clear()
+        route = Route.Levels
     }
 
     fun setCumulative(value: Boolean) = update { it.copy(cumulative = value) }
@@ -103,19 +127,25 @@ class StudyAppModel(
 
     suspend fun ensurePage(level: String) {
         val folder = language.folder
-        val key = "$level|$folder|${settings.cumulative}|${settings.easiestFirst}"
+        val edition = editionId
+        val key = "$edition|$level|$folder|${settings.cumulative}|${settings.easiestFirst}"
         if (loadedKey == key && error == null) return
         loading = true
         error = null
         val result = withContext(Dispatchers.Default) {
             runCatching {
-                repository.page(level, folder, settings.cumulative, settings.easiestFirst)
+                repository.page(edition, level, folder, settings.cumulative, settings.easiestFirst)
             }
         }
+        val previousDeck = deck.map { it.key }
         result.onSuccess {
             entries = it
             pageLevel = level
             loadedKey = key
+            if (previousDeck.isNotEmpty()) {
+                val byKey = it.associateBy { row -> row.key }
+                deck = previousDeck.mapNotNull { rowKey -> byKey[rowKey] }
+            }
         }
         result.onFailure {
             error = it.message ?: it.toString()

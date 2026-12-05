@@ -1,6 +1,6 @@
 # Third-party notices
 
-No third-party fonts are bundled. On Android the app uses the system font and sets a locale on each Chinese run (`zh-Hans` for simplified, `zh-Hant` for traditional, and the gloss language on gloss text) so Han characters stay in Chinese forms. Desktop uses the system font as well. Bundled Noto files, if they are added, belong with issue #19.
+No font files are bundled on Android or desktop. Both use the system font. Every text run sets `TextStyle(localeList = ...)`: `zh-Hans` for simplified hanzi, `zh-Hant` for traditional hanzi, `en` for pinyin and English chrome, and the gloss language tag for glosses (`ja`, `ko`, `ar`, `hi`, `ru`, `kk`, `mn`, `el`, and the other language codes). Arabic layout is right to left; hanzi and pinyin stay left to right. No extra font licence is recorded because no font file was added.
 
 The study lists are credited in [`ATTRIBUTION.txt`](../ATTRIBUTION.txt) and [`docs/provenance.md`](../docs/provenance.md):
 

@@ -2,7 +2,7 @@
 
 The native study app for the lists in [`data/`](../data). It is a Kotlin and Compose Multiplatform project: a shared module, plus a thin Android app and a thin desktop app (Linux, Windows, macOS). It is not a WebView. It works offline, with no account and no network.
 
-The first launch asks for a gloss language. English is preselected. HSK 3.0 levels then open a Vocabulary list with All / Unknown / Known, “this level and below”, easiest-first, search, and flashcards. Search, filters, the known legend, and Flashcards scroll away with the rows. Only the top bar stays pinned. Known marks stay on the device. There is no edition switcher yet. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play.
+The first launch asks for a gloss language. All fourteen complete languages are offered, each in its own script, with English preselected. Home switches HSK 1.0, 2.0 and 3.0 (3.0 is the default) and lists that edition’s levels. HSK 1.0 levels use the Tanos names. Vocabulary browse, detail, marks and flashcards work on every edition. Search, filters, the known legend, and Flashcards scroll away with the rows. Only the top bar stays pinned. Known marks stay on the device and do not cross editions. `traditional/` is not a language. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play.
 
 The application id `com.squirelworks.hsk`, the name “HSK Study”, and the launcher icon are the suggestions from the roadmap. Issue #30 is still the owner’s choice. The icon is a placeholder.
 
@@ -23,7 +23,9 @@ The study files stay in [`data/`](../data). They are not copied into git. The `c
 
 `data/manifest.json` is the repository-wide manifest: three editions, their levels and sections, entry counts, and the fourteen languages. Arabic is `rtl`. HSK 1.0 `vocabulary/traditional/` is the Tanos traditional-character list, not a language. HSK 2.0 level 2 stays at 152 rows and level 3 at 302.
 
-Fonts are not bundled. Android draws with the system font and sets `TextStyle(localeList = ...)` on every Chinese run: `zh-Hans` for simplified hanzi, `zh-Hant` for traditional hanzi, and the gloss language on gloss text. Desktop uses the system font too. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
+Fonts are not bundled. Android and desktop draw with the system font and set `TextStyle(localeList = ...)` on every text run: `zh-Hans`, `zh-Hant`, `en` for pinyin and chrome, and the gloss language, including Arabic, Hindi, Cyrillic (`ru`, `kk`, `mn`) and Greek. Arabic layout is right to left. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
+
+HSK 3.0 L7–9 row 2751, 罗, is flagged in `data/manifest.json` as an uncertain gloss in every language except Korean. The list and the detail screen show that note. The gloss text is left as written.
 
 Flashcards: the front is the simplified hanzi. Pinyin is on the back, together with the traditional form, the part of speech, and the gloss. Tap the card to flip. Known and unknown use the same marks as the list. The deck is the filtered list at the moment Flashcards was opened.
 

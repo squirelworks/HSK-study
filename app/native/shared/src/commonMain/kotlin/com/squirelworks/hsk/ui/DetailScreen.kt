@@ -12,6 +12,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.squirelworks.hsk.data.displayNumber
@@ -19,6 +20,10 @@ import com.squirelworks.hsk.data.displayNumber
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
+    val level = route.key.split("/").getOrNull(1)
+    LaunchedEffect(model.settings.languageCode, model.editionId, level) {
+        if (level != null) model.ensurePage(level)
+    }
     val entry = model.entries.firstOrNull { it.key == route.key }
         ?: model.deck.firstOrNull { it.key == route.key }
     val known = entry != null && entry.key in model.settings.knownKeys
@@ -70,6 +75,10 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
                 GlossText(entry.pos, model.language.code, style = MaterialTheme.typography.bodyLarge)
             }
             GlossText(entry.gloss, model.language.code, style = MaterialTheme.typography.bodyLarge)
+            model.uncertainNote(entry)?.let { note ->
+                StudyText("Uncertain gloss", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+                StudyText(note)
+            }
             if (known) {
                 StudyOutlinedButton(
                     "Mark unknown",
