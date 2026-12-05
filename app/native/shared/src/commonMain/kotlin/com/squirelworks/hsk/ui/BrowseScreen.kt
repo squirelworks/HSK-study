@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -28,6 +29,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.squirelworks.hsk.data.ListFilter
+import com.squirelworks.hsk.data.Bopomofo
 import com.squirelworks.hsk.data.StudyRow
 import com.squirelworks.hsk.data.StudySection
 import com.squirelworks.hsk.data.displayNumber
@@ -89,6 +91,7 @@ fun BrowseScreen(model: StudyAppModel, level: String, section: String) {
                     EntryRow(
                         entry = entry,
                         glossLocale = model.language.code,
+                        reading = model.settings.reading,
                         known = entry.key in model.settings.knownKeys,
                         uncertain = model.uncertainNote(entry) != null,
                         onClick = { model.open(Route.Entry(entry.key, index + 1, displayed.size)) },
@@ -128,6 +131,9 @@ private fun BrowseControls(
                         selected = band == value,
                         onClick = { onBand(value) },
                         label = { StudyText(if (value == "all") "All bands" else value) },
+                        modifier = Modifier.heightIn(min = 48.dp).semantics {
+                            contentDescription = if (value == "all") "All handwriting bands" else "Handwriting band $value"
+                        },
                     )
                 }
             }
@@ -140,6 +146,9 @@ private fun BrowseControls(
                         selected = grade == value,
                         onClick = { onGrade(value) },
                         label = { StudyText(if (value == "all") "All grades" else "Grade $value") },
+                        modifier = Modifier.heightIn(min = 48.dp).semantics {
+                            contentDescription = if (value == "all") "All grades" else "Grade $value"
+                        },
                     )
                 }
             }
@@ -150,7 +159,7 @@ private fun BrowseControls(
         OutlinedTextField(
             value = query,
             onValueChange = onQuery,
-            modifier = Modifier.fillMaxWidth().semantics { contentDescription = "Search" },
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).semantics { contentDescription = "Search" },
             singleLine = true,
             placeholder = { StudyText("Search", style = MaterialTheme.typography.bodyMedium) },
             textStyle = MaterialTheme.typography.bodyMedium,
@@ -160,19 +169,19 @@ private fun BrowseControls(
                 selected = filter == ListFilter.All,
                 onClick = { onFilter(ListFilter.All) },
                 label = { StudyText("All") },
-                modifier = Modifier.semantics { contentDescription = "Show all" },
+                modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = "Show all" },
             )
             FilterChip(
                 selected = filter == ListFilter.Unknown,
                 onClick = { onFilter(ListFilter.Unknown) },
                 label = { StudyText("Unknown") },
-                modifier = Modifier.semantics { contentDescription = "Show unknown" },
+                modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = "Show unknown" },
             )
             FilterChip(
                 selected = filter == ListFilter.Known,
                 onClick = { onFilter(ListFilter.Known) },
                 label = { StudyText("Known") },
-                modifier = Modifier.semantics { contentDescription = "Show known" },
+                modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = "Show known" },
             )
         }
         if (section != StudySection.HANDWRITING && section != StudySection.HANZI_BY_GRADE) Row(verticalAlignment = Alignment.CenterVertically) {
@@ -219,6 +228,7 @@ private fun BrowseControls(
 private fun EntryRow(
     entry: StudyRow,
     glossLocale: String,
+    reading: String,
     known: Boolean,
     uncertain: Boolean,
     onClick: () -> Unit,
@@ -227,7 +237,8 @@ private fun EntryRow(
     WideCard(
         Modifier
             .clickable(onClick = onClick)
-            .semantics { contentDescription = "$label ${entry.hanzi}" },
+            .heightIn(min = 48.dp)
+            .semantics { contentDescription = "Level ${entry.level}, number ${entry.no}, ${entry.hanzi}" },
     ) {
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 8.dp),
@@ -236,7 +247,7 @@ private fun EntryRow(
             NumberBadge(label)
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
                 when (entry.section) {
-                    StudySection.SYLLABLES -> HanText(entry.pinyin, "en", style = MaterialTheme.typography.titleMedium)
+                    StudySection.SYLLABLES -> ReadingText(entry.pinyin, reading, style = MaterialTheme.typography.titleMedium)
                     StudySection.HANZI_BY_GRADE -> TraditionalText(entry.hanzi, style = MaterialTheme.typography.titleMedium, maxLines = 2)
                     else -> SimplifiedText(
                         if (entry.hanzi.isBlank()) entry.pinyin else entry.hanzi,
@@ -247,13 +258,15 @@ private fun EntryRow(
                 if (uncertain) {
                     StudyText("Uncertain gloss", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
                 }
-                HanText(
-                    entry.pinyin,
-                    "en",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 2,
-                )
+                if (entry.section != StudySection.SYLLABLES && entry.pinyin.isNotBlank()) {
+                    ReadingText(
+                        entry.pinyin,
+                        reading,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 2,
+                    )
+                }
                 GlossText(
                     entry.gloss,
                     glossLocale,
@@ -269,6 +282,23 @@ private fun EntryRow(
 }
 
 @Composable
+private fun ReadingText(
+    pinyin: String,
+    mode: String,
+    style: androidx.compose.ui.text.TextStyle,
+    color: androidx.compose.ui.graphics.Color = androidx.compose.ui.graphics.Color.Unspecified,
+    maxLines: Int = Int.MAX_VALUE,
+) {
+    HanText(
+        Bopomofo.format(pinyin, mode),
+        if (mode == "pinyin") "en" else "zh-TW",
+        style = style,
+        color = color,
+        maxLines = maxLines,
+    )
+}
+
+@Composable
 private fun NumberBadge(label: String) {
     androidx.compose.material3.Surface(
         color = MaterialTheme.colorScheme.primaryContainer,
@@ -276,7 +306,9 @@ private fun NumberBadge(label: String) {
     ) {
         StudyText(
             label,
-            modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp),
+            modifier = Modifier
+                .padding(horizontal = 8.dp, vertical = 6.dp)
+                .semantics { contentDescription = "Level ${label.replace(" · ", ", number ")}" },
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onPrimaryContainer,
         )

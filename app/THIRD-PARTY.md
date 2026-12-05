@@ -1,6 +1,6 @@
 # Third-party notices
 
-No font files are bundled on Android or desktop. Both use the system font. Every text run sets `TextStyle(localeList = ...)`: `zh-Hans` for simplified hanzi, `zh-Hant` for traditional hanzi, `en` for pinyin and English chrome, and the gloss language tag for glosses (`ja`, `ko`, `ar`, `hi`, `ru`, `kk`, `mn`, `el`, and the other language codes). Arabic layout is right to left; hanzi and pinyin stay left to right. No extra font licence is recorded because no font file was added.
+No font files are bundled on Android or desktop. Both use the system font. Every text run sets `TextStyle(localeList = ...)`: `zh-Hans` for simplified hanzi, `zh-Hant` for traditional hanzi, `en` for pinyin and English chrome, `zh-TW` when Bopomofo is shown, and the gloss language tag for glosses (`ja`, `ko`, `ar`, `hi`, `ru`, `kk`, `mn`, `el`, and the other language codes). Arabic layout is right to left; hanzi, pinyin, and Bopomofo stay left to right. No extra font licence is recorded because no font file was added. Bopomofo is generated in the app from the tone-marked pinyin.
 
 The study lists are credited in [`ATTRIBUTION.txt`](../ATTRIBUTION.txt) and [`docs/provenance.md`](../docs/provenance.md):
 

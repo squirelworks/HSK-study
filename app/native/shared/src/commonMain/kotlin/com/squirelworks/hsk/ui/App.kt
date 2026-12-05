@@ -45,6 +45,9 @@ fun App(source: StudySource, settings: SettingsStore) {
                     is Route.Entry -> DetailScreen(model, route)
                     Route.Cards -> FlashcardScreen(model)
                     Route.Settings -> SettingsScreen(model)
+                    Route.About -> AboutScreen(model)
+                    Route.Privacy -> PrivacyScreen(model)
+                    Route.References -> ReferencesScreen(model)
                 }
             }
         }

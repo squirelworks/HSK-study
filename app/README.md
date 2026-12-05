@@ -4,6 +4,10 @@ The native study app for the lists in [`data/`](../data). It is a Kotlin and Com
 
 The first launch asks for a gloss language. All fourteen complete languages are offered, each in its own script, with English preselected. Home switches HSK 1.0, 2.0 and 3.0 (3.0 is the default) and lists that edition’s levels. HSK 1.0 levels use the Tanos names. HSK 3.0 also offers grammar, characters, syllables and handwriting bands (初等 / 中等 / 高等, not L1–L6). HSK 1.0 offers hanzi by school grade, a traditional-character reference list rather than an HSK syllabus. HSK 2.0 offers an unofficial character list derived from the vocabulary. Browse, detail, marks and flashcards work on every section. Search, filters, the known legend, and Flashcards scroll away with the rows. Only the top bar stays pinned. Known marks stay on the device and do not cross editions. `traditional/` is not a language. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play.
 
+Home and Settings open About, Privacy, and References. About credits the lists the same way as `ATTRIBUTION.txt` and `docs/provenance.md`, including the uncertain gloss for 罗, and shows `https://github.com/squirelworks/HSK-study/releases` as text you can copy. PDFs are not published yet and are not inside the app. Privacy shows [`PRIVACY.md`](PRIVACY.md) from that file, not a second copy. A public URL for the policy is still issue #27 and is not set up here. References lists linked-only sources from `data/references.json` and opens each one in the system browser. The app still requests no INTERNET permission. Android declares a `<queries>` block so a browser can handle `http` and `https` view intents.
+
+Settings can show readings as pinyin, Bopomofo, or both. Bopomofo is generated from the tone-marked pinyin with the syllable table in `tools/bopomofo.py` and `Bopomofo.kt`. No Bopomofo font file is bundled; the reading uses the system font with a `zh-TW` locale when Zhuyin is on.
+
 The application id `com.squirelworks.hsk`, the name “HSK Study”, and the launcher icon are the suggestions from the roadmap. Issue #30 is still the owner’s choice. The icon is a placeholder.
 
 ## Layout
@@ -19,15 +23,17 @@ app/native/          Gradle project (Kotlin DSL)
 
 ## Data
 
-The study files stay in [`data/`](../data). They are not copied into git. The `copyStudyData` task copies `manifest.json` and `hsk1.0/`, `hsk2.0/`, and `hsk3.0/` into `shared/build/generated/hsk-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
+The study files stay in [`data/`](../data). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `references.json`, `hsk1.0/`, `hsk2.0/`, and `hsk3.0/`, plus `app/PRIVACY.md`, into `shared/build/generated/hsk-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
 
 `data/manifest.json` is the repository-wide manifest: three editions, their levels and sections, entry counts, and the fourteen languages. Arabic is `rtl`. HSK 1.0 `vocabulary/traditional/` is the Tanos traditional-character list, not a language. HSK 2.0 level 2 stays at 152 rows and level 3 at 302.
 
-Fonts are not bundled. Android and desktop draw with the system font and set `TextStyle(localeList = ...)` on every text run: `zh-Hans`, `zh-Hant`, `en` for pinyin and chrome, and the gloss language, including Arabic, Hindi, Cyrillic (`ru`, `kk`, `mn`) and Greek. Arabic layout is right to left. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
+Fonts are not bundled. Android and desktop draw with the system font and set `TextStyle(localeList = ...)` on every text run: `zh-Hans`, `zh-Hant`, `en` for pinyin and chrome, `zh-TW` when Bopomofo is shown, and the gloss language, including Arabic, Hindi, Cyrillic (`ru`, `kk`, `mn`) and Greek. Arabic layout is right to left. Hanzi and pinyin stay left to right. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
 
 HSK 3.0 L7–9 row 2751, 罗, is flagged in `data/manifest.json` as an uncertain gloss in every language except Korean. The list and the detail screen show that note. The gloss text is left as written.
 
-Flashcards: the front is the simplified hanzi. Pinyin is on the back, together with the traditional form, the part of speech, and the gloss. Tap the card to flip. Known and unknown use the same marks as the list. The deck is the filtered list at the moment Flashcards was opened.
+Flashcards: the front is the simplified hanzi. The reading is on the back, together with the traditional form, the part of speech, and the gloss. The reading follows the pinyin / Bopomofo / both setting. Tap the card to flip. Known and unknown use the same marks as the list. The deck is the filtered list at the moment Flashcards was opened.
+
+List rows, settings, flashcards, and the level screen scroll, and buttons are at least 48 dp tall, so a large system font does not pin the primary actions off the screen. Number badges expose a stable description such as “Level L3, number 12”.
 
 ## Build
 
@@ -43,7 +49,7 @@ cd app/native
 
 ### Android test APK
 
-The release build is signed with the committed debug keystore at `app/native/android/debug.keystore` (`storePassword` `android`, `keyAlias` `androiddebugkey`, `keyPassword` `android`). The file is a byte-for-byte copy of the JLPT app-dev debug keystore, which is the shared LanguageStudentDesk debug key, so a test build can be installed over another build signed with that key. It is not a Play upload key. The application id is `com.squirelworks.hsk` and `versionName` is `1.0.0`. Minify is off. The source manifest requests no permissions. Packaging adds AndroidX's signature-level `com.squirelworks.hsk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` (pulled in with Activity Compose). The APK does not request INTERNET.
+The release build is signed with the committed debug keystore at `app/native/android/debug.keystore` (`storePassword` `android`, `keyAlias` `androiddebugkey`, `keyPassword` `android`). The file is a byte-for-byte copy of the JLPT app-dev debug keystore, which is the shared LanguageStudentDesk debug key, so a test build can be installed over another build signed with that key. It is not a Play upload key. The application id is `com.squirelworks.hsk` and `versionName` is `1.0.0`. Minify is off. The source manifest requests no permissions. It does declare `<queries>` for `http` and `https` VIEW intents so References can open the system browser on Android 11 and newer. That is not a permission. Packaging adds AndroidX's signature-level `com.squirelworks.hsk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` (pulled in with Activity Compose). The APK does not request INTERNET.
 
 ```bash
 cd app/native
@@ -60,8 +66,8 @@ Pull requests that touch `app/` or the app workflows run `:shared:jvmTest` from 
 
 Settings and known marks are saved on desktop in `~/.hsk-study/settings.json`, and on Android in the app's private preferences (`hsk-study`). Changing the gloss language does not clear marks. Settings can clear every mark after confirmation. Keys look like `hsk3.0/L1/vocabulary/1`, so an HSK 3.0 mark is not an HSK 2.0 mark.
 
-Privacy is [`PRIVACY.md`](PRIVACY.md). A public URL for it is issue #27 and needs this file on `main`.
+Privacy is [`PRIVACY.md`](PRIVACY.md). The app shows that file. A public URL for it is still issue #27 and needs the owner.
 
 ## Later milestones
 
-The edition switcher, the other sections, bundled fonts, Bopomofo, and the references tab are later work. See [`docs/app-roadmap.md`](../docs/app-roadmap.md).
+The application name, id, and icon (#30), the Play listing (#31), and Thai and Indonesian (#35) are still the owner’s. See [`docs/app-roadmap.md`](../docs/app-roadmap.md).

@@ -15,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.squirelworks.hsk.data.Bopomofo
 import com.squirelworks.hsk.data.displayNumber
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -67,11 +68,13 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            HanText(
-                entry.pinyin,
-                model.language.code,
-                style = MaterialTheme.typography.titleMedium,
-            )
+            if (entry.pinyin.isNotBlank()) {
+                HanText(
+                    Bopomofo.format(entry.pinyin, model.settings.reading),
+                    if (model.settings.reading == "pinyin") "en" else "zh-TW",
+                    style = MaterialTheme.typography.titleMedium,
+                )
+            }
             if (entry.pos.isNotBlank()) {
                 GlossText(entry.pos, model.language.code, style = MaterialTheme.typography.bodyLarge)
             }
@@ -85,7 +88,12 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
             entry.notes.forEach { note -> GlossText(note, model.language.code) }
             entry.examples.forEach { example ->
                 HanText(example.zh, "zh-Hans")
-                if (example.pinyin.isNotBlank()) HanText(example.pinyin, "en")
+                if (example.pinyin.isNotBlank()) {
+                    HanText(
+                        Bopomofo.format(example.pinyin, model.settings.reading),
+                        if (model.settings.reading == "pinyin") "en" else "zh-TW",
+                    )
+                }
                 if (example.translation.isNotBlank()) GlossText(example.translation, model.language.code)
             }
             entry.related.forEach { id ->

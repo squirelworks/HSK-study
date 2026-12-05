@@ -10,6 +10,7 @@ data class StudySettings(
     val editionId: String = "hsk3.0",
     val cumulative: Boolean = false,
     val easiestFirst: Boolean = false,
+    val reading: String = "pinyin",
     val knownKeys: Set<String> = emptySet(),
 ) {
     fun withKnown(key: String, known: Boolean): StudySettings {
@@ -56,6 +57,7 @@ private data class SettingsDto(
     val editionId: String = "hsk3.0",
     val cumulative: Boolean = false,
     val easiestFirst: Boolean = false,
+    val reading: String = "pinyin",
     val knownKeys: List<String> = emptyList(),
 )
 
@@ -66,6 +68,7 @@ private fun StudySettings.toDto() = SettingsDto(
     editionId = editionId,
     cumulative = cumulative,
     easiestFirst = easiestFirst,
+    reading = reading,
     knownKeys = knownKeys.sorted(),
 )
 
@@ -76,5 +79,6 @@ private fun SettingsDto.toSettings() = StudySettings(
     editionId = editionId,
     cumulative = cumulative,
     easiestFirst = easiestFirst,
+    reading = reading,
     knownKeys = knownKeys.toSet(),
 )
