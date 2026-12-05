@@ -2,7 +2,9 @@
 
 Effective date: December 5, 2026
 
-HSK Study ("the app") is published by squirelworks ("we"). The app is an offline study tool for the HSK lists in this repository.
+Vibe Developer: Brian Hack
+
+HSK Study ("the app") is published by Brian Hack ("we"). The app is an offline study tool for the HSK lists in this repository.
 
 ## Short version
 
@@ -37,6 +39,6 @@ If the app ever changes in a way that affects privacy, we will update this polic
 
 ## Contact
 
-Questions about this policy: brianhack@hackingcovfefe.com
+Questions about this policy: [brianhack@hackingcovfefe.com](mailto:brianhack@hackingcovfefe.com)
 
 A stable public URL for this file waits on a merge to `main` (or GitHub Pages). That is issue #27.

@@ -12,11 +12,19 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withLink
 import androidx.compose.ui.unit.dp
 import com.squirelworks.hsk.platform.rememberExternalUrlOpener
 import kotlinx.serialization.Serializable
@@ -65,9 +73,11 @@ fun AboutScreen(model: StudyAppModel) {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PrivacyScreen(model: StudyAppModel) {
-    val text = remember {
+    val raw = remember {
         model.repositorySource("PRIVACY.md") ?: "The privacy policy file was not bundled."
     }
+    val openUrl = rememberExternalUrlOpener()
+    val text = remember(raw) { annotatedPrivacyPolicy(raw, openUrl) }
     Scaffold(
         topBar = {
             TopAppBar(
@@ -79,8 +89,41 @@ fun PrivacyScreen(model: StudyAppModel) {
         Column(
             Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
         ) {
-            StudyText(text)
+            Text(text, style = MaterialTheme.typography.bodyLarge.withLocale("en"))
         }
+    }
+}
+
+private val markdownLink = Regex("""\[([^\]]+)]\(([^)]+)\)""")
+private val bareEmail = Regex("""[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}""")
+
+internal fun annotatedPrivacyPolicy(raw: String, openUrl: (String) -> Unit = {}): AnnotatedString {
+    data class Link(val start: Int, val end: Int, val visible: String, val url: String)
+    val links = mutableListOf<Link>()
+    markdownLink.findAll(raw).forEach { match ->
+        links.add(Link(match.range.first, match.range.last + 1, match.groupValues[1], match.groupValues[2]))
+    }
+    bareEmail.findAll(raw).forEach { match ->
+        if (links.any { match.range.first < it.end && match.range.last + 1 > it.start }) return@forEach
+        links.add(Link(match.range.first, match.range.last + 1, match.value, "mailto:${match.value}"))
+    }
+    links.sortBy { it.start }
+    return buildAnnotatedString {
+        var cursor = 0
+        for (link in links) {
+            if (link.start > cursor) append(raw.substring(cursor, link.start))
+            withLink(
+                LinkAnnotation.Clickable(
+                    tag = "link",
+                    styles = TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline)),
+                    linkInteractionListener = { openUrl(link.url) },
+                ),
+            ) {
+                append(link.visible)
+            }
+            cursor = link.end
+        }
+        if (cursor < raw.length) append(raw.substring(cursor))
     }
 }
 
