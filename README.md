@@ -8,9 +8,15 @@ This repository holds three HSK editions side by side.
 
 See ATTRIBUTION.txt. PDFs are generated outside the repository and are not committed. There is no release and no tag.
 
+## App
+
+An offline Kotlin/Compose Multiplatform scaffold is in [`app/`](app/README.md). It has Android and desktop shells and no study screens yet. Study files stay in `data/` and are copied into the app at build time. The repository-wide manifest is [`data/manifest.json`](data/manifest.json). The plan is [`docs/app-roadmap.md`](docs/app-roadmap.md).
+
+The sections below are the HSK 1.0 recovery notes. HSK 2.0, HSK 3.0, and the fourteen-language glosses are in the tree now.
+
 # HSK-study
 
-Study lists for the Chinese proficiency test (HSK), recovered from Jonathan Waller's Tanos.co.uk through the Internet Archive. This is a documents-only sibling of [JLPT-study](https://github.com/squirelworks/JLPT-study). It does not feed any other project.
+Study lists for the Chinese proficiency test (HSK). HSK 1.0 was recovered from Jonathan Waller's Tanos.co.uk through the Internet Archive. This is a sibling of [JLPT-study](https://github.com/squirelworks/JLPT-study).
 
 The archived Tanos site has one HSK section. Its latest captures still use Waller's four bands, which he labels HSK 1–4. Those folders are HSK 1.0, now under `data/hsk1.0/`. The six-level HSK 2.0 lists are in `data/hsk2.0/L1` through `data/hsk2.0/L6` and were not on that site.
 
@@ -36,7 +42,7 @@ Vocabulary for those four bands, simplified and traditional: hanzi, pinyin and t
 - No audio. Level-page titles mention MP3 files. No audio capture turned up under `/hsk/`.
 - The level checker is an interactive page, and its later captures are truncated. It was not parsed.
 - A 2011 VocabBubble zip holds an older, different copy of the four lists (numeric pinyin, different glosses). The lists in `data/` are the later CSV downloads, not that zip.
-- No translations. The site published English glosses only. Per-language folders, as in JLPT-study, are not here yet.
+- The Tanos site published English glosses only. Fourteen-language glosses are now in the vocabulary folders. See [`data/manifest.json`](data/manifest.json). The folder `traditional/` is the Tanos traditional-character list, not a language.
 
 The about page gives cumulative hanzi and vocabulary totals for Elementary, Intermediate and Advanced. Those totals are not the same thing as the four downloadable lists. The relationship is described in the provenance, and the lists were not edited to match the totals.
 
@@ -62,15 +68,20 @@ The code in `tools/` has no licence of its own. It stays under the CC BY 4.0 sta
 
 | Folder | What it is |
 | --- | --- |
+| [`data/manifest.json`](data/manifest.json) | Editions, levels, sections, counts, and the fourteen languages. |
 | [`data/hsk1.0/`](data/hsk1.0/README.md) | HSK 1.0 lists and [`sources.json`](data/hsk1.0/sources.json). |
 | [`data/hsk2.0/`](data/hsk2.0/L1/vocabulary/vocabulary.csv) | HSK 2.0 levels 1–6. |
-| [`docs/`](docs/archive-inventory.md) | The archive inventory and the provenance. |
-| [`tools/`](tools/README.md) | The validator. |
+| [`data/hsk3.0/`](data/hsk3.0/manifest.json) | HSK 3.0 lists. Its manifest stays in agreement with `data/manifest.json`. |
+| [`app/`](app/README.md) | Kotlin/Compose app scaffold. |
+| [`docs/`](docs/app-roadmap.md) | The app plan, the archive inventory, and the provenance. |
+| [`tools/`](tools/README.md) | The validators. |
 
 PDFs are not built here yet. When a generator is added, its files belong in `dist/` (gitignored) and are not committed. This repository has no release and no tag.
 
-## Open choices
+## Settled since the recovery
 
-- Whether HSK 1 (Basic) stays beside the other three. The about page says that exam level was removed. The site still published the list, so it is included.
-- Whether to add translations, as JLPT-study did. The recovered pages have English only.
-- Whether to start an errata file of suspected mistakes. None of the published cells were changed during this recovery.
+- HSK 1 (Basic) stays beside the other three Tanos bands.
+- Fourteen-language glosses are in the tree.
+- No errata file. Published cells were not corrected.
+
+Remaining app decisions are in [`docs/app-roadmap.md`](docs/app-roadmap.md).

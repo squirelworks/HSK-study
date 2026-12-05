@@ -26,3 +26,5 @@ jobs:
         run: python tools/validate_hsk30.py
       - name: Validate HSK 3.0 grammar explainers
         run: python tools/validate_grammar.py
+      - name: Validate repository manifest
+        run: python tools/validate_manifest.py

@@ -2,7 +2,7 @@
 """Validate the HSK 3.0 master lists.
 
 Checks data/L1 .. data/L6 and data/L7-9, plus data/handwriting/characters.csv,
-against the counts in data/manifest.json. Glosses and grammar explainers are
+against the counts in data/hsk3.0/manifest.json. Glosses and grammar explainers are
 not required yet: an empty part of speech, or an empty grammar meaning, is
 reported and does not fail the run.
 
