@@ -52,6 +52,7 @@ def main():
         "yo": "˙ㄧㄛ",
         "āiyō": "ㄞˉㄧㄛˉ",
         "wánr": "ㄨㄢˊㄦ",
+        "hng": "˙ㄏㄥ",
     }
     for src, want in samples.items():
         got = convert(src)
@@ -102,6 +103,17 @@ def main():
                             problem = syllables_in(pinyin)
                             if problem:
                                 fail(errors, f"{path}: {pinyin} ({problem})")
+    info_path = os.path.join(root, "hanzi", "hanzi-info.csv")
+    if os.path.isfile(info_path):
+        with open(info_path, encoding="utf-8", newline="") as handle:
+            for row in csv.DictReader(handle):
+                pinyin = (row.get("pinyin") or "").strip()
+                if not pinyin:
+                    continue
+                checked += 1
+                problem = syllables_in(pinyin)
+                if problem:
+                    fail(errors, f"{info_path}: {row.get('hanzi')} {pinyin} ({problem})")
     print(f"pinyin fields checked={checked}")
     for message in errors[:30]:
         print("ERROR", message)

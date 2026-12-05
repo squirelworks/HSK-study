@@ -73,6 +73,8 @@ def zhuyin_base(base):
         return "ㄨ"
     if base in ("yu", "v"):
         return "ㄩ"
+    if base == "hng":
+        return "ㄏㄥ"
     if base in ("n", "ng", "m"):
         return {"n": "ㄣ", "ng": "ㄥ", "m": "ㄇ"}[base]
     initial = ""

@@ -41,6 +41,7 @@ class BopomofoTest {
             "yào" to "ㄧㄠˋ",
             "yo" to "˙ㄧㄛ",
             "āiyō" to "ㄞˉㄧㄛˉ",
+            "hng" to "˙ㄏㄥ",
         )
         samples.forEach { (pinyin, zhuyin) ->
             assertEquals(zhuyin, Bopomofo.convert(pinyin), pinyin)

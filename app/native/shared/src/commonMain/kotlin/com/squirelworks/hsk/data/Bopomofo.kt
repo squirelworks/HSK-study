@@ -99,6 +99,7 @@ object Bopomofo {
         if (base == "yi" || base == "i") return "ㄧ"
         if (base == "wu" || base == "u") return "ㄨ"
         if (base == "yu" || base == "v") return "ㄩ"
+        if (base == "hng") return "ㄏㄥ"
         if (base == "n" || base == "ng" || base == "m") {
             return mapOf("n" to "ㄣ", "ng" to "ㄥ", "m" to "ㄇ").getValue(base)
         }

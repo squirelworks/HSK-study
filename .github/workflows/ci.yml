@@ -30,3 +30,5 @@ jobs:
         run: python tools/validate_manifest.py
       - name: Validate Bopomofo conversion
         run: python tools/validate_bopomofo.py
+      - name: Validate character readings
+        run: python tools/validate_hanzi_info.py

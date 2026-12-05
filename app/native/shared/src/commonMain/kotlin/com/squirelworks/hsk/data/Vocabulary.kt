@@ -121,6 +121,8 @@ class StudyRepository(source: StudySource) {
             ?: throw MissingStudyFileException("manifest.json"),
     )
     private val cache = HashMap<String, List<VocabularyEntry>>()
+    private var characterInfoCache: Map<String, HanziInfo>? = null
+    private val characterGlossCache = HashMap<String, Map<String, String>>()
 
     fun edition(id: String): ManifestEdition =
         manifest.edition(id) ?: throw IllegalArgumentException("Unknown edition $id")
@@ -148,8 +150,21 @@ class StudyRepository(source: StudySource) {
 
     fun uncertainExplanation(entry: VocabularyEntry, languageFolder: String): String? =
         manifest.uncertainGlosses.firstOrNull {
-            it.applies(entry.edition, entry.level, entry.no, entry.hanzi, languageFolder)
+            it.applies(entry.edition, entry.level, entry.no, entry.hanzi, VocabularyTable.SECTION, languageFolder)
         }?.explanation
+
+    fun characterInfo(): Map<String, HanziInfo> {
+        characterInfoCache?.let { return it }
+        val text = source.read("hanzi/hanzi-info.csv")?.decodeToString()
+            ?: throw MissingStudyFileException("hanzi/hanzi-info.csv")
+        return HanziTable.info(text).also { characterInfoCache = it }
+    }
+
+    fun characterGloss(folder: String): Map<String, String> {
+        characterGlossCache[folder]?.let { return it }
+        val text = source.read("hanzi/$folder/gloss.csv")?.decodeToString() ?: return emptyMap()
+        return HanziTable.glosses(text).also { characterGlossCache[folder] = it }
+    }
 
     fun vocabulary(editionId: String, level: String, languageFolder: String): List<VocabularyEntry> {
         if (languageFolder == VocabularyTable.NOT_A_LANGUAGE) {

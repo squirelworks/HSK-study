@@ -23,7 +23,9 @@ app/native/          Gradle project (Kotlin DSL)
 
 ## Data
 
-The study files stay in [`data/`](../data). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `references.json`, `hsk1.0/`, `hsk2.0/`, and `hsk3.0/`, plus `app/PRIVACY.md`, into `shared/build/generated/hsk-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
+The study files stay in [`data/`](../data). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `references.json`, `hanzi/`, `hsk1.0/`, `hsk2.0/`, and `hsk3.0/`, plus `app/PRIVACY.md`, into `shared/build/generated/hsk-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
+
+Character lists stay a hanzi column. Readings, a traditional form when it differs, and a short meaning live once in [`data/hanzi/`](../data/hanzi). The meaning follows the selected gloss language. Search matches the reading and the meaning. Bopomofo still follows the reading setting.
 
 `data/manifest.json` is the repository-wide manifest: three editions, their levels and sections, entry counts, and the fourteen languages. Arabic is `rtl`. HSK 1.0 `vocabulary/traditional/` is the Tanos traditional-character list, not a language. HSK 2.0 level 2 stays at 152 rows and level 3 at 302.
 

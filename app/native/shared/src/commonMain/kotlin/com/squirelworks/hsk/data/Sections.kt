@@ -133,12 +133,12 @@ fun StudyRepository.sectionRows(
     easiestFirst: Boolean,
 ): List<StudyRow> = when (section) {
     StudySection.VOCABULARY -> page(editionId, level, languageFolder, cumulative, easiestFirst).map { it.toRow() }
-    StudySection.CHARACTERS -> loadCharacters(editionId, level, cumulative, easiestFirst)
+    StudySection.CHARACTERS -> loadCharacters(editionId, level, languageFolder, cumulative, easiestFirst)
     StudySection.SYLLABLES -> loadSyllables(editionId, level, cumulative, easiestFirst)
     StudySection.GRAMMAR -> loadGrammar(editionId, level, languageFolder, cumulative, easiestFirst)
-    StudySection.HANDWRITING -> loadHandwriting(editionId)
-    StudySection.HANZI_BY_GRADE -> loadHanziByGrade(editionId)
-    StudySection.UNOFFICIAL_HANZI -> loadUnofficialHanzi(editionId, level, cumulative, easiestFirst)
+    StudySection.HANDWRITING -> loadHandwriting(editionId, languageFolder)
+    StudySection.HANZI_BY_GRADE -> loadHanziByGrade(editionId, languageFolder)
+    StudySection.UNOFFICIAL_HANZI -> loadUnofficialHanzi(editionId, level, languageFolder, cumulative, easiestFirst)
     else -> emptyList()
 }
 
@@ -168,19 +168,22 @@ private fun fileName(section: String): String = when (section) {
 private fun StudyRepository.loadCharacters(
     editionId: String,
     level: String,
+    languageFolder: String,
     cumulative: Boolean,
     easiestFirst: Boolean,
 ): List<StudyRow> = loadLeveled(editionId, StudySection.CHARACTERS, level, cumulative, easiestFirst) { text, id ->
     tableRows(text, listOf("no", "hanzi")).map { cells ->
         val no = cells[0].toInt()
-        StudyRow(
-            key = "$editionId/$id/${StudySection.CHARACTERS}/$no",
-            edition = editionId,
-            section = StudySection.CHARACTERS,
-            level = id,
-            no = no,
-            hanzi = cells[1],
-            searchBlob = "${cells[1]} ${displayNumber(id, no)}",
+        withCharacterGloss(
+            StudyRow(
+                key = "$editionId/$id/${StudySection.CHARACTERS}/$no",
+                edition = editionId,
+                section = StudySection.CHARACTERS,
+                level = id,
+                no = no,
+                hanzi = cells[1],
+            ),
+            languageFolder,
         )
     }
 }
@@ -206,7 +209,7 @@ private fun StudyRepository.loadSyllables(
     }
 }
 
-private fun StudyRepository.loadHandwriting(editionId: String): List<StudyRow> {
+private fun StudyRepository.loadHandwriting(editionId: String, languageFolder: String): List<StudyRow> {
     val path = "$editionId/handwriting/characters.csv"
     val text = bytes(path) ?: throw MissingStudyFileException(path)
     return tableRows(text, listOf("band", "no", "hanzi")).map { cells ->
@@ -218,12 +221,11 @@ private fun StudyRepository.loadHandwriting(editionId: String): List<StudyRow> {
             level = cells[0],
             no = no,
             hanzi = cells[2],
-            searchBlob = "${cells[2]} ${cells[0]} $no",
-        )
+        ).let { withCharacterGloss(it, languageFolder) }
     }
 }
 
-private fun StudyRepository.loadHanziByGrade(editionId: String): List<StudyRow> {
+private fun StudyRepository.loadHanziByGrade(editionId: String, languageFolder: String): List<StudyRow> {
     val path = "$editionId/hanzi-by-grade/hanzi.csv"
     val text = bytes(path) ?: throw MissingStudyFileException(path)
     return tableRows(text, listOf("grade", "no", "hanzi")).map { cells ->
@@ -235,15 +237,14 @@ private fun StudyRepository.loadHanziByGrade(editionId: String): List<StudyRow> 
             level = cells[0],
             no = no,
             hanzi = cells[2],
-            traditional = cells[2],
-            searchBlob = "${cells[2]} grade ${cells[0]} $no",
-        )
+        ).let { withCharacterGloss(it, languageFolder) }
     }
 }
 
 private fun StudyRepository.loadUnofficialHanzi(
     editionId: String,
     level: String,
+    languageFolder: String,
     cumulative: Boolean,
     easiestFirst: Boolean,
 ): List<StudyRow> {
@@ -260,9 +261,22 @@ private fun StudyRepository.loadUnofficialHanzi(
             level = cells[0],
             no = no,
             hanzi = cells[2],
-            searchBlob = "${cells[2]} ${displayNumber(cells[0], no)}",
-        )
+        ).let { withCharacterGloss(it, languageFolder) }
     }
+}
+
+private fun StudyRepository.withCharacterGloss(row: StudyRow, languageFolder: String): StudyRow {
+    val info = characterInfo()[row.hanzi]
+    val translated = characterGloss(languageFolder)[row.hanzi].orEmpty()
+    val gloss = translated.ifBlank { info?.gloss.orEmpty() }
+    val traditional = info?.traditional.orEmpty().split(" ").filter { it.isNotBlank() && it != row.hanzi }
+    val pinyin = info?.pinyin.orEmpty()
+    return row.copy(
+        traditional = traditional.joinToString(" "),
+        pinyin = pinyin,
+        gloss = gloss,
+        searchBlob = listOf(row.hanzi, traditional.joinToString(" "), pinyin, gloss, displayNumber(row.level, row.no)).joinToString(" "),
+    )
 }
 
 private fun StudyRepository.loadGrammar(

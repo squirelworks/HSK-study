@@ -4,7 +4,6 @@ import com.squirelworks.hsk.platform.ClasspathStudySource
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
-import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
 class SectionTest {
@@ -61,7 +60,13 @@ class SectionTest {
         })
         assertEquals(2663, rows.size)
         assertTrue(rows.all { it.key.contains("/unofficial-hanzi/") })
-        assertNull(rows.firstOrNull { it.gloss.isNotBlank() })
+        val love = rows.first { it.hanzi == "爱" }
+        assertTrue(love.pinyin.split(" ").first() == "ài")
+        assertEquals("愛", love.traditional)
+        assertTrue(love.gloss.contains("love"))
+        assertTrue(filterRows(rows, ListFilter.All, emptySet(), "gauze").isEmpty())
+        assertTrue(filterRows(rows, ListFilter.All, emptySet(), "love").any { it.hanzi == "爱" })
+        assertTrue(filterRows(rows, ListFilter.All, emptySet(), "ai").any { it.hanzi == "爱" })
     }
 }
 
