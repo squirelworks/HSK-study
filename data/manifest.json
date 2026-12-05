@@ -219,7 +219,19 @@
       "id": "hsk2.0",
       "name": "HSK 2.0",
       "description": "2012 six-level vocabulary",
-      "sections": ["vocabulary"],
+      "sections": ["vocabulary", "unofficial-hanzi"],
+      "unofficial_hanzi": {
+        "file": "hanzi/characters.csv",
+        "label": "Unofficial, derived from the vocabulary lists",
+        "levels": {
+          "L1": 174,
+          "L2": 173,
+          "L3": 270,
+          "L4": 447,
+          "L5": 621,
+          "L6": 978
+        }
+      },
       "levels": [
         {
           "id": "L1",

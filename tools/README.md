@@ -10,6 +10,8 @@ It prints a row count per level and per hanzi grade, then `OK`. It checks encodi
 
 `validate_manifest.py` checks [`data/manifest.json`](../data/manifest.json) against the three edition trees and against [`data/hsk3.0/manifest.json`](../data/hsk3.0/manifest.json). CI runs it with the other validators.
 
+`build_hsk20_hanzi.py` rebuilds the unofficial HSK 2.0 character list from the vocabulary. `--check` fails if `data/hsk2.0/hanzi/characters.csv` has drifted.
+
 ```bash
 python3 tools/validate_manifest.py
 ```

@@ -115,7 +115,7 @@ internal fun foldTones(text: String): String = buildString(text.length) {
 }
 
 class StudyRepository(source: StudySource) {
-    private val source = source
+    internal val source = source
     val manifest: StudyManifest = ManifestParser.parse(
         source.read("manifest.json")?.decodeToString()
             ?: throw MissingStudyFileException("manifest.json"),

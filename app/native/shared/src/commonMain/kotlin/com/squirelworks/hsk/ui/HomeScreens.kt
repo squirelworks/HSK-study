@@ -29,6 +29,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.squirelworks.hsk.data.ManifestLanguage
+import com.squirelworks.hsk.data.StudySection
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -60,6 +61,16 @@ fun LanguageScreen(model: StudyAppModel) {
                 onClick = { model.chooseLanguage(selected) },
                 modifier = Modifier.fillMaxWidth().padding(16.dp),
             )
+        }
+    }
+}
+
+@Composable
+private fun ReferenceCard(title: String, detail: String, onClick: () -> Unit) {
+    WideCard(Modifier.clickable(onClick = onClick).semantics { contentDescription = "$title. $detail" }) {
+        Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
+            StudyText(title, style = MaterialTheme.typography.headlineSmall)
+            StudyText(detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -134,6 +145,24 @@ fun LevelsScreen(model: StudyAppModel) {
             item {
                 EditionSwitcher(model)
             }
+            if (model.editionId == "hsk3.0") {
+                item {
+                    ReferenceCard(
+                        title = "Handwriting",
+                        detail = "初等, 中等 and 高等. These bands are not L1–L6.",
+                        onClick = { model.openBrowse("handwriting", StudySection.HANDWRITING) },
+                    )
+                }
+            }
+            if (model.editionId == "hsk1.0") {
+                item {
+                    ReferenceCard(
+                        title = "Hanzi by grade",
+                        detail = "A traditional-character school-grade list, not an HSK syllabus.",
+                        onClick = { model.openBrowse("grades", StudySection.HANZI_BY_GRADE) },
+                    )
+                }
+            }
             items(model.levelIds(), key = { "${model.editionId}/$it" }) { level ->
                 val count = model.vocabularyCount(level)
                 val title = model.levelTitle(level)
@@ -173,18 +202,27 @@ fun LevelHomeScreen(model: StudyAppModel, level: String) {
             Modifier.fillMaxSize().padding(padding).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            WideCard(
-                Modifier
-                    .clickable { model.openBrowse(level) }
-                    .semantics { contentDescription = "Vocabulary, $count entries" },
-            ) {
-                Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
-                    StudyText("Vocabulary", style = MaterialTheme.typography.headlineSmall)
-                    StudyText(
-                        "$count entries",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
+            model.sectionsForLevel().forEach { section ->
+                val sectionCount = model.sectionCount(level, section)
+                val label = StudySection.title(section)
+                val note = if (section == StudySection.UNOFFICIAL_HANZI) {
+                    "Unofficial, derived from the vocabulary lists"
+                } else {
+                    "$sectionCount entries"
+                }
+                WideCard(
+                    Modifier
+                        .clickable { model.openBrowse(level, section) }
+                        .semantics { contentDescription = "$label, $note" },
+                ) {
+                    Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
+                        StudyText(label, style = MaterialTheme.typography.headlineSmall)
+                        StudyText(
+                            if (section == StudySection.UNOFFICIAL_HANZI) "$note · $sectionCount characters" else note,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }

@@ -31,12 +31,12 @@ LEVEL_SECTIONS = {
 }
 EDITION_SECTIONS = {
     "hsk1.0": ["vocabulary", "hanzi-by-grade"],
-    "hsk2.0": ["vocabulary"],
+    "hsk2.0": ["vocabulary", "unofficial-hanzi"],
     "hsk3.0": ["vocabulary", "characters", "syllables", "grammar", "handwriting"],
 }
 NON_LEVEL_DIRS = {
     "hsk1.0": {"hanzi-by-grade"},
-    "hsk2.0": set(),
+    "hsk2.0": {"hanzi"},
     "hsk3.0": {"handwriting"},
 }
 SECTION_FILES = {
@@ -267,7 +267,7 @@ def check_hsk1(root, edition, errors):
         fail(errors, f"{path}: grades {grades}, manifest {hanzi.get('grades')}")
 
 
-def check_hsk2(edition, errors):
+def check_hsk2(root, edition, errors):
     if edition.get("sections") != EDITION_SECTIONS["hsk2.0"]:
         fail(errors, f"hsk2.0 sections {edition.get('sections')}")
     if "not_a_language" in edition:
@@ -280,6 +280,20 @@ def check_hsk2(edition, errors):
     for level, label in zip(edition.get("levels") or [], ["1", "2", "3", "4", "5", "6"]):
         if level.get("label") != label:
             fail(errors, f"hsk2.0 {level.get('id')}: label {level.get('label')!r}")
+    hanzi = edition.get("unofficial_hanzi") or {}
+    if "unofficial" not in str(hanzi.get("label", "")).lower():
+        fail(errors, "hsk2.0 unofficial_hanzi label must say unofficial")
+    path = os.path.join(root, "hsk2.0", hanzi.get("file", "hanzi/characters.csv"))
+    body = csv_rows(path, errors)
+    if body is not None:
+        counts = {}
+        for row in body:
+            if len(row) < 3:
+                fail(errors, f"{path}: short row {row}")
+                continue
+            counts[row[0]] = counts.get(row[0], 0) + 1
+        if counts != hanzi.get("levels"):
+            fail(errors, f"{path}: counts {counts}, manifest {hanzi.get('levels')}")
 
 
 def check_hsk3(edition, hsk3_manifest, errors):
@@ -461,7 +475,7 @@ def main():
     if "hsk1.0" in editions:
         check_hsk1(root, editions["hsk1.0"], errors)
     if "hsk2.0" in editions:
-        check_hsk2(editions["hsk2.0"], errors)
+        check_hsk2(root, editions["hsk2.0"], errors)
     if "hsk3.0" in editions:
         check_hsk3(editions["hsk3.0"], hsk3_manifest, errors)
         check_handwriting(root, editions["hsk3.0"], errors)

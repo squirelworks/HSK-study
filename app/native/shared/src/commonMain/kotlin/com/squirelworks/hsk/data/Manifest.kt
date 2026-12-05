@@ -49,6 +49,7 @@ data class ManifestEdition(
     val sections: List<String>,
     val levels: List<ManifestLevel>,
     val notALanguage: NotALanguage?,
+    val unofficialHanzi: Map<String, Int> = emptyMap(),
 )
 
 data class ManifestLevel(
@@ -135,6 +136,7 @@ private data class EditionDto(
     val sections: List<String> = emptyList(),
     val levels: List<LevelDto> = emptyList(),
     @SerialName("not_a_language") val notALanguage: NotALanguageDto? = null,
+    @SerialName("unofficial_hanzi") val unofficialHanzi: UnofficialHanziDto? = null,
 ) {
     fun toEdition(): ManifestEdition = ManifestEdition(
         id = id,
@@ -142,8 +144,14 @@ private data class EditionDto(
         sections = sections,
         levels = levels.map { it.toLevel() },
         notALanguage = notALanguage?.toNote(),
+        unofficialHanzi = unofficialHanzi?.levels ?: emptyMap(),
     )
 }
+
+@Serializable
+private data class UnofficialHanziDto(
+    val levels: Map<String, Int> = emptyMap(),
+)
 
 @Serializable
 private data class LevelDto(
