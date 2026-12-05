@@ -2,7 +2,7 @@
 
 The native study app for the lists in [`data/`](../data). It is a Kotlin and Compose Multiplatform project: a shared module, plus a thin Android app and a thin desktop app (Linux, Windows, macOS). It is not a WebView. It works offline, with no account and no network.
 
-This is the M0 scaffold. The window shows that the study files were bundled. There is no language picker, browse list, flashcards, or edition switcher yet. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play.
+The first launch asks for a gloss language. English is preselected. HSK 3.0 levels then open a Vocabulary list with All / Unknown / Known, “this level and below”, easiest-first, search, and flashcards. Search, filters, the known legend, and Flashcards scroll away with the rows. Only the top bar stays pinned. Known marks stay on the device. There is no edition switcher yet. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play.
 
 The application id `com.squirelworks.hsk`, the name “HSK Study”, and the launcher icon are the suggestions from the roadmap. Issue #30 is still the owner’s choice. The icon is a placeholder.
 
@@ -10,7 +10,7 @@ The application id `com.squirelworks.hsk`, the name “HSK Study”, and the lau
 
 ```
 app/native/          Gradle project (Kotlin DSL)
-  shared/            manifest reader and the placeholder Compose UI
+  shared/            vocabulary loader, marks, and Compose UI
   android/           Android activity
   desktop/           desktop window
 ```
@@ -23,7 +23,9 @@ The study files stay in [`data/`](../data). They are not copied into git. The `c
 
 `data/manifest.json` is the repository-wide manifest: three editions, their levels and sections, entry counts, and the fourteen languages. Arabic is `rtl`. HSK 1.0 `vocabulary/traditional/` is the Tanos traditional-character list, not a language. HSK 2.0 level 2 stays at 152 rows and level 3 at 302.
 
-Fonts are not bundled. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
+Fonts are not bundled. Android draws with the system font and sets `TextStyle(localeList = ...)` on every Chinese run: `zh-Hans` for simplified hanzi, `zh-Hant` for traditional hanzi, and the gloss language on gloss text. Desktop uses the system font too. See [`THIRD-PARTY.md`](THIRD-PARTY.md).
+
+Flashcards: the front is the simplified hanzi. Pinyin is on the back, together with the traditional form, the part of speech, and the gloss. Tap the card to flip. Known and unknown use the same marks as the list. The deck is the filtered list at the moment Flashcards was opened.
 
 ## Build
 
@@ -35,7 +37,7 @@ cd app/native
 ./gradlew :desktop:run
 ```
 
-`:desktop:run` opens the placeholder on this computer. `packageDistributionForCurrentOS` is set up for a dmg, msi, or deb and is not part of the commands above. Do not commit anything under `build/`, and do not commit the APK.
+`:desktop:run` opens the app on this computer. `packageDistributionForCurrentOS` is set up for a dmg, msi, or deb and is not part of the commands above. Do not commit anything under `build/`, and do not commit the APK.
 
 ### Android test APK
 
@@ -54,10 +56,10 @@ GitHub Actions workflow [`.github/workflows/app-apk.yml`](../.github/workflows/a
 
 Pull requests that touch `app/` or the app workflows run `:shared:jvmTest` from [`.github/workflows/app.yml`](../.github/workflows/app.yml). Data-only pull requests stay on the validators in `ci.yml`.
 
-Settings are not saved yet. The intended desktop path is `~/.hsk-study/settings.json`, and on Android the app's private preferences. That persistence is issue #16.
+Settings and known marks are saved on desktop in `~/.hsk-study/settings.json`, and on Android in the app's private preferences (`hsk-study`). Changing the gloss language does not clear marks. Settings can clear every mark after confirmation. Keys look like `hsk3.0/L1/vocabulary/1`, so an HSK 3.0 mark is not an HSK 2.0 mark.
 
 Privacy is [`PRIVACY.md`](PRIVACY.md). A public URL for it is issue #27 and needs this file on `main`.
 
 ## Later milestones
 
-Browse, flashcards, the edition switcher, fonts, and Play signing are not in this scaffold. See [`docs/app-roadmap.md`](../docs/app-roadmap.md).
+The edition switcher, the other sections, bundled fonts, Bopomofo, and the references tab are later work. See [`docs/app-roadmap.md`](../docs/app-roadmap.md).

@@ -17,9 +17,7 @@ We do not collect your personal data. The app has no account, no ads, no analyti
 
 ## What stays on your device
 
-The study lists are bundled inside the app. When the app saves settings, such as a language or level, that information stays in its private storage on your device. This information never leaves your device through the app, and we cannot see it. Uninstalling the app deletes it.
-
-The current scaffold does not write those settings yet. The intended desktop file is `~/.hsk-study/settings.json`, and on Android the app's private preferences. Saving marks is later work.
+The study lists are bundled inside the app. The app saves your language and your known and unknown marks on the device: in `~/.hsk-study/settings.json` on desktop, and in the app's private preferences on Android. This information never leaves your device through the app, and we cannot see it. Uninstalling the app deletes it.
 
 ## Android backup
 

@@ -1,6 +1,6 @@
 # Third-party notices
 
-No third-party fonts are bundled in this scaffold. Noto coverage for Latin, CJK, Arabic, Devanagari, Cyrillic and Greek, and the SIL Open Font License text, belong with the fourteen-language gloss picker (issue #19).
+No third-party fonts are bundled. On Android the app uses the system font and sets a locale on each Chinese run (`zh-Hans` for simplified, `zh-Hant` for traditional, and the gloss language on gloss text) so Han characters stay in Chinese forms. Desktop uses the system font as well. Bundled Noto files, if they are added, belong with issue #19.
 
 The study lists are credited in [`ATTRIBUTION.txt`](../ATTRIBUTION.txt) and [`docs/provenance.md`](../docs/provenance.md):
 

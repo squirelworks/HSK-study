@@ -1,0 +1,169 @@
+package com.squirelworks.hsk.ui
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
+import com.squirelworks.hsk.data.ManifestLanguage
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun LanguageScreen(model: StudyAppModel) {
+    val languages = model.languagesForPicker()
+    var selected by remember(model.settings.languageCode) { mutableStateOf(model.settings.languageCode) }
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { StudyText("Choose a language", style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = {
+                    if (model.canBack()) StudyTextButton("Back") { model.back() }
+                },
+            )
+        },
+    ) { padding ->
+        Column(Modifier.fillMaxSize().padding(padding)) {
+            LazyColumn(
+                modifier = Modifier.weight(1f),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items(languages, key = { it.code }) { language ->
+                    LanguageRow(language, selected = language.code == selected) { selected = language.code }
+                }
+            }
+            StudyButton(
+                "Continue",
+                onClick = { model.chooseLanguage(selected) },
+                modifier = Modifier.fillMaxWidth().padding(16.dp),
+            )
+        }
+    }
+}
+
+@Composable
+private fun LanguageRow(language: ManifestLanguage, selected: Boolean, onClick: () -> Unit) {
+    WideCard(
+        Modifier
+            .clickable(onClick = onClick)
+            .semantics { contentDescription = language.nativeName },
+    ) {
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            RadioButton(selected = selected, onClick = onClick)
+            Column(Modifier.weight(1f).padding(vertical = 8.dp)) {
+                GlossText(language.nativeName, language.code, style = MaterialTheme.typography.titleMedium)
+                if (language.nativeName != language.name) {
+                    StudyText(
+                        language.name,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun LevelsScreen(model: StudyAppModel) {
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { StudyText("HSK 3.0", style = MaterialTheme.typography.titleLarge) },
+                actions = {
+                    StudyTextButton("Settings") { model.open(Route.Settings) }
+                },
+            )
+        },
+    ) { padding ->
+        LazyColumn(
+            Modifier.fillMaxSize().padding(padding),
+            contentPadding = PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item {
+                GlossText(
+                    model.language.nativeName,
+                    model.language.code,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            items(model.levelIds(), key = { it }) { level ->
+                val count = model.vocabularyCount(level)
+                WideCard(
+                    Modifier
+                        .clickable { model.open(Route.LevelHome(level)) }
+                        .semantics { contentDescription = "$level, $count vocabulary" },
+                ) {
+                    Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
+                        StudyText(level, style = MaterialTheme.typography.headlineSmall)
+                        StudyText(
+                            "$count vocabulary",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun LevelHomeScreen(model: StudyAppModel, level: String) {
+    val count = model.vocabularyCount(level)
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { StudyText(level, style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = { StudyTextButton("Back") { model.back() } },
+            )
+        },
+    ) { padding ->
+        Column(
+            Modifier.fillMaxSize().padding(padding).padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            WideCard(
+                Modifier
+                    .clickable { model.openBrowse(level) }
+                    .semantics { contentDescription = "Vocabulary, $count entries" },
+            ) {
+                Column(Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
+                    StudyText("Vocabulary", style = MaterialTheme.typography.headlineSmall)
+                    StudyText(
+                        "$count entries",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+    }
+}

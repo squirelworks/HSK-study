@@ -1,56 +1,51 @@
 package com.squirelworks.hsk.ui
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawing
-import androidx.compose.foundation.layout.windowInsetsPadding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import com.squirelworks.hsk.data.ScriptDirection
+import com.squirelworks.hsk.data.StudyRepository
 import com.squirelworks.hsk.data.StudySource
-import com.squirelworks.hsk.data.summarizeBundle
+import com.squirelworks.hsk.platform.PlatformBackHandler
+import com.squirelworks.hsk.settings.SettingsStore
 
-/** Placeholder shell. Browse, flashcards and the edition switcher are later milestones. */
 @Composable
-fun App(source: StudySource) {
-    val summary = remember(source) { runCatching { summarizeBundle(source) } }
+fun App(source: StudySource, settings: SettingsStore) {
+    val startup = remember { runCatching { StudyRepository(source) } }
+    val repository = startup.getOrNull()
+    if (repository == null) {
+        MaterialTheme {
+            Box(Modifier.fillMaxSize().padding(24.dp)) {
+                Text(startup.exceptionOrNull()?.message ?: "Could not read the study data.")
+            }
+        }
+        return
+    }
+    val model = remember { StudyAppModel(repository, settings) }
+    val direction = if (model.direction == ScriptDirection.Rtl) LayoutDirection.Rtl else LayoutDirection.Ltr
     HskTheme {
         Surface(Modifier.fillMaxSize()) {
-            Column(
-                Modifier
-                    .fillMaxSize()
-                    .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .verticalScroll(rememberScrollState())
-                    .padding(24.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Text("HSK Study", style = MaterialTheme.typography.headlineMedium)
-                summary.fold(
-                    onSuccess = { value ->
-                        Text("Study data is bundled. This build has no study screens yet.")
-                        value.editions.forEach { edition ->
-                            Text(
-                                "${edition.name} · ${edition.levelCount} levels · " +
-                                    edition.sections.joinToString(", "),
-                            )
-                        }
-                        val direction = if (value.arabicRtl) "right to left" else "not marked right to left"
-                        Text("${value.languageCount} languages. Arabic is $direction.")
-                        Text("HSK 2.0 level 2 vocabulary rows: ${value.hsk2Level2Vocabulary}.")
-                    },
-                    onFailure = { error ->
-                        Text("Study data was not bundled.\n${error.message ?: error::class.simpleName}")
-                    },
-                )
+            CompositionLocalProvider(LocalLayoutDirection provides direction) {
+                PlatformBackHandler(enabled = model.canBack(), onBack = model::back)
+                when (val route = model.route) {
+                    Route.Language -> LanguageScreen(model)
+                    Route.Levels -> LevelsScreen(model)
+                    is Route.LevelHome -> LevelHomeScreen(model, route.level)
+                    is Route.Browse -> BrowseScreen(model, route.level)
+                    is Route.Entry -> DetailScreen(model, route)
+                    Route.Cards -> FlashcardScreen(model)
+                    Route.Settings -> SettingsScreen(model)
+                }
             }
         }
     }
